@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Organic fertilizer material derived from animal excrement used in farming",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "Essential gas required for proper decomposition and burning up processes in manure",
+      "name": "OXYGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "The upper layer of the ground that needs to be kept open for breathing and aeration",
+      "name": "SURFACE SOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "The agricultural practice of opening and aerating the soil",
+      "name": "CULTIVATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "Nutrients derived from decomposed matter that nourish plants",
+      "name": "PLANT FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "The process of making compost through decomposition without putrefaction",
+      "name": "COMPOST-MAKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "Microorganisms that thrive in the absence of oxygen and cause putrefactive processes in manure heaps",
+      "name": "ANAEROBIC FLORA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "Cow-dung used as fuel, limiting its availability for agricultural fields in India",
+      "name": "COW-DUNG FUEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "Agricultural practitioners and researchers working on plant breeding in India",
+      "name": "INDIAN PEASANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3402"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Concreted pits and concrete floors restrict air supply, causing manure to undergo putrefactive processes instead of normal decay",
+      "source": "CONCRETE FLOOR",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "A fair supply of oxygen enables normal decomposition and prevents putrefactive changes in manure heaps",
+      "source": "OXYGEN",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "Keeping the surface soil open allows the earth to breathe, which is a primary reason for cultivation",
+      "source": "SURFACE SOIL",
+      "target": "CULTIVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "Mechanical heaping of animal excrement deprives it of oxygen and creates conditions required by anaerobic flora",
+      "source": "MANURE",
+      "target": "ANAEROBIC FLORA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3402"
+    },
+    {
+      "description": "The national habit of burning cow-dung as fuel severely limits the manure available to the Indian peasant for agricultural fields",
+      "source": "COW-DUNG FUEL",
+      "target": "INDIAN PEASANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3402"
+    }
+  ]
+}

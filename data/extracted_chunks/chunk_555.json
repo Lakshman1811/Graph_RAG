@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "BILL MCKIBBEN",
+      "type": "PERSON\", \"description\": \"Author of 'Deep Economy' who discusses the reliance of conventional food systems on crude oil.",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "DEEP ECONOMY",
+      "type": "CONCEPT\", \"description\": \"A book or publication discussing economics, agriculture, and oil dependency in food transport.",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "OIL",
+      "type": "CHEMICAL\", \"description\": \"Crude oil that acts as a critical factor in conventionally grown and transported food.\"}",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "PHIL PETRILLI",
+      "type": "PERSON\", \"description\": \"Representative of the Chipotle restaurant chain who worked on sourcing local meat from Polyface Farm.",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION\", \"description\": \"A restaurant chain that brought local meat from Polyface Farm to its restaurants.",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION\", \"description\": \"A farm in Virginia that supplied local meat to Chipotle.\"}",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "HARVARD GRADUATE SCHOOL OF DESIGN",
+      "type": "ORGANIZATION\", \"description\": \"An academic institution offering courses related to agriculture and food systems, such as 'Food Forms: Agriculture in Urban Systems'.",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY SCHOOL OF ARCHITECTURE AND PLANNING",
+      "type": "ORGANIZATION\", \"description\": \"An institution that added 'Food Systems and the Environment' to its course offerings.\"}",
+      "source_chunk": "chunk_555"
+    },
+    {
+      "name": "UNIVERSITY OF VIRGINIA",
+      "type": "ORGANIZATION\", \"description\": \"A university offering graduate-level urban planning and other courses exploring the politics of food, food justice, and edible landscape design.\"}",
+      "source_chunk": "chunk_555"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BILL MCKIBBEN",
+      "target": "DEEP ECONOMY",
+      "weight": 1.0,
+      "source_chunk": "chunk_555"
+    },
+    {
+      "source": "OIL",
+      "target": "DEEP ECONOMY",
+      "weight": 1.0,
+      "source_chunk": "chunk_555"
+    },
+    {
+      "source": "PHIL PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_555"
+    },
+    {
+      "source": "PHIL PETRILLI",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_555"
+    },
+    {
+      "source": "CHIPOTLE",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_555"
+    }
+  ]
+}

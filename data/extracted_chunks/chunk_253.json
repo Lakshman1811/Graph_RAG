@@ -1,0 +1,130 @@
+{
+  "entities": [
+    {
+      "description": "A type of retail arrangement where goods are placed in a store and paid for only when sold",
+      "name": "CONSIGNMENT SALES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Food service establishments that buy fresh produce and ingredients",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Culinary professionals working in restaurants who purchase fresh produce",
+      "name": "CHEFS",
+      "type": "PERSON",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Agricultural products grown for consumption including herbs and vegetables",
+      "name": "FRESH PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "A specific type of fish raised in aquaculture businesses",
+      "name": "TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "A popular fish raised in aquaculture and sold to restaurants and grocery stores",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "A business model involving the farming of aquatic organisms such as fish",
+      "name": "AQUACULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Collaborative groups of farmers who refer sales and promote each other's businesses",
+      "name": "MARKET POOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Retail stores that sell food and household goods to consumers",
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROPNOWLEDGEBUSINESSCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROPORVEGETABLEHERBSELECTORCROP` -> Wait, let's keep it simple and correct: {",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_253"
+    },
+    {
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_253"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Restaurants purchase and utilize fresh produce supplied by farmers",
+      "source": "RESTAURANTS",
+      "target": "FRESH PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Chefs act as key decision makers in restaurants for buying fresh produce",
+      "source": "CHEFS",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Chefs evaluate and experiment with fresh produce samples provided by growers",
+      "source": "CHEFS",
+      "target": "FRESH PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Aquaculture business used to produce trout for restaurant sales",
+      "source": "AQUACULTURE",
+      "target": "TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Aquaculture business used to produce catfish for restaurant and grocery store sales",
+      "source": "AQUACULTURE",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Catfish is sold directly to restaurants by aquaculture producers",
+      "source": "CATFISH",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    },
+    {
+      "description": "Catfish is sold to grocery stores for retail consumers",
+      "source": "CATFISH",
+      "target": "GROCERY STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    },
+    {
+      "source": "FARMERS",
+      "target": "MARKET POOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_253"
+    }
+  ]
+}

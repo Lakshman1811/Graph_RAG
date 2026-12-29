@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”,       ",
+      "source_chunk": "chunk_2529"
+    },
+    {
+      "description": "The author mentioned in the text regarding grazing and rest periods for grass",
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2529"
+    },
+    {
+      "description": "Geographical region used as a reference point for grass growth variations",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2529"
+    },
+    {
+      "description": "The grazing management practice involving rational rotation and rest periods",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2529"
+    },
+    {
+      "description": "The period during which grass is allowed to re-grow between successive rotations",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2529"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing determines the necessary rest period for grass between successive rotations",
+      "source": "RATIONAL GRAZING",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2529"
+    },
+    {
+      "description": "Grass growth and its required rest periods vary across regions such as North-West Europe",
+      "source": "GRASS",
+      "target": "NORTH-WEST EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2529"
+    }
+  ]
+}

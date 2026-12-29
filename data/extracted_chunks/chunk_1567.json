@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "A cultural and philosophical movement valuing farming and rural life, focused on ideals and poetry rather than just practice",
+      "name": "AGRARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1567"
+    },
+    {
+      "description": "A comprehensive moral and philosophical framework derived from agrarian life, generating values and virtues for society and the food system",
+      "name": "AGRARIAN VISION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1567"
+    },
+    {
+      "description": "A network of agricultural practices and community participation involving food production, consumption, and recreational settings",
+      "name": "FOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1567"
+    },
+    {
+      "description": "The ethical responsibility and practice of using nature for human flourishing while respecting ecosystem constraints",
+      "name": "STEWARDSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1567"
+    },
+    {
+      "description": "A virtue cultivated through farming experiences and connection to the earth, emphasizing personal initiative and seasonal awareness",
+      "name": "SELF-RELIANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1567"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The agrarian vision serves as an ecology of virtues that supports and defines the broader food system",
+      "source": "AGRARIAN VISION",
+      "target": "FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1567"
+    },
+    {
+      "description": "The agrarian vision promotes and shapes the core virtue of stewardship toward nature",
+      "source": "AGRARIAN VISION",
+      "target": "STEWARDSHIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1567"
+    },
+    {
+      "description": "The agrarian vision helps individuals discover and develop the virtue of self-reliance",
+      "source": "AGRARIAN VISION",
+      "target": "SELF-RELIANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1567"
+    }
+  ]
+}

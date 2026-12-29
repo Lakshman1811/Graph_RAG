@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances applied in farming that can affect profitability, health, and safety",
+      "name": "AGRICULTURAL CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1658"
+    },
+    {
+      "description": "Practices and goals focused on environmentally safe and responsible food production",
+      "name": "ENVIRONMENTALLY SAFE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1658"
+    },
+    {
+      "description": "An overarching goal for agriculture involving the organization of production and distribution to minimize natural resource consumption",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1658"
+    },
+    {
+      "description": "A philosopher or writer whose rights-oriented approach is discussed regarding agricultural ethics and environmental impacts",
+      "name": "AIKEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1658"
+    },
+    {
+      "description": "Natural elements like soil and water that are consumed or depended upon in agricultural systems",
+      "name": "NATURAL RESOURCES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1658"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Aiken applies a principle of basic rights to evaluate and critique agricultural practices and environmental impacts",
+      "source": "AIKEN",
+      "target": "ENVIRONMENTALLY SAFE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1658"
+    },
+    {
+      "description": "Aiken identifies sustainability as a crucial moral goal for agriculture to minimize natural resource consumption",
+      "source": "AIKEN",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1658"
+    },
+    {
+      "description": "Sustainability in agriculture aims to minimize the consumption of natural resources",
+      "source": "SUSTAINABILITY",
+      "target": "NATURAL RESOURCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1658"
+    },
+    {
+      "description": "The application of agricultural chemicals is discussed in the context of balancing farm profitability with the basic rights of others to health and safety",
+      "source": "AGRICULTURAL CHEMICALS",
+      "target": "ENVIRONMENTALLY SAFE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1658"
+    }
+  ]
+}

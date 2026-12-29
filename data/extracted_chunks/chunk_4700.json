@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Country noted for its unequaled success in pasture management",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Author of seminal work on pasture management and rational grazing",
+      "name": "ANDRÉ VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Classic book on pasture management and rational grazing",
+      "name": "GRASS PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Executive Director of the Center for Holistic Resource Management and writer of the introduction",
+      "name": "ALLAN SAVORY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Organization focused on holistic resource management located in Albuquerque, New Mexico",
+      "name": "CENTER FOR HOLISTIC RESOURCE MANAGEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "City and state where the Center for Holistic Resource Management is based",
+      "name": "ALBUQUERQUE, NEW MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Domesticated bovine livestock central to the study of grazing in the text",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Vegetation and pasture plants consumed by grazing animals",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "The act of causing the grass and the animal to meet, defined as the meeting of cow and grass",
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4700"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "New Zealand applied André Voisin's work to heart, leading to success in pasture management",
+      "source": "NEW ZEALAND",
+      "target": "ANDRÉ VOISIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "André Voisin authored the book Grass Productivity",
+      "source": "ANDRÉ VOISIN",
+      "target": "GRASS PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Allan Savory wrote the introductory remarks and endorsed Voisin's work",
+      "source": "ALLAN SAVORY",
+      "target": "ANDRÉ VOISIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Allan Savory is the Executive Director of the Center for Holistic Resource Management",
+      "source": "ALLAN SAVORY",
+      "target": "CENTER FOR HOLISTIC RESOURCE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Center for Holistic Resource Management is located in Albuquerque, New Mexico",
+      "source": "CENTER FOR HOLISTIC RESOURCE MANAGEMENT",
+      "target": "ALBUQUERQUE, NEW MEXICO",
+      "weight": 1.0,
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Grazing is defined as the meeting of the cow and the grass",
+      "source": "GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4700"
+    },
+    {
+      "description": "Grazing involves the interaction between the cow and the grass",
+      "source": "GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4700"
+    }
+  ]
+}

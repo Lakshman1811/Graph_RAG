@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "TOMATOES",
+      "type": "CROPING",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "PLASTIC MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "ROW COVERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "WIRE HOOPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "STAKES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "HIGH TUNNEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "PLASTIC COVERING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "name": "SHADE CLOTH COVERING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3074"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PEPPERS",
+      "target": "PLASTIC MULCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "source": "TOMATOES",
+      "target": "HIGH TUNNEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "source": "HIGH TUNNEL",
+      "target": "PLASTIC COVERING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3074"
+    },
+    {
+      "source": "HIGH TUNNEL",
+      "target": "SHADE CLOTH COVERING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3074"
+    }
+  ]
+}

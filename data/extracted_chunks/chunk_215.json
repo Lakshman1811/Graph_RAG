@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "description": "Protective covering placed on the ground to retain moisture, suppress weeds, and regulate temperature",
+      "name": "PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Natural mulch material that breaks down into organic matter and protects soil",
+      "name": "STRAW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Elevated planting structure that provides warmer soil temperatures and frost protection",
+      "name": "RAISED BED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Tools and structures used to extend the growing season and protect individual plants",
+      "name": "SEASON EXTENDERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Researchers who conducted studies on growing tomatoes using black plastic, cages, and roofing paper",
+      "name": "D. R. PATERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Researcher who collaborated with D. R. Paterson on tomato growth and microclimate research",
+      "name": "D. R. EARHART",
+      "type": "PERSON",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Research institution where Paterson and Earhart conducted their studies",
+      "name": "TEXAS AGRICULTURAL EXPERIMENT STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Fruit crop studied in relation to season extenders, cages, and wind protection",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Structures or plantings used to reduce wind velocity, prevent heat loss, and prevent moisture loss",
+      "name": "WINDBREAKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "name": "MICROCLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "name": "BLACK PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "name": "ROOFING PAPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "name": "FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_215"
+    },
+    {
+      "name": "SOIL EROSION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_215"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "D. R. Paterson and D. R. Earhart conducted research at the Texas Agricultural Experiment Station",
+      "source": "D. R. PATERSON",
+      "target": "TEXAS AGRICULTURAL EXPERIMENT STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "D. R. Earhart collaborated on research at the Texas Agricultural Experiment Station",
+      "source": "D. R. EARHART",
+      "target": "TEXAS AGRICULTURAL EXPERIMENT STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Researchers studied the growth and yield of tomatoes using specific season extender methods",
+      "source": "TEXAS AGRICULTURAL EXPERIMENT STATION",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    },
+    {
+      "description": "Windbreaks are utilized to protect crops and livestock from wind damage, heat loss, and moisture loss",
+      "source": "WINDBREAKS",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    },
+    {
+      "source": "BLACK PLASTIC",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    },
+    {
+      "source": "ROOFING PAPER",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    },
+    {
+      "source": "WINDBREAKS",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    },
+    {
+      "source": "WINDBREAKS",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_215"
+    }
+  ]
+}

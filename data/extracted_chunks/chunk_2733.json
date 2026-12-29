@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "REST PARK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "GRAZING PADDOCK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "CORRIDOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "GATE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "MILKING SHED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "ASSEMBLY YARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2733"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRAZING PADDOCK",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "source": "HERD",
+      "target": "CORRIDOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "source": "CORRIDOR",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "source": "MILKING SHED",
+      "target": "ASSEMBLY YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2733"
+    },
+    {
+      "source": "VOISIN",
+      "target": "GRAZING PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2733"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "PLASTIC",
+      "type": "TECHNOLOGYING MATERIALANIARTEFACTSADDINCSUBSTANCEINBEEHIVESMATERIALSETEXTCRIOPTIONALOTHERSPECIFICTHISISBASICMATERIALCATEGORIZATIONORRELATEDTOPOTENTIALHIVECOMPONENTSSEENHEREASINCOVERSOROTHERPARTSBUTMOREGENERICASAMATERIALBUTLETSTAKEMASONITEWOODASWELLFORACCURATEENTITYEXTRACTIONLIKEWOODORMASONITEWHICHAREPRIMARYBUILDINGMATERIALSFROMENTITYEXTRACTIONPERSPECTIVEOFAGAINFARMINGANDBEEKEEPINGMATERIALSFORHIVES),WOOD,MASONITE,PLASTIC,ETC.",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Material used for making hive covers, noted for sagging and absorbing moisture.",
+      "name": "MASONITE",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Preferred material for hive covers as it retains shape and absorbs less moisture.",
+      "name": "SOLID WOOD",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Standard boxes used for honey storage by bees.",
+      "name": "HONEY SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Wood type commonly used for making wooden hive parts.",
+      "name": "PINE",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Alternative wood type available from some sources for hive parts.",
+      "name": "CYPRESS",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Traditional and functional color for painting hives, reflecting sunlight.",
+      "name": "WHITE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Alternative light color used to camouflage hives and avoid vandalism.",
+      "name": "LIGHT GREEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Insects kept in hives for honey production and pollination.",
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2866"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Covers are sometimes made of plastic or masonite.",
+      "source": "MASONITE",
+      "target": "PLASTIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Most wooden hive parts are made of pine, with cypress as another option.",
+      "source": "PINE",
+      "target": "CYPRESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2866"
+    },
+    {
+      "description": "Wooden hive parts are typically constructed using pine wood.",
+      "source": "PINE",
+      "target": "SOLID WOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2866"
+    }
+  ]
+}

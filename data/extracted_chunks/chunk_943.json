@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, GRASS, PASTURE, FORAGE CROP AND LIVESTOCK FEEDSETTING IN GRAZING SYSTEMS CROP CATEGORY ENTITY REPRESENTING THE FORAGE CONSUMED BY ANIMALS AND MANAGED THROUGH ROTATIONAL GRAZING SCHEMES MENTIONED THROUGHOUT THE TEXT AS BEING GRAZED OR MOWN FOR HAY OR SILAGE PRODUCTION.",
+      "source_chunk": "chunk_943"
+    },
+    {
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL, FERTILIZER, NUTRIENT AMENDMENT USED TO ENCOURAGE AND MAINTAIN HIGH YIELDS AND QUALITY IN PASTURELAND AS MENTIONED IN THE SCHUPPLI SYSTEM TEXT FOR SUMMER APPLICATION TO BOOST GROWTH.",
+      "source_chunk": "chunk_943"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL, NUTRIENT, FERTILIZER ELEMENT APPLIED AT 36-54 LB/ACRE IN THE FORM OF NITRATE OF LIME TO COMPENSATE FOR SEASONAL FLUCTUATIONS IN GROWTH AND MAINTAIN HIGH ROTATIONAL FREQUENCIES.",
+      "source_chunk": "chunk_943"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL, FERTILIZER, SOURCE OF NITROGEN APPLIED TO PASTURES IN SUMMER TO ENCOURAGE RE-GROWTH AND SUPPORT HIGH STOCKING RATES AND FREQUENT ROTATIONS.",
+      "source_chunk": "chunk_943"
+    },
+    {
+      "name": "SCHUPPLI SYSTEM",
+      "type": "TECHNOLOGY, MANAGEMENT SYSTEM, AGRICULTURAL METHOD DEVELOPED BY SCHUPPLI CHARACTERIZED BY SHORT PERIODS OF STAY AND OCCUPATION, RAPID ROTATIONS, FREQUENT MOWING, AND NITROGEN APPLICATION TO MANAGE PASTURE GROWTH.",
+      "source_chunk": "chunk_943"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_943"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_943"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_943"
+    },
+    {
+      "source": "SCHUPPLI SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_943"
+    }
+  ]
+}

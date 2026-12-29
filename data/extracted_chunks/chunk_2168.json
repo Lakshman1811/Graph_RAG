@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "William Aiken, an environmental philosopher referenced regarding ecological duties in agriculture",
+      "name": "AIKEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2168"
+    },
+    {
+      "description": "Historical environmental disaster discussed to illustrate how rational individual actions lead to collective environmental consequences",
+      "name": "AMERICAN DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2168"
+    },
+    {
+      "description": "The broader system of agricultural production whose sustainability is influenced by individual farming choices",
+      "name": "AGRIFOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2168"
+    },
+    {
+      "description": "A systemic goal understood at the level of the entire system rather than through individual moral intentions alone",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2168"
+    },
+    {
+      "description": "Agricultural practices that conserve resources, though insufficient on their own to achieve system-wide sustainability",
+      "name": "RESOURCE-CONSERVING AGRICULTURAL PRACTICES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2168"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Aiken attempted to stipulate sustainable or ecologically sensitive agriculture as a moral duty owed to nature",
+      "source": "AIKEN",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2168"
+    },
+    {
+      "description": "Individual farmers make production choices that are relevant to the overall sustainability of the agrifood system",
+      "source": "AGRIFOOD SYSTEM",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2168"
+    },
+    {
+      "description": "The American Dust Bowl serves as a historical example of how individuals acting rationally can collectively produce calamitous environmental consequences affecting agrifood and ecosystem integrity",
+      "source": "AMERICAN DUST BOWL",
+      "target": "AGRIFOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2168"
+    },
+    {
+      "description": "Resource-conserving agricultural practices are adopted by individual farmers, though they do not single-handedly achieve systemic sustainability",
+      "source": "RESOURCE-CONSERVING AGRICULTURAL PRACTICES",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2168"
+    }
+  ]
+}

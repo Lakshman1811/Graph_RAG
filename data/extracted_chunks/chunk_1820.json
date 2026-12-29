@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "description": "Farming focused on raising elk, with different skill requirements compared to cattle farming",
+      "name": "ELK FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Farming livestock that shares some similarities with elk farming but has distinct requirements",
+      "name": "CATTLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "A product harvested from elk antlers",
+      "name": "VELVET",
+      "type": "CROP",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Skills and techniques required for managing field crops",
+      "name": "FIELD-CROP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Skills and techniques required for growing vegetables",
+      "name": "VEGETABLE-CROP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Skills and techniques required for vine and bramble crops",
+      "name": "VINE- AND BRAMBLE-CROP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Skills necessary for managing and raising cattle",
+      "name": "CATTLE SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Skills necessary for managing and raising hogs",
+      "name": "HOG SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Skills necessary for managing and raising sheep",
+      "name": "SHEEP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1820"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elk farming has different skill requirements compared to cattle farming, including knowledge of collecting velvet",
+      "source": "ELK FARMING",
+      "target": "VELVET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1820"
+    },
+    {
+      "description": "Elk farming is noted as being similar to cattle farming in some aspects while having different requirements",
+      "source": "ELK FARMING",
+      "target": "CATTLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1820"
+    }
+  ]
+}

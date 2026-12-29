@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "The United States as a geopolitical and social community mentioned in the text",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The U.S. mortgage industry whose collapse in 2007 demonstrated the failure of sustainability",
+      "name": "U.S. MORTGAGE INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The World Commission on Environment and Development that issued the Brundtland Report",
+      "name": "BRUNDTLAND COMMISSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "Former Norwegian prime minister who led the World Commission on Environment and Development",
+      "name": "GRO BRUNDTLAND",
+      "type": "PERSON",
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The report entitled 'Our Common Future' issued by the World Commission on Environment and Development in 1987",
+      "name": "BRUNDTLAND REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The central concept of meeting present needs without compromising future generations",
+      "name": "SUSTAINABLE DEVELOPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "An overarching philosophical and social goal involving the responsible moderation of resource use",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The United Nations body that established the Brundtland Commission",
+      "name": "UNITED NATIONS GENERAL ASSEMBLY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2183"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gro Brundtland led the World Commission on Environment and Development",
+      "source": "GRO BRUNDTLAND",
+      "target": "BRUNDTLAND COMMISSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The Brundtland Commission issued the Brundtland Report entitled 'Our Common Future'",
+      "source": "BRUNDTLAND COMMISSION",
+      "target": "BRUNDTLAND REPORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The United Nations General Assembly established the Brundtland Commission",
+      "source": "UNITED NATIONS GENERAL ASSEMBLY",
+      "target": "BRUNDTLAND COMMISSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "The Brundtland Report defined the concept of sustainable development",
+      "source": "BRUNDTLAND REPORT",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2183"
+    },
+    {
+      "description": "Sustainable development is closely tied to the broader philosophical framework of sustainability",
+      "source": "SUSTAINABLE DEVELOPMENT",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2183"
+    }
+  ]
+}

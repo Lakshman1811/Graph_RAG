@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "name": "AGERS",
+      "type": "ORGANIZATION/FAMILYWORKERS",
+      "source_chunk": "chunk_1378"
+    },
+    {
+      "description": "Family farm known for managing public interest and operating transparently",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1378"
+    },
+    {
+      "description": "Family that owns and operates Polyface Farm",
+      "name": "SALATIN FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1378"
+    },
+    {
+      "description": "Various local food infrastructure elements like slaughterhouses, mills, and creameries",
+      "name": "LOCAL FOOD INFRASTRUCTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1378"
+    },
+    {
+      "description": "Networks connecting local food producers and consumers",
+      "name": "LOCAL FOOD NETWORKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1378"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Salatin family owns and operates Polyface Farm",
+      "source": "SALATIN FAMILY",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1378"
+    },
+    {
+      "description": "Polyface Farm is managed by the Salatin family to handle public interest and maintain transparency",
+      "source": "POLYFACE FARM",
+      "target": "SALATIN FAMILY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1378"
+    },
+    {
+      "description": "Re-creating local food infrastructure is essential for building local food networks",
+      "source": "LOCAL FOOD INFRASTRUCTURE",
+      "target": "LOCAL FOOD NETWORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1378"
+    }
+  ]
+}

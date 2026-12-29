@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "name": "FOREST FLOOR",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "name": "MOULDS AND MICROBES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "name": "VEGETABLE WASTES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "name": "ANIMAL RESIDUES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "name": "SUNLIGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "name": "RAIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "name": "TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_3226"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VEGETABLE WASTES",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "source": "ANIMAL RESIDUES",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "source": "MOULDS AND MICROBES",
+      "target": "FOREST FLOOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "source": "SUNLIGHT",
+      "target": "FOREST FLOOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "source": "RAIN",
+      "target": "FOREST FLOOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3226"
+    },
+    {
+      "source": "HUMUS",
+      "target": "TREE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3226"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "MITES",
+      "type": "DISEASE/PEST TOURDEX OR CONCEPT PEST/PARASITE",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "BOTTOM BOARD SCREEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "CONFECTIONERS' SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "WHEAT FLOUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "DOWDA METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "GARLIC POWDER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "ITALIAN BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "name": "DUSTRUCTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3681"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CONFECTIONERS' SUGAR",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "source": "WHEAT FLOUR",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "source": "DOWDA METHOD",
+      "target": "CONFECTIONERS' SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "source": "GARLIC POWDER",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3681"
+    },
+    {
+      "source": "DUSTRUCTOR",
+      "target": "CONFECTIONERS' SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3681"
+    }
+  ]
+}

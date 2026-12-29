@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "description": "State or regional extension offices providing soil maps and agricultural resources",
+      "name": "UNIVERSITY EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "State department handling agricultural resources and map sources",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Livestock raised on farms that consume large amounts of water daily",
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Livestock that can water from farm ponds",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Livestock that can water from farm ponds",
+      "name": "SHEEP",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Livestock that can water from farm ponds",
+      "name": "HORSES",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Small-grain crop grown in areas with 15 to 25 inches of rainfall per year",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Large-seed grain crop requiring at least 20 inches of rain and a 150-day growing season",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table with a high water per dry matter ratio",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "CLOVER, RED",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "CLOVER, SWEET",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "MILO",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Crop listed in water requirements table",
+      "name": "SORGHUM",
+      "type": "CROP",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Location in the United States where agricultural data was gathered",
+      "name": "COLORADO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Region in the United States mentioned in a study regarding corn water requirements",
+      "name": "EASTERN U.S.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1827"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "University extension offices can be contacted to find map sources for soil research",
+      "source": "UNIVERSITY EXTENSION OFFICE",
+      "target": "DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Cows consume 50 to 90 gallons of water per day on the farm",
+      "source": "COW",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1827"
+    },
+    {
+      "description": "Wheat is a small-grain crop grown in areas with specific annual rainfall",
+      "source": "WHEAT",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1827"
+    }
+  ]
+}

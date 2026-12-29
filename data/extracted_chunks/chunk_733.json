@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "An organization focused on science and agricultural impacts",
+      "name": "UNION OF CONCERNED SCIENTISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_733"
+    },
+    {
+      "description": "A public health agency addressing obesity and health reports",
+      "name": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_733"
+    },
+    {
+      "description": "An author and speaker who wrote about food systems and corn",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_733"
+    },
+    {
+      "description": "A writer discussing the economics of food",
+      "name": "BRYAN WALSH",
+      "type": "PERSON",
+      "source_chunk": "chunk_733"
+    },
+    {
+      "description": "A specific agricultural crop studied in industrial agriculture contexts",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_733"
+    },
+    {
+      "description": "A health condition referenced in relation to food systems and costs",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_733"
+    },
+    {
+      "description": "A governmental agency estimating clean water program costs",
+      "name": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_733"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michael Pollan authored a book featuring industrial corn as a major subject",
+      "source": "MICHAEL POLLAN",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_733"
+    },
+    {
+      "description": "The Union of Concerned Scientists published reports regarding the hidden costs of industrial agriculture",
+      "source": "UNION OF CONCERNED SCIENTISTS",
+      "target": "ORGANIZATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_733"
+    }
+  ]
+}

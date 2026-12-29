@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "description": "A digestive disorder in livestock often caused by grazing on rich clover, especially under certain weather conditions.",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "STOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "description": "Swiss researcher who emphasized the benefits of having multiple paddocks for managing weather and re-growth dependencies.",
+      "name": "G. HEIM",
+      "type": "PERSON",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "DROUGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "HAY-MAKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_928"
+    },
+    {
+      "name": "ENSILAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_928"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shifting stock onto paddocks rich in clover can cause bloat under specific conditions.",
+      "source": "CLOVER",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_928"
+    },
+    {
+      "description": "Stock is moved across paddocks within a rational grazing system, requiring careful management to avoid bloat.",
+      "source": "STOCK",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_928"
+    },
+    {
+      "description": "G. Heim explains the relationship between the number of paddocks and independence from atmospheric conditions and re-growth rates.",
+      "source": "G. HEIM",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_928"
+    },
+    {
+      "description": "A large number of paddocks helps mitigate the risks associated with drought periods.",
+      "source": "DROUGHT",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_928"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_078"
+    },
+    {
+      "name": "PACKAGE COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_078"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_078"
+    },
+    {
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_078"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_078"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_078"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "PACKAGE COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_078"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_078"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_078"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_078"
+    },
+    {
+      "source": "PACKAGE COLONY",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_078"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_078"
+    }
+  ]
+}

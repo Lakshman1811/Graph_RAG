@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Plant species used for forage and grazing management",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Chemical applied in graduated dressings during February-March to grade initial growth",
+      "name": "NITROGENOUS FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Specific crop mentioned in relation to tether grazing",
+      "name": "CRIMSON CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Specific crop grazed by means of the electric fence",
+      "name": "MARROW-STEM KALE",
+      "type": "CROP",
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Technology used for rationed grazing and strip management",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Grazing management system that can face the danger of untoward acceleration",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4938"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogenous fertiliser is applied in graduated dressings over February-March to grade the initial growth of paddocks",
+      "source": "NITROGENOUS FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Marrow-stem kale is grazed using an electric fence",
+      "source": "ELECTRIC FENCE",
+      "target": "MARROW-STEM KALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Crimson clover is utilized in tether grazing methods",
+      "source": "CRIMSON CLOVER",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4938"
+    },
+    {
+      "description": "Electric fencing technology is employed within rational grazing systems to avoid untoward acceleration",
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4938"
+    }
+  ]
+}

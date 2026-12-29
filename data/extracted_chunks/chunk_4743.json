@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Plant species forming pastures and swards, subject to grazing and management",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Organic nitrogenous compounds found in grass and feedingstuffs",
+      "name": "PROTEINS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Technique used in agricultural science to evaluate feedingstuffs and herbage",
+      "name": "CHEMICAL ANALYSIS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Laboratory technique used recently to better understand elements of grass composition",
+      "name": "ELECTROPHORESIS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Laboratory technique used recently to analyze individual elements in grass",
+      "name": "CHROMATOGRAPHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Agricultural practice involving the management of grasslands and grazing livestock",
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Agricultural feeding materials tested and analyzed by farmers",
+      "name": "FEEDINGSTUFFS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4743"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chemical analysis is used to determine the composition of feedingstuffs",
+      "source": "CHEMICAL ANALYSIS",
+      "target": "FEEDINGSTUFFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Electrophoresis and chromatography contribute to understanding the composition of grass",
+      "source": "ELECTROPHORESIS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Chromatography is used alongside electrophoresis to analyze elements constituting grass",
+      "source": "CHROMATOGRAPHY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Proteins are key components of the general composition of grass",
+      "source": "PROTEINS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4743"
+    },
+    {
+      "description": "Ill-conceived systems of grassland management can cause accidents related to grass composition",
+      "source": "GRASSLAND MANAGEMENT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4743"
+    }
+  ]
+}

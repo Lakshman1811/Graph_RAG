@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Historical movement aimed at political reforms such as voting rights and desegregation in the United States",
+      "name": "CIVIL RIGHTS MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1732"
+    },
+    {
+      "description": "Prominent leader and speaker during the American civil rights movement",
+      "name": "MARTIN LUTHER KING JR.",
+      "type": "PERSON",
+      "source_chunk": "chunk_1732"
+    },
+    {
+      "description": "Global movement in the 1970s and 1980s encompassing social, political, and economic reforms for women",
+      "name": "WOMEN'S MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1732"
+    },
+    {
+      "description": "Financial innovation emphasizing the empowerment of poor women through development schemes",
+      "name": "MICROCREDIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1732"
+    },
+    {
+      "description": "Proposed constitutional amendment in the United States intended to guarantee equal legal rights for all American citizens regardless of sex",
+      "name": "EQUAL RIGHTS AMENDMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1732"
+    },
+    {
+      "description": "Broad historical movement dedicated to objectives and goals related to workers' rights",
+      "name": "LABOR MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1732"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Martin Luther King Jr. expressed philosophical bases and inspiring words associated with the goals of the civil rights movement.",
+      "source": "MARTIN LUTHER KING JR.",
+      "target": "CIVIL RIGHTS MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1732"
+    },
+    {
+      "description": "Microcredit is utilized as a development scheme to support the empowerment of women within the context of the women's movement.",
+      "source": "WOMEN'S MOVEMENT",
+      "target": "MICROCREDIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1732"
+    },
+    {
+      "description": "The equal rights amendment represents a legislative effort tied to the legal objectives of the broader women's movement.",
+      "source": "WOMEN'S MOVEMENT",
+      "target": "EQUAL RIGHTS AMENDMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1732"
+    }
+  ]
+}

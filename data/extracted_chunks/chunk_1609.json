@@ -1,0 +1,79 @@
+{
+  "entities": [
+    {
+      "name": "ELECTRICITY",
+      "type": "TECHNOLOGY\",\n      \"description\": \"Modern utility commodity used for power and energy.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "NATURAL GAS",
+      "type": "CHEMICAL\",\n      \"description\": \"Commodity good used as a source of energy.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "CENTRAL HEATING SYSTEM",
+      "type": "TECHNOLOGY\",\n      \"description\": \"Technological device discussed in relation to economic commodification.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "INTERNET",
+      "type": "TECHNOLOGY\",\n      \"description\": \"Technology that affects economic commodification, rivalry, and exclusion costs.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "ALBERT BORGMANN",
+      "type": "PERSON\",\n      \"description\": \"Philosopher and theorist who developed an account of commodification and discussed technical change.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "ALISDAIR MACINTYRE",
+      "type": "PERSON\",\n      \"description\": \"Philosopher who provided critiques of efficiency in American thought.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "CHARLES TAYLOR",
+      "type": "PERSON\",\n      \"description\": \"Philosopher known for philosophical critiques of efficiency.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "MARCEL MAUSS",
+      "type": "PERSON\",\n      \"description\": \"Theorist who argued against the attenuated notion of subjectivity and the sole focus on efficiency.\" \u001b[0m",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "FARMERS MARKETS",
+      "type": "ORGANIZATION\",\n      \"description\": \"Revival of local markets seen as part of resistance to market expansion and globalization.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "FOOD SYSTEM ACTIVISM",
+      "type": "CONCEPT\",\n      \"description\": \"Activism related to the food system seen as an element of resistance to commodification.",
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "name": "FRESH FRUIT AND VEGETABLES",
+      "type": "CROP\",\n      \"description\": \"Fresh produce whose lack of access creates food culture problems in depressed urban areas.",
+      "source_chunk": "chunk_1609"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ALBERT BORGMANN",
+      "target": "INTERNET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "source": "ALBERT BORGMANN",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1609"
+    },
+    {
+      "source": "FOOD SYSTEM ACTIVISM",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1609"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Indigenous group facing health and cultural preservation challenges linked to diet and land disconnection",
+      "name": "NAVAJO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1292"
+    },
+    {
+      "description": "Traditional agricultural plant grown on the community farm",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_1292"
+    },
+    {
+      "description": "Traditional agricultural plant cultivated by community farmers",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1292"
+    },
+    {
+      "description": "Individual managing or observing farming activities and participant health improvements",
+      "name": "JENSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1292"
+    },
+    {
+      "description": "Traditional agricultural seeds encouraged and saved by the farm",
+      "name": "HEIRLOOM SEEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1292"
+    },
+    {
+      "description": "Chronic health condition mentioned in relation to diet and lifestyle",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1292"
+    },
+    {
+      "description": "Chronic medical condition managed or reversed by some participants through farming and diet",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1292"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jensen discusses how farming helps farmers deal with stresses and health issues like diabetes",
+      "source": "JENSEN",
+      "target": "DIABETES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1292"
+    },
+    {
+      "description": "The farm encourages farmers to use and save heirloom seeds to grow traditional crops like squash",
+      "source": "HEIRLOOM SEEDS",
+      "target": "SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1292"
+    }
+  ]
+}

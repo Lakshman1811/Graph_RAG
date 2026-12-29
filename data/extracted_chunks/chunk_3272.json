@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Organic fertilizer used in farming, compared with chemical treatments in the text",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3272"
+    },
+    {
+      "description": "Cereal crop cultivated in the long-term trials discussed",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3272"
+    },
+    {
+      "description": "The famous agricultural research trial site where continuous wheat cultivation took place",
+      "name": "BROADBALK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3272"
+    },
+    {
+      "description": "Agricultural research station where the trials and related weed issues occurred",
+      "name": "ROTHAMSTED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3272"
+    },
+    {
+      "description": "Researcher whose work on earthworms is cited in relation to artificial fertilizers",
+      "name": "DREIDAX",
+      "type": "PERSON",
+      "source_chunk": "chunk_3272"
+    },
+    {
+      "description": "Soil organisms whose population is affected by artificial fertilizers",
+      "name": "EARTHWORMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3272"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Broadbalk trials were conducted for the continuous cultivation of wheat",
+      "source": "BROADBALK",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3272"
+    },
+    {
+      "description": "Rothamsted is the location where the Broadbalk trials and weed issues took place",
+      "source": "ROTHAMSTED",
+      "target": "BROADBALK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3272"
+    },
+    {
+      "description": "Dreidax conducted work regarding the effect of artificials on earthworm populations",
+      "source": "DREIDAX",
+      "target": "EARTHWORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3272"
+    }
+  ]
+}

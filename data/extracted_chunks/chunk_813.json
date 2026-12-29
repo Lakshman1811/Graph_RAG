@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP”,       ",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Legume species capable of fixing nitrogen and associating with grasses",
+      "name": "LADINO WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Grass species often grown in association with white clover",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Grass species often grown in association with white clover",
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Chemical fertilizer source of nitrogen",
+      "name": "SULPHATE OF AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Chemical fertilizer source of nitrogen",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Nutrient element supplied by clover to grasses",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Bacteria found in the nodules of legumes that fix nitrogen and produce vitamins",
+      "name": "RHIZOBIUM",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Vitamin produced by Rhizobium bacteria in legume nodules",
+      "name": "VITAMIN B12",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Researcher who conducted agricultural experiments involving white clover and grasses",
+      "name": "WAGNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Researcher mentioned regarding nitrogen calculations for white clover",
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Author or researcher cited for work in North Carolina",
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Location in the United States where experiments were conducted",
+      "name": "BELTSVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Location in the United States where Ladino white clover is estimated to furnish soil nitrogen",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_813"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "White clover provides nitrogen to grass when grown in association",
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "White clover is grown in association with cocksfoot",
+      "source": "WHITE CLOVER",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "White clover is grown in association with fescue",
+      "source": "WHITE CLOVER",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Rhizobium bacteria reside in the nodules of legumes and produce Vitamin B12",
+      "source": "RHIZOBIUM",
+      "target": "VITAMIN B12",
+      "weight": 1.0,
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Wagner grew white clover, cocksfoot, and fescue at Beltsville",
+      "source": "WAGNER",
+      "target": "BELTSVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_813"
+    },
+    {
+      "description": "Ladino white clover furnishes the soil with nitrogen in North Carolina according to Voisin's citation",
+      "source": "LADINO WHITE CLOVER",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_813"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "name": "FARMERS",
+      "type": "PERSON & GROUP BENEFICIARY OF AGRICULTURAL ADVICE AND FERTILIZER PRODUCTS.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "MANURE",
+      "type": "ORGANIC FERTILIZER UTILIZED BY FARMERS FOR CROP PRODUCTION.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY & ORGANIC MATERIAL PRODUCED THROUGH FARM AND URBAN COMPOSTING METHODS.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "BAT MANURE",
+      "type": "ORGANIC FERTILIZER SOURCE EXPLORED AND MADE AVAILABLE TO FARMERS.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "PHOSPHATE DEPOSITS",
+      "type": "MINERAL FERTILIZER SOURCE EXPLORED FOR CROP-PRODUCING AREAS.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "SHEEP AND GOAT MANURE",
+      "type": "ORGANIC FERTILIZER TRADED EXTENSIVELY FROM THE KAROO.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "KAROO",
+      "type": "LOCATION DESCRIBED AS SOUTH AFRICA'S PRINCIPAL SMALL-STOCK AREA.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "MINERAL FERTILIZERS",
+      "type": "INORGANIC FERTILIZERS CONSERVED FOR GRAIN CROPS THROUGH THE USE OF URBAN COMPOST.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "GRAIN CROPS",
+      "type": "CROP CATEGORY ENCOMPASSING MAIZE AND WHEAT.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "MAIZE",
+      "type": "CROP PRODUCTION BENEFITING FROM MINERAL FERTILIZERS.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP PRODUCTION BENEFITING FROM MINERAL FERTILIZERS.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "URBAN COMPOST",
+      "type": "ORGANIC FERTILIZER ENCOURAGED FOR VEGETABLE AND FRUIT FARMERS.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "VEGETABLE AND FRUIT FARMERS",
+      "type": "PERSON & GROUP ENCOURAGED TO USE URBAN COMPOST.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "DEPARTMENTAL COMPOST COMMITTEE",
+      "type": "ORGANIZATION RESPONSIBLE FOR INVESTIGATING THE POSSIBILITIES OF URBAN COMPOST.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "DEPARTMENT OF AGRICULTURE AND FORESTRY",
+      "type": "ORGANIZATION THAT DECIDED TO INSTITUTE A NATIONAL URBAN COMPOST CAMPAIGN.",
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "name": "FICKSBURG",
+      "type": "LOCATION WHERE REGIONAL OFFICERS MET AND WHERE A SPECIFIC COMPOSTING PROCESS WAS DEVELOPED.",
+      "source_chunk": "chunk_3467"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMERS",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "KAROO",
+      "target": "SHEEP AND GOAT MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "URBAN COMPOST",
+      "target": "VEGETABLE AND FRUIT FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "URBAN COMPOST",
+      "target": "MINERAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "MINERAL FERTILIZERS",
+      "target": "GRAIN CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "GRAIN CROPS",
+      "target": "MAIZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "GRAIN CROPS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "DEPARTMENTAL COMPOST COMMITTEE",
+      "target": "DEPARTMENT OF AGRICULTURE AND FORESTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "DEPARTMENT OF AGRICULTURE AND FORESTRY",
+      "target": "URBAN COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    },
+    {
+      "source": "FICKSBURG",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3467"
+    }
+  ]
+}

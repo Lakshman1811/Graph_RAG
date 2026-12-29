@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "description": "Livestock that feeds on grass and is subject to health issues from unbalanced feed",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "CARBOHYDRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "FIBRE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "M. LATTEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "BELGIAN MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "name": "MICRO-ORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4809"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Very young grass that is saturated with nitrogen serves as an unbalanced food source for the cow.",
+      "source": "GRASS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "description": "M. Latteur serves as the Veterinary Inspector of the Belgian Ministry of Agriculture.",
+      "source": "M. LATTEUR",
+      "target": "BELGIAN MINISTRY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "description": "M. Latteur explained the cause of grass tetany based on the effects of very young grass and excess nitrogen.",
+      "source": "M. LATTEUR",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "description": "Massive dressings of nitrogen lead to an excess of ammonia in the rumen, influencing grass tetany.",
+      "source": "NITROGEN",
+      "target": "RUMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "description": "Excess ammonia from nitrogen dressings in the rumen impacts the population and health of micro-organisms.",
+      "source": "AMMONIA",
+      "target": "MICRO-ORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4809"
+    },
+    {
+      "description": "Promoters of the Hohenheim system utilize rational grazing techniques that result in cows feeding exclusively on very young grass.",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4809"
+    }
+  ]
+}

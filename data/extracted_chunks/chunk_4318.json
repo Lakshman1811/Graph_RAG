@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "description": "Crops that have been processed to be more convenient to market and have a longer marketing life",
+      "name": "VALUE-ADDED CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "An example of a value-added crop derived from corn",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Examples of value-added fruit products",
+      "name": "JAMS AND JELLIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "An example of a value-added vegetable product",
+      "name": "TOMATO JUICE",
+      "type": "CROP",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Direct-to-consumer sales location by the side of a road",
+      "name": "ROADSIDE STAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Local market where farmers sell their produce directly to consumers",
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Auction or sale location for livestock and farm assets",
+      "name": "SALE BARN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "A structured guide and plan for farm operation and resource allocation",
+      "name": "FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Financial resources needed to start or maintain a farming operation",
+      "name": "CAPITAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Physical land property utilized for agricultural enterprises",
+      "name": "LAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "The specific soil characteristics of a farm property",
+      "name": "SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Water availability and resources for farming",
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Geographical positioning and transport access for a farm",
+      "name": "LOCATION/ACCESS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Weather and climatic conditions affecting a farm",
+      "name": "CLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Machinery and tools needed for agricultural production",
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4318"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cornmeal is an example of a value-added crop",
+      "source": "VALUE-ADDED CROPS",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Jams and jellies serve as examples of value-added crops",
+      "source": "VALUE-ADDED CROPS",
+      "target": "JAMS AND JELLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Tomato juice is categorized as a value-added crop",
+      "source": "VALUE-ADDED CROPS",
+      "target": "TOMATO JUICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Capital is a key resource evaluated during farm planning and property assessment",
+      "source": "FARM PLANNING",
+      "target": "CAPITAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4318"
+    },
+    {
+      "description": "Land is a primary resource evaluated when planning a new farm enterprise",
+      "source": "FARM PLANNING",
+      "target": "LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4318"
+    }
+  ]
+}

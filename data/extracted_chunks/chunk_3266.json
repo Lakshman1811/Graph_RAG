@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "INDUSTRIAL ECONOMICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "URBAN DEMAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "CITIES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "RAW MATERIALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "CRUDE SEWAGE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "GUANOS AND MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "name": "FEEDING STUFFS",
+      "type": "CROP",
+      "source_chunk": "chunk_3266"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "URBAN DEMAND",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "source": "FARMER",
+      "target": "GUANOS AND MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3266"
+    },
+    {
+      "source": "CITIES",
+      "target": "CRUDE SEWAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3266"
+    }
+  ]
+}

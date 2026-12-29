@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Historical American president and political figure referenced in agricultural and economic contexts",
+      "name": "ROOSEVELT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2275"
+    },
+    {
+      "description": "Philosophical and economic concept describing agricultural cycles and pressures",
+      "name": "TREADMILL CONCEPT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2275"
+    },
+    {
+      "description": "Historical environmental disaster in the American agricultural landscape",
+      "name": "DUST BOWL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2275"
+    },
+    {
+      "description": "Philosophical framework and historical author frequently linked to economic and social critiques",
+      "name": "MARX",
+      "type": "PERSON",
+      "source_chunk": "chunk_2275"
+    },
+    {
+      "description": "Philosophical framework addressing mind-body separation and subjectivity",
+      "name": "DUALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2275"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Griswold links the agricultural treadmill concept to Roosevelt",
+      "source": "TREADMILL CONCEPT",
+      "target": "ROOSEVELT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2275"
+    },
+    {
+      "description": "Marx's writings in Das Kapital are linked to the treadmill concept",
+      "source": "MARX",
+      "target": "TREADMILL CONCEPT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2275"
+    },
+    {
+      "description": "The prisoner's dilemma and tragedy of the commons analysis are applied to the Dust Bowl",
+      "source": "DUST BOWL",
+      "target": "CONCEPT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2275"
+    }
+  ]
+}

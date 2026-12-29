@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Location of observation chamber for root studies",
+      "name": "EAST MALLING",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Specific apple variety and root-stock mentioned in root studies",
+      "name": "LANE'S PRINCE ALBERT",
+      "type": "CROP",
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Root-stock used in apple root studies",
+      "name": "M XV7",
+      "type": "CROP",
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Pigment found in green leaves acting as an agency for continuing life",
+      "name": "CHLOROPHYLL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Fundamental element required alongside chlorophyll for plant life and energy interception",
+      "name": "SUNLIGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Plant part responsible for food manufacture using chlorophyll",
+      "name": "GREEN LEAF",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Plant part buried in the ground responsible for obtaining water and raw materials",
+      "name": "ROOT SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Medium by which raw materials collected from the soil are moved to the leaf",
+      "name": "SAP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3220"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lane's Prince Albert apple variety is grafted on root-stock M XV7 at East Malling",
+      "source": "LANE'S PRINCE ALBERT",
+      "target": "M XV7",
+      "weight": 1.0,
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "The green leaf uses chlorophyll as a battery for manufacturing food and continuing life",
+      "source": "GREEN LEAF",
+      "target": "CHLOROPHYLL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Leaves and roots work together forming a partnership for the plant to live and grow",
+      "source": "GREEN LEAF",
+      "target": "ROOT SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3220"
+    },
+    {
+      "description": "Roots obtain water and raw materials which are then moved to the leaf via the plant sap",
+      "source": "ROOT SYSTEM",
+      "target": "SAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3220"
+    }
+  ]
+}

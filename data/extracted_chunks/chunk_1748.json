@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "German philosopher whose dialectical thought heavily influenced nineteenth-century intellectuals and later theorists",
+      "name": "HEGEL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "Influential philosopher and economist who developed a version of Hegel's dialectic focusing on material confrontations between social classes",
+      "name": "KARL MARX",
+      "type": "PERSON",
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "Philosopher and collaborator with Karl Marx who helped develop the materialist version of Hegel's dialectic",
+      "name": "FRIEDRICH ENGELS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "Scholar whose thought completed the perspective on giving up ideals of progress in favor of sustainability during the postmodern era",
+      "name": "TARLA RAE PETERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "Historical agricultural systems based on slavery that endured for thousands of years in Egypt",
+      "name": "EGYPTIAN SLAVE AGRICULTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "A postmodern substitute for the ideal of historical progress, intertwined with environmental consciousness and social movements",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "A historical concept implying that subjection and social conflict are symptoms of unrealized hope",
+      "name": "HISTORICAL NOTION OF TIME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1748"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Karl Marx and Friedrich Engels developed a version of Hegel's dialectic focusing on material confrontations",
+      "source": "KARL MARX",
+      "target": "HEGEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "Friedrich Engels worked alongside Karl Marx to develop a version of Hegel's dialectic",
+      "source": "FRIEDRICH ENGELS",
+      "target": "HEGEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1748"
+    },
+    {
+      "description": "Tarla Rae Peterson argues that giving up on ideals of progress is a feature of the postmodern era, leading to sustainability as a substitute",
+      "source": "TARLA RAE PETERSON",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1748"
+    }
+  ]
+}

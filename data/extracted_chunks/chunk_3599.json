@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "A container or enclosure used to house a colony of bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "The reproductive female bee responsible for laying eggs in the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "An extension box added to a beehive for honey storage or expansion",
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "The section of the beehive where the queen lays eggs and brood is raised",
+      "name": "BROOD NEST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "A device used to restrict the queen's movement to certain parts of the hive",
+      "name": "QUEEN EXCLUDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "Honey stored in its natural wax comb produced for consumption or harvest",
+      "name": "COMB HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "Sweet fluid collected by bees from flowers to produce honey",
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3599"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Queens generally prefer to lay their eggs in deep hive bodies rather than shallow supers",
+      "source": "QUEEN",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "Beekeepers use shallow supers to encourage bees to store nectar instead of eggs",
+      "source": "SUPER",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3599"
+    },
+    {
+      "description": "Comb honey production involves adding new supers below full supers to reduce travel stain",
+      "source": "COMB HONEY",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3599"
+    }
+  ]
+}

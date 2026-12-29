@@ -1,0 +1,129 @@
+{
+  "chunk_id": "chunk_2653",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "description": "Vegetation harvested by livestock in paddocks, whose yield and quality are managed through rotational grazing.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "CATTLE",
+      "type": "ANIMAL",
+      "description": "Livestock divided into groups to optimize feeding quality and yield based on nutritional requirements.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "DANCEY",
+      "type": "PERSON",
+      "description": "A Nottingham University student who examined grassland management ideas in a Final Year thesis.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "NOTTINGHAM UNIVERSITY",
+      "type": "ORGANIZATION",
+      "description": "The academic institution where Dancey studied.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "CONCEPT",
+      "description": "A grazing management method involving dividing herds into groups and rotating them across paddocks to balance the needs of grass and stock.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "GROUP I",
+      "type": "ANIMAL",
+      "description": "High-yielding dairy cattle milked at midday during the author's initial three-group system.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "GROUP II",
+      "type": "ANIMAL",
+      "description": "Low-yielding dairy cattle not milked at midday during the author's initial three-group system.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "GROUP III",
+      "type": "ANIMAL",
+      "description": "Dry cows and followers during the author's initial three-group system.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "GERMAN PIONEERS",
+      "type": "PERSON",
+      "description": "Pioneers of rotation who advocated for dividing herds into three groups in grassland management.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "HIGH YIELDERS",
+      "type": "ANIMAL",
+      "description": "Cows categorized in Group I yielding high amounts of milk and milked at midday.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "LOW YIELDERS",
+      "type": "ANIMAL",
+      "description": "Cows categorized in Group II yielding low amounts of milk and not milked at midday.",
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "name": "DRY COWS AND FOLLOWERS",
+      "type": "ANIMAL",
+      "description": "Category of livestock comprising Group III in the three-group rotational grazing system.",
+      "source_chunk": "chunk_2653"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DANCEY",
+      "target": "NOTTINGHAM UNIVERSITY",
+      "description": "Dancey is a student at Nottingham University who wrote a thesis examining grassland management.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "source": "CATTLE",
+      "target": "GRASS",
+      "description": "Cattle harvest grass and impact its yield through their period of stay and defoliation patterns in paddocks.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "source": "ROTATIONAL GRAZING",
+      "target": "CATTLE",
+      "description": "Rotational grazing organizes cattle into distinct groups to balance animal production and grass maintenance.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "source": "ROTATIONAL GRAZING",
+      "target": "GRASS",
+      "description": "Rotational grazing manages the period of stay on paddocks to protect grass yield and sward well-being.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "source": "GROUP I",
+      "target": "HIGH YIELDERS",
+      "description": "Group I consists of high yielders which were milked at midday.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "source": "GROUP II",
+      "target": "LOW YIELDERS",
+      "description": "Group II consists of low yielders not milked at midday.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2653"
+    },
+    {
+      "source": "GROUP III",
+      "target": "DRY COWS AND FOLLOWERS",
+      "description": "Group III consists of dry cows and followers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2653"
+    }
+  ]
+}

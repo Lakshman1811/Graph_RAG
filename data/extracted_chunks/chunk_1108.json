@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Insects critical for food supply through pollination and honey production",
+      "name": "HONEYBEES",
+      "type": "CROP",
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "Organization representing beekeepers in the United States",
+      "name": "AMERICAN BEEKEEPING FEDERATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "United States Department of Agriculture, providing statistics on crops and bee colonies",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "Major crop in California heavily reliant on honeybee pollination",
+      "name": "ALMOND CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "Syndrome causing hives to lose all or most of their adult bees suddenly",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "Beekeepers who travel with hives to maximize efficiency and provide pollination services",
+      "name": "MIGRATORY BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1108"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The American Beekeeping Federation states that about one-third of our food is derived from honeybee pollination",
+      "source": "AMERICAN BEEKEEPING FEDERATION",
+      "target": "HONEYBEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "The USDA estimates the economic value of food crops produced due to honeybees",
+      "source": "USDA",
+      "target": "HONEYBEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "The USDA reports that the almond crop in California uses a large percentage of honeybee colonies",
+      "source": "USDA",
+      "target": "ALMOND CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "The almond crop in California utilizes millions of honeybee colonies for pollination",
+      "source": "ALMOND CROP",
+      "target": "HONEYBEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1108"
+    },
+    {
+      "description": "Commercial beekeeping is facing a major threat from colony collapse disorder",
+      "source": "COLONY COLLAPSE DISORDER",
+      "target": "HONEYBEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1108"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "An insect known for gathering nectar and producing honey, central to the text's discussion on behavior and beekeeping.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "A person who keeps and manages bee colonies for honey production and hive health.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "The sweet fluid gathered by bees from flowers and processed into honey.",
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "The sweet food made by bees from the nectar of flowers, harvested by beekeepers.",
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "A plant with blooms that sway in fields, providing nectar for bees.",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "A man-made structure used to house and manage honey bee colonies.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "An additional box added to a beehive to provide extra space for honey storage.",
+      "name": "HONEY SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "The section of the hive where bees raise their young brood.",
+      "name": "BROOD NEST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "A condition in a beehive where honey storage infringes upon the brood nest, triggering swarming.",
+      "name": "HONEY BOUND",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "The natural instinct of a bee colony to leave the hive when conditions such as overcrowding occur.",
+      "name": "SWARMING INSTINCT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3802"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers manage and harvest excess products from the honey bee.",
+      "source": "BEEKEEPER",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "Honey bees gather nectar from flowers such as clover.",
+      "source": "HONEY BEE",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "Honey bees collect nectar and process it into honey inside the hive.",
+      "source": "HONEY BEE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "Bees store processed honey within the hive.",
+      "source": "HONEY BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "Beekeepers add honey supers to the hive to expand storage space.",
+      "source": "BEEKEEPER",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "Honey supers are added to the hive to provide more room for honey storage.",
+      "source": "HONEY SUPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "Failing to add supers can cause the hive to become honey bound.",
+      "source": "HIVE",
+      "target": "HONEY BOUND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    },
+    {
+      "description": "A honey bound condition typically triggers the swarming instinct in a colony.",
+      "source": "HONEY BOUND",
+      "target": "SWARMING INSTINCT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3802"
+    }
+  ]
+}

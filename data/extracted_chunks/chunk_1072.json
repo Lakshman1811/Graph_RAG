@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Grassroots initiatives and networks focused on recovering unharvested crops",
+      "name": "GLEANING NETWORKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1072"
+    },
+    {
+      "description": "Social movement centered around local food production, access, and community building",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1072"
+    },
+    {
+      "description": "Crop frequently grown and sold to local restaurants within the grassroots food movement",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1072"
+    },
+    {
+      "description": "Geographical and tribal location where farmers and ranchers practice traditional agriculture",
+      "name": "NAVAJO RESERVATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1072"
+    },
+    {
+      "description": "US state where the Navajo reservation is located",
+      "name": "ARIZONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1072"
+    },
+    {
+      "description": "Navajo belief centered on harmony, balance, and relationship with land and food",
+      "name": "BEAUTY WAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1072"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers and ranchers on the Navajo reservation in Arizona speak about the Beauty Way to restore traditional relationships with land and food",
+      "source": "NAVAJO RESERVATION",
+      "target": "BEAUTY WAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1072"
+    },
+    {
+      "description": "The Navajo reservation is located in Arizona",
+      "source": "NAVAJO RESERVATION",
+      "target": "ARIZONA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1072"
+    }
+  ]
+}

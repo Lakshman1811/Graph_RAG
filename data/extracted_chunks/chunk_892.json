@@ -1,0 +1,32 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPING/PLANT",
+      "source_chunk": "chunk_892"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_892"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_892"
+    },
+    {
+      "name": "THIRD LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_892"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_892"
+    }
+  ]
+}

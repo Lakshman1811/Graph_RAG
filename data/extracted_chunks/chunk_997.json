@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "GRASSLAND",
+      "type": "CROPCTION_SYSTEMSBASED_ON_GRASSLAND_MANAGEMENT_AND_ECOLOGY",
+      "source_chunk": "chunk_997"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_997"
+    },
+    {
+      "name": "PLOUGHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_997"
+    },
+    {
+      "name": "FLORA",
+      "type": "CROP",
+      "source_chunk": "chunk_997"
+    },
+    {
+      "name": "COWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_997"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_997"
+    },
+    {
+      "name": "MID-EAST OF FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_997"
+    },
+    {
+      "name": "DYNAMIC ECOLOGY OF PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_997"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "FLORA",
+      "weight": 1.0,
+      "source_chunk": "chunk_997"
+    },
+    {
+      "source": "PLOUGHING",
+      "target": "MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_997"
+    },
+    {
+      "source": "COWS",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_997"
+    },
+    {
+      "source": "DYNAMIC ECOLOGY OF PASTURES",
+      "target": "GRASSLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_997"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY/PRACTICEING CONCEPT relating to managing honey bees for honey and pollination services",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "BRITISH COLUMBIA HONEY PRODUCERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "MID-ATLANTIC APICULTURE RESEARCH AND EXTENSION CONSORTIUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "HONEYBEE",
+      "type": "CROP/ANIMAL",
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1109"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COLONY COLLAPSE DISORDER",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "source": "COLONY COLLAPSE DISORDER",
+      "target": "HONEYBEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "source": "HONEYBEE",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1109"
+    },
+    {
+      "source": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "target": "HONEYBEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1109"
+    }
+  ]
+}

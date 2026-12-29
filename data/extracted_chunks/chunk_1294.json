@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Beginning Navajo ranchers learning traditional farming and ranching practices",
+      "name": "NAVAJO RANCHERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Experienced farmers acting as mentors for the Navajo ranchers",
+      "name": "MENTOR FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Key figure facilitating the formation of the Navajo Nation Food Policy Council and agricultural education efforts",
+      "name": "PESHLAKAI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Independent ad hoc organization working to improve the Navajo food system",
+      "name": "NAVAJO NATION FOOD POLICY COUNCIL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Local governance entities reluctant to give permission for community gardens",
+      "name": "CHAPTER HOUSES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Tribal nation that is gated with controlled access due to cultural exploitation",
+      "name": "TAOS PUEBLO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Traditional agricultural practices focused on Navajo heritage foods",
+      "name": "NAVAJO HERITAGE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Tool used to catalyze interest in building a local food system and foster heritage education",
+      "name": "COMMUNITY GARDENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1294"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mentor farmers teach traditional farming and ranching practices to Navajo ranchers",
+      "source": "MENTOR FARMERS",
+      "target": "NAVAJO RANCHERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Peshlakai is facilitating the formation of the Navajo Nation Food Policy Council",
+      "source": "PESHLAKAI",
+      "target": "NAVAJO NATION FOOD POLICY COUNCIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Chapter houses are local governance entities reluctant to give permission for community gardens",
+      "source": "CHAPTER HOUSES",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1294"
+    },
+    {
+      "description": "Community gardens are used as a tool to rekindle interest in Navajo heritage food and agriculture",
+      "source": "COMMUNITY GARDENS",
+      "target": "NAVAJO HERITAGE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1294"
+    }
+  ]
+}

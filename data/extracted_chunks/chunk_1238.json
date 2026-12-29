@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "An organization involving youths, community service, and agriculture through summer and school-year programs.",
+      "name": "FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1238"
+    },
+    {
+      "description": "A neighborhood in Boston where urban plots are located and crews rotate.",
+      "name": "ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1238"
+    },
+    {
+      "description": "Director of youth programs who shared insights about the transformation and integration of suburban and urban youths.",
+      "name": "JULIEN GOULET",
+      "type": "PERSON",
+      "source_chunk": "chunk_1238"
+    },
+    {
+      "description": "The school-year program standing for Dynamic, Intelligent, Responsible Teens, where teens continue community work and leadership.",
+      "name": "DIRT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1238"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Food Project youths participate in community service and agricultural plots located in Roxbury.",
+      "source": "FOOD PROJECT",
+      "target": "ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1238"
+    },
+    {
+      "description": "Julien Goulet serves as the director of youth programs at the Food Project.",
+      "source": "JULIEN GOULET",
+      "target": "FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1238"
+    },
+    {
+      "description": "The DIRT program is the school-year extension of the Food Project youth program.",
+      "source": "DIRT",
+      "target": "FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1238"
+    }
+  ]
+}

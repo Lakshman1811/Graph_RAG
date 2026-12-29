@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "City in Missouri where Gateway Greening operates and implements its urban agriculture and community initiatives",
+      "name": "ST. LOUIS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "An organization founded in 1984 with a mission to green St. Louis, stabilize neighborhoods, combat homelessness, and build food security",
+      "name": "GATEWAY GREENING",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "An urban agriculture initiative created by Gateway Greening providing job training and therapeutic horticulture",
+      "name": "CITY SEEDS URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "A local faith-based service agency whose clients tend to the City Seeds Urban Farm",
+      "name": "ST. PATRICK CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "Volunteers and staff working along with Gateway Greening to mentor and support farm clients",
+      "name": "AMERICORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "A war veteran and client of City Seeds who gained farming experience and secured a landscaping job",
+      "name": "HERMAN REID",
+      "type": "PERSON",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "A local shelter where Herman Reid stayed",
+      "name": "SALVATION ARMY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "A client of City Seeds trainee program who previously worked for the Missouri Department of Transportation",
+      "name": "JASON SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "State department where Jason Smith previously worked pruning trees while in prison",
+      "name": "MISSOURI DEPARTMENT OF TRANSPORTATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "University client employing the landscaping company where Herman Reid was hired",
+      "name": "WASHINGTON UNIVERSITY IN ST. LOUIS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1231"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gateway Greening was founded to green St. Louis and support community gardens across the city",
+      "source": "GATEWAY GREENING",
+      "target": "ST. LOUIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "Gateway Greening created and operates the City Seeds Urban Farm in downtown St. Louis",
+      "source": "GATEWAY GREENING",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "Clients of St. Patrick Center tend to the crops and work at City Seeds Urban Farm",
+      "source": "ST. PATRICK CENTER",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "AmeriCorps volunteers provide mentoring and support at City Seeds Urban Farm alongside Gateway Greening staff",
+      "source": "AMERICORPS",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "Herman Reid lived at a local Salvation Army shelter before his work experience with City Seeds",
+      "source": "HERMAN REID",
+      "target": "SALVATION ARMY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "Herman Reid worked as a trainee at City Seeds, gaining skills that helped him get hired by a landscaping company",
+      "source": "HERMAN REID",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "Jason Smith worked as a trainee at City Seeds Urban Farm after being referred by his parole officer",
+      "source": "JASON SMITH",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    },
+    {
+      "description": "Jason Smith previously worked for the Missouri Department of Transportation pruning trees while in prison",
+      "source": "JASON SMITH",
+      "target": "MISSOURI DEPARTMENT OF TRANSPORTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1231"
+    }
+  ]
+}

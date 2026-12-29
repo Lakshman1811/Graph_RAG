@@ -1,0 +1,180 @@
+{
+  "chunk_id": "chunk_3348",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "SAN HEMP",
+      "type": "CROP",
+      "description": "A leguminous crop (Crotalaria juncea) studied for green-manuring and seed production.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "MILDEW",
+      "type": "PEST_DISEASE",
+      "description": "A fungal disease that smothered the san hemp crop when grown without proper manure.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "FARMYARD MANURE",
+      "type": "PRODUCT",
+      "description": "Organic fertilizer used by cultivators to manure crops like san hemp.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "COMPOST",
+      "type": "PRODUCT",
+      "description": "Organic matter used as fertilizer and inoculant to improve soil conditions and prevent disease.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "description": "A leguminous crop traditionally mucked with manure and grown for seed.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "ROOT NODULE",
+      "type": "CONCEPT",
+      "description": "Plant organ that fixes atmospheric nitrogen to save crops from nitrogen starvation.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "R. G. HAWKINS",
+      "type": "PERSON",
+      "description": "Observer who reported higher seed yields in Essex red clover on farms keeping stock and applying dung.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "ESSEX RED CLOVER",
+      "type": "CROP",
+      "description": "A variety of clover whose seed yield is noted to be higher on farms receiving dung dressings.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "CAPTAIN MOUBRAY",
+      "type": "PERSON",
+      "description": "Agricultural observer in Southern Rhodesia who reported outstanding yields of san hemp seed on composted land.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "SIR ALBERT HOWARD",
+      "type": "PERSON",
+      "description": "Expert who suggested that compost's virtue lies in its contribution of humus and work as an inoculant.",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "INDORE",
+      "type": "LOCATION",
+      "description": "Location where observations on san hemp and soil conditions were made",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "SOUTHERN RHODESIA",
+      "type": "LOCATION",
+      "description": "Location where Captain Moubray experimented with composted land for san hemp seed",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "LIGHTWATERS",
+      "type": "LOCATION",
+      "description": "Location associated with Mr. R. G. Hawkins in Panfield, Braintree, Essex",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "ATMOSPHERIC NITROGEN",
+      "type": "CHEMICAL",
+      "description": "Nitrogen in the atmosphere fixed by root nodules in leguminous crops",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "description": "Organic matter in soil needed by leguminous plants for heavy seed crops",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "NEWS-LETTER ON COMPOST",
+      "type": "PUBLICATION",
+      "description": "Publication referencing observations and letters regarding compost and crop yields",
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "name": "FARMER'S WEEKLY",
+      "type": "PUBLICATION",
+      "description": "South African publication featuring a letter from Captain Moubray",
+      "source_chunk": "chunk_3348"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILDEW",
+      "target": "SAN HEMP",
+      "description": "Mildew smothered the san hemp crop when it was grown without compost or farmyard manure.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "COMPOST",
+      "target": "SAN HEMP",
+      "description": "Applying compost prevented mildew infection and resulted in an excellent crop of san hemp seed.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "FARMYARD MANURE",
+      "target": "SAN HEMP",
+      "description": "Cultivators use farmyard manure to manure the san hemp crop when seed is required.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "R. G. HAWKINS",
+      "target": "ESSEX RED CLOVER",
+      "description": "R. G. Hawkins inspected crops of Essex red clover and noted higher seed yields on farms applying dung.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "CAPTAIN MOUBRAY",
+      "target": "SAN HEMP",
+      "description": "Captain Moubray obtained outstanding yields of san hemp seed on composted land.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "SIR ALBERT HOWARD",
+      "target": "COMPOST",
+      "description": "Sir Albert Howard explained that properly made compost contributes humus and acts as an inoculant.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "R. G. HAWKINS",
+      "target": "LIGHTWATERS",
+      "description": "R. G. Hawkins is located at Lightwaters, Panfield, Braintree, Essex",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "CAPTAIN MOUBRAY",
+      "target": "SOUTHERN RHODESIA",
+      "description": "Captain Moubray farmed and observed crop yields in Southern Rhodesia",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "ROOT NODULE",
+      "target": "ATMOSPHERIC NITROGEN",
+      "description": "The root nodule acts as a device for fixing atmospheric nitrogen",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    },
+    {
+      "source": "COMPOST",
+      "target": "HUMUS",
+      "description": "Compost contributes humus to the soil",
+      "weight": 1.0,
+      "source_chunk": "chunk_3348"
+    }
+  ]
+}

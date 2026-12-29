@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "Vegetation used for grazing livestock, measured in terms of available weight per acre.",
+      "name": "SWARD",
+      "type": "CROP",
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "Fencing technology used to fix the area of paddocks.",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "Fencing technology used to determine paddock boundaries.",
+      "name": "BARBED WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "Agricultural system associated with specific rules of stay and rest periods.",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "Grazing management method involving daily allocations and specific rations.",
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "Phenomenon where the rest period of grass is shortened inappropriately, leading to overgrazing.",
+      "name": "UNTOWARD ACCELERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_962"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rationed grazing can experience untoward acceleration due to a reduction in the number of blocks at rest.",
+      "source": "RATIONED GRAZING",
+      "target": "UNTOWARD ACCELERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "The Hohenheim system can experience untoward acceleration due to a reduction in the period of stay.",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "UNTOWARD ACCELERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_962"
+    },
+    {
+      "description": "Barbed wire and electric fencing are used to fix the area of paddocks containing the sward.",
+      "source": "ELECTRIC FENCING",
+      "target": "SWARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_962"
+    }
+  ]
+}

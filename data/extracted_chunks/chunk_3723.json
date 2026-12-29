@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "description": "Renowned American poet whose work is quoted in the text regarding bees and nature",
+      "name": "EMILY DICKINSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3723"
+    },
+    {
+      "description": "Managed colonies of bees kept for honey production and pollination, specifically focused on by beekeepers",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3723"
+    },
+    {
+      "description": "A destructive pest insect known scientifically as Galleria mellonella that attacks unprotected honeycombs",
+      "name": "GREATER WAX MOTH",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3723"
+    },
+    {
+      "description": "A destructive pest insect known scientifically as Achroia grisella that threatens honeycombs",
+      "name": "LESSER WAX MOTH",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3723"
+    },
+    {
+      "description": "Immature stage of wax moths that feed on honeycombs, pollen, and honey",
+      "name": "WAX MOTH LARVAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3723"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The greater wax moth and lesser wax moth are identified as primary pest insects that threaten honeycombs in beehives.",
+      "source": "GREATER WAX MOTH",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3723"
+    },
+    {
+      "description": "Wax moth larvae hatch from eggs laid by adult moths and feed directly on honeycombs, pollen, and honey inside honey bee hives.",
+      "source": "WAX MOTH LARVAE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3723"
+    }
+  ]
+}

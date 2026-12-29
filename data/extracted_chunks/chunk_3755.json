@@ -1,0 +1,156 @@
+{
+  "chunk_id": "chunk_3755",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "NATIONAL HONEY BEE ADVISORY BOARD",
+      "type": "ORGANIZATION",
+      "description": "An advisory board noting that some state investigators discourage incident reports or act negligently regarding bee die-offs.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "EPA ECOLOGICAL INCIDENT INFORMATION SYSTEM",
+      "type": "TECHNOLOGY",
+      "description": "A database for ecological incidents where bee die-off reports are often not submitted.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "POISON IVY",
+      "type": "CROP",
+      "description": "A plant targeted by the homemade herbicide recipe provided in the text.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "VINEGAR",
+      "type": "CHEMICAL",
+      "description": "A 20 percent concentration ingredient used as the base for a homemade contact herbicide.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "ORANGE OIL",
+      "type": "CHEMICAL",
+      "description": "An ingredient mixed into the homemade weed killer recipe.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "CASTILE LIQUID SOAP",
+      "type": "CHEMICAL",
+      "description": "A natural soap used as an ingredient in the homemade herbicide mixture.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "ACETIC ACID",
+      "type": "CHEMICAL",
+      "description": "The active acid component found in vinegar that can cause skin burns and lung irritation.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "description": "A federal agency that cracked down on companies selling 20 percent vinegar as an unapproved herbicide.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "type": "ORGANIZATION",
+      "description": "A cooperative agreement between Oregon State University and the EPA that developed an incident-reporting web portal.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "OREGON STATE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "description": "An institution in partnership with the EPA forming the National Pesticide Information Center.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "BEES",
+      "type": "ANIMAL",
+      "description": "Insects impacted by pesticide incidents, state inspection cuts, and die-offs.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "CONTACT HERBICIDE",
+      "type": "TECHNOLOGY",
+      "description": "A category of herbicide defined by its method of action, killing most plants upon direct contact with the leaves.",
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "name": "TABLE VINEGAR",
+      "type": "CHEMICAL",
+      "description": "Standard household vinegar containing about 5 percent acetic acid, contrasted with stronger 20 percent vinegar.",
+      "source_chunk": "chunk_3755"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NATIONAL HONEY BEE ADVISORY BOARD",
+      "target": "EPA ECOLOGICAL INCIDENT INFORMATION SYSTEM",
+      "description": "The National Honey Bee Advisory Board indicates that bee die-off incidents are frequently not reported to the EIIS database.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "VINEGAR",
+      "target": "POISON IVY",
+      "description": "Twenty percent vinegar is mixed into a homemade herbicide used to spray the leaves of poison ivy.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "ORANGE OIL",
+      "target": "VINEGAR",
+      "description": "Orange oil is combined with vinegar and Castile liquid soap to create a natural weed killer.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "CASTILE LIQUID SOAP",
+      "target": "VINEGAR",
+      "description": "Castile liquid soap is mixed with vinegar and orange oil to formulate the homemade herbicide.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "VINEGAR",
+      "description": "The EPA cracked down on companies selling 20 percent vinegar as an unapproved herbicide.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "target": "OREGON STATE UNIVERSITY",
+      "description": "The National Pesticide Information Center operates as a cooperative agreement involving Oregon State University.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "target": "ENVIRONMENTAL PROTECTION AGENCY",
+      "description": "The National Pesticide Information Center operates as a cooperative agreement involving the EPA.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "target": "BEES",
+      "description": "The NPIC developed a portal to gather information on ecological pesticide incidents affecting nontarget organisms such as bees.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "CONTACT HERBICIDE",
+      "target": "POISON IVY",
+      "description": "The homemade contact herbicide is used to spray and control poison ivy.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    },
+    {
+      "source": "VINEGAR",
+      "target": "ACETIC ACID",
+      "description": "20 percent vinegar contains a much higher concentration of acetic acid compared to table vinegar.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3755"
+    }
+  ]
+}

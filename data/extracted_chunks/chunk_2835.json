@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Male honey bees whose primary purpose is to mate with queens",
+      "name": "DRONE",
+      "type": "CROP",
+      "source_chunk": "chunk_2835"
+    },
+    {
+      "description": "Female honey bees responsible for most of the labor in the colony",
+      "name": "WORKER",
+      "type": "CROP",
+      "source_chunk": "chunk_2835"
+    },
+    {
+      "description": "The primary female bee responsible for egg production in the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2835"
+    },
+    {
+      "description": "The early developmental stage of honey bees including egg, larval, and pupal phases",
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2835"
+    },
+    {
+      "description": "Reproduction process where unfertilized eggs develop into adults, such as drones",
+      "name": "PARTHENOGENESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2835"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Drones leave the hive specifically to seek out queens with which to mate",
+      "source": "DRONE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2835"
+    },
+    {
+      "description": "Unfertilized eggs laid by the queen develop into drones through parthenogenesis",
+      "source": "QUEEN",
+      "target": "DRONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2835"
+    },
+    {
+      "description": "Fertilized eggs laid by the queen can develop into workers",
+      "source": "QUEEN",
+      "target": "WORKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2835"
+    },
+    {
+      "description": "All castes including workers, queens, and drones start their development as brood",
+      "source": "BROOD",
+      "target": "WORKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2835"
+    }
+  ]
+}

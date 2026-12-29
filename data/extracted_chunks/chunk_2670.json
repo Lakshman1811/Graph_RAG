@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A physiological condition in livestock caused by grazing on certain forages like clover",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "A legume rich in nutrients often associated with causing bloat in livestock",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "Livestock or farm animals being grazed across paddocks",
+      "name": "STOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "A grazing method that is efficient and relies on daily shifts",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "Nutrient management handled in grazing systems",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "A Swiss researcher studying paddock management and atmospheric dependence",
+      "name": "G. HEIM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "Divided land areas used for rotational grazing",
+      "name": "PADDOCKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2670"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shifting stock onto paddocks rich in clover can lead to bloat",
+      "source": "CLOVER",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "Stock are moved across paddocks within a rotational system",
+      "source": "STOCK",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "G. Heim emphasizes the importance of having a larger number of paddocks to manage re-growth and climate variations",
+      "source": "G. HEIM",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2670"
+    },
+    {
+      "description": "Rational grazing involves daily shifts of stock",
+      "source": "RATIONAL GRAZING",
+      "target": "STOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2670"
+    }
+  ]
+}

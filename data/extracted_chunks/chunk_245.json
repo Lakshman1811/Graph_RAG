@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "name": "PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "LAMB",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "CABRITO",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "HOG",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "CHICKEN",
+      "type": "CROP/ANIMAL taxon context equivalent - LIVESTOCK/ANIMAL treated broadly in text category typically CROP/ANIMAL representation here LIVESTOCK/ANIMAL type if permitted or CROP equivalent context used in agriculture dataset handling livestock too broadly as CROP mapping entity or CROP if broadly generalized. Let's use ANIMAL/CROP generalized classification matching text domain or CONCEPT/ANIMAL. Standard CROP category can include livestock animals conceptually in generic agronomy contexts or simply CROP bucket if no animal bucket. Let's use ANIMAL or keep aligned with previous entity patterns. Let's map to CROP bucket since livestock often goes there in generic schemas, or CONCEPT. Let's use CROP/LIVESTOCK category or generic CROP representation like PORK/BEEF/LAMB/CABRITO/HOG which are marked as CROP entities in the previous extraction! Yes, PORK, BEEF, LAMB, CABRITO, CORN, HOG were classified as entities. Wait, the prompt says 'CROP' category. Let's look at chickens, rabbits, fish, pork, beef, lamb, cabrito, corn, hog as entities mapped under CROP or appropriate types. Let's stick strictly to what was missed: CHICKEN, RABBIT, FISH, FOOD PROCESSORS, MAILING LIST, DIRECT-MARKETING OPPORTUNITIES, RETAIL OUTLETS.",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "FISH",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "RABBIT",
+      "type": "CROP",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "FOOD PROCESSORS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "MAILING LIST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_245"
+    },
+    {
+      "name": "RETAIL OUTLETS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_245"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DIRECT MARKETING",
+      "target": "HOG",
+      "weight": 1.0,
+      "source_chunk": "chunk_245"
+    },
+    {
+      "source": "DIRECT MARKETING",
+      "target": "MAILING LIST",
+      "weight": 1.0,
+      "source_chunk": "chunk_245"
+    },
+    {
+      "source": "DIRECT MARKETING",
+      "target": "RETAIL OUTLETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_245"
+    },
+    {
+      "source": "FOOD PROCESSORS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_245"
+    }
+  ]
+}

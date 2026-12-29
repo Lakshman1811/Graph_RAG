@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "name": "CAFOs",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "name": "TYSON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "name": "CHICKEN",
+      "type": "CROP",
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "name": "ANIMAL MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1360"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "ANIMAL MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "source": "CAFOs",
+      "target": "ANIMAL MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "CHICKEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1360"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "TYSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1360"
+    }
+  ]
+}

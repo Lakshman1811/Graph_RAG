@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "SKUNK",
+      "type": "ANIMAL', 'description': 'An animal that can move wire barriers unless prevented by heavy stones or cinder blocks.",
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "name": "BEAR",
+      "type": "ANIMAL', 'description': 'A strong animal that forages in bee yards, breaks through hives, and consumes honey and hive components.",
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "name": "BEE YARD",
+      "type": "LOCATION', 'description': 'An area where beehives are kept and maintained.",
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY', 'description': 'A structure that houses honeybees and honey, often targeted by bears.",
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "name": "HONEY",
+      "type": "FOOD', 'description': 'The sweet substance produced by bees, highly desired by bears.",
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY', 'description': 'A protective barrier used to deter bears from accessing bee yards, powered by batteries, outlets, or solar panels.",
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "name": "SOLAR PANEL",
+      "type": "TECHNOLOGY', 'description': 'A device used in isolated locations to keep the fence battery fully charged.",
+      "source_chunk": "chunk_3743"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SKUNK",
+      "target": "BEE YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "source": "BEAR",
+      "target": "BEE YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "source": "BEAR",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "source": "BEAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3743"
+    },
+    {
+      "source": "SOLAR PANEL",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3743"
+    }
+  ]
+}

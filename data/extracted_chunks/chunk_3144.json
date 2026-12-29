@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "A nonprofit organization that sponsors annual on-the-farm training programs for global farmers matching them with US host farms.",
+      "name": "MULTINATIONAL EXCHANGE FOR SUSTAINABLE AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3144"
+    },
+    {
+      "description": "Farms in the United States practicing organic and/or sustainable agriculture that host international trainees.",
+      "name": "US HOST FARMS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3144"
+    },
+    {
+      "description": "Global and international farmers who participate in training programs on sustainable farms.",
+      "name": "GLOBAL FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3144"
+    },
+    {
+      "description": "A website and information service that lists farms and information regarding internships, stipends, and farming practices.",
+      "name": "ATTRA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3144"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Multinational Exchange for Sustainable Agriculture sponsors training programs that match global farmers with US host farms.",
+      "source": "MULTINATIONAL EXCHANGE FOR SUSTAINABLE AGRICULTURE",
+      "target": "US HOST FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3144"
+    },
+    {
+      "description": "Global farmers participate in training programs provided by Multinational Exchange for Sustainable Agriculture.",
+      "source": "MULTINATIONAL EXCHANGE FOR SUSTAINABLE AGRICULTURE",
+      "target": "GLOBAL FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3144"
+    },
+    {
+      "description": "US host farms provide training and opportunities for global farmers.",
+      "source": "US HOST FARMS",
+      "target": "GLOBAL FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3144"
+    }
+  ]
+}

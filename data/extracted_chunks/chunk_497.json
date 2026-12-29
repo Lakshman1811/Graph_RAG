@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "VAN NESS",
+      "type": "PERSON\", \"description\": \"Land manager or partner analyzing soil tests and concerned about historical contamination at Lynchburg Grows",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "DDT",
+      "type": "CHEMICAL\", \"description\": \"A persistent chemical insecticide used historically that does not biodegrade and remains in soil for decades",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION\", \"description\": \"An urban farming organization and property whose new owners sought cleanup assistance for contaminated soil",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "type": "ORGANIZATION\", \"description\": \"State agency (DEQ) that conducted site assessments and managed the voluntary brownfields remediation program",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION\", \"description\": \"Federal agency providing funding for the brownfields remediation program",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "ARSENIC",
+      "type": "CHEMICAL\", \"description\": \"Residue of historical rose pesticides found during the site assessment\"",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "LEAD",
+      "type": "CHEMICAL\", \"description\": \"Contaminant found in a narrow strip along one of the greenhouse drip walls\"",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "WILL ALLEN",
+      "type": "PERSON\", \"description\": \"Urban farming leader and founder of Growing Power who provided advice to the new owners\"",
+      "source_chunk": "chunk_497"
+    },
+    {
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION\", \"description\": \"Milwaukee-based urban farming organization founded by Will Allen\"",
+      "source_chunk": "chunk_497"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LYNCHBURG GROWS",
+      "target": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_497"
+    },
+    {
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_497"
+    },
+    {
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_497"
+    },
+    {
+      "source": "VAN NESS",
+      "target": "DDT",
+      "weight": 1.0,
+      "source_chunk": "chunk_497"
+    },
+    {
+      "source": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_497"
+    }
+  ]
+}

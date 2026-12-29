@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURAL SHOWS AND FAIRS",
+      "type": "CONCEPT-BUSINESS-MARKETING",
+      "source_chunk": "chunk_4591"
+    },
+    {
+      "name": "FOOD FESTIVALS AND GOURMET FOOD FAIRS",
+      "type": "CONCEPT-BUSINESS-MARKETING",
+      "source_chunk": "chunk_4591"
+    },
+    {
+      "name": "JAM",
+      "type": "CROP-PRODUCT",
+      "source_chunk": "chunk_4591"
+    },
+    {
+      "name": "U-PICK FARMS",
+      "type": "BUSINESS-MODEL",
+      "source_chunk": "chunk_4591"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOOD FESTIVALS AND GOURMET FOOD FAIRS",
+      "target": "AGRICULTURAL SHOWS AND FAIRS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4591"
+    },
+    {
+      "source": "U-PICK FARMS",
+      "target": "JAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4591"
+    }
+  ]
+}

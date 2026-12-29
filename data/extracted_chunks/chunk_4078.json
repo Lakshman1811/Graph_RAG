@@ -1,0 +1,150 @@
+{
+  "chunk_id": "chunk_4078",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "BIRMINGHAM",
+      "type": "LOCATION",
+      "description": "A southern city in the United States serving as a banking center, known for green space, a culinary scene, and high obesity rates.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "ALABAMA",
+      "type": "LOCATION",
+      "description": "A US state that mirrored Birmingham's high obesity rate.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "BOB BLALOCK",
+      "type": "PERSON",
+      "description": "A writer for the Birmingham News commenting on the obesity crisis.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "BIRMINGHAM NEWS",
+      "type": "PUBLICATION",
+      "description": "A news publication where Bob Blalock writes.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "JONES VALLEY URBAN FARM",
+      "type": "ORGANIZATION",
+      "description": "An urban farming organization founded in Birmingham focusing on education, organic farming, and community health.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "EDWIN MARTY",
+      "type": "PERSON",
+      "description": "Executive director and cofounder of Jones Valley Urban Farm.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "PAGE ALLISON",
+      "type": "PERSON",
+      "description": "Cofounder of Jones Valley Urban Farm.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "UNIVERSITY OF CALIFORNIA AT SANTA CRUZ",
+      "type": "ORGANIZATION",
+      "description": "An institution where Marty and Allison completed an apprenticeship in agroecology.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "GARDENS OF PARK PLACE",
+      "type": "LOCATION",
+      "description": "A city site of Jones Valley Urban Farm slated for a model urban agricultural center.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "FAT TAX",
+      "type": "CONCEPT",
+      "description": "A monthly fee imposed on state employees to encourage them to get fit or pay for insurance.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "AGROECOLOGY",
+      "type": "CONCEPT",
+      "description": "The study of the role of agriculture in relation to its environment, in which Edwin Marty and Page Allison completed an apprenticeship.",
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "name": "HOPE IV",
+      "type": "ORGANIZATION",
+      "description": "A housing development located next to the Gardens of Park Place.",
+      "source_chunk": "chunk_4078"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BOB BLALOCK",
+      "target": "BIRMINGHAM NEWS",
+      "description": "Bob Blalock writes for the Birmingham News.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "EDWIN MARTY",
+      "target": "JONES VALLEY URBAN FARM",
+      "description": "Edwin Marty is the executive director and cofounder of Jones Valley Urban Farm.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "PAGE ALLISON",
+      "target": "JONES VALLEY URBAN FARM",
+      "description": "Page Allison is the cofounder of Jones Valley Urban Farm.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "EDWIN MARTY",
+      "target": "UNIVERSITY OF CALIFORNIA AT SANTA CRUZ",
+      "description": "Edwin Marty completed an apprenticeship in agroecology at the University of California at Santa Cruz.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "PAGE ALLISON",
+      "target": "UNIVERSITY OF CALIFORNIA AT SANTA CRUZ",
+      "description": "Page Allison completed an apprenticeship in agroecology at the University of California at Santa Cruz.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "JONES VALLEY URBAN FARM",
+      "target": "BIRMINGHAM",
+      "description": "Jones Valley Urban Farm operates within Birmingham to change eating habits and transform vacant land.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "JONES VALLEY URBAN FARM",
+      "target": "GARDENS OF PARK PLACE",
+      "description": "Jones Valley Urban Farm develops and manages the Gardens of Park Place as an urban agricultural center.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "EDWIN MARTY",
+      "target": "AGROECOLOGY",
+      "description": "Edwin Marty completed an apprenticeship in agroecology at the University of California at Santa Cruz.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "PAGE ALLISON",
+      "target": "AGROECOLOGY",
+      "description": "Page Allison completed an apprenticeship in agroecology at the University of California at Santa Cruz.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    },
+    {
+      "source": "ALABAMA",
+      "target": "FAT TAX",
+      "description": "The state of Alabama instituted a fat tax for insurance for state employees.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4078"
+    }
+  ]
+}

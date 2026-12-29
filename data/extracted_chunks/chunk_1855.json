@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Livestock animals grazed in southwestern Texas",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Livestock animals grazed year-round in southwestern Texas",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Plants that grow in or near water",
+      "name": "HYDROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Plants that fit between extremes of hydrophytes and xerophytes, including most common crops",
+      "name": "MESOPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Warm-season grass example",
+      "name": "BIG BLUESTEM",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Cool-season grass example",
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "A major crop that needs water most when growing rapidly",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "An efficient plant using 250 to 300 pounds of water per pound of dry matter",
+      "name": "PINEAPPLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "An efficient plant example",
+      "name": "CACTUS",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "An efficient plant example",
+      "name": "MILO",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "An efficient plant example",
+      "name": "GAMA GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "A less efficient plant using 1,000 pounds of water to produce 1 pound of dry matter",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "A less efficient plant example",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "A less efficient plant example",
+      "name": "CUCUMBER",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Breed of cattle developed for hot-weather areas",
+      "name": "SANTA GERTRUDIS",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Woolly animal that does well in colder regions",
+      "name": "ALPACA",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Cattle developed in mountainous areas with short growing seasons and sparse vegetation",
+      "name": "IRISH DEXTER CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1855"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mesophytes include warm-season grasses such as big bluestem",
+      "source": "MESOPHYTES",
+      "target": "BIG BLUESTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1855"
+    },
+    {
+      "description": "Mesophytes include cool-season grasses such as fescue",
+      "source": "MESOPHYTES",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1855"
+    }
+  ]
+}

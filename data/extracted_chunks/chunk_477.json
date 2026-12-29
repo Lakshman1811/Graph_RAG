@@ -1,0 +1,85 @@
+{
+  "entities": [
+    {
+      "name": "CORBOY",
+      "type": "PERSON\", \"description\": \"An individual suggesting land leasing strategies for urban farming sites.",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "TRICYCLE GARDENS",
+      "type": "ORGANIZATION\", \"description\": \"A community gardening association in Richmond, Virginia, that negotiated a lease for an urban farm.",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "LISA TARANTO",
+      "type": "PERSON\", \"description\": \"Director of Tricycle Gardens who discussed the search for an urban farm site.",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "RICHMOND, VIRGINIA",
+      "type": "LOCATION\", \"description\": \"City where Tricycle Gardens is located and established an urban farm.\"}",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "JONES VALLEY URBAN FARM",
+      "type": "ORGANIZATION\", \"description\": \"An urban farm in Birmingham that leases land and provides food and nutrition education.\"}",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "BIRMINGHAM",
+      "type": "LOCATION\", \"description\": \"Downtown city location where Jones Valley Urban Farm leases a city block.\"}",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "JULIA CHILD",
+      "type": "PERSON\", \"description\": \"Renowned chef and television personality whose passion for food inspired millions.\"}",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "PORTLAND, OREGON",
+      "type": "LOCATION\", \"description\": \"City where a community food project began at a youth shelter.\"}",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "HARRY'S MOTHER",
+      "type": "ORGANIZATION\", \"description\": \"A shelter for runaway youth in Portland, Oregon, associated with a small garden.\"}",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION\", \"description\": \"A regional social services nonprofit organization that became a steward of neighborhood gardens and a certified organic farm.\"}",
+      "source_chunk": "chunk_477"
+    },
+    {
+      "name": "DENNIS MORROW",
+      "type": "PERSON\", \"description\": \"Executive director of Janus Youth who oversees their neighborhood gardens and organic farm.\"}",
+      "source_chunk": "chunk_477"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LISA TARANTO",
+      "target": "TRICYCLE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_477"
+    },
+    {
+      "source": "TRICYCLE GARDENS",
+      "target": "RICHMOND, VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_477"
+    },
+    {
+      "source": "DENNIS MORROW",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_477"
+    },
+    {
+      "source": "JANUS YOUTH",
+      "target": "PORTLAND, OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_477"
+    }
+  ]
+}

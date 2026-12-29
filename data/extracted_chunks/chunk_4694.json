@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Fertilisers applied to pastures that influence growth vigour and grass production",
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Vegetation grown in pastures and grazed by animals",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Phospho-potassic fertilisers used in pasture management",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Legume plant known for free nitrogen production",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Nutrient produced by white clover",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Livestock animal that harvests and consumes grass to produce milk",
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Dairy product produced by the cow",
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Metabolic disorder or disease affecting cows",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Management system involving controlled grazing of livestock",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Subdivisions of pasture used in rational grazing rotation",
+      "name": "PADDOCKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4694"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fertilisers influence the vigour of growth and production of grass",
+      "source": "FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "White clover acts as a factory for free nitrogen production",
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "The cow harvests and consumes the grass",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Quantities of milk are produced by the cow when she harvests her own grass",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Grass tetany is a condition associated with cows consuming grass in certain conditions",
+      "source": "COW",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4694"
+    },
+    {
+      "description": "Determination of the number of paddocks is the basis of the rational grazing plan",
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4694"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON`, ",
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "A traditional standard beehive design consisting of rectangular boxes and movable frames.",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Top Bar Hive, an alternative beehive design that lacks standard frames, using top bars instead.",
+      "name": "TOP BAR HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Enthusiasts of the top bar hive design.",
+      "name": "TBH ENTHUSIASTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Parasitic pests that affect bees, requiring treatment and management.",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Honey bees, versatile and resilient insects kept in hives for honey and pollination.",
+      "name": "HONEY BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3580"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers perform inspections and manage bees in Langstroth hives.",
+      "source": "BEEKEEPER",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Beekeepers manage bees and face special challenges such as comb handling in top bar hives.",
+      "source": "BEEKEEPER",
+      "target": "TOP BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "TBH enthusiasts advocate for the top bar hive design and its management practices.",
+      "source": "TBH ENTHUSIASTS",
+      "target": "TOP BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Mites require control techniques and treatments by beekeepers managing hives.",
+      "source": "MITES",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Honey bees live inside hives such as Langstroth and top bar hives.",
+      "source": "HONEY BEE",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3580"
+    },
+    {
+      "description": "Honey bees reside in top bar hives and require careful honey use management.",
+      "source": "HONEY BEE",
+      "target": "TOP BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3580"
+    }
+  ]
+}

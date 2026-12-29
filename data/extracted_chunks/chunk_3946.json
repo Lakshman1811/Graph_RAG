@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "The largest city in Washington state, known for its extensive community gardening network.",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "The community garden network in Seattle, comprising thousands of plots and sites.",
+      "name": "P-PATCH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "The original farm purchased by Seattle in 1973 that gave the P-Patch program its name.",
+      "name": "PICARDO FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Former director of the Seattle Department of Neighborhoods, who advocates for the benefits of community gardens.",
+      "name": "JIM DIERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "A municipal department in Seattle involved in supporting neighborhoods and community initiatives.",
+      "name": "SEATTLE DEPARTMENT OF NEIGHBORHOODS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Supervisor of the P-Patch program who emphasizes the critical role of city support in community gardening.",
+      "name": "RICHARD MACDONALD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Author of 'City Bountiful', cited as evidence regarding the history of community gardens.",
+      "name": "LAURA LAWSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "A book authored by Laura Lawson concerning the history and impact of community gardens.",
+      "name": "CITY BOUNTIFUL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3946"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Seattle operates and financially supports the P-Patch community garden network.",
+      "source": "SEATTLE",
+      "target": "P-PATCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "The P-Patch program was founded when Seattle bought Picardo Farm.",
+      "source": "PICARDO FARM",
+      "target": "P-PATCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Jim Diers served as the director of the Seattle Department of Neighborhoods.",
+      "source": "JIM DIERS",
+      "target": "SEATTLE DEPARTMENT OF NEIGHBORHOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Jim Diers discusses the extensive benefits provided by Seattle's community gardens.",
+      "source": "JIM DIERS",
+      "target": "P-PATCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Richard MacDonald supervises the P-Patch program.",
+      "source": "RICHARD MACDONALD",
+      "target": "P-PATCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Richard MacDonald cites Laura Lawson's book as evidence regarding community gardening efforts.",
+      "source": "RICHARD MACDONALD",
+      "target": "CITY BOUNTIFUL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3946"
+    },
+    {
+      "description": "Laura Lawson authored the book 'City Bountiful'.",
+      "source": "LAURA LAWSON",
+      "target": "CITY BOUNTIFUL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3946"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Colony Collapse Disorder, an epidemic affecting honey bee colonies characterized by mysterious hive deaths",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "Pests that affect honey bee colonies and damage their health",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "Chemicals used by beekeepers to keep bees healthy or treat hives",
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "Chemical substances used by beekeepers to control mites in hives",
+      "name": "CHEMICAL MITICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "Pathogens and infectious agents found in dead bee colonies",
+      "name": "VIRUSES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "Natural or organic methods of apiculture associated with fewer CCD symptoms",
+      "name": "NATURAL APICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3778"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Extraordinary stress brings about an environment conducive to the onset of Colony Collapse Disorder symptoms",
+      "source": "EXTRAORDINARY STRESS",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "Varroa mites adversely affect the immune system of bees, leaving them susceptible to viruses and disease",
+      "source": "VARROA MITES",
+      "target": "VIRUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "The use of antibiotics and chemical miticides compromises the natural immunity of honey bee colonies",
+      "source": "CHEMICAL MITICIDE",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3778"
+    },
+    {
+      "description": "Beekeepers practicing natural apicultural techniques are less likely to experience Colony Collapse Disorder",
+      "source": "NATURAL APICULTURE",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3778"
+    }
+  ]
+}

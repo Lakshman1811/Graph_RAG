@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "An ethnic group known for their remarkable health and traditional agricultural practices involving waste recycling.",
+      "name": "HUNZAS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "A region known for the Hunza people and considered an ideal control station for soil mineral studies.",
+      "name": "HUNZALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Glacial source of irrigation water rich in silt for the terraced fields of the Hunza people.",
+      "name": "ULTOR GLACIER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Organic and animal waste materials returned to the soil as part of the law of return.",
+      "name": "ORGANIC WASTE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Mineral constituents derived from silt and glacial water used to replenish the soil.",
+      "name": "MINERAL PORTIONS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "A publication featuring supplements about the Hunza Valley.",
+      "name": "NEWS-LETTER ON COMPOST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Department whose labour force health was observed in relation to diet and soil nourishment.",
+      "name": "PUBLIC HEALTH DEPARTMENT OF SINGAPORE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Chief Health Officer who reported on the health effects of eating vegetables grown on compost-nourished soil.",
+      "name": "DR. J. W. SCHARFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "A composting technique used to nourish soil for growing fresh vegetables.",
+      "name": "INDORE METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Crops produced on irrigated terraces using recycled waste and mineral-rich glacier water.",
+      "name": "GRAIN FRUIT AND VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3376"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hunzas consume grain, fruit, and vegetables produced on their terraced fields.",
+      "source": "HUNZAS",
+      "target": "GRAIN FRUIT AND VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "The agricultural practices of the Hunzas involve returning organic wastes to the soil of terraced fields.",
+      "source": "HUNZAS",
+      "target": "ORGANIC WASTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Irrigation water from the Ultor glacier provides mineral constituents and silt to the soil in Hunzaland.",
+      "source": "ULTOR GLACIER",
+      "target": "HUNZALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "Dr. J. W. Scharff reported on the health effects of vegetables grown using the Indore method.",
+      "source": "DR. J. W. SCHARFF",
+      "target": "INDORE METHOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3376"
+    },
+    {
+      "description": "The Public Health Department of Singapore employed a labour force whose health was linked to compost-nourished vegetables.",
+      "source": "PUBLIC HEALTH DEPARTMENT OF SINGAPORE",
+      "target": "DR. J. W. SCHARFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3376"
+    }
+  ]
+}

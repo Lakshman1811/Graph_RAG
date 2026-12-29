@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Source for agricultural data and cash rents survey",
+      "name": "USDA NASS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2989"
+    },
+    {
+      "description": "Center at Drake University providing resources on farm leasing",
+      "name": "AGRICULTURAL LAW CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2989"
+    },
+    {
+      "description": "University associated with the Agricultural Law Center",
+      "name": "DRAKE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2989"
+    },
+    {
+      "description": "Guide providing information on sustainable farm leasing",
+      "name": "THE LANDOWNERS' GUIDE TO SUSTAINABLE FARM LEASING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2989"
+    },
+    {
+      "description": "Community supported agriculture model with pickup at the farm",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2989"
+    },
+    {
+      "description": "Structure used for growing crops protected from weather",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2989"
+    },
+    {
+      "description": "Structure used in the field for growing plants",
+      "name": "HOOPHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2989"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Drake University houses the Agricultural Law Center which published the leasing guide",
+      "source": "DRAKE UNIVERSITY",
+      "target": "AGRICULTURAL LAW CENTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2989"
+    },
+    {
+      "description": "The Agricultural Law Center authored The Landowners' Guide to Sustainable Farm Leasing",
+      "source": "AGRICULTURAL LAW CENTER",
+      "target": "THE LANDOWNERS' GUIDE TO SUSTAINABLE FARM LEASING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2989"
+    }
+  ]
+}

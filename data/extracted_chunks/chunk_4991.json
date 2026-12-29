@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Author of the book on growing gourmet and medicinal mushrooms",
+      "name": "PAUL STAMETS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Book title authored by Paul Stamets",
+      "name": "GROWING GOURMET AND MEDICINAL MUSHROOMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "An environment wherein ecological equilibrium is enhanced through the judicious use of fungi",
+      "name": "MYCOTOPIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Gourmet mushrooms that form mycorrhizal relationships",
+      "name": "MYCORRHIZAL GOURMET MUSHROOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Specific types of mycorrhizal gourmet mushrooms including Matsutake, Boletus, Chanterelles, and Truffles",
+      "name": "MATSUTAKE, BOLETUS, CHANTERELLES, AND TRUFFLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Mushrooms that act as blights of the forest",
+      "name": "PARASITIC MUSHROOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Decomposer mushrooms playing a vital role in nature",
+      "name": "SAPROPHYTIC MUSHROOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Technique using mushroom mycelium for filtration purposes",
+      "name": "MYCOFILTRATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "The Stametsian model for a synergistic mycosphere integrating permaculture and mycology",
+      "name": "PERMACULTURE WITH A MYCOLOGICAL TWIST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Raw materials and suitable wood types used for formulating a fruiting substrate",
+      "name": "FRUITING SUBSTRATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4991"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Paul Stamets wrote the book Growing Gourmet and Medicinal Mushrooms",
+      "source": "PAUL STAMETS",
+      "target": "GROWING GOURMET AND MEDICINAL MUSHROOMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Mycorrhizal gourmet mushrooms include species such as Matsutake, Boletus, Chanterelles, and Truffles",
+      "source": "MYCORRHIZAL GOURMET MUSHROOMS",
+      "target": "MATSUTAKE, BOLETUS, CHANTERELLES, AND TRUFFLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Mycofiltration utilizes mushroom mycelium",
+      "source": "MYCOFILTRATION",
+      "target": "SAPROPHYTIC MUSHROOMS",
+      "weight": 0.8,
+      "source_chunk": "chunk_4991"
+    },
+    {
+      "description": "Permaculture with a mycological twist represents the Stametsian model for a synergistic mycosphere",
+      "source": "PAUL STAMETS",
+      "target": "PERMACULTURE WITH A MYCOLOGICAL TWIST",
+      "weight": 1.0,
+      "source_chunk": "chunk_4991"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "entities": [
+    {
+      "description": "Pests that invade beehives and empty equipment, causing damage to combs",
+      "name": "WAX MOTHS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Honeybees that maintain hive health and defend against pests",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Chemical in the form of moth crystals used to protect stored comb equipment from wax moths",
+      "name": "PARADICHLOROBENZINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Another form of moth protection that should not be used because residual amounts harm bees",
+      "name": "NAPHTHALENE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Rodents that find beehives as nesting places during winter, causing damage to frames and comb",
+      "name": "MICE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Metal guard placed over the entrance of a beehive as the best defense against mice",
+      "name": "METAL GUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Resin collected by bees used sometimes to embalm dead invaders like mice",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "name": "COMB",
+      "type": "CONCEPT-EQUIPMENT DAIRY/BEEKEEPING MATERIAL",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "name": "HIVE BODIES",
+      "type": "EQUIPMENT",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "name": "SUPERS",
+      "type": "EQUIPMENT",
+      "source_chunk": "chunk_135"
+    },
+    {
+      "name": "WOODEN ENTRANCE REDUCER",
+      "type": "EQUIPMENT",
+      "source_chunk": "chunk_135"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Paradichlorobenzine is used to protect stored equipment and comb from wax moths.",
+      "source": "PARADICHLOROBENZINE",
+      "target": "WAX MOTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Paradichlorobenzine has no effect on bees if the comb is aired out properly.",
+      "source": "PARADICHLOROBENZINE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Residual naphthalene can harm bees and should not be used for moth protection.",
+      "source": "NAPHTHALENE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Wax moths invade beehives and empty equipment, taking over unoccupied space and damaging comb.",
+      "source": "WAX MOTHS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Mice enter beehives during winter, chewing holes and building nests through frames of comb, damaging the colony.",
+      "source": "MICE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "A metal guard is used at the entrance of a beehive to keep mice out.",
+      "source": "METAL GUARD",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "description": "Bees may occasionally kill a mouse and embalm it with propolis if they cannot move it.",
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "source": "PARADICHLOROBENZINE",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "source": "MICE",
+      "target": "WOODEN ENTRANCE REDUCER",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    },
+    {
+      "source": "MICE",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_135"
+    }
+  ]
+}

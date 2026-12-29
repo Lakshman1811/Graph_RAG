@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2224"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2224"
+    },
+    {
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2224"
+    },
+    {
+      "name": "ENVIRONMENTAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2224"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2224"
+    },
+    {
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "MIDWEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2224"
+    }
+  ]
+}

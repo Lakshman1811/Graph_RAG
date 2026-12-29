@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL (LIVESTOCK/ANIMAL CATEGORY USED INTERCHANGEABLY IN AGRICTEXTS, BUT LETS USE ANIMAL/LIVESTOCK AS CONCEPT OR ANIMAL AS TYPE IF APPLICABLE, OR JUST GENERAL ANIMAL CONCEPT - WAIT, SCHEMA SAYS CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. LET US USE CONCEPT OR ANIMAL AS CONCEPT). WE CAN USE ANIMAL AS CONCEPT OR CROP/LIVESTOCK GENERALIZED. LET US USE CROP OR CONCEPT. ACTUALLY 'COW' CAN BE CATEGORIZED AS ANIMAL OR LIVESTOCK, BUT LET'S FIT IT INTO CONCEPT OR CROP IF STRICT. WAIT, SCHEMA SAYS: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. LET'S USE CONCEPT FOR ANIMAL/LIVESTOCK CATEGORY OR CROP IF EXTENDED, BUT CONCEPT IS SAFEST FOR LIVESTOCK IF NOT SPECIFIED. LET'S USE LIVESTOCK OR CONCEPT. WE WILL USE CONCEPT FOR COW, DIGESTIBLE CRUDE PROTEIN, STARCH EQUIVALENT, MILK YIELD, GRASS, ETC.",
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Livestock animal raised for milk production, specifically referenced at weights of 500 kg and 600 kg.",
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Nutritive element required by dairy cows, found to be in excess relative to starch equivalent in gathered grass.",
+      "name": "DIGESTIBLE CRUDE PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Energy equivalent and nutritive element required by cows, often acting as the limiting factor in milk production at pasture.",
+      "name": "STARCH EQUIVALENT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Agricultural product yielded by dairy cows, calculated based on harvested nutrients and energy expenditures.",
+      "name": "MILK YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Forage consumed by grazing cows, whose harvesting requires an expenditure of energy.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "An enclosed area of land where cows graze and are managed in groups.",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_848"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows consume grass while grazing in pastures and paddocks to obtain nutrients.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Cows require digestible crude protein for body maintenance and milk production.",
+      "source": "COW",
+      "target": "DIGESTIBLE CRUDE PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Cows require starch equivalent as an energy source, which acts as a limiting factor for milk yields.",
+      "source": "COW",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Nutritive elements such as digestible crude protein and starch equivalent harvested from grass determine the possible milk yields of a cow.",
+      "source": "DIGESTIBLE CRUDE PROTEIN",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Starch equivalent harvested from grass is a primary determinant of possible milk yields.",
+      "source": "STARCH EQUIVALENT",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_848"
+    },
+    {
+      "description": "Grass harvested by cows from paddocks provides nutritive elements.",
+      "source": "GRASS",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_848"
+    }
+  ]
+}

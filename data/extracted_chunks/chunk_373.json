@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "name": "COLIN MCCRATE",
+      "type": "PERSON",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "GARDENS",
+      "type": "CROP",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "URBAN FARMER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "BACKYARD GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "SOIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "RATS",
+      "type": "DISEASE/PESTVECTORANIMAL or PEST or ANIMAL (using PEST/DISEASE category as appropriate based on schema examples - let's use ANIMAL or PEST, schema suggests DISEASE, let's use DISEASE/PEST or just DISEASE contextually for pests like rats attracting to spilled feed, or CONCEPT. Let's use PEST or DISEASE category as permitted). Let's use PEST category implicitly under disease or pest concept. Wait, schema suggests DISEASE. Let's use PEST or map to PEST/DISEASE as DISEASE type since rats are vectors. Or let's use DISEASE type for 'RATS' as agricultural pests/disease vectors). Let's use DISEASE for Pests and Diseases category compliance if needed, or CONCEPT. Let's use PEST or DISEASE: 'DISEASE'. Let's describe it as agricultural pest.",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "PREDATORS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_373"
+    },
+    {
+      "name": "SEEDLINGS",
+      "type": "CROP",
+      "source_chunk": "chunk_373"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "RATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "PREDATORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "BACKYARD GREENHOUSE",
+      "target": "SEEDLINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "HALM",
+      "weight": 1.0,
+      "source_chunk": "chunk_373"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "name": "ROMANS",
+      "type": "PERSON/ORGANIZATION GROUPALLY RELATING TO EMPIRE HISTORY AND AGRICULTURE IN ANCIENT TIMES",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "SICILY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "NORTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "EGYPT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "MIXED HUSBANDRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "MANURE",
+      "type": "CHEMICAL/ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "MANURE HEAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "CESSPIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "WATER-BORNE SEWAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "name": "FALLOW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3240"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ROMANS",
+      "target": "SICILY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "source": "ROMANS",
+      "target": "NORTH AFRICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "source": "SICILY",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "source": "NORTH AFRICA",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "source": "MANURE",
+      "target": "MANURE HEAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "source": "MIXED HUSBANDRY",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3240"
+    },
+    {
+      "source": "FALLOW",
+      "target": "MIXED HUSBANDRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3240"
+    }
+  ]
+}

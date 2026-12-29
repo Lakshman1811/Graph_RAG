@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Philosopher and author whose ideas on modern life and technology are discussed in the text",
+      "name": "BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Author and advocate whose work popularized discussions around the agrarian past, food purchase, and preparation",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Author whose perspective on the historical development of farming and agrarian ideals is referenced",
+      "name": "BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Concept proposed by Borgmann involving deeper involvement in the preparation, procurement, and consumption of food as an antidote to spiritual alienation",
+      "name": "CULTURE OF THE TABLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Historical economic era during which the development of farming reached its apogee",
+      "name": "EARLY CAPITALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Historical period marked by technological transformation that impacted agricultural work regimes",
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Markets where consumers can interact face-to-face with people who produce food",
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "A direct link to sustainability and agrarian ideals achieved through thoughtful procurement, preparation, and consumption of food",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1604"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Borgmann adds the discussion of the culture of the table to his previous writings on reform and positive action",
+      "source": "BORGMANN",
+      "target": "CULTURE OF THE TABLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Michael Pollan has argued effectively about recapturing lost richness associated with an agrarian past through attentive food practices",
+      "source": "MICHAEL POLLAN",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "The culture of the table serves as a direct link to sustainability and agrarian ideals",
+      "source": "CULTURE OF THE TABLE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Fartmers markets provide a way to interact face-to-face with people who produce food within the context of the culture of the table",
+      "source": "CULTURE OF THE TABLE",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1604"
+    },
+    {
+      "description": "Berry provides a perspective on the historical development of farming under early capitalism and the Industrial Revolution",
+      "source": "BERRY",
+      "target": "EARLY CAPITALISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1604"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "The geographical site where farming operations, crops, and livestock are managed.",
+      "name": "FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Agricultural products grown for harvest and sale.",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Animals raised on a farm for utility or market.",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Government agency that issues climate zone maps for growing plants.",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Geographical zones established by the USDA based on minimum weather temperatures for plant hardiness.",
+      "name": "CLIMATE ZONES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Localized climate conditions that allow plants to grow outside their typical regional zone.",
+      "name": "MICROCLIMATES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Structures used to create artificial microclimates for plant cultivation.",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Agricultural practice involving indoor cultivation of plants.",
+      "name": "INDOOR PLANT FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Machinery and high-quality hand tools utilized for farm operations.",
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Natural power source utilized to reduce reliance on machinery, labor, and purchased energy.",
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Agricultural practice using sequential plant types to nourish the soil and improve yields without commercial fertilizers.",
+      "name": "CROP ROTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Synthetic or manufactured fertilizers purchased for agricultural production.",
+      "name": "COMMERCIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4329"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The USDA defines and issues climate zones for agriculture.",
+      "source": "USDA",
+      "target": "CLIMATE ZONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Climate zones determine the hardiness and survival capabilities of plants grown on a farm.",
+      "source": "CLIMATE ZONES",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Microclimates enable the cultivation of plants outside their normal regional zones.",
+      "source": "MICROCLIMATES",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Greenhouses are used to create artificial microclimates for plant farming.",
+      "source": "GREENHOUSES",
+      "target": "MICROCLIMATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Equipment such as machinery and tools are required for managing crop and livestock enterprises.",
+      "source": "EQUIPMENT",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "Crop rotations nourish the soil and improve yields, reducing the need for commercial fertilizers.",
+      "source": "CROP ROTATIONS",
+      "target": "COMMERCIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4329"
+    },
+    {
+      "description": "The sun serves as a free energy and power source that reduces machinery and resource needs on the farm.",
+      "source": "SUN",
+      "target": "EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4329"
+    }
+  ]
+}

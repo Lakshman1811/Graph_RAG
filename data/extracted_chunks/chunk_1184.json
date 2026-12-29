@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Toxic heavy metal found in the abandoned industrial tanks",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Toxic heavy metal present at the abandoned industrial site",
+      "name": "CADMIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Toxic heavy metal present at the abandoned industrial site",
+      "name": "ZINC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Toxic heavy metal present at the abandoned industrial site",
+      "name": "ARSENIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Co-founder of the urban farm",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Co-founder of the urban farm",
+      "name": "SEREDUK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Government agency that declared the site a Superfund site and managed cleanup",
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "The Superfund site located in Kensington, previously contaminated by industry",
+      "name": "KENSINGTON LOT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Method of growing plants without soil, initially planned by the partners",
+      "name": "HYDROPONICS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Soil containing organic matter used for raised beds",
+      "name": "ORGANIC SOIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Local community development corporation pursuing the 'Clean Green' project",
+      "name": "CDC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Lettuce grown hydroponically by the founders",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_1184"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy and Sereduk found and leased the Kensington lot to start an urban farm",
+      "source": "CORBOY",
+      "target": "KENSINGTON LOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Sereduk partnered with Corboy to develop the farm on the Kensington lot",
+      "source": "CORBOY",
+      "target": "SEREDUK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "The Environmental Protection Agency cleaned up and contained contamination at the Kensington lot",
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "KENSINGTON LOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "The CDC managed the Kensington lot and leased it to Corboy and Sereduk",
+      "source": "CDC",
+      "target": "KENSINGTON LOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Corboy and Sereduk planned to grow crops using hydroponics",
+      "source": "CORBOY",
+      "target": "HYDROPONICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1184"
+    },
+    {
+      "description": "Corboy and Sereduk intended to grow hydroponic lettuce on the urban farm",
+      "source": "CORBOY",
+      "target": "HYDROPONIC LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1184"
+    }
+  ]
+}

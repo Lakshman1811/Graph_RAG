@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "American foulbrood, a serious bacterial disease affecting bee broods",
+      "name": "AFB",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "American foulbrood disease full name",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "The bacterium responsible for American foulbrood",
+      "name": "PAENIBACILLUS LARVAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "Photographer who captured figures of brood affected by AFB",
+      "name": "STEVE PARISE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "Country where oxytetracycline was the only approved treatment for AFB for many years",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "Antibiotic used as a treatment for AFB",
+      "name": "OXYTETRACYCLINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "Commercial name for oxytetracycline",
+      "name": "TERRAMYCIN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3767"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Paenibacillus larvae is the causative agent of AFB and AMERICAN FOULBROOD",
+      "source": "PAENIBACILLUS LARVAE",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "OXYTETRACYCLINE, also known commercially as TERRAMYCIN, was used as a treatment for AFB in the UNITED STATES",
+      "source": "OXYTETRACYCLINE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "TERRAMYCIN is the commercial name for the antibiotic OXYTETRACYCLINE",
+      "source": "TERRAMYCIN",
+      "target": "OXYTETRACYCLINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3767"
+    },
+    {
+      "description": "OXYTETRACYCLINE was used as a treatment to combat AFB",
+      "source": "OXYTETRACYCLINE",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3767"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated bovine animals kept for milk or meat production",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Solid animal excrement used as fertilizer or managed in pastures",
+      "name": "DUNG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Grasses grown in rotation for animal grazing",
+      "name": "GRASS PADDOCKS",
+      "type": "CROP",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Liquid waste excreted by cattle containing nitrogen, potassium, and trace elements",
+      "name": "URINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Researcher who investigated cattle grazing behavior regarding urine-fertilized patches",
+      "name": "DR. ALFRED G. ETTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "name": "MALVERN CLOPTON FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "name": "CLARKSVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Meadow grass studied for its interaction with cattle and soil nutrients",
+      "name": "BLUE GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Nutrient essential for plant growth recovered through grazing behavior",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Mineral nutrient found in urine and sought by livestock",
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Fermented urine distributed as fertilizer, avoided by cattle",
+      "name": "LIQUID MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Mammalian livestock that ruminates and grazes on grass",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Herbivores with a specialized stomach system for processing grass",
+      "name": "RUMINANT",
+      "type": "CROP",
+      "source_chunk": "chunk_877"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dr. Alfred G. Etter conducted research at Malvern Clopton Farm",
+      "source": "DR. ALFRED G. ETTER",
+      "target": "MALVERN CLOPTON FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Malvern Clopton Farm is located in Clarksville, Missouri",
+      "source": "MALVERN CLOPTON FARM",
+      "target": "CLARKSVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Clarksville is located in Missouri, USA",
+      "source": "CLARKSVILLE",
+      "target": "MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Dr. Alfred G. Etter studied meadow grass or blue grass",
+      "source": "DR. ALFRED G. ETTER",
+      "target": "BLUE GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Cattle and horses prefer grass grown on soil impregnated with their urine",
+      "source": "CATTLE",
+      "target": "BLUE GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Urine contains nitrogen and potassium recovered by grazing animals",
+      "source": "URINE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Urine contains potassium sought by grazing animals",
+      "source": "URINE",
+      "target": "POTASSIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Cattle avoid grass growing on dung pats",
+      "source": "CATTLE",
+      "target": "DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "Cows show repugnance for liquid manure distributed on herbage",
+      "source": "COW",
+      "target": "LIQUID MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    },
+    {
+      "description": "The ruminant class includes cows that digest grass",
+      "source": "COW",
+      "target": "RUMINANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_877"
+    }
+  ]
+}

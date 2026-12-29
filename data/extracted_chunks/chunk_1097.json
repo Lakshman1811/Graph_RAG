@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated fowl raised for eggs and meat in backyard settings",
+      "name": "BACKYARD CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Viral infection of concern regarding transmission from birds to humans",
+      "name": "AVIAN INFLUENZA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Geographical region where contagious human avian influenza has not been found",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Wild birds that primarily spread bird flu through contaminated feces",
+      "name": "MIGRATORY WATERFOWL",
+      "type": "CROP",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Sustainable agriculture advocacy group that commented on poultry farming and bird flu",
+      "name": "GRAIN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Publication that discussed salmonella infection risks in factory versus backyard farms",
+      "name": "CONSUMER REPORTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Bacterial infection associated with cramped confines of factory farms",
+      "name": "SALMONELLA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Advisory body to the UK government that developed the 'five freedoms' for farm animals",
+      "name": "FARM ANIMAL WELFARE COUNCIL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Framework defining humane treatment of farm animals",
+      "name": "FIVE FREEDOMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1097"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Backyard chickens have been a subject of concern regarding whether they could transmit avian influenza to humans.",
+      "source": "BACKYARD CHICKENS",
+      "target": "AVIAN INFLUENZA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Bird flu is spread by contact with contaminated feces of migratory waterfowl.",
+      "source": "MIGRATORY WATERFOWL",
+      "target": "AVIAN INFLUENZA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "GRAIN concluded that diverse small-scale poultry farming is a solution for bird flu.",
+      "source": "GRAIN",
+      "target": "AVIAN INFLUENZA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "Consumer Reports noted that salmonella infection is more likely in factory farms than backyard chicken runs.",
+      "source": "CONSUMER REPORTS",
+      "target": "SALMONELLA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1097"
+    },
+    {
+      "description": "The Farm Animal Welfare Council developed the 'five freedoms' framework for humane treatment.",
+      "source": "FARM ANIMAL WELFARE COUNCIL",
+      "target": "FIVE FREEDOMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1097"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised for dairy and grazing management purposes",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Crops grown for grain production that must be protected from livestock",
+      "name": "GRAIN CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Technology used for animal control and pasture management",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Permanent boundary infrastructure established after initial grazing trials",
+      "name": "FIXED FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Livestock species noted for being difficult to control with electric fences alone",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Agricultural management method utilizing controlled paddock rotations",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Temporary pasture crop mentioned as suitable for flexible grazing systems",
+      "name": "RED CLOVER LEY",
+      "type": "CROP",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Legume crop used in temporary pastures",
+      "name": "CRIMSON CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Markers used to ensure fences are placed back in exact positions",
+      "name": "PEGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_986"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows can cause serious issues if they breach boundaries and enter grain crops",
+      "source": "COWS",
+      "target": "GRAIN CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Electric fencing is utilized to manage and contain cows within rational grazing systems",
+      "source": "ELECTRIC FENCING",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Electric fencing is noted as not always being a sure method when used with sheep",
+      "source": "ELECTRIC FENCING",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Graziers often transition from electric fencing to fixed fences after a few years of rational grazing",
+      "source": "FIXED FENCES",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Electric fencing assists significantly in the development and operation of rational grazing",
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "First-year red clover ley is used in grazing systems with no immediate return",
+      "source": "RED CLOVER LEY",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Crimson clover is used similarly to red clover ley in temporary pastures",
+      "source": "CRIMSON CLOVER",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    },
+    {
+      "description": "Pegs are used as markers to ensure the electric fence is put back in the same position",
+      "source": "PEGS",
+      "target": "ELECTRIC FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_986"
+    }
+  ]
+}

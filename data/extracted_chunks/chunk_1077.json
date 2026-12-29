@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Founder and director of the home gardening initiative, dedicated to building free vegetable gardens for people in need.",
+      "name": "BARKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1077"
+    },
+    {
+      "description": "Urban location where Barker obtained his initial grant and implemented the home gardening project.",
+      "name": "CITY OF PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1077"
+    },
+    {
+      "description": "The agricultural organization and initiative run by Barker to distribute and build free gardens.",
+      "name": "HOME GARDENING PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1077"
+    },
+    {
+      "description": "Raised agricultural beds constructed by Barker, typically double-high for accessibility.",
+      "name": "RAISED BEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1077"
+    },
+    {
+      "description": "Method of gardening taught by Barker to maximize yields in small home garden spaces.",
+      "name": "INTENSIVE GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1077"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Barker obtained an initial grant from the City of Portland to start his gardening project.",
+      "source": "BARKER",
+      "target": "CITY OF PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1077"
+    },
+    {
+      "description": "Barker founded and runs the Home Gardening Project, building gardens for people in need.",
+      "source": "BARKER",
+      "target": "HOME GARDENING PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1077"
+    },
+    {
+      "description": "Barker constructs raised beds as part of his free vegetable garden installation formula.",
+      "source": "BARKER",
+      "target": "RAISED BEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1077"
+    },
+    {
+      "description": "Intensive gardening is a key agricultural method taught by Barker to participants of the Home Gardening Project.",
+      "source": "BARKER",
+      "target": "INTENSIVE GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1077"
+    }
+  ]
+}

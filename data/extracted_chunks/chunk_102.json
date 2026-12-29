@@ -1,0 +1,201 @@
+{
+  "entities": [
+    {
+      "description": "An insect managed by beekeepers to produce honey and pollinate crops",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "The structure used to house honeybee colonies",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "A parasitic arachnid that affects bee colonies",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "A specific biological pathogen or illness affecting bee health",
+      "name": "DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "The biological process of bee colonies dividing and swarming",
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "A fertile female bee heading the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "A device used to restrict the queen bee's movement within the hive",
+      "name": "QUEEN EXCLUDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "The practice and management of raising bees",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "The sweet food made by bees, harvested from the hive",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "A tool used for brushing live bees from frames during harvest",
+      "name": "BEE BRUSH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "A smoke-producing tool used to calm bees and drive them down",
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "LOCATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "BEE ESCAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "ESCAPE BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "FUME BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "BLOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "GARDEN CART",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    },
+    {
+      "name": "WHEELBARROW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_102"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers must manage and protect colonies against mites during the new season",
+      "source": "BEEKEEPING",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "Colonies require protection against disease in their first year and onwards",
+      "source": "BEEKEEPING",
+      "target": "DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "Swarm control and prevention are emphasized aspects of beekeeping",
+      "source": "BEEKEEPING",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "Queen excluders are utilized in management practices by beekeepers",
+      "source": "BEEKEEPING",
+      "target": "QUEEN EXCLUDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "Honey is removed from the hive during the harvesting process",
+      "source": "HONEY",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "The bee brush is used to brush live bees from frames during harvest",
+      "source": "BEE BRUSH",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "description": "Smoke is gently applied to get bees moving down and out of the super",
+      "source": "SMOKE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "source": "BEE ESCAPE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "source": "ESCAPE BOARD",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "source": "FUME BOARD",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "source": "BLOWER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    },
+    {
+      "source": "SUPER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_102"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "entities": [
+    {
+      "description": "A cereal grain commonly processed into cornmeal or sold by the bushel",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "A processed food product made from corn, offering higher profit margins than raw corn",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Specialized markets that target specific consumer segments or unique agricultural products",
+      "name": "NICHE MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Crops traditionally produced on a large scale such as corn, wheat, and beans",
+      "name": "COMMODITY CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Soybeans specifically grown for making tofu, requiring specific contracting",
+      "name": "TOFU SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "White variety of corn typically requiring contracting rather than direct marketing",
+      "name": "WHITE CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Varieties of corn grown for popping, requiring contracting",
+      "name": "POPCORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Decorative corn variety used for alternative marketing methods",
+      "name": "INDIAN CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Crops grown for medicinal purposes, often involving large-scale operations",
+      "name": "MEDICINAL HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Agricultural crops grown for industrial uses",
+      "name": "INDUSTRIAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Produce catering to specific ethnic groups or culinary traditions",
+      "name": "ETHNIC PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Non-traditional livestock providing alternative market opportunities such as velvet from elk or deer",
+      "name": "ALTERNATIVE LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Chemicals used to kill unwanted plants, avoided in organic or natural farming",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Chemicals used to kill pests, avoided in organic or natural farming",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Medications used in livestock, avoided in natural or organic production systems",
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Hormones used to stimulate growth in livestock, avoided in consumer-preferred organic practices",
+      "name": "GROWTH HORMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Decorative flower crops that can yield high profits per acre",
+      "name": "CUT FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_1884"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn can be processed and sold as cornmeal to significantly increase profit margins per acre",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Growing alternative varieties or using alternative marketing methods like selling Indian corn helps access niche markets",
+      "source": "INDIAN CORN",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Planting standard commodity crops does not lend itself well to direct niche marketing",
+      "source": "COMMODITY CROPS",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Variations of commodity crops like popcorn require contracting rather than direct marketing",
+      "source": "POPCORN",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Varieties of commodity crops like white corn require contracting rather than direct marketing",
+      "source": "WHITE CORN",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Variations of commodity crops like tofu soybeans require contracting rather than direct marketing",
+      "source": "TOFU SOYBEANS",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Farming methods such as raising ethnic produce lead directly to creating market niches",
+      "source": "ETHNIC PRODUCE",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Raising alternative livestock creates built-in markets and niche marketing opportunities",
+      "source": "ALTERNATIVE LIVESTOCK",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    },
+    {
+      "description": "Cut flowers are a type of alternative crop that can be grown to generate high revenues in niche markets",
+      "source": "CUT FLOWERS",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1884"
+    }
+  ]
+}

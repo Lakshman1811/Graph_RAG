@@ -1,0 +1,179 @@
+{
+  "entities": [
+    {
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "SMEDLEY UNIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "CHICKEN TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "FOLIAR FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "LIQUID FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "GRASS PASTURES",
+      "type": "LOCATION-TYPE/LANDFORM-CONCEPT agro-ecologically known as pasture or grassland used for grazing livestock in regions like the Midwest during spring months such as April and May when the grass experiences active growth",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "COYOTES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "OWLS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "RACCOONS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "OPOSSUMS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP/ANIMAL",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "MACHINE SHED",
+      "type": "TECHNOLOGY/BUILDING",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "FEED STORAGE SHED",
+      "type": "TECHNOLOGY/BUILDING",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "RODENTS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_212"
+    },
+    {
+      "name": "STANDARD IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_212"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SMEDLEY UNIT",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "CHICKEN TRACTOR",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "IRRIGATION",
+      "target": "FOLIAR FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "FOLIAR FEEDING",
+      "target": "LIQUID FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "CHICKEN TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "COYOTES",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "OWLS",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "RACCOONS",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "OPOSSUMS",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "MACHINE SHED",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "FEED STORAGE SHED",
+      "target": "RODENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "DRIP IRRIGATION",
+      "target": "IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    },
+    {
+      "source": "STANDARD IRRIGATION",
+      "target": "IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_212"
+    }
+  ]
+}

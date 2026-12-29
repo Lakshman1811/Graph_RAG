@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Research facility mentioned in the context of experiments on ruminant digestion and nitrogen utilization",
+      "name": "ROWETT INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Researcher from New Zealand studying protein value and digestion mechanisms for ruminants",
+      "name": "A. T. JOHNS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Paralysis affecting animals at grass, linked to ionic imbalance and hypomagnesemia",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Condition similar in symptoms to grass tetany",
+      "name": "MILK FEVER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Mineral element whose deficiency is a primary factor in grass tetany",
+      "name": "MAGNESIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Element used in intravenous injections to cure milk fever",
+      "name": "CALCIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Chemical compound produced in the rumen during protein breakdown",
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Excreted form of urea derived from ammonia in ruminant digestion",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Researcher who studied the problem of ionic imbalance related to grass tetany",
+      "name": "VERDEYEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Researchers in Holland who studied magnesium content in relation to grass tetany",
+      "name": "SJOLLEMA AND SEEKLESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2626"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rowett Institute conducted recent experiments revealing the complexity of nitrogen and protein conversion in the rumen",
+      "source": "ROWETT INSTITUTE",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Grass tetany is characterized by an abnormally low magnesium content in the blood",
+      "source": "GRASS TETANY",
+      "target": "MAGNESIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Intravenous injections of magnesium salt effect spectacular cures for grass tetany",
+      "source": "MAGNESIUM",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Calcium salts are used in the case of milk fever for cures",
+      "source": "CALCIUM",
+      "target": "MILK FEVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Verdeyen made an excellent study of the problem of ionic imbalance related to grass tetany",
+      "source": "VERDEYEN",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2626"
+    },
+    {
+      "description": "Sjollema and Seekless conducted research on the blood magnesium content related to grass tetany",
+      "source": "SJOLLEMA AND SEEKLESS",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2626"
+    }
+  ]
+}

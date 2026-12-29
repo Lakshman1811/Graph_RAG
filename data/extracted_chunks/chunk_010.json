@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey, live in colonies, and possess a barbed stinger used for defense.",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_010"
+    },
+    {
+      "description": "Toxin delivered by a bee through its stinger, causing allergic reactions or pain in victims.",
+      "name": "BEE VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_010"
+    },
+    {
+      "description": "The defensive organ of a honeybee, equipped with barbs and moving parts designed to detach upon stinging.",
+      "name": "STINGER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_010"
+    },
+    {
+      "description": "Chemical signal left behind by a stinging bee that stimulates other bees to attack.",
+      "name": "ALARM ODOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_010"
+    },
+    {
+      "description": "A tool used by beekeepers for hive management, also useful for scraping out a stinger.",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_010"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_010"
+    },
+    {
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_010"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees possess venom sacs that store venom which is injected into a victim via the stinger during a sting.",
+      "source": "BEE",
+      "target": "BEE VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_010"
+    },
+    {
+      "description": "The bee utilizes a barbed stinger as a defensive mechanism to sting victims.",
+      "source": "BEE",
+      "target": "STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_010"
+    },
+    {
+      "description": "The detached stinger continues to pump bee venom from the attached sac into the wound.",
+      "source": "STINGER",
+      "target": "BEE VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_010"
+    },
+    {
+      "description": "A stinging bee leaves behind an alarm odor that acts as a stimulus for other bees.",
+      "source": "BEE",
+      "target": "ALARM ODOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_010"
+    },
+    {
+      "source": "SMOKE",
+      "target": "ALARM ODOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_010"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_010"
+    }
+  ]
+}

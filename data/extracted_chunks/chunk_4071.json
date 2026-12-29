@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "An elementary school that successfully rebuilt its kitchen and integrated a school garden and fresh food into its curriculum and lunch line.",
+      "name": "ABERNETHY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "Director of Growing Minds, who emphasizes the importance of getting the child nutrition director on board to transform school menus.",
+      "name": "EMILY JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "The Farm to School program of the Appalachian Sustainable Agriculture Project working across Southern states to foster the introduction of local, fresh food in schools.",
+      "name": "GROWING MINDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "An organization based in Asheville, North Carolina, housing the Growing Minds program.",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "Location in North Carolina where the Appalachian Sustainable Agriculture Project is situated.",
+      "name": "ASHEVILLE, NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "Community Supported Agriculture shares purchased by Growing Minds for school staff to help them become familiar with local food.",
+      "name": "CSA SHARES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "Initiative to bring local food to school lunchrooms and educational settings.",
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4071"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Emily Jackson serves as the director of Growing Minds.",
+      "source": "EMILY JACKSON",
+      "target": "GROWING MINDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "Growing Minds operates as the Farm to School program of the Appalachian Sustainable Agriculture Project.",
+      "source": "GROWING MINDS",
+      "target": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "The Appalachian Sustainable Agriculture Project is located in Asheville, North Carolina.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "ASHEVILLE, NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4071"
+    },
+    {
+      "description": "Growing Minds works with school staff, purchasing CSA shares and organizing farm tours to promote local food.",
+      "source": "GROWING MINDS",
+      "target": "CSA SHARES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4071"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Location mentioned in connection with Professor Martin Jones explaining flora evolution",
+      "name": "HEREFORDSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Professor explaining the evolution of flora as a function of management methods",
+      "name": "PROFESSOR MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Farm located in North Carolina, U.S.A. featuring green pastures",
+      "name": "MORGAN FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "State in the United States where Morgan Farm is located",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Livestock used in grazing experiments described in the text",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Grass species whose evolution and abundance are influenced by grazing methods",
+      "name": "BENT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Legume species studied alongside grasses in grazing and cutting experiments",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Academic institution associated with studies by Professor Johnstone-Wallace",
+      "name": "CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Researcher who studied the effects of cutting at fixed intervals on pasture flora",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Grass species also known as Kentucky Blue Grass",
+      "name": "SMOOTH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Alternative name for smooth-stalked meadow grass",
+      "name": "KENTUCKY BLUE GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1000"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Martin Jones explains flora evolution in Herefordshire",
+      "source": "PROFESSOR MARTIN JONES",
+      "target": "HEREFORDSHIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Morgan Farm is located in North Carolina",
+      "source": "MORGAN FARM",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Sheep are used in moderate and insufficient grazing systems to study pasture flora evolution",
+      "source": "SHEEP",
+      "target": "BENT GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Sheep grazing systems impact the evolution and abundance of white clover",
+      "source": "SHEEP",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Table 56 shows the influence of grazing systems on bent grass and white clover",
+      "source": "BENT GRASS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Professor Johnstone-Wallace studied flora evolution at Cornell",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Smooth-stalked meadow grass is also known as Kentucky Blue Grass",
+      "source": "SMOOTH-STALKED MEADOW GRASS",
+      "target": "KENTUCKY BLUE GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    },
+    {
+      "description": "Smooth-stalked meadow grass and white clover form a simple mixture studied by Professor Johnstone-Wallace",
+      "source": "SMOOTH-STALKED MEADOW GRASS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1000"
+    }
+  ]
+}

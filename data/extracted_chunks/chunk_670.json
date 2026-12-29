@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "An individual working on messaging and strategies to support young farmers and family farm retention.",
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_670"
+    },
+    {
+      "description": "An organization with a track record of tackling agricultural and food system problems, led by staff like Charlie Jackson.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_670"
+    },
+    {
+      "description": "An individual working alongside Jackson in understanding and navigating the local food system.",
+      "name": "PETER MARKS",
+      "type": "PERSON",
+      "source_chunk": "chunk_670"
+    },
+    {
+      "description": "Naturalist and writer whose quote is referenced regarding the interconnectedness of food systems.",
+      "name": "JOHN MUIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_670"
+    },
+    {
+      "description": "The complex network involving the production, processing, distribution, and consumption of food.",
+      "name": "FOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_670"
+    },
+    {
+      "name": "CHARLIE JACKSON",
+      "type": "PERSONIZED_NAME_VARIANT_NOT_NEEDED_USE_JACKSON_INSTEAD",
+      "source_chunk": "chunk_670"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jackson leads strategies and ideas within ASAP to support the next generation of farmers and communicate farming careers.",
+      "source": "JACKSON",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_670"
+    },
+    {
+      "description": "Peter Marks works with ASAP and discusses the complexities and ongoing learning process within the food system alongside Jackson.",
+      "source": "PETER MARKS",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_670"
+    },
+    {
+      "description": "Jackson paraphrases John Muir when describing how everything in a food system is connected.",
+      "source": "JACKSON",
+      "target": "JOHN MUIR",
+      "weight": 1.0,
+      "source_chunk": "chunk_670"
+    },
+    {
+      "description": "Jackson, Peter Marks, and ASAP actively work within and study the complexities of the food system.",
+      "source": "ASAP",
+      "target": "FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_670"
+    }
+  ]
+}

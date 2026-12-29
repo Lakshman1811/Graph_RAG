@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Aquatic species raised at the farm requiring oxygen-rich water",
+      "name": "RAINBOW TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Aquatic species raised at the farm",
+      "name": "GOLDEN TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Aquaculture facility raising trout in a sustainable and environmentally conscious manner",
+      "name": "SUNBURST FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Sales manager at Sunburst Farm discussing business philosophy and sustainability",
+      "name": "LILA EASON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Key figure at Sunburst Farm emphasizing sustainability and humane practices",
+      "name": "SALLY EASON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Chef at Sunburst Trout working with the community to increase interest in fresh local food",
+      "name": "CHARLES HUDSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Ingredient added to fish feed to provide natural yeast high in antioxidants and create bright red flesh",
+      "name": "YEAST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Nutrient found in high amounts in Sunburst trout flesh comparable to salmon",
+      "name": "OMEGA-3 FATTY ACIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4152"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lila Eason serves as the sales manager for Sunburst Farm",
+      "source": "LILA EASON",
+      "target": "SUNBURST FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Sally Eason is a foundational figure focusing on sustainability at Sunburst Farm",
+      "source": "SALLY EASON",
+      "target": "SUNBURST FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Charles Hudson is the chef for Sunburst Trout working with community and products",
+      "source": "CHARLES HUDSON",
+      "target": "SUNBURST FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Sunburst Farm raises rainbow trout and golden trout in raceways",
+      "source": "SUNBURST FARM",
+      "target": "RAINBOW TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Sunburst Farm raises golden trout in its sustainable system",
+      "source": "SUNBURST FARM",
+      "target": "GOLDEN TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Yeast is utilized in the feed at Sunburst Farm to provide antioxidants and make trout flesh bright red",
+      "source": "YEAST",
+      "target": "SUNBURST FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4152"
+    },
+    {
+      "description": "Sunburst trout flesh contains high levels of omega-3 fatty acids",
+      "source": "OMEGA-3 FATTY ACIDS",
+      "target": "RAINBOW TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4152"
+    }
+  ]
+}

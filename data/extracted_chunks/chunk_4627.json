@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Heavy machinery used for agricultural tasks such as tilling, planting, harvesting, and hauling",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "Animals such as horses or mules used for fieldwork, transportation, and agricultural labor",
+      "name": "DRAFT ANIMALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "Cultural and religious group known for rejecting certain modern technologies like cars and using horses for farming and transportation",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "Author of 'The Riddle of the Amish Culture' who studies Amish society and practices",
+      "name": "DONALD B. KRAYBILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "Animal commonly used by the Amish for fieldwork, transportation, and embodying traditional values",
+      "name": "HORSE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "Animal used by the Amish for fieldwork alongside horses",
+      "name": "MULE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4627"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tractors replaced draft animals on most modern farms as the usual indispensable tool",
+      "source": "TRACTOR",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "Donald B. Kraybill authored a book studying the history, culture, and growth of the Amish society",
+      "source": "DONALD B. KRAYBILL",
+      "target": "AMISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "The Amish utilize horses and mules for fieldwork and transportation instead of modern motorized vehicles",
+      "source": "AMISH",
+      "target": "HORSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4627"
+    },
+    {
+      "description": "Amish families use mules alongside horses for fieldwork and agricultural labor",
+      "source": "AMISH",
+      "target": "MULE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4627"
+    }
+  ]
+}

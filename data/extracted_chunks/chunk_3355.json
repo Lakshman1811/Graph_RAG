@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Wild and cultivated crop originating from South America with an extensive root system",
+      "name": "CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Location in South America representing the mountain home of the crop",
+      "name": "SOUTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Flowering parasite known as yellow rattle that attacks grasses",
+      "name": "RHINANTHUS CRISTA-GALLI",
+      "type": "CROP",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Vegetation consisting of various grasses affected by parasites",
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Agricultural yield of dried grass",
+      "name": "HAY CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Parasitic flowering plant species affecting the grass family, observed on sugar-cane",
+      "name": "STRIGA",
+      "type": "CROP",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Important agricultural crop subject to Striga infestation",
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Organic fertilizer used by cultivators in India to get rid of Striga",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Excrement from cattle and sheep used to strengthen grasses against parasites",
+      "name": "URINE AND DUNG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Fungal association involved in plant nutrition and disease resistance",
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Concept relating the condition of the soil to the health of plants",
+      "name": "SOIL FERTILITY AND HEALTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3355"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rhinanthus Crista-Galli attacks grasses and reduces the hay crop",
+      "source": "RHINANTHUS CRISTA-GALLI",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Rhinanthus Crista-Galli considerably reduces the yield of the hay crop",
+      "source": "RHINANTHUS CRISTA-GALLI",
+      "target": "HAY CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Striga was observed parasitizing the roots of the sugar-cane",
+      "source": "STRIGA",
+      "target": "SUGAR-CANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Farmyard manure is applied to crops to eliminate the Striga parasite",
+      "source": "FARMYARD MANURE",
+      "target": "STRIGA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3355"
+    },
+    {
+      "description": "Urine and dung from cattle strengthen grasses and help eliminate yellow rattle",
+      "source": "URINE AND DUNG",
+      "target": "RHINANTHUS CRISTA-GALLI",
+      "weight": 1.0,
+      "source_chunk": "chunk_3355"
+    }
+  ]
+}

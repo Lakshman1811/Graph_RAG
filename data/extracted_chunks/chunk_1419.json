@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON\", \"description\": \"An individual associated with the D.C. restaurant cooperative who discusses working with farmer collaboratives and suggests representation for farmers.",
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "name": "D.C. RESTAURANT COOPERATIVE",
+      "type": "ORGANIZATION\", \"description\": \"A restaurant cooperative in D.C. that has success working with farmer collaboratives.",
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "name": "FARMER COLLABORATIVES",
+      "type": "ORGANIZATION\", \"description\": \"Groups of farms that allow easier communication and access for restaurants and buyers through a single representative.",
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "name": "D.C. CENTRAL KITCHEN",
+      "type": "ORGANIZATION\", \"description\": \"A sprawling organization (DCCK) in D.C. aimed at combating poverty, hunger, and homelessness through outreach, education, and jobs training programs.",
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "name": "D.C.",
+      "type": "LOCATION\", \"description\": \"The geographic area where D.C. Central Kitchen and the restaurant cooperative operate.",
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "name": "FIRST HELPING",
+      "type": "CONCEPT\", \"description\": \"A DCCK program in which outreach workers distribute breakfasts to the homeless and introduce them to support networks.",
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "name": "FRESH START",
+      "type": "CONCEPT\", \"description\": \"DCCK's program that caters meals at Washington Jesuit Academy and provides a 16-week culinary training program.\"}",
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "name": "WASHINGTON JESUIT ACADEMY",
+      "type": "ORGANIZATION\", \"description\": \"An institution where DCCK's Fresh Start program caters meals.\"}",
+      "source_chunk": "chunk_1419"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MOLOVINSKY",
+      "target": "D.C. RESTAURANT COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "source": "D.C. RESTAURANT COOPERATIVE",
+      "target": "FARMER COLLABORATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "source": "D.C. CENTRAL KITCHEN",
+      "target": "D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "source": "D.C. CENTRAL KITCHEN",
+      "target": "FIRST HELPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "source": "D.C. CENTRAL KITCHEN",
+      "target": "FRESH START",
+      "weight": 1.0,
+      "source_chunk": "chunk_1419"
+    },
+    {
+      "source": "FRESH START",
+      "target": "WASHINGTON JESUIT ACADEMY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1419"
+    }
+  ]
+}

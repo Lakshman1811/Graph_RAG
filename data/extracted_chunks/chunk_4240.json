@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "DIABLO BURGER",
+      "type": "ORGANIZATION”, ",
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "name": "DIABLO TRUST RANCHES",
+      "type": "ORGANIZATION”, ",
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "name": "WIDMARK",
+      "type": "PERSON”, ",
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "name": "PHOENIX",
+      "type": "LOCATION”, ",
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "name": "COLORADO PLATEAU",
+      "type": "LOCATION”, ",
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "name": "FLAGSTAFF",
+      "type": "LOCATION”, ",
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "name": "BAGASSE",
+      "type": "TECHNOLOGY”, ",
+      "source_chunk": "chunk_4240"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WIDMARK",
+      "target": "DIABLO BURGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "source": "DIABLO BURGER",
+      "target": "DIABLO TRUST RANCHES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "source": "DIABLO BURGER",
+      "target": "BAGASSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4240"
+    },
+    {
+      "source": "WIDMARK",
+      "target": "FLAGSTAFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4240"
+    }
+  ]
+}

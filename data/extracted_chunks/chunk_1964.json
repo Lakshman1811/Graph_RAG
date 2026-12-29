@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Genetic technology that renders seeds sterile at harvest, forcing farmers to repurchase seeds annually",
+      "name": "TERMINATOR TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Farms consisting of 178 acres or fewer, which are increasing in number",
+      "name": "SMALL FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Agricultural marketing approach where farmers sell directly to consumers",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Early American politician and farmer who experimented with crops and soil improvement",
+      "name": "GEORGE WASHINGTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Early American politician and farmer known for agricultural experimentation and cover crops",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Plants grown to cover the soil and improve its fertility and health",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Plants such as beans and peas used for soil improvement",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Group of stakeholders in agriculture comprising farmers, lenders, consumers, and institutions",
+      "name": "AGRICULTURAL STAKEHOLDERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Livestock raised for meat production, referenced in the context of direct marketing as sausage",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1964"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "George Washington practiced growing legumes as cover crops and for soil improvement",
+      "source": "GEORGE WASHINGTON",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Thomas Jefferson practiced growing legumes as cover crops and for soil improvement",
+      "source": "THOMAS JEFFERSON",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Legumes are utilized as cover crops for agricultural soil improvement",
+      "source": "LEGUMES",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1964"
+    },
+    {
+      "description": "Small farms utilize direct marketing as a mandatory strategy for success and profitability",
+      "source": "SMALL FARMS",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1964"
+    }
+  ]
+}

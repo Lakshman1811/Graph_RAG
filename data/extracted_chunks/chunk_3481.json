@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "The author's previous farm located in Buckinghamshire, known for rich meadows and suitability for market-garden crops.",
+      "name": "RICHINGS PARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "The farm taken on and reclaimed by the author for breeding livestock with dense bone and stamina.",
+      "name": "CHANTRY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "A location in Berkshire where the author previously kept thoroughbred mares and proved breeding theories.",
+      "name": "ASTON TIRROLD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "A thoroughbred racehorse bred by the author at Aston Tirrold, third in Hyperion's Derby and a leading stallion in Japan.",
+      "name": "STATESMAN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "A high-class animal bred by the author, winner of ten prominent races.",
+      "name": "HIS REVERENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "A good racehorse bred on the chalk hills above Aston Tirrold, now among elite New Zealand sires.",
+      "name": "SOLICITOR GENERAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "A prominent stallion mentioned in the lineage of Statesman.",
+      "name": "BLANDFORD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "A prominent stallion mentioned in the lineage of His Reverence.",
+      "name": "DUNCAN GRAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "A famous racehorse whose Derby is referenced in relation to Statesman.",
+      "name": "HYPERION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3481"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Statesman was bred at Aston Tirrold by the author.",
+      "source": "ASTON TIRROLD",
+      "target": "STATESMAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "His Reverence was bred at Aston Tirrold by the author.",
+      "source": "ASTON TIRROLD",
+      "target": "HIS REVERENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "Solicitor General was bred on the chalk hills above Aston Tirrold.",
+      "source": "ASTON TIRROLD",
+      "target": "SOLICITOR GENERAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "Statesman's sire lineage includes Blandford.",
+      "source": "BLANDFORD",
+      "target": "STATESMAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3481"
+    },
+    {
+      "description": "His Reverence's sire lineage includes Duncan Gray.",
+      "source": "DUNCAN GRAY",
+      "target": "HIS REVERENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3481"
+    }
+  ]
+}

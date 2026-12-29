@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination, central to hive management and insulation discussions",
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Structure used to house honeybee colonies, requiring insulation and ventilation",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Material used for insulating hives to retain warmth",
+      "name": "INSULATING BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Fibrous material sometimes used for insulation in beekeeping",
+      "name": "FIBERGLASS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Natural materials used by some beekeepers as hive insulation, though prone to moisture absorption",
+      "name": "HAY, STRAW, AND LEAVES",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Method of hive insulation using materials like tar paper wrapped around the hive",
+      "name": "WRAPPING HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Material most often used for wrapping hives in areas with extreme winters",
+      "name": "TAR PAPER",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Process of raising new bees inside the hive during winter",
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "Food source consumed in large quantities by bees during winter and spring growth",
+      "name": "NECTAR AND POLLEN",
+      "type": "FOOD",
+      "source_chunk": "chunk_2904"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "INSULATING BOARD is placed on the HIVE to provide insulation and manage moisture",
+      "source": "INSULATING BOARD",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "BEES reside in the HIVE and attempt to interact with or remove fibrous insulation materials",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "TAR PAPER is utilized as the primary material when WRAPPING HIVES for extreme winter conditions",
+      "source": "TAR PAPER",
+      "target": "WRAPPING HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "WRAPPING HIVES is a specific technique applied to the HIVE for winter insulation",
+      "source": "WRAPPING HIVES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "BEES engage in BROOD REARING during winter, which requires large quantities of NECTAR AND POLLEN",
+      "source": "BEES",
+      "target": "BROOD REARING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2904"
+    },
+    {
+      "description": "BROOD REARING by bees depends on the consumption of NECTAR AND POLLEN stored within the hive",
+      "source": "BROOD REARING",
+      "target": "NECTAR AND POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2904"
+    }
+  ]
+}

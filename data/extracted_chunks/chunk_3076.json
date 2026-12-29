@@ -1,0 +1,170 @@
+{
+  "entities": [
+    {
+      "description": "Cool-loving crop mentioned as suitable for early planting",
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Cool-loving crop that can go a couple of weeks earlier",
+      "name": "SPINACH",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Protected growing structure used for scheduling early plantings",
+      "name": "HOOPHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Digital tool used by growers for planting plans",
+      "name": "SPREADSHEETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Seed company that provides an online planting calculator model",
+      "name": "JOHNNY'S SELECTED SEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Crop that may be planted every week until weather becomes too hot",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Agricultural practice of extending the growing season",
+      "name": "SEASON EXTENSION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Agricultural material used to protect crops against frosts",
+      "name": "ROW COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Agricultural material used to warm the soil for heat-loving crops",
+      "name": "BLACK PLASTIC MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Agricultural material used to keep cool-weather crops going into summer",
+      "name": "SHADE CLOTH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Agricultural practice of planting crops sequentially to stagger harvests",
+      "name": "SUCCESSION PLANTING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Warm-season crop mentioned for succession plantings",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Warm-season crop mentioned for succession plantings",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Cool-season crop that grows well during cool fall days",
+      "name": "KALE",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Cool-season crop that withstands light frosts",
+      "name": "TURNIPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Cool-season crop that can withstand light frosts",
+      "name": "MUSTARD",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Cool-season crop growing well in fall",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "Cool-season crop growing well in fall",
+      "name": "CABBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_3076"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "HOOPHOUSE is used to schedule plantings much earlier than field plantings",
+      "source": "HOOPHOUSE",
+      "target": "PEAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "JOHNNY'S SELECTED SEEDS provides a calculator used as a model for creating spreadsheets and calculations",
+      "source": "JOHNNY'S SELECTED SEEDS",
+      "target": "SPREADSHEETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "ROW COVER is used as part of SEASON EXTENSION to protect crops against frosts",
+      "source": "SEASON EXTENSION",
+      "target": "ROW COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "BLACK PLASTIC MULCH is utilized in SEASON EXTENSION to warm soil for heat-loving crops",
+      "source": "SEASON EXTENSION",
+      "target": "BLACK PLASTIC MULCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "SHADE CLOTH is used in SEASON EXTENSION to keep cool-weather crops going into summer",
+      "source": "SEASON EXTENSION",
+      "target": "SHADE CLOTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "SUCCESSION PLANTING is applied to almost every crop to stagger harvests",
+      "source": "SUCCESSION PLANTING",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "SUCCESSION PLANTING is used with warm-season crops like CORN and BEANS",
+      "source": "SUCCESSION PLANTING",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    },
+    {
+      "description": "HOOPHOUSE allows plants such as cool-season crops to actively grow until day length decreases",
+      "source": "HOOPHOUSE",
+      "target": "KALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3076"
+    }
+  ]
+}

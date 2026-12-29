@@ -1,0 +1,149 @@
+{
+  "entities": [
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "United States Department of Agriculture map designating plant hardiness based on minimum regional temperatures",
+      "name": "CLIMATE ZONES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "name": "ZONE 3",
+      "type": "LOCATION",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "name": "ZONE 6",
+      "type": "LOCATION",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "name": "ZONE 9",
+      "type": "LOCATION",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Localized climatic conditions that allow growing plants not normally suited for the general area",
+      "name": "MICROCLIMATES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Controlled environment structure used to create artificial microclimates for plant farming",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Agricultural practice of growing different crops sequentially to nourish the soil and improve yields",
+      "name": "CROP ROTATIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Purchased chemical or synthetic fertilizers that consume energy to produce",
+      "name": "COMMERCIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Farm machinery and high-quality hand tools used to perform agricultural work faster",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "name": "WINDBREAKS",
+      "type": "TECHNOLOGYING STRUCTURES",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "name": "HAND TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_183"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_183"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The USDA issued a map of climate zones based on minimum weather temperatures.",
+      "source": "USDA",
+      "target": "CLIMATE ZONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Zone 3 is a climate zone characterized by very cold minimum temperatures down to -40 degrees Fahrenheit.",
+      "source": "CLIMATE ZONES",
+      "target": "ZONE 3",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Zone 6 is a climate zone located in the Midwest and West with minimum temperatures not going below -10 degrees Fahrenheit.",
+      "source": "CLIMATE ZONES",
+      "target": "ZONE 6",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Zone 9 includes regions like Florida, southern Texas, southern Arizona, and California with milder minimum temperatures.",
+      "source": "CLIMATE ZONES",
+      "target": "ZONE 9",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Greenhouses are used to create artificial microclimates enabling indoor plant farming.",
+      "source": "GREENHOUSES",
+      "target": "MICROCLIMATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Crop rotations utilize plants to nourish the soil, reducing the need for commercial fertilizers.",
+      "source": "CROP ROTATIONS",
+      "target": "COMMERCIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "description": "Proper machinery usage and free energy sources like crop rotations help reduce machinery and resource needs.",
+      "source": "CROP ROTATIONS",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "source": "WINDBREAKS",
+      "target": "MICROCLIMATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "source": "SUN",
+      "target": "CROP ROTATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    },
+    {
+      "source": "CROP ROTATIONS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_183"
+    }
+  ]
+}

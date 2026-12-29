@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Milk produced by dairy cows, often used as a metric for agricultural productivity and feed efficiency.",
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Hay harvested from plots and used as animal feed or supplementary roughage.",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Oats provided as a supplementary feedingstuff to livestock.",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Linseed cake used as a protein supplement in animal nutrition.",
+      "name": "LINSEED CAKE",
+      "type": "CROP",
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Wheat straw used as a supplementary feedingstuff for farm animals.",
+      "name": "WHEAT STRAW",
+      "type": "CROP",
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Ensiled sugar beet tops utilized as supplementary feed for livestock.",
+      "name": "ENSILED SUGAR BEET TOPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Nutritional energy measurement unit used to determine feed requirements and pasture yield for livestock.",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Land area used for grazing animals and producing forage.",
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4940"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Oats are utilized as a supplementary feedingstuff alongside pasture grazing.",
+      "source": "OATS",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Linseed cake is provided as a supplementary feed to livestock grazing on the pasture.",
+      "source": "LINSEED CAKE",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Hay serves as both a harvested crop from the pasture and a supplementary feed for animals.",
+      "source": "HAY",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Wheat straw is used as a supplementary feed for animals alongside the forage provided by the pasture.",
+      "source": "WHEAT STRAW",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Ensiled sugar beet tops are fed as a supplement to animals utilizing the pasture.",
+      "source": "ENSILED SUGAR BEET TOPS",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4940"
+    },
+    {
+      "description": "Starch equivalent values are calculated to measure the nutritional contribution of both pasture and supplementary feeds.",
+      "source": "STARCH EQUIVALENT",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4940"
+    }
+  ]
+}

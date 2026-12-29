@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "MAUSS",
+      "type": "PERSONING_AUTHOR_OR_THEORIST",
+      "source_chunk": "chunk_2138"
+    },
+    {
+      "name": "GIFT EXCHANGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2138"
+    },
+    {
+      "name": "FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2138"
+    },
+    {
+      "name": "FISCHLER",
+      "type": "PERSONING_AUTHOR_OR_THEORIST",
+      "source_chunk": "chunk_2138"
+    },
+    {
+      "name": "JUNK FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2138"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MAUSS",
+      "target": "GIFT EXCHANGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2138"
+    },
+    {
+      "source": "FISCHLER",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2138"
+    },
+    {
+      "source": "FOOD",
+      "target": "JUNK FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2138"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "VIRUS",
+      "type": "DISEASE_AGENT",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "PEACH FLY",
+      "type": "PEST",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "FARMYARD MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "COMPOST",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "SOUTHERN RHODESIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "CAPTAIN MOUBRAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3345"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TOBACCO",
+      "target": "VIRUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "source": "FARMYARD MANURE",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "source": "COMPOST",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3345"
+    },
+    {
+      "source": "CAPTAIN MOUBRAY",
+      "target": "SOUTHERN RHODESIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3345"
+    }
+  ]
+}

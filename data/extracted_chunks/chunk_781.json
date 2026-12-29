@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "An animal that grazes on grass, representing the consumer side of the pasture system",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Vegetation consumed by the cow, representing the producer side of the pasture system",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Experts who study plants, whose collaboration with animal experts is deemed essential",
+      "name": "BOTANISTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Experts who study animals, whose collaboration with botanists is deemed essential",
+      "name": "ANIMAL EXPERTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "A rational approach to grazing that balances the demands of both grass and cow for maximum productivity",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "The biological process by which plants create elements necessary for new cells using green aerial parts",
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "A graminaceous plant that can be grazed at a certain period of development without being destroyed",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_781"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The cow grazes the grass in the pasture ecosystem",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Botanists and animal experts need to meet and bridge the gap between their respective sciences",
+      "source": "BOTANISTS",
+      "target": "ANIMAL EXPERTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Rational grazing satisfies the demands of both the grass and the cow simultaneously",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Rational grazing allows the cow to achieve optimum performance",
+      "source": "RATIONAL GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Photosynthesis creates the necessary elements for the initial re-growth of cut plants",
+      "source": "PHOTOSYNTHESIS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_781"
+    },
+    {
+      "description": "Wheat is a graminaceous plant that possesses a period where it can be grazed without destruction",
+      "source": "WHEAT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_781"
+    }
+  ]
+}

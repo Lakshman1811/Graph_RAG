@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Chemical fertilizers or synthetic manures contrasted with natural compost",
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Natural organic fertilizer used to enrich soil fertility",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Viral infection affecting cloven-hoofed animals",
+      "name": "FOOT-AND-MOUTH DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Soil rich in organic matter and humus, associated with disease prevention in animals",
+      "name": "HUMUS-FILLED SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Person who supplied early supporting evidence regarding compost in 1939",
+      "name": "SIR BERNARD GREENWELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Location in Surrey where large quantities of Indore compost were made and applied",
+      "name": "MARDEN PARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "A specific composting method used at Marden Park",
+      "name": "INDORE COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Livestock including poultry, pigs, horses, and dairy cows fed with grain from fertile soil",
+      "name": "PEDIGREE ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "A common digestive trouble in pigs that disappeared when fed grain from fertile soil",
+      "name": "SCOUR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "The general health, nutrition, and disease resistance of agricultural yields",
+      "name": "CROP QUALITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3362"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sir Bernard Greenwell owned Marden Park where Indore compost was applied to the land",
+      "source": "SIR BERNARD GREENWELL",
+      "target": "MARDEN PARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Indore compost was produced and applied at Marden Park",
+      "source": "INDORE COMPOST",
+      "target": "MARDEN PARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Pedigree animals were fed grain grown with Indore compost at Marden Park",
+      "source": "INDORE COMPOST",
+      "target": "PEDIGREE ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Humus-filled soil contributes to the prevention of animal diseases like foot-and-mouth disease",
+      "source": "HUMUS-FILLED SOIL",
+      "target": "FOOT-AND-MOUTH DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3362"
+    },
+    {
+      "description": "Feeding pedigree animals with grain from soil treated with Indore compost led to the disappearance of scour",
+      "source": "INDORE COMPOST",
+      "target": "SCOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3362"
+    }
+  ]
+}

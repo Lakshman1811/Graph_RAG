@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "The author's conceptual work focusing on the yield and output of pastures.",
+      "name": "GRASS PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "The general economic and industrial concept emphasizing high output and efficiency.",
+      "name": "PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "The practice of managing pastures and forage areas to optimize yield.",
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "The industrial management philosophy associated with Frederick Winslow Taylor.",
+      "name": "SCIENTIFIC MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "The founder of Scientific Management, known for his time studies.",
+      "name": "TAYLOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "name": "BETHLEHEM STEEL COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "The industrial material handled in Taylor's foundational study.",
+      "name": "PIG-IRON",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "A method of grazing where grass is sheared excessively, compared to overworking workers.",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4957"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Taylor is the founder of Scientific Management.",
+      "source": "TAYLOR",
+      "target": "SCIENTIFIC MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "Taylor conducted his first study at the Bethlehem Steel Company.",
+      "source": "TAYLOR",
+      "target": "BETHLEHEM STEEL COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "Taylor's study at Bethlehem Steel Company involved the handling of pig-iron.",
+      "source": "BETHLEHEM STEEL COMPANY",
+      "target": "PIG-IRON",
+      "weight": 1.0,
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "Grassland management principles are compared to the classical questions of scientific management.",
+      "source": "GRASSLAND MANAGEMENT",
+      "target": "SCIENTIFIC MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4957"
+    },
+    {
+      "description": "Grass productivity applies the general concept of productivity to pastures.",
+      "source": "GRASS PRODUCTIVITY",
+      "target": "PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4957"
+    }
+  ]
+}

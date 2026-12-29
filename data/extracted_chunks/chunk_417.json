@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "A community garden featuring collards, kale, vegetables, and flowers.",
+      "name": "LENOX/KENDALL COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A leafy green vegetable that predominates in the Lenox/Kendall Community Garden.",
+      "name": "COLLARDS",
+      "type": "CROP",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A leafy green vegetable grown in the community gardens.",
+      "name": "KALE",
+      "type": "CROP",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A working landscape garden with barbecue grills, tools, and pots.",
+      "name": "BESSIE BARNES COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A garden offering a minihaven of Oriental design for quiet meditation.",
+      "name": "BESSIE BARNES MEMORIAL PARK GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A garden featuring cobbled performance space and groomed grass for small events.",
+      "name": "FREDERICK DOUGLASS PEACE GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A neighborhood garden with a manicured look and a gazebo.",
+      "name": "RUTLAND/WASHINGTON GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "One of the largest community gardens in Boston with more than 150 plots.",
+      "name": "BERKELEY STREET COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A major city in Massachusetts where several community gardens are located.",
+      "name": "BOSTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "Vining vegetables that snake up side fencing onto netted ceilings in the Berkeley Street Community Garden.",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "A nonprofit organization famous for its annual South End Garden Tour.",
+      "name": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "The signature fund-raising event hosted annually by the South End/Lower Roxbury Open Space Land Trust.",
+      "name": "SOUTH END GARDEN TOUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "name": "CHINATOWN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "name": "SOUTH END",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    },
+    {
+      "name": "MEKONG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_417"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Collards are predominantly grown in the Lenox/Kendall Community Garden.",
+      "source": "LENOX/KENDALL COMMUNITY GARDEN",
+      "target": "COLLARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "Kale is predominantly grown in the Lenox/Kendall Community Garden.",
+      "source": "LENOX/KENDALL COMMUNITY GARDEN",
+      "target": "KALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "Beans are grown and trained to climb structures within the Berkeley Street Community Garden.",
+      "source": "BERKELEY STREET COMMUNITY GARDEN",
+      "target": "BEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "The South End/Lower Roxbury Open Space Land Trust organizes and hosts the South End Garden Tour in Boston.",
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "SOUTH END GARDEN TOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    },
+    {
+      "description": "The Berkeley Street Community Garden is located in Boston.",
+      "source": "BERKELEY STREET COMMUNITY GARDEN",
+      "target": "BOSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    },
+    {
+      "source": "BERKELEY STREET COMMUNITY GARDEN",
+      "target": "CHINATOWN",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    },
+    {
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "SOUTH END",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    },
+    {
+      "source": "SOUTH END GARDEN TOUR",
+      "target": "SOUTH END",
+      "weight": 1.0,
+      "source_chunk": "chunk_417"
+    }
+  ]
+}

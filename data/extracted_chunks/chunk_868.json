@@ -1,0 +1,140 @@
+{
+  "entities": [
+    {
+      "name": "OLD GRASS",
+      "type": "CROP dakota description Mature forage consumed by livestock compared metaphorically to sausage",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "YOUNG GRASS",
+      "type": "CROP description Tender forage consumed by livestock compared metaphorically to fillet steak",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL description Dietary nutrient that allows the development of a better quality micro-flora in the rumen",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "MICRO-FLORA",
+      "type": "CONCEPT description Ruminal microorganisms capable of digesting foodstuffs rich in fibre",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "UNIVERSITY OF KENTUCKY",
+      "type": "ORGANIZATION description Institution where palatability trials on dry matter consumption by bullocks were conducted",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT description Plant matter measured during palatability and harvesting trials",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "PERSON description Livestock used to measure quantities of dry matter harvested from plants in Kentucky",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "LUCERNE",
+      "type": "CROP description Plant showing considerable variations in the quantities of dry matter harvested during trials",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "FESCUE",
+      "type": "CROP description Plant showing no variation to speak of in dry matter harvested during trials",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "MIDDLEBURG",
+      "type": "LOCATION description Site of palatability trials that yielded different classifications compared to Kentucky",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "BROME GRASS",
+      "type": "CROP description Grass species that ranked differently in Middleburg versus Kentucky palatability trials",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "PROFESSOR IVINS",
+      "type": "PERSON description Researcher from Nottingham who developed an index of palatability using grass and white clover mixtures",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "NOTTINGHAM",
+      "type": "LOCATION description Location in England associated with Professor Ivins and his palatability plots",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP description Legume sown in simple mixtures with grass in Professor Ivins' plots",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "PLANTAIN",
+      "type": "CROP description Common pasture weed found to be the most palatable plant in observations",
+      "source_chunk": "chunk_868"
+    },
+    {
+      "name": "COCKSFOOT S.143",
+      "type": "CROP description Strain of grass identified as the least palatable grass in Professor Ivins' observations",
+      "source_chunk": "chunk_868"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROTEIN",
+      "target": "MICRO-FLORA",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "UNIVERSITY OF KENTUCKY",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "BULLOCK",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "PROFESSOR IVINS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "PROFESSOR IVINS",
+      "target": "NOTTINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "PLANTAIN",
+      "target": "PROFESSOR IVINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "COCKSFOOT S.143",
+      "target": "PROFESSOR IVINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "BROME GRASS",
+      "target": "MIDDLEBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    },
+    {
+      "source": "BROME GRASS",
+      "target": "UNIVERSITY OF KENTUCKY",
+      "weight": 1.0,
+      "source_chunk": "chunk_868"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "JVUF",
+      "type": "ORGANIZATION”, ",
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "An individual quoted in the text discussing the impact of summer interns and education programs.",
+      "name": "REINHART",
+      "type": "PERSON",
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "A location where JVUF operates and community programs take place.",
+      "name": "BIRMINGHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "An individual discussing the quality of school food in Birmingham.",
+      "name": "MARTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "A known chef mentioned in relation to the quality of school food.",
+      "name": "JAMIE OLIVER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "A training series by JVUF to teach community members how to develop and sustain community gardens.",
+      "name": "GROWING TOGETHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "A workshop series offered by JVUF for community youth to connect agriculture, nutrition, and culinary arts.",
+      "name": "SEED 2 PLATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1267"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "JVUF works to help the Birmingham community develop greater awareness of fresh food and healthier eating habits.",
+      "source": "JVUF",
+      "target": "BIRMINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "JVUF developed the Growing Together training series to help neighborhoods set up their own gardens.",
+      "source": "JVUF",
+      "target": "GROWING TOGETHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "JVUF offers the Seed 2 Plate workshop for community youth at the farm.",
+      "source": "JVUF",
+      "target": "SEED 2 PLATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1267"
+    },
+    {
+      "description": "Marty discusses the need to change school food in Birmingham.",
+      "source": "MARTY",
+      "target": "BIRMINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1267"
+    }
+  ]
+}

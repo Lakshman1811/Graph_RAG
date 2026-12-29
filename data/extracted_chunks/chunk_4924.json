@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "A region in Germany containing a wooden plateau, known for poor agricultural land, extinct volcanoes, shale, sandstone, and limestone.",
+      "name": "EIFEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "Specific estates situated in Upper Eifel, consisting of heathland and marshes prior to improvement.",
+      "name": "RENGEN ESTATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "A university whose Agricultural Faculty acquired the land at Rengen after 1934 to improve the degenerate grazings.",
+      "name": "BONN UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "Professor who directed the work to improve the degenerate grazings at Rengen starting in 1934.",
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "A fundamental measure applied starting in 1934 to overcome difficulties due to the thin arable covering and impermeable layer at Rengen.",
+      "name": "DRAINAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "Nutrient measured in the soil prior to improvement using the Neubauer method.",
+      "name": "PHOSPHORIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "Nutrient measured in the soil prior to improvement using the Neubauer method.",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "Measure of acidity or alkalinity of the soil at Rengen prior to improvement, showing a mean of 4.3.",
+      "name": "PH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4924"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Rengen Estates are located within the region of Eifel.",
+      "source": "RENGEN ESTATES",
+      "target": "EIFEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "The Agricultural Faculty of Bonn University acquired the land at Rengen Estates after 1934.",
+      "source": "BONN UNIVERSITY",
+      "target": "RENGEN ESTATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "Professor Klapp directed the restoration and improvement work at the Rengen grazings.",
+      "source": "PROFESSOR KLAPP",
+      "target": "RENGEN ESTATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4924"
+    },
+    {
+      "description": "Drainage was applied as a fundamental measure to improve the soil and pastures at the Rengen Estates.",
+      "source": "DRAINAGE",
+      "target": "RENGEN ESTATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4924"
+    }
+  ]
+}

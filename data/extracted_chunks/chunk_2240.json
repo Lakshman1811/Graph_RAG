@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "A prominent leader and activist of the civil rights movement who invoked the founding documents of the American republic.",
+      "name": "MARTIN LUTHER KING JR.",
+      "type": "PERSON",
+      "source_chunk": "chunk_2240"
+    },
+    {
+      "description": "A major socio-political movement aimed at political reforms such as voting rights and the repeal of state-sanctioned segregation.",
+      "name": "CIVIL RIGHTS MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2240"
+    },
+    {
+      "description": "An international social and political movement of the 1970s and 1980s encompassing diverse reforms and powerful cultural changes for women.",
+      "name": "WOMEN'S MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2240"
+    },
+    {
+      "description": "A proposed amendment in the United States intended to expand the legal rights of women, which ultimately failed.",
+      "name": "EQUAL RIGHTS AMENDMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2240"
+    },
+    {
+      "description": "A development scheme that emphasizes the empowerment of poor women by providing access to small-scale financial services.",
+      "name": "MICROCREDIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2240"
+    },
+    {
+      "description": "A historical labor-focused social movement referenced by scholars in the context of broader social movements.",
+      "name": "LABOR MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2240"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Martin Luther King Jr. expressed the philosophical basis for civil rights reforms using the founding documents of the American republic during a speech.",
+      "source": "MARTIN LUTHER KING JR.",
+      "target": "CIVIL RIGHTS MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2240"
+    },
+    {
+      "description": "Microcredit is utilized as a development scheme within international efforts to support and empower women.",
+      "source": "MICROCREDIT",
+      "target": "WOMEN'S MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2240"
+    },
+    {
+      "description": "The equal rights amendment was an initiative within the United States associated with the broader legal and social goals for women.",
+      "source": "EQUAL RIGHTS AMENDMENT",
+      "target": "WOMEN'S MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2240"
+    }
+  ]
+}

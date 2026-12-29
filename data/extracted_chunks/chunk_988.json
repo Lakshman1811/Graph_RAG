@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "PENNINE CHAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_988"
+    },
+    {
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_988"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_988"
+    },
+    {
+      "name": "FIXED FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_988"
+    },
+    {
+      "name": "GUILLOTINE GATE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_988"
+    },
+    {
+      "name": "STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_988"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_988"
+    },
+    {
+      "name": "PADDOCKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_988"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRASSLAND MANAGEMENT",
+      "target": "PENNINE CHAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_988"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "FIXED FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_988"
+    },
+    {
+      "source": "STAEHLER",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_988"
+    },
+    {
+      "source": "GUILLOTINE GATE",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_988"
+    }
+  ]
+}

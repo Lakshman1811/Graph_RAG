@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "The overall capacity of agricultural systems to maintain ecological, economic, and social health over time",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "Measures used to evaluate the well-being and humane treatment of farm animals",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "The effects of agricultural practices on the surrounding natural environment and ecosystems",
+      "name": "ECOLOGICAL IMPACT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "Systems dedicated to breeding and raising farm animals for food and other products",
+      "name": "LIVESTOCK PRODUCTION SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "A research team or project based in the Netherlands focusing on sustainable animal production",
+      "name": "DUTCH RESEARCH TEAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "The production and processing of milk, evaluated in terms of sustainability indicators",
+      "name": "MILK PRODUCTION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "The production and processing of eggs, evaluated in terms of sustainability indicators",
+      "name": "EGG PRODUCTION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "The country where the sustainability research team and public engagement project took place",
+      "name": "NETHERLANDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "The country contrasted with the Netherlands regarding public consensus and contestation over sustainability",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "Conventional or traditional producers running farms, historically opposing movements for sustainability",
+      "name": "MAINSTREAM FARM PRODUCERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2246"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Dutch research team investigated sustainability indicators specifically with respect to milk production",
+      "source": "DUTCH RESEARCH TEAM",
+      "target": "MILK PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "The Dutch research team investigated sustainability indicators specifically with respect to egg production",
+      "source": "DUTCH RESEARCH TEAM",
+      "target": "EGG PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "Animal welfare serves as a core indicator component for evaluating the sustainability of livestock production systems",
+      "source": "ANIMAL WELFARE",
+      "target": "LIVESTOCK PRODUCTION SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "Ecological impact serves as a core indicator component for evaluating the sustainability of livestock production systems",
+      "source": "ECOLOGICAL IMPACT",
+      "target": "LIVESTOCK PRODUCTION SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "The Dutch research project utilized social science techniques and public engagement within the Netherlands",
+      "source": "DUTCH RESEARCH TEAM",
+      "target": "NETHERLANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2246"
+    },
+    {
+      "description": "Mainstream farm producers in the United States have historically opposed movements for agricultural sustainability",
+      "source": "MAINSTREAM FARM PRODUCERS",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2246"
+    }
+  ]
+}

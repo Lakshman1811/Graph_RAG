@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Historical author mentioned in the text",
+      "name": "VIRGIL",
+      "type": "PERSON",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "A beekeeper who struggles to keep his bees healthy against parasites and pathogens",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Insects that have been dying and facing threats from parasites and pathogens",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Organization holding an annual conference for beekeepers",
+      "name": "AMERICAN BEEKEEPING FEDERATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Nutritious tree nut packed in the console of John Miller's truck",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Citrus fruit packed in John Miller's truck",
+      "name": "MANDARINS",
+      "type": "CROP",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Energy snack bars found in John Miller's truck",
+      "name": "HONEY STINGER BARS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Capital city of California where John Miller picked up the author from the airport",
+      "name": "SACRAMENTO AIRPORT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "City in Nevada hosting the American Beekeeping Federation conference",
+      "name": "RENO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Mountain range traveled through on the way to the conference",
+      "name": "SIERRAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Casino and convention center hosting the beekeeping conference",
+      "name": "JOHN ASCUAGA'S NUGGET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Beekeeper friend of John Miller attending the conference",
+      "name": "KRAUSE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2328"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller labors to keep his bees healthy in the face of various parasites and pathogens",
+      "source": "JOHN MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "John Miller drove to the American Beekeeping Federation conference in Reno",
+      "source": "JOHN MILLER",
+      "target": "AMERICAN BEEKEEPING FEDERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "John Miller picked up the author at the Sacramento airport",
+      "source": "JOHN MILLER",
+      "target": "SACRAMENTO AIRPORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "John Miller and the author traveled to the conference held in Reno",
+      "source": "JOHN MILLER",
+      "target": "RENO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "The American Beekeeping Federation conference took place at John Ascuaga's Nugget",
+      "source": "AMERICAN BEEKEEPING FEDERATION",
+      "target": "JOHN ASCUAGA'S NUGGET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2328"
+    },
+    {
+      "description": "Krause is a good friend of John Miller and owns a truck recognized at the conference venue",
+      "source": "KRAUSE",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2328"
+    }
+  ]
+}

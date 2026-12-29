@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated birds raised for eggs and pest control in backyard settings",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Poultry waste used as a source of nitrogen for composting",
+      "name": "CHICKEN LITTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Nutrient essential for plant growth present in chicken litter",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Soil amendment created by composting chicken waste and litter",
+      "name": "ENRICHED COMPOST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Chicken enthusiast who notes the social benefits of keeping backyard chickens",
+      "name": "ROBIN RIPLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Viral disease of concern regarding poultry and potential transmission to humans",
+      "name": "AVIAN INFLUENZA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Mobile housing unit used to pasture chickens around the yard",
+      "name": "MOBILE MINI COOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1096"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chicken litter serves as an excellent source of nitrogen for compost creation",
+      "source": "CHICKEN LITTER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Chicken litter can be composted to create enriched compost for gardens",
+      "source": "CHICKEN LITTER",
+      "target": "ENRICHED COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Robin Ripley acts as an advocate for backyard chickens and discusses their social benefits",
+      "source": "ROBIN RIPLEY",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1096"
+    },
+    {
+      "description": "Chickens scratch soil and build tilth when pastured using a mobile mini coop",
+      "source": "MOBILE MINI COOP",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1096"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "A farmer who sells whole animals at a guaranteed price through the restaurant cooperative, increasing her profit margin.",
+      "name": "TATMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1411"
+    },
+    {
+      "description": "The creator of the new supply chain and coordinator for Farm to Table D.C. who manages logistical coordination for the restaurant cooperative.",
+      "name": "MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1411"
+    },
+    {
+      "description": "A nonprofit distributor that assists people recovering from homelessness, addiction, and incarceration with culinary training and jobs.",
+      "name": "D.C. CENTRAL KITCHEN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1411"
+    },
+    {
+      "description": "A weekly wholesale market outlet for Mennonite and other valley farmers where DCCK became the largest single buyer of produce.",
+      "name": "SHENANDOAH VALLEY PRODUCE AUCTION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1411"
+    },
+    {
+      "description": "The farm to table initiative coordinated by Molovinsky involving local restaurants and farmers.",
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1411"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Molovinsky created a new supply chain that allows Tatman to sell whole animals at a guaranteed price, increasing her profit margin.",
+      "source": "MOLOVINSKY",
+      "target": "TATMAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1411"
+    },
+    {
+      "description": "The restaurant cooperative transitioned to using D.C. Central Kitchen as its sole distributor.",
+      "source": "D.C. CENTRAL KITCHEN",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1411"
+    },
+    {
+      "description": "DCCK became the largest single buyer of produce at the Shenandoah Valley Produce Auction.",
+      "source": "D.C. CENTRAL KITCHEN",
+      "target": "SHENANDOAH VALLEY PRODUCE AUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1411"
+    },
+    {
+      "description": "Molovinsky serves as the coordinator for Farm to Table D.C.",
+      "source": "MOLOVINSKY",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1411"
+    }
+  ]
+}

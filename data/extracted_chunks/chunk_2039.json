@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Farmers and agricultural workers who form the backbone of the agrarian vision",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Third president of the United States who championed an agrarian vision and executed the Louisiana Purchase",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Political figure and adversary of Jefferson who supported an industrial plant and a wealthy leadership elite",
+      "name": "ALEXANDER HAMILTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Political rival who killed Alexander Hamilton in a duel",
+      "name": "AARON BURR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "The country formed by North American states, expanding significantly through the Louisiana Purchase",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Major territorial acquisition in 1803 that doubled the land available for agricultural expansion in the United States",
+      "name": "LOUISIANA PURCHASE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Expedition intended to open new lands acquired from the Louisiana Purchase for agricultural settlement",
+      "name": "LEWIS AND CLARK EXPEDITION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Political party that opposed Jefferson and was concerned about foreign relations and industrial development",
+      "name": "FEDERALISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Political philosophy emphasizing agriculture, small landowners, and rural life over industrial manufacturing",
+      "name": "AGRARIAN PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "German philosopher who argued that agricultural production organized in smallholder units fosters national identity and patriotism",
+      "name": "G. W. F. HEGEL",
+      "type": "PERSON",
+      "source_chunk": "chunk_2039"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson championed farmers as the most valuable citizens and the foundation of his agrarian vision",
+      "source": "THOMAS JEFFERSON",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Thomas Jefferson executed the Louisiana Purchase to double the land available for agricultural expansion",
+      "source": "THOMAS JEFFERSON",
+      "target": "LOUISIANA PURCHASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "The Louisiana Purchase provided vast territory in the United States for agricultural expansion and settlement",
+      "source": "LOUISIANA PURCHASE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "The Lewis and Clark expedition was intended to open the lands acquired through the Louisiana Purchase for agricultural settlement",
+      "source": "LOUISIANA PURCHASE",
+      "target": "LEWIS AND CLARK EXPEDITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "Alexander Hamilton and the Federalists opposed the agrarian philosophy, favoring industrial manufacturing and a wealthy leadership elite instead",
+      "source": "FEDERALISTS",
+      "target": "AGRARIAN PHILOSOPHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2039"
+    },
+    {
+      "description": "G. W. F. Hegel supported the concept that smallholder agricultural units are conducive to national identity and patriotism, aligning with agrarian views",
+      "source": "G. W. F. HEGEL",
+      "target": "AGRARIAN PHILOSOPHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2039"
+    }
+  ]
+}

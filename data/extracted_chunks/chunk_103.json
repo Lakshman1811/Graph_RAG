@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "SUPER",
+      "type": "CROP MANAGEMENT EQUIPMENT/CONCEPT IN BEEKEEPING (CONCEPT/TECHNOLOGY in text refers to honey super box)",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "CLOTH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "CART",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "PORTER BEE ESCAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "CARDBOARD CARTON",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL\", ",
+      "source_chunk": "chunk_103"
+    },
+    {
+      "name": "COLONY",
+      "type": "ORGANISM\" }]",
+      "source_chunk": "chunk_103"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SMOKE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_103"
+    },
+    {
+      "source": "SUPER",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_103"
+    },
+    {
+      "source": "FRAME",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_103"
+    },
+    {
+      "source": "CLOTH",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_103"
+    },
+    {
+      "source": "PORTER BEE ESCAPE",
+      "target": "INNER COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_103"
+    },
+    {
+      "source": "PORTER BEE ESCAPE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_103"
+    },
+    {
+      "source": "PORTER BEE ESCAPE",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_103"
+    }
+  ]
+}

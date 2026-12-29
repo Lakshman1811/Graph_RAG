@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "name": "RICHTER",
+      "type": "PERSON\", \"description\": \"An individual involved in producing biodiesel and purifying glycerin from recycled restaurant oil.",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "CORBOY",
+      "type": "PERSON\", \"description\": \"An individual associated with Greensgrow who discusses crop rotation, food production, and restaurant recycling habits.",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION\", \"description\": \"An urban farm and organization that recycles cooking oil into biodiesel and grows various crops and heirloom tomatoes.",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "BIODIESEL",
+      "type": "TECHNOLOGY\", \"description\": \"Fuel produced from recycled restaurant cooking oil.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "GLYCERIN",
+      "type": "CHEMICAL\", \"description\": \"A by-product of biodiesel production that Richter collects and purifies into soap.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "SOAP",
+      "type": "CONCEPT\", \"description\": \"The final product made from purified glycerin.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "RESTAURANT OIL",
+      "type": "CHEMICAL\", \"description\": \"Used cooking oil collected from restaurants to produce biodiesel.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "PHILADELPHIA",
+      "type": "LOCATION\", \"description\": \"A city where the restaurants and Greensgrow are located.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP\", \"description\": \"One of the 30 varieties grown at Greensgrow with high demand.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP\", \"description\": \"Tall crop raised at Greensgrow to show urban visitors how food grows.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "CSA MARKET",
+      "type": "ORGANIZATION\", \"description\": \"A community-supported agriculture market associated with Greensgrow.\"}",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "FATTY ACIDS",
+      "type": "CHEMICALS AND NUTRIENTS",
+      "source_chunk": "chunk_470"
+    },
+    {
+      "name": "STORM-WATER SYSTEM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_470"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RICHTER",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "RICHTER",
+      "target": "GLYCERIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "RICHTER",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "GLYCERIN",
+      "target": "SOAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "CSA MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "BIODIESEL",
+      "target": "STORM-WATER SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    },
+    {
+      "source": "RESTAURANT OIL",
+      "target": "FATTY ACIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_470"
+    }
+  ]
+}

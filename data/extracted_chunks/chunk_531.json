@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "description": "An initiative connecting schools and local farms to serve healthy meals and provide agriculture education",
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_531"
+    },
+    {
+      "description": "A growing health crisis affecting U.S. children and adolescents",
+      "name": "CHILDHOOD OBESITY EPIDEMIC",
+      "type": "DISEASE",
+      "source_chunk": "chunk_531"
+    },
+    {
+      "description": "A national advocacy group working to support and promote Farm to School programs",
+      "name": "NATIONAL FARM TO SCHOOL NETWORK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_531"
+    },
+    {
+      "description": "A chronic disease linked to obesity and poor diet impacting a significant portion of children",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_531"
+    },
+    {
+      "description": "Agricultural producers facing economic pressures and a shrinking share of the food dollar",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_531"
+    },
+    {
+      "name": "SCHOOL MEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_531"
+    },
+    {
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_531"
+    },
+    {
+      "name": "LOCAL FOOD SYSTEMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_531"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "National Farm to School Network supports and promotes Farm to School programs across the country",
+      "source": "NATIONAL FARM TO SCHOOL NETWORK",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_531"
+    },
+    {
+      "description": "Farm to School initiatives help address the childhood obesity epidemic by providing healthy, local foods and nutrition education",
+      "source": "FARM TO SCHOOL",
+      "target": "CHILDHOOD OBESITY EPIDEMIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_531"
+    },
+    {
+      "description": "Farm to School programs provide farmers with access to the school food market, allowing them to augment their income",
+      "source": "FARM TO SCHOOL",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_531"
+    },
+    {
+      "source": "SCHOOL MEALS",
+      "target": "OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_531"
+    },
+    {
+      "source": "FARM TO SCHOOL",
+      "target": "LOCAL FOOD SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_531"
+    }
+  ]
+}

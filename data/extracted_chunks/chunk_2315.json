@@ -1,0 +1,25 @@
+{
+  "entities": [
+    {
+      "name": "HACKENBERG",
+      "type": "PERSON\", \"description\": \"A beekeeper who was the first to witness and report the mass disappearance of bees.",
+      "source_chunk": "chunk_2315"
+    },
+    {
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE\", \"description\": \"A strange new malady, also known as CCD or Fall Dwindle Disease, causing the mass collapse and disappearance of adult bees from hives.",
+      "source_chunk": "chunk_2315"
+    },
+    {
+      "name": "FALL DWINDLE DISEASE",
+      "type": "DISEASE\", \"description\": \"The initial name given by the scientific community to Colony Collapse Disorder.",
+      "source_chunk": "chunk_2315"
+    },
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON\", \"description\": \"A beekeeper of four generations who commented on the bee losses and blamed PPM.\"       },     {       \"name\": \"PPM\",       \"type\": \"CONCEPT\",       \"description\": \"Shorthand for 'piss-poor management', blamed by John Miller as a cause for Colony Collapse Disorder.\"     },     {       \"name\": \"PESTICIDES\",       \"type\": \"CHEMICAL\",       \"description\": \"One of the theorized causes discussed by media to explain the puzzling malady affecting bees.\"     },     {       \"name\": \"CORN SYRUP\",       \"type\": \"CROP\",       \"description\": \"Mentioned as a theorized bad feed or cause for the mysterious bee deaths.\"     },     {       \"name\": \"FLORIDA\",       \"type\": \"LOCATION\",       \"description\": \"A state where Hackenberg shipped his hives and experienced significant losses.\"     }   ],   \"relationships\": [     {       \"source\": \"HACKENBERG\",       \"target\": \"COLONY COLLAPSE DISORDER\",       \"description\": \"Hackenberg was the first to witness and report the losses associated with Colony Collapse Disorder.\",       \"weight\": 1.0     },     {       \"source\": \"FALL DWINDLE DISEASE\",       \"target\": \"COLONY COLLAPSE DISORDER\",       \"description\": \"Fall Dwindle Disease was renamed to Colony Collapse Disorder as the losses spread.\",       \"weight\": 1.0     },     {       \"source\": \"JOHN MILLER\",       \"target\": \"PPM\",       \"description\": \"John Miller placed the blame for CCD on PPM, which stands for piss-poor management.\",       \"weight\": 1.0     },     {       \"source\": \"HACKENBERG\",       \"target\": \"FLORIDA\",       \"description\": \"Hackenberg shipped thousands of his hives to Florida where they suffered heavy losses.\",       \"weight\": 1.0     }   ] }' \u001b[0m",
+      "source_chunk": "chunk_2315"
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "CABBAGE",
+      "type": "CROP, PLANT, FAMILY (BRASSICACEAE / CRUCIFERAE implied in general agricultural context for cabbage family plants having diffuse root systems). Wait, let's keep it simple: CROP or PLANT with normalized name CABBAGE FAMILY, or just CABBAGE as a representation of plants with diffuse root systems mentioned in the text. Let's use CABBAGE FAMILY for accuracy to the text 'plants of the cabbage family'. Let's name it CABBAGE FAMILY.",
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "name": "ORGANIC NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "name": "MYCORRHIZA FORMERS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "name": "OXYGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "name": "SOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3225"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MYCORRHIZA FORMERS",
+      "target": "ORGANIC NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "source": "SOIL",
+      "target": "OXYGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "source": "SOIL",
+      "target": "CARBON DIOXIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3225"
+    },
+    {
+      "source": "HUMUS",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3225"
+    }
+  ]
+}

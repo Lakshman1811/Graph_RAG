@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "BEEF",
+      "type": "CROPZONE",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "NORTHERN ARIZONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "FLAGSTAFF",
+      "type": "LOCATION",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "WIDMARK",
+      "type": "PERSON",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "GARY NABHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "LAVA LAKE LAND AND LIVESTOCK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "DIABLO TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "DIABLO CANYON RURAL PLANNING AREA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "COCONINO COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_707"
+    },
+    {
+      "name": "DIABLO BURGER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_707"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEF",
+      "target": "NORTHERN ARIZONA",
+      "weight": 1.0,
+      "source_chunk": "chunk_707"
+    },
+    {
+      "source": "WIDMARK",
+      "target": "DIABLO BURGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_707"
+    },
+    {
+      "source": "GARY NABHAN",
+      "target": "WIDMARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_707"
+    },
+    {
+      "source": "LAVA LAKE LAND AND LIVESTOCK",
+      "target": "DIABLO TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_707"
+    },
+    {
+      "source": "DIABLO TRUST",
+      "target": "DIABLO BURGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_707"
+    }
+  ]
+}

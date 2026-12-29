@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "An organization that has made humus an important platform in their programme",
+      "name": "NATIONAL VELD TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Publication that featured an article on compost claims on 19th April 1944",
+      "name": "SOUTH AFRICAN FARMER'S WEEKLY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Committee of the Department of Agriculture reporting on humus and production maintenance",
+      "name": "RECONSTRUCTION COMMITTEE OF THE DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Organic matter in the soil that needs to be replenished using plant and animal wastes",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Chemical nutrients taken up by crops harvested from the soil",
+      "name": "PLANT NUTRIENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Fertilizers produced commercially that have caused neglect of natural fertility methods in recent decades",
+      "name": "COMMERCIAL FERTILIZERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "The most effective method of returning farm wastes to the soil",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Alternative method using green plants plowed directly into the soil",
+      "name": "GREEN-MANURING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Animal manure accumulated in kraals or heaps for return to the land",
+      "name": "ANIMAL MANURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Old grass mown from the veldt to serve as material for compost making",
+      "name": "VELDT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_3427"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The South African Farmer's Weekly published an article detailing the Reconstruction Committee's report on compost and humus.",
+      "source": "SOUTH AFRICAN FARMER'S WEEKLY",
+      "target": "RECONSTRUCTION COMMITTEE OF THE DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "The Reconstruction Committee of the Department of Agriculture emphasizes returning plant and animal wastes to the soil to replenish humus supplies.",
+      "source": "RECONSTRUCTION COMMITTEE OF THE DEPARTMENT OF AGRICULTURE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Compost is identified as the most effective method of returning farm wastes and maintaining soil fertility and humus.",
+      "source": "COMPOST",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3427"
+    },
+    {
+      "description": "Veldt grass is utilized as a primary material source for making compost under farm conditions.",
+      "source": "VELDT GRASS",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3427"
+    }
+  ]
+}

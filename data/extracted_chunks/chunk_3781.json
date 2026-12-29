@@ -1,0 +1,145 @@
+{
+  "entities": [
+    {
+      "name": "VARROA",
+      "type": "DISEASE/PESTGROUPINESS",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "VIRUSES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "CHALKBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "ORGANIC ACIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "HONEY-B-HEALTHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "ESSENTIAL OILS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "LEMONGRASS OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "GERANIOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "CITRAL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "NASONOV PHEROMONE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "DAVID WICK",
+      "type": "PERSON",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "BVS, INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "FLORENCE, MONTANA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "INTEGRATED VIRUS DETECTION SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "US ARMY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3781"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LEMONGRASS OIL",
+      "target": "GERANIOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "LEMONGRASS OIL",
+      "target": "CITRAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "GERANIOL",
+      "target": "NASONOV PHEROMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "CITRAL",
+      "target": "NASONOV PHEROMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "GERANIOL",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "DAVID WICK",
+      "target": "BVS, INC.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "BVS, INC.",
+      "target": "FLORENCE, MONTANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "INTEGRATED VIRUS DETECTION SYSTEM",
+      "target": "US ARMY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    },
+    {
+      "source": "INTEGRATED VIRUS DETECTION SYSTEM",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3781"
+    }
+  ]
+}

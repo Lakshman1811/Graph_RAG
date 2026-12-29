@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "A style of beehive preferred by some beekeepers",
+      "name": "TOP BAR HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Another standard style of beehive used in beekeeping",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Insects managed for honey production and pollination",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Pure honey produced by bees to provide calories for energy",
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Pollen gathered by bees providing protein and minerals required for optimum health",
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Beekeepers who follow organic standards including organic feed requirements",
+      "name": "ORGANIC BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Certified organic honey used as supplemental feed under organic standards",
+      "name": "CERTIFIED ORGANIC HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Certified organic sugar used as supplemental feed under organic standards",
+      "name": "CERTIFIED ORGANIC SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3583"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees are housed in or kept using top bar hives or Langstroth hives",
+      "source": "HONEY BEES",
+      "target": "TOP BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Honey bees are housed in or kept using Langstroth hives",
+      "source": "HONEY BEES",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Honey provides honey bees with calories for energy",
+      "source": "HONEY",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Pollen provides honey bees with protein and minerals required for optimum health",
+      "source": "POLLEN",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Organic beekeepers use certified organic honey as supplemental feed according to organic standards",
+      "source": "ORGANIC BEEKEEPERS",
+      "target": "CERTIFIED ORGANIC HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3583"
+    },
+    {
+      "description": "Organic beekeepers use certified organic sugar as supplemental feed according to organic standards",
+      "source": "ORGANIC BEEKEEPERS",
+      "target": "CERTIFIED ORGANIC SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3583"
+    }
+  ]
+}

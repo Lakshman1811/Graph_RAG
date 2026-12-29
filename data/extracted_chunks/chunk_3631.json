@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Insects responsible for honey production, pollination, and maintaining hive structure",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "The primary reproductive female in a honey bee colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "Female bees that perform maintenance, foraging, and rearing tasks in the hive",
+      "name": "WORKERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "Male bees whose primary purpose is to mate with a virgin queen",
+      "name": "DRONES",
+      "type": "CROP",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "A management unit or enclosure housing a colony of bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "A person who manages and cares for bee colonies",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "The process by which workers replace an old or failing queen",
+      "name": "SUPERSEDURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "Workers that begin laying unfertilized eggs that develop into drones due to the absence of a queen",
+      "name": "LAYING WORKERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "A movement characterized by respect for nature's biological processes",
+      "name": "ORGANIC MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3631"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Workers carry out the process of supersedure to replace a queen",
+      "source": "WORKERS",
+      "target": "SUPERSEDURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "Workers perform supersedure to replace a failing or injured queen",
+      "source": "SUPERSEDURE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "Beekeepers manage hives and can combine weak or failing hives",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "Hives contain bees including queens, workers, and drones",
+      "source": "HIVE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3631"
+    },
+    {
+      "description": "Laying workers emerge in drone-laying hives when queen issues occur",
+      "source": "LAYING WORKERS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3631"
+    }
+  ]
+}

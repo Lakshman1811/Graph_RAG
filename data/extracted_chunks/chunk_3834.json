@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Wildflowers grown under organic standards that are free of prohibited synthetic substances",
+      "name": "ORGANIC WILDFLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Synthetic chemical substances used in conventional agriculture to enhance plant growth",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Chemicals used to kill pests, restricted in organic apiculture",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Honey bees that provide vital pollination services and honey production",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Academic institution that conducted research on bee pollination requirements for crops",
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Fertile geographic region encompassing Lake Champlain between New York and Vermont supporting agriculture",
+      "name": "CHAMPLAIN VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Major geographical water body within the Champlain Valley",
+      "name": "LAKE CHAMPLAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Mountain range in New York bordering the Champlain Valley",
+      "name": "ADIRONDACK MOUNTAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Mountain range in Vermont bordering the Champlain Valley",
+      "name": "GREEN MOUNTAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Agricultural sector focused on milk production, heavily present in the Champlain Valley",
+      "name": "DAIRY FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Leguminous forage crop grown by dairy farms to feed cattle, serving as a nectar source for bees",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Important forage and feed crop maintained by dairy farms and visited by honey bees",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Honey produced in compliance with strict organic farming regulations",
+      "name": "CERTIFIED ORGANIC HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Country where organic agriculture constitutes a small percentage of total farm acreage",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3834"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Research conducted at Cornell University highlights the vital role of honey bees in crop pollination",
+      "source": "CORNELL UNIVERSITY",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Dairy farms in the Champlain Valley cultivate clover and alfalfa fields which provide essential forage for honey bees",
+      "source": "DAIRY FARMS",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Dairy farms maintain alfalfa fields that act as crucial forage sources for beekeeping",
+      "source": "DAIRY FARMS",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "The Champlain Valley contains Lake Champlain and lies between the Adirondack and Green Mountains",
+      "source": "CHAMPLAIN VALLEY",
+      "target": "LAKE CHAMPLAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "The Adirondack Mountains border the Champlain Valley",
+      "source": "CHAMPLAIN VALLEY",
+      "target": "ADIRONDACK MOUNTAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "The Green Mountains border the Champlain Valley",
+      "source": "CHAMPLAIN VALLEY",
+      "target": "GREEN MOUNTAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "Beekeeping in the Champlain Valley relies entirely on the agricultural activities of dairy farms for its forage and viability",
+      "source": "CHAMPLAIN VALLEY",
+      "target": "DAIRY FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    },
+    {
+      "description": "The low percentage of certified organic farm acreage in the United States severely limits the potential production of certified organic honey",
+      "source": "UNITED STATES",
+      "target": "CERTIFIED ORGANIC HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3834"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An organization that uses a community-based model for marketing local foods and promoting local food systems",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4199"
+    },
+    {
+      "description": "A cooperative brand used as a comparison for ASAP's strategy",
+      "name": "COUNTRY NATURAL BEEF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4199"
+    },
+    {
+      "description": "Appalachian Grown products branded and recognized through ASAP's marketing efforts",
+      "name": "APPALACHIAN GROWN PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4199"
+    },
+    {
+      "description": "A geographic region with a robust and growing infrastructure for local food and agriculture",
+      "name": "WESTERN NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4199"
+    },
+    {
+      "description": "A program run by ASAP to help regional hospitals organize CSA pickups and farmers' markets",
+      "name": "FARM-TO-HOSPITAL PROGRAM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4199"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP uses a strategy similar to Country Natural Beef in creating its own brand to build recognition, value, and trust.",
+      "source": "ASAP",
+      "target": "COUNTRY NATURAL BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4199"
+    },
+    {
+      "description": "ASAP supports the marketing of Appalachian Grown products without taking a cut of the sales or operating a distribution network.",
+      "source": "ASAP",
+      "target": "APPALACHIAN GROWN PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4199"
+    },
+    {
+      "description": "ASAP operates within western North Carolina to support the existing chain of commerce and local farm products.",
+      "source": "ASAP",
+      "target": "WESTERN NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4199"
+    },
+    {
+      "description": "ASAP manages the farm-to-hospital program to help regional hospitals organize CSA pickups and farmers' markets.",
+      "source": "ASAP",
+      "target": "FARM-TO-HOSPITAL PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4199"
+    }
+  ]
+}

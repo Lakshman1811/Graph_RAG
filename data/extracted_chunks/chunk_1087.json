@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "City in Oregon hosting the backyard chicken tour and home garden installations",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1087"
+    },
+    {
+      "description": "Nonprofit organization that builds home gardens and organizes fundraisers like the chicken coop tour",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1087"
+    },
+    {
+      "description": "Association offering training in starting sustainable community gardens",
+      "name": "AMERICAN COMMUNITY GARDENING ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1087"
+    },
+    {
+      "description": "Organization offering training in starting youth-based community farms",
+      "name": "FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1087"
+    },
+    {
+      "description": "Individual mentioned regarding food binding people together and gardening",
+      "name": "BLETHEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1087"
+    },
+    {
+      "description": "Executive director of Growing Gardens",
+      "name": "DEBRA LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1087"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growing Gardens raised $12,000 from a self-guided tour of backyard chicken coops in Portland",
+      "source": "GROWING GARDENS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1087"
+    },
+    {
+      "description": "Debra Lippoldt serves as the executive director of the nonprofit Growing Gardens",
+      "source": "DEBRA LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1087"
+    },
+    {
+      "description": "Blethen discusses the vision and role of Growing Gardens in the food-security puzzle",
+      "source": "BLETHEN",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1087"
+    }
+  ]
+}

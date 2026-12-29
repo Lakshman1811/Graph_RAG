@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPCHIUM",
+      "source_chunk": "chunk_4935"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4935"
+    },
+    {
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4935"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4935"
+    },
+    {
+      "name": "APPLE-TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_4935"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PADDOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4935"
+    },
+    {
+      "source": "HERD",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4935"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4935"
+    },
+    {
+      "source": "APPLE-TREES",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4935"
+    }
+  ]
+}

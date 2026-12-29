@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Measurement unit for livestock capacity and grazing intensity per acre",
+      "name": "LIVESTOCK UNITS PER ACRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Metric measurement unit for animal units per hectare",
+      "name": "ANIMAL UNITS PER HECTARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Available herbage yield used to calculate grazing rations",
+      "name": "HERBAGE YIELD",
+      "type": "CROP",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Table detailing relationships between period of occupation, stocking density, and grazing intensity",
+      "name": "TABLE 41",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "German term for stocking performance or grazing intensity referenced in tables",
+      "name": "BESATZLEISTUNG",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Management approach involving controlled grazing rotations and calculated rest periods",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Enclosed plots of land used in a rotational grazing system",
+      "name": "PADDOCKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Duration of time livestock spend grazing a specific paddock",
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Duration of time pastures are left ungrazed to recover",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4824"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Table 41 illustrates the relationship between stocking density, Besatzleistung, intensity of grazing, and the area needed for a daily ration",
+      "source": "TABLE 41",
+      "target": "BESATZLEISTUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "The period of stay of each group of livestock chiefly influences the rest period of the pastures",
+      "source": "PERIOD OF STAY",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4824"
+    },
+    {
+      "description": "Determining the number of paddocks is established as the fundamental basis of a rational grazing plan",
+      "source": "PADDOCKS",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4824"
+    }
+  ]
+}

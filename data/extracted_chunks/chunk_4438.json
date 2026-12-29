@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "Galvanized wire used for wrapping braces and tension wires in fence construction",
+      "name": "GALVANIZED WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Tools used to stretch woven wire during fence installation",
+      "name": "FENCE STRETCHER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Machinery used to assist in pulling and stretching wire for fencing",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Clamps used on woven wire fences during stretching",
+      "name": "FENCE CLAMPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Fasteners used to secure wire to wooden posts",
+      "name": "STAPLES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Authors of the publication 'Good Fences for Your Farm'",
+      "name": "CARL SCHENEMAN AND ALBERT HAGAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Publisher of the circular 'Good Fences for Your Farm'",
+      "name": "UNIVERSITY OF MISSOURI EXTENSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Modern tool recommended for farms for managing records, budgets, taxes, and communication",
+      "name": "COMPUTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Electronic mailing lists or bulletin boards for farmers",
+      "name": "SHEEP-L AND GRAZE-L",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Agricultural operation type managed using farm programs",
+      "name": "OSTRICH",
+      "type": "CROP",
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Crop mentioned in the context of downloading recipes via the Internet",
+      "name": "OKRA",
+      "type": "CROP",
+      "source_chunk": "chunk_4438"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Carl Scheneman and Albert Hagan authored the publication containing the fencing instructions",
+      "source": "CARL SCHENEMAN AND ALBERT HAGAN",
+      "target": "UNIVERSITY OF MISSOURI EXTENSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Tractors are used to stretch woven wire during fence construction",
+      "source": "TRACTOR",
+      "target": "FENCE STRETCHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Computers are used to access bulletin boards and mailing lists like Sheep-L and Graze-L",
+      "source": "COMPUTER",
+      "target": "SHEEP-L AND GRAZE-L",
+      "weight": 1.0,
+      "source_chunk": "chunk_4438"
+    },
+    {
+      "description": "Computers are utilized to run farm programs for managing ostrich operations",
+      "source": "COMPUTER",
+      "target": "OSTRICH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4438"
+    }
+  ]
+}

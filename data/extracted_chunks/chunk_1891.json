@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "description": "Livestock species including fish, chickens, rabbits, pork, beef, lamb, and cabrito mentioned for processing and sale",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1891"
+    },
+    {
+      "description": "Regulatory body governing meat processing facilities for certain animal meats",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1891"
+    },
+    {
+      "description": "Equipment utilized for processing meat, poultry, fruit, wine, and grain",
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1891"
+    },
+    {
+      "description": "Agricultural commodity commonly sold as a raw product by farmers",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1891"
+    },
+    {
+      "description": "Strategy emphasized as the profit equalizer for small family farms by selling directly to consumers",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1891"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers sell raw products like corn and receive a lower return compared to food processors",
+      "source": "CORN",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1891"
+    }
+  ]
+}

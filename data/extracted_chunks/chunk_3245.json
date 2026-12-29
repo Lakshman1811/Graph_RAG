@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "COMMUNAL PLOUGHING",
+      "type": "TECHNOLOGY', 'description': 'Ancient agricultural practice involving shared ploughing methods in Saxon times",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "OPEN-FIELD SYSTEM",
+      "type": "CONCEPT', 'description': 'An agricultural system characterized by communal farming, shared lands, and collective cultivation arrangements",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "ANGLO-SAXON SOCIETY",
+      "type": "ORGANIZATION', 'description': 'Historical society in early England that formed village communities of shareholders' ",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT', 'description': 'The capacity of soil to sustain agricultural plant growth, balanced through natural processes and manure",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "NON-SYMBIOTIC FIXATION OF NITROGEN",
+      "type": "TECHNOLOGY', 'description': 'Natural recuperative process operating in the soil to replenish fertility' ",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL', 'description': 'Organic component of soil providing vital reserves and texture",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "NORTH-WEST INDIA",
+      "type": "LOCATION', 'description': 'Region where peasant cultivation demonstrates a balanced system of fertility losses and gains",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "CORN CROPS",
+      "type": "CROP', 'description': 'Cereal crops grown on village lands in north-west India and historical England",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP', 'description': 'Grain crop cultivated on unirrigated and irrigated lands with constant yields over centuries",
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP', 'description': 'Farm animals whose droppings provide manure during the fallow period",
+      "source_chunk": "chunk_3245"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ANGLO-SAXON SOCIETY",
+      "target": "OPEN-FIELD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "source": "OPEN-FIELD SYSTEM",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "source": "NON-SYMBIOTIC FIXATION OF NITROGEN",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "source": "LIVESTOCK",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3245"
+    },
+    {
+      "source": "NORTH-WEST INDIA",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3245"
+    }
+  ]
+}

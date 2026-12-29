@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Philosopher whose views on ethics, duty, and aesthetics are discussed in relation to environmental value",
+      "name": "KANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Philosopher whose perspective on environmental ethics, intrinsic value of nature, and science is analyzed",
+      "name": "SAGOFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Systematic study of the natural world, useful in identifying harm but unable to supply value judgments",
+      "name": "SCIENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Value possessed by nature and art independently of the pleasure they give us",
+      "name": "INTRINSIC VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Philosophical framework addressing moral duties, aesthetic judgment, and the value of nature",
+      "name": "ENVIRONMENTAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Protected natural areas that Sagoff believes we have a duty to preserve due to intrinsic value",
+      "name": "NATIONAL PARKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Protected natural environments included among things that possess intrinsic value",
+      "name": "WILDERNESS AREAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Argument used to discuss intrinsic value in nature and the wrongness of wantonly destroying natural things",
+      "name": "LAST PERSON ARGUMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Work by Kant addressing aesthetics and the development of standards of good taste and intrinsic value",
+      "name": "THE CRITIQUE OF JUDGMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2130"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sagoff believes that Kant answers the question of where the intrinsic value of nature comes from in The Critique of Judgment.",
+      "source": "SAGOFF",
+      "target": "KANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Sagoff relies on Kant's aesthetic framework from The Critique of Judgment to explain the intrinsic value of nature.",
+      "source": "SAGOFF",
+      "target": "THE CRITIQUE OF JUDGMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Science is useful in environmental ethics and policy by helping us see how other people can be harmed.",
+      "source": "SCIENCE",
+      "target": "ENVIRONMENTAL ETHICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Sagoff argues that national parks and wilderness areas possess intrinsic value and must be preserved.",
+      "source": "SAGOFF",
+      "target": "WILDERNESS AREAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2130"
+    },
+    {
+      "description": "Sagoff's views on intrinsic value are consistent with the last person argument.",
+      "source": "SAGOFF",
+      "target": "LAST PERSON ARGUMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2130"
+    }
+  ]
+}

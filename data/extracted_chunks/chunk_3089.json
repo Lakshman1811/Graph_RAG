@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "ATTRA",
+      "type": "ORGANIZATION”, ",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "An agricultural implement used with a tractor to raise and flatten the soil in a single pass",
+      "name": "BED SHAPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "Equipment used in conjunction with bed formation to lay plastic mulch and drip tape simultaneously",
+      "name": "PLASTIC MULCH LAYING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "An irrigation system component used alongside plastic mulch",
+      "name": "DRIP TAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "A farm vehicle used for pulling plows, bed shapers, and transplanters",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "A tillage implement used with a tractor to create furrows and raise soil",
+      "name": "TWO-BOTTOM PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "A mechanical device pulled by a tractor used for planting transplants",
+      "name": "TRACTOR-PULLED TRANSLANTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "A manual tool used by growers to make indentations in the soil where plants should be placed",
+      "name": "ROLLING DIBBLE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "A manual tool used for weeding and preparing the soil immediately before planting",
+      "name": "WHEEL HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3089"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A bed shaper is an implement that can be purchased for a tractor to save time in forming raised beds",
+      "source": "BED SHAPER",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "A two-bottom plow is an implement used with a tractor to create raised beds",
+      "source": "TWO-BOTTOM PLOW",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3089"
+    },
+    {
+      "description": "A tractor-pulled transplanter is used with a tractor for planting transplants",
+      "source": "TRACTOR-PULLED TRANSLANTER",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3089"
+    }
+  ]
+}

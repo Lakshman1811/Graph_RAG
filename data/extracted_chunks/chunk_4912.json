@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "TEMPORARY PASTURES",
+      "type": "CROPAGE_SYSTEMS",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "WATERING POINTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "COWS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "GUILLOTINE GATE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "name": "SWEDISH TENSION WIRE RACK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4912"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "TEMPORARY PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "source": "COWS",
+      "target": "WATERING POINTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "source": "CLOVER",
+      "target": "PAYS DE CAUX",
+      "weight": 1.0,
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "source": "GUILLOTINE GATE",
+      "target": "VOISIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4912"
+    },
+    {
+      "source": "SWEDISH TENSION WIRE RACK",
+      "target": "VOISIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4912"
+    }
+  ]
+}

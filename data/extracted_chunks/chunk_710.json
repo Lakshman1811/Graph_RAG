@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "City in Arizona mentioned by a customer and near McClendon's Select organic farm.",
+      "name": "PHOENIX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Owner of Diablo Burger who discusses the philosophy of local food and community connection.",
+      "name": "WIDMARK",
+      "type": "PERSON",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Restaurant that teams up with other Flagstaff restaurants to share delivery costs and resources.",
+      "name": "DIABLO BURGER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "City in Arizona where Diablo Burger and other partner restaurants are located.",
+      "name": "FLAGSTAFF",
+      "type": "LOCATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Organic farm near Phoenix that supplies local restaurants with produce.",
+      "name": "MCCLENDON'S SELECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Town near Phoenix where McClendon's Select organic farm is located.",
+      "name": "PEORIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Owner of Brix restaurant in Flagstaff who partnered with other businesses for food delivery.",
+      "name": "PAUL MOIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "High-end Flagstaff restaurant owned by Paul Moir.",
+      "name": "BRIX",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Organization founded in 1979 running the largest nation-wide gleaning operation.",
+      "name": "SOCIETY OF ST. ANDREW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "City in Virginia where the headquarters of the Society of St. Andrew is located.",
+      "name": "LYNCHBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Organization operating an efficient farm gleaning operation to bring organic food into schools.",
+      "name": "MARIN ORGANIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "County north of San Francisco where Marin Organic brings locally produced organic food into schools.",
+      "name": "MARIN COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_710"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Diablo Burger is located in Flagstaff.",
+      "source": "DIABLO BURGER",
+      "target": "FLAGSTAFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Diablo Burger teams with other restaurants in Flagstaff to share the trip to McClendon's Select.",
+      "source": "DIABLO BURGER",
+      "target": "MCCLENDON'S SELECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "McClendon's Select is an organic farm located in Peoria near Phoenix.",
+      "source": "MCCLENDON'S SELECT",
+      "target": "PEORIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Paul Moir is the owner of Brix, a high-end restaurant in Flagstaff.",
+      "source": "PAUL MOIR",
+      "target": "BRIX",
+      "weight": 1.0,
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Brix is located in Flagstaff.",
+      "source": "BRIX",
+      "target": "FLAGSTAFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Society of St. Andrew has headquarters outside Lynchburg in Virginia.",
+      "source": "SOCIETY OF ST. ANDREW",
+      "target": "LYNCHBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_710"
+    },
+    {
+      "description": "Marin Organic operates a farm gleaning operation in Marin County schools.",
+      "source": "MARIN ORGANIC",
+      "target": "MARIN COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_710"
+    }
+  ]
+}

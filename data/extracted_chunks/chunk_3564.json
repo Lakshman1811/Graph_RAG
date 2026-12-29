@@ -1,0 +1,126 @@
+{
+  "entities": [
+    {
+      "description": "Biological product harvested from beehives",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Insects kept for honey production and pollination",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Pathogens and health issues affecting bees",
+      "name": "DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Foreign substances remaining in wax and equipment",
+      "name": "CHEMICAL RESIDUES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Standards governing organic production methods",
+      "name": "ORGANIC STANDARDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Structure used to house honey bee colonies",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Lumber treated with chemicals, prohibited in organic beekeeping",
+      "name": "PRESSURE-TREATED LUMBER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Wood type commonly used for commercial hive bodies",
+      "name": "PINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Wood type commonly used for hive construction",
+      "name": "CYPRESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Wood type used for hives whose scent irritates bee colonies",
+      "name": "CEDAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Resinous substance gathered by bees to cover surfaces",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Type of paint containing oil that tends to crack and peel over time on hives",
+      "name": "OIL-BASED PAINT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Type of paint that is less toxic and allows moisture passage",
+      "name": "LATEX PAINT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3564"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Diseases and chemical residues hidden in wax can adversely affect honey and bees",
+      "source": "CHEMICAL RESIDUES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Chemical residues found in combs can reduce honey quality",
+      "source": "CHEMICAL RESIDUES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Organic standards regulate the materials used for constructing bee equipment",
+      "source": "ORGANIC STANDARDS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Pressure-treated lumber contains chemicals and is not approved for beehives",
+      "source": "PRESSURE-TREATED LUMBER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Cedar wood scent acts as an irritant causing bees to coat the interior with propolis",
+      "source": "CEDAR",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3564"
+    },
+    {
+      "description": "Latex paint works better than oil-based paint for protecting exterior wooden hive components",
+      "source": "LATEX PAINT",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3564"
+    }
+  ]
+}

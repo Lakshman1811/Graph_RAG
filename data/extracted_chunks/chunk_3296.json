@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "CANAL COLONIES OF INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "INDO-GANGETIC PLAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "ALKALI SALTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "SULPHATE OF AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "NITRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "SULPHURETTED HYDROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "ARTIFICIAL FERTILIZERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "ANAEROBIC ORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "name": "SOIL DESTRUCTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3296"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "IRRIGATION",
+      "target": "CANAL COLONIES OF INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "source": "SULPHATE OF AMMONIA",
+      "target": "INDO-GANGETIC PLAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "source": "ARTIFICIAL FERTILIZERS",
+      "target": "SULPHATE OF AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "source": "SULPHATE OF AMMONIA",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "source": "HUMUS",
+      "target": "ALKALI SALTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3296"
+    },
+    {
+      "source": "ANAEROBIC ORGANISMS",
+      "target": "SULPHURETTED HYDROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3296"
+    }
+  ]
+}

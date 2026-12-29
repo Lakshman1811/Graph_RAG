@@ -1,0 +1,58 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination, capable of foraging over a 1 to 2 mile radius.",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2861"
+    },
+    {
+      "description": "An enclosure used to house a colony of honey bees.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2861"
+    },
+    {
+      "description": "A person who raises and cares for honey bees.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2861"
+    },
+    {
+      "description": "Vegetation providing nectar and pollen for bees within their foraging range.",
+      "name": "FORAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2861"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers manage and place hives in suitable locations.",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2861"
+    },
+    {
+      "description": "Honey bees inhabit and are kept inside hives.",
+      "source": "HONEY BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2861"
+    },
+    {
+      "description": "Honey bees forage on surrounding plants and flowers for food and sustenance.",
+      "source": "HONEY BEES",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2861"
+    },
+    {
+      "description": "Beekeepers must consider forage availability and neighborhood saturation when choosing a location for their bees.",
+      "source": "BEEKEEPER",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2861"
+    }
+  ]
+}

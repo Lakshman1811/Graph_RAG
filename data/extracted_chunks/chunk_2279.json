@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "MILK",
+      "type": "CROP_OR_PRODUCT”, ",
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "name": "SOYBEAN",
+      "type": "CROP",
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "name": "LIVESTOCK PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "name": "U.S. FARM POLICY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "name": "ANIMAL FEED",
+      "type": "CROP_OR_PRODUCT",
+      "source_chunk": "chunk_2279"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "U.S. FARM POLICY",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "source": "CORN",
+      "target": "ANIMAL FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "source": "SOYBEAN",
+      "target": "ANIMAL FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2279"
+    },
+    {
+      "source": "ANIMAL FEED",
+      "target": "LIVESTOCK PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2279"
+    }
+  ]
+}

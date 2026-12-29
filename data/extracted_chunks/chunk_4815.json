@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL taxon or livestock category referenced in grazing laws determining milk yield and nutrition efficiency",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "THIRD LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "FOURTH LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "FIRST UNIVERSAL LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "PERMANENT PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "name": "TEMPORARY GRAZINGS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4815"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "source": "COW",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "source": "THIRD LAW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4815"
+    },
+    {
+      "source": "FOURTH LAW",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4815"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASET",
+      "source_chunk": "chunk_118"
+    },
+    {
+      "name": "SPORE-FORMING BACTERIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_118"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_118"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON & ROLEULTURED ENTITY",
+      "source_chunk": "chunk_118"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_118"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_118"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SPORE-FORMING BACTERIA",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_118"
+    },
+    {
+      "source": "AMERICAN FOULBROOD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_118"
+    },
+    {
+      "source": "AMERICAN FOULBROOD",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_118"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_118"
+    }
+  ]
+}

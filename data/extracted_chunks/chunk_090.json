@@ -1,0 +1,110 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/LIVESTOCK insect managed for honey and pollination, crucial for the discussed agricultural context of the text chunk.",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL/FOOD natural store of energy consumed by bees to fuel heat generation and survival during winter.",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "BROOD",
+      "type": "CROP/LIVESTOCK early stages of bee development including eggs, larvae, and pupae.",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CROP/LIVESTOCK the reproductive female bee responsible for laying eggs and colony population growth.",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY physical structure used to house and manage bee colonies.",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON individual who manages and monitors honeybee colonies.",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "WINTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "COLONY POPULATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "CLUSTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_090"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_090"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "BEE",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "QUEEN",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "WINTER",
+      "target": "COLONY POPULATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "BEE",
+      "target": "CLUSTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "HONEY",
+      "target": "CLUSTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_090"
+    }
+  ]
+}

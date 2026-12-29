@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "TAX ACCOUNTANT",
+      "type": "ORGANIZATION_OR_PERSON",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Professional consulted for tax withholding, Social Security, and insurance requirements when hiring outside labor",
+      "name": "TAX ACCOUNTANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Insurance required to be paid for employees regarding unemployment",
+      "name": "UNEMPLOYMENT INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Insurance required to cover workplace injuries for hired labor",
+      "name": "WORKER'S COMPENSATION INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Other farmers who can provide suggestions for finding hired help",
+      "name": "FELLOW FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Machinery used for tilling fields and farming operations",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "A specific type of machinery used for smaller plots and gardens",
+      "name": "TWO-WHEEL TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "A larger machinery option used for tilling larger fields",
+      "name": "45-HORSEPOWER TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Reference manual providing insights on farm management and efficiency",
+      "name": "THE FARM MANAGEMENT HANDBOOK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "The strategic layout of the farmstead affecting labor use and building locations",
+      "name": "FARMSTEAD ARRANGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_312"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Employers must consult a tax accountant when hiring outside labor to manage taxes and insurance.",
+      "source": "TAX ACCOUNTANT",
+      "target": "UNEMPLOYMENT INSURANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Employers must consult a tax accountant regarding worker's compensation insurance for outside labor.",
+      "source": "TAX ACCOUNTANT",
+      "target": "WORKER'S COMPENSATION INSURANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "The Farm Management Handbook provides guidelines on farmstead arrangement and travel distance efficiency.",
+      "source": "THE FARM MANAGEMENT HANDBOOK",
+      "target": "FARMSTEAD ARRANGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_312"
+    },
+    {
+      "description": "Smaller fields require turning the tractor more often during operations.",
+      "source": "TRACTOR",
+      "target": "FARMSTEAD ARRANGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_312"
+    }
+  ]
+}

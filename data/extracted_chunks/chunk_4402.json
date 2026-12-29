@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "An heirloom stuffing tomato variety sold at a premium price",
+      "name": "RED CUP",
+      "type": "CROP",
+      "source_chunk": "chunk_4402"
+    },
+    {
+      "description": "Domestic fowl kept on the farm that consume extra produce",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4402"
+    },
+    {
+      "description": "Livestock kept on the farm that consume extra produce",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4402"
+    },
+    {
+      "description": "Community Supported Agriculture program mentioned for selling garden shares",
+      "name": "GARDEN CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4402"
+    },
+    {
+      "description": "Promotional activities necessary to help customers find the farm business",
+      "name": "ADVERTISING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4402"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The author sold the heirloom tomato variety Red Cup to a small deli at a premium price",
+      "source": "RED CUP",
+      "target": "DELI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4402"
+    },
+    {
+      "description": "Chickens are fed extra produce at the end of the day",
+      "source": "CHICKENS",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4402"
+    },
+    {
+      "description": "Hogs are fed extra produce at the end of the day",
+      "source": "HOGS",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4402"
+    }
+  ]
+}

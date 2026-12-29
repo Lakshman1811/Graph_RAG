@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Chemical fertilizer containing phosphorus and potassium applied to pastures",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Legume plant known for biological nitrogen fixation",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Nutrient produced naturally by white clover for plant growth",
+      "name": "FREE NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Livestock animal that harvests grass and produces milk",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Dairy product produced by cows",
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Metabolic disorder or disease related to magnesium deficiency in grazing animals",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Management system for managing pastures and livestock grazing",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Nutrient applied to grassland to compensate for seasonal fluctuations in productivity",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_772"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "White clover acts as a factory for the production of free nitrogen",
+      "source": "WHITE CLOVER",
+      "target": "FREE NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "The cow harvests grass as part of grazing management",
+      "source": "COW",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "The cow produces milk when harvesting grass",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_772"
+    },
+    {
+      "description": "Nitrogen is applied to grassland to compensate for seasonal fluctuations in productivity",
+      "source": "NITROGEN",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_772"
+    }
+  ]
+}

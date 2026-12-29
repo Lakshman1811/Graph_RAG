@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Farmers who feed concentrates to high-yielding dairy cows",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Dairy cows kept for milk production",
+      "name": "DAIRY COWS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Professor Boutflour, former Principal of the Royal Agricultural College, known for original dairy feeding ideas",
+      "name": "PROFESSOR BOUTFLOUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Educational institution in Cirencester, England",
+      "name": "ROYAL AGRICULTURAL COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Concentrated foodstuffs used as feed for dairy cows",
+      "name": "CONCENTRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Agricultural product yielded by dairy cows",
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Feed produced on the farm like grass or forage crops",
+      "name": "FORAGE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Grass consumed by grazing cows",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Technique involving special composition of concentrate, steaming up, prepartum milking, and drying the cows",
+      "name": "BOUTFLOUR TECHNIQUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "The highest milk yielder in England kept at the Royal College at Cirencester",
+      "name": "BEAUTY",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4903"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Boutflour was lately Principal of the Royal Agricultural College",
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "ROYAL AGRICULTURAL COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Professor Boutflour advocated for feeding concentrates to high-yielding dairy cows",
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "CONCENTRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Dairy cows transform concentrated foodstuffs into milk under Professor Boutflour's theory",
+      "source": "DAIRY COWS",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Forage crops act as supplements to ensure concentrates are adequately digested by cows",
+      "source": "FORAGE CROPS",
+      "target": "CONCENTRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Grass is rationed and consumed by dairy cows according to the Boutflour technique",
+      "source": "GRASS",
+      "target": "DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4903"
+    },
+    {
+      "description": "Beauty is noted as the highest milk yielder in England at the Royal College",
+      "source": "BEAUTY",
+      "target": "ROYAL AGRICULTURAL COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4903"
+    }
+  ]
+}

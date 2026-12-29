@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Chemical fertilizers prohibited for a period before organic certification",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Sprays used for weeds and pests, restricted in organic farming",
+      "name": "WEED AND PEST SPRAYS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "The foundation for farm productivity, health, and success",
+      "name": "LIVING, HEALTHY SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Farming practice involving growing different crops sequentially to improve soil",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Adding organic matter to increase soil fertility",
+      "name": "APPLICATION OF ORGANIC MATTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Location in California with a student garden that improved its clay soil",
+      "name": "SANTA CRUZ",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Macro-nutrients nitrogen, phosphorus, and potassium often added by farmers",
+      "name": "N-P-K",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Major crop commonly used in rotations",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Major crop commonly used in rotations",
+      "name": "SOYBEAN",
+      "type": "CROP",
+      "source_chunk": "chunk_4532"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Crop rotation is a technique used to increase soil fertility and improve living, healthy soil",
+      "source": "CROP ROTATION",
+      "target": "LIVING, HEALTHY SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Application of organic matter is used to increase soil fertility and build a living, healthy soil",
+      "source": "APPLICATION OF ORGANIC MATTER",
+      "target": "LIVING, HEALTHY SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Corn and soybean rotation is a common practice used by experienced farmers",
+      "source": "CORN",
+      "target": "SOYBEAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4532"
+    },
+    {
+      "description": "Farmers add N-P-K to make their corn and soybean rotation work",
+      "source": "N-P-K",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4532"
+    }
+  ]
+}

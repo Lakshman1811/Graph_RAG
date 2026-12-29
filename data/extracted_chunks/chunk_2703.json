@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2703"
+    },
+    {
+      "name": "TETHER GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2703"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2703"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2703"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2703"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2703"
+    },
+    {
+      "source": "LIVESTOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2703"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2703"
+    }
+  ]
+}

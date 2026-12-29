@@ -1,0 +1,118 @@
+{
+  "entities": [
+    {
+      "description": "Avian pests causing problems in beekeeping operations",
+      "name": "BIRDS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Specific bee race and breeding line",
+      "name": "BUCKFAST",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "A type of wild bee frequently studied in relation to honey bees",
+      "name": "BUMBLEBEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Specific sub-species or race of honey bee found in the Cape region",
+      "name": "CAPE BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Specific bee race known for its gentle nature and productivity",
+      "name": "CARNIOLAN",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Specific bee race originating from the Caucasus region",
+      "name": "CAUCASIAN",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "A fungal disease affecting bee broods",
+      "name": "CHALKBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Method of bee communication using physical movements like round and wag-tail dances",
+      "name": "DANCING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Male honey bees whose role and development are crucial to the colony",
+      "name": "DRONES",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Species of honey bee native to Asia",
+      "name": "EASTERN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Bacterial disease affecting European bee colonies",
+      "name": "EUROPEAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Antibiotic used to treat certain bee diseases like nosema",
+      "name": "FUMAGILLIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Large species of honey bee found in Asia",
+      "name": "GIANT HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Chemical substances used by bees to communicate messages",
+      "name": "PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2958"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chalkbrood is a specific disease that impacts brood development in colonies",
+      "source": "CHALKBROOD",
+      "target": "DRONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "European foulbrood is a major disease affecting bee colonies",
+      "source": "EUROPEAN FOULBROOD",
+      "target": "EASTERN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Fumagillin is used as a treatment for diseases in bee colonies",
+      "source": "FUMAGILLIN",
+      "target": "EUROPEAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2958"
+    },
+    {
+      "description": "Pheromones are utilized by bees for communication within the colony",
+      "source": "PHEROMONES",
+      "target": "DANCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2958"
+    }
+  ]
+}

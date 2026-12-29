@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "name": "COLONY",
+      "type": "CROP/ANIMAL HUSBANDRY INSECT GROUP', 'description': 'Honeybee colony managed by the beekeeper during its first year and subsequent new seasons",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "DISEASE",
+      "type": "DISEASE', 'description': 'Pathogenic threats that colonies face, requiring prevention and management",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "MITES",
+      "type": "DISEASE', 'description': 'Parasitic pests affecting bee colonies that require ongoing prevention and control",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "SWARMING",
+      "type": "CONCEPT', 'description': 'Natural reproduction process of honeybees that beekeepers attempt to control and prevent",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CROP/ANIMAL HUSBANDRY', 'description': 'Well-bred young queen bee heading the honeybee colony",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "QUEEN EXCLUDERS",
+      "type": "TECHNOLOGY', 'description': 'Beekeeping equipment used to restrict the queen's movement within the hive",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP', 'description': 'Agricultural product harvested from the beehive supers",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "BEE BRUSH",
+      "type": "TECHNOLOGY', 'description': 'Basic beekeeping tool used for brushing live bees from frames during harvest'}",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "BEE ESCAPE",
+      "type": "TECHNOLOGY', 'description': 'Equipment used to clear bees from supers during honey removal",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "ESCAPE BOARD",
+      "type": "TECHNOLOGY', 'description': 'Board containing a bee escape used for clearing bees from supers",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "FUME BOARD",
+      "type": "TECHNOLOGY', 'description': 'Device used with chemicals or smoke to drive bees out of supers",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "BLOWER",
+      "type": "TECHNOLOGY', 'description': 'Mechanical tool used for clearing bees from supers'}",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "SUPER",
+      "type": "TECHNOLOGY', 'description': 'Hive box section used for storing honey to be harvested",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "GARDEN CART",
+      "type": "TECHNOLOGY', 'description': 'Transport equipment used for carrying heavy honey supers'}",
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "name": "WHEELBARROW",
+      "type": "TECHNOLOGY', 'description': 'Transport tool used to move heavy supers full of honey",
+      "source_chunk": "chunk_2911"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COLONY",
+      "target": "DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "source": "COLONY",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "source": "COLONY",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "source": "QUEEN",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "source": "BEE BRUSH",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "source": "SUPER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "source": "GARDEN CART",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    },
+    {
+      "source": "WHEELBARROW",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2911"
+    }
+  ]
+}

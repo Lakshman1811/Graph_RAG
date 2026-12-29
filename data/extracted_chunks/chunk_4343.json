@@ -1,0 +1,119 @@
+{
+  "entities": [
+    {
+      "description": "Loose, waterlogged earth that lacks air and causes plants to yellow and die",
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Essential element for plant growth found in soil pores alongside water",
+      "name": "AIR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Essential element for plant growth that fills soil pores",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Plant grown for forage, pasture, or hay, often used in crop rotation",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Deep-rooted plant used in rotations to provide drainage and minerals",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Agricultural practice of alternating crops to maintain soil organic matter and prevent nutrient depletion",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Cereal crop that uses nitrogen from the soil",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Legume crop that replaces nitrogen in the soil",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Plant category that fixes nitrogen in the soil",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Grain crop class including species like wheat and barley",
+      "name": "GRAIN CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Small grain cereal crop used in crop rotations",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Small grain cereal crop that can be substituted for wheat",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Grass crop used for pasture or hay",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4343"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Alfalfa and clover are alternating plants used to provide better drainage and minerals",
+      "source": "ALFALFA",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Crop rotation utilizes corn and soybeans to manage nitrogen levels and avoid depletion",
+      "source": "CROP ROTATION",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Soybeans are used in crop rotation to replace nitrogen depleted by other crops like corn",
+      "source": "SOYBEANS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Legumes fix nitrogen in the soil as part of agricultural advantages in crop rotation",
+      "source": "LEGUMES",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4343"
+    },
+    {
+      "description": "Wheat and barley are categorized together as grain crops in agricultural planning",
+      "source": "WHEAT",
+      "target": "BARLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4343"
+    }
+  ]
+}

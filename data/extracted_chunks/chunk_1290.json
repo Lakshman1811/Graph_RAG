@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "A family-based agricultural co-op and community farm working to restore American Indian farming traditions",
+      "name": "NORTH LEUPP FAMILY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "Manager of the North Leupp Family Farm in 2009 and a landscape architect",
+      "name": "STACEY JENSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "River located near the farm providing fertile and loamy flood plain soils",
+      "name": "LITTLE COLORADO RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "Aquifer that feeds the well used by the farm for irrigation",
+      "name": "COCONINO AQUIFER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "Irrigation technology used on the farm via a network of drainage pipes",
+      "name": "SURFACE DRIP-LINE IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "Chemical substances prohibited by farm guidelines to protect the ecosystem",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1290"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Stacey Jensen serves as the manager of the North Leupp Family Farm",
+      "source": "STACEY JENSEN",
+      "target": "NORTH LEUPP FAMILY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "The North Leupp Family Farm is situated in the flood plains of the Little Colorado River",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "LITTLE COLORADO RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "The Coconino Aquifer feeds the well used by the North Leupp Family Farm for irrigation",
+      "source": "COCONINO AQUIFER",
+      "target": "NORTH LEUPP FAMILY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "The North Leupp Family Farm utilizes surface drip-line irrigation to water crops",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "SURFACE DRIP-LINE IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1290"
+    },
+    {
+      "description": "Stacey Jensen enforces guidelines prohibiting the use of pesticides at the farm",
+      "source": "STACEY JENSEN",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1290"
+    }
+  ]
+}

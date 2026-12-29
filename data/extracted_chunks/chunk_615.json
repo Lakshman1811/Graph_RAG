@@ -1,0 +1,202 @@
+{
+  "entities": [
+    {
+      "description": "Wife of Clark and coordinator running operations for Walking Fish",
+      "name": "DEBRA",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Former owner of the largest fish-processing business in Beaufort who now works as an insurance agent",
+      "name": "CLARK",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Community-supported fisheries organization aiming to revive the regional fishing trade and support producers and the community",
+      "name": "WALKING FISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Cofounder of Walking Fish and president of its board of directors, and owner of Fishtowne market",
+      "name": "BILL RICE",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Market that processes seafood for the Walking Fish co-op and serves as its center of operations",
+      "name": "FISHTOWNE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Clam farmer who supplies shareholders in Walking Fish as well as restaurants and fish markets",
+      "name": "PAUL RUSSELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Geographical location where Paul Russell's family has lived and where local fishing once drove the economy",
+      "name": "BEAUFORT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "City where Walking Fish supplies restaurants and fish markets",
+      "name": "DURHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Fisherman who hand-harpoons flounder for Walking Fish sustainably",
+      "name": "LYN CHESTNUT",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Graduate student at Duke University and Durham coordinator for Walking Fish",
+      "name": "HENRY COPPOLA",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "University where Henry Coppola is a graduate student",
+      "name": "DUKE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Only full-time employee at Walking Fish",
+      "name": "DEBBIE CALLAWAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Owner and chef at Watt's Grocery and regular wholesale customer of Walking Fish",
+      "name": "AMY TOURNQUIST",
+      "type": "PERSON",
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Farm-to-table restaurant in Durham and wholesale customer of Walking Fish",
+      "name": "WATT'S GROCERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_615"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Debra is married to Clark and runs operations for Walking Fish",
+      "source": "DEBRA",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Clark used to own the largest fish-processing business in Beaufort and is married to Debra",
+      "source": "DEBRA",
+      "target": "CLARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Bill Rice is a cofounder and the president of Walking Fish",
+      "source": "BILL RICE",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Bill Rice owns Fishtowne, which processes seafood for Walking Fish",
+      "source": "BILL RICE",
+      "target": "FISHTOWNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Fishtowne serves as the center of operations for Walking Fish",
+      "source": "FISHTOWNE",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Paul Russell farms clams in Beaufort and supplies Walking Fish",
+      "source": "PAUL RUSSELL",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Paul Russell farms clams in the Beaufort area",
+      "source": "PAUL RUSSELL",
+      "target": "BEAUFORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Paul Russell supplies seafood to restaurants and markets in Durham",
+      "source": "PAUL RUSSELL",
+      "target": "DURHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Lyn Chestnut gigs flounder for Walking Fish",
+      "source": "LYN CHESTNUT",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Henry Coppola is a graduate student at Duke University",
+      "source": "HENRY COPPOLA",
+      "target": "DUKE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Henry Coppola works as the Durham coordinator for Walking Fish",
+      "source": "HENRY COPPOLA",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Debbie Callaway is the only full-time employee at Walking Fish",
+      "source": "DEBBIE CALLAWAY",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Debbie Callaway is married to Clark",
+      "source": "DEBBIE CALLAWAY",
+      "target": "CLARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Amy Tournquist is the owner and chef at Watt's Grocery, a wholesale customer of Walking Fish",
+      "source": "AMY TOURNQUIST",
+      "target": "WATT'S GROCERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Watt's Grocery is a wholesale customer of Walking Fish",
+      "source": "WATT'S GROCERY",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    },
+    {
+      "description": "Paul Russell meets with Amy Tournquist as a Walking Fish supplier and wholesale customer",
+      "source": "PAUL RUSSELL",
+      "target": "AMY TOURNQUIST",
+      "weight": 1.0,
+      "source_chunk": "chunk_615"
+    }
+  ]
+}

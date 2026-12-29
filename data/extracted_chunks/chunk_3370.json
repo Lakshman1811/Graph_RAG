@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Dairy cattle breed mentioned by the author in relation to milk production experiments with different hays",
+      "name": "JERSEY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Established grasslands with high feeding value and milk/beef production quality",
+      "name": "PERMANENT PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Temporary grassland leys producing hay compared in quality to permanent pastures",
+      "name": "TEMPORARY LEYS",
+      "type": "CROP",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Author of the letter discussing permanent pastures and grass feeding quality",
+      "name": "O. G. S. CROFT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Location mentioned near Hereford where Major Croft's farm is located",
+      "name": "HEPHILL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Location near Hereford",
+      "name": "HEREFORD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Celebrated meadows whose composition and irrigation water are suggested for detailed study",
+      "name": "LA CRAU",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Country where grassland improvement work and investigations are currently conducted",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Symbiotic association in grassland whose efficiency is suggested for determination",
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Agricultural practice of loosening subsoil to remove oxygen shortages under turf",
+      "name": "SUB-SOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Machinery used to draw a subsoiler for removing soil oxygen limitations",
+      "name": "CATERPILLAR TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3370"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "O. G. S. Croft owns or operates the farm at Hephill where Jersey cows and pastures are observed",
+      "source": "O. G. S. CROFT",
+      "target": "HEPHILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Hephill is located near Hereford",
+      "source": "HEPHILL",
+      "target": "HEREFORD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Jersey cows were fed hay from permanent pastures, resulting in increased milk production",
+      "source": "JERSEY COWS",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "A caterpillar tractor is used to draw a subsoiler for treating permanent pastures and temporary leys",
+      "source": "CATERPILLAR TRACTOR",
+      "target": "SUB-SOILING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3370"
+    },
+    {
+      "description": "Sub-soiling is investigated as a method to improve permanent pastures and temporary leys by addressing oxygen shortages",
+      "source": "SUB-SOILING",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3370"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "PIG",
+      "type": "CROP/ANIMAL taxon context, or specifically CROP/LIVESTOCK/ANIMAL treated as CROP type in standard taxonomy broadly, let us use CROP or ANIMAL appropriately. Wait, let us use ANIMAL or CROP category as specified in prompt: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. We can categorize animals under CROP category contextually if required or as CONCEPT, but since livestock animals like PIG, BABY CHICK, BULL, RAM are mentioned, we can use CROP or CONCEPT or PERSON. Let us use CONCEPT or CROP for farm animals broadly, or just CROP since the prompt lists CROP. Let us use CROP for pumpkin/animals contextually, or define them as entities. Let us use CROP for pumpkin and ANIMAL-like entities as CROP/CONCEPT or just CROP since it is the closest agricultural category.",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "An animal commonly found on farms, mentioned in the context of farm visitor interactions.",
+      "name": "PIG",
+      "type": "CROP",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "A young chicken held by visitors on the farm.",
+      "name": "BABY CHICK",
+      "type": "CROP",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "A crop grown on the farm that visitors can pick.",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "Farm animals that visitors might dangerously get too close to if gates are left unmonitored.",
+      "name": "BULL OR RAM",
+      "type": "CROP",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "Farmers who educate visitors, manage public interactions, and grow grass-fed meats.",
+      "name": "AGERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "Family member of the Agers who comments on the farm being a great experience.",
+      "name": "AMY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "Important insects that play a role in the larger farm ecosystem and pollination.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "A farm managed by the Salatin family that handles public interest and operates educational and visitor guidelines.",
+      "name": "POLYFACE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "The family that manages Polyface Farm and deals with public interest.",
+      "name": "SALATIN FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "Meat products grown by the Agers for their community.",
+      "name": "GRASS-FED MEATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1377"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Agers produce grass-fed meats for their community.",
+      "source": "AGERS",
+      "target": "GRASS-FED MEATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "The Salatin family operates and manages Polyface Farm.",
+      "source": "SALATIN FAMILY",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1377"
+    },
+    {
+      "description": "Amy is part of the Agers family or associated with the farm management described.",
+      "source": "AGERS",
+      "target": "AMY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1377"
+    }
+  ]
+}

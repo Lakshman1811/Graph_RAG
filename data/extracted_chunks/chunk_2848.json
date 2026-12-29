@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "ORGANISM', 'description': 'Insects that form colonies and exhibit swarming behavior for propagation",
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "name": "COLONY",
+      "type": "ORGANIZATION', 'description': 'A community of bees living together in a hive",
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "name": "SWARMING",
+      "type": "CONCEPT', 'description': 'The natural process of propagation where a colony divides and a portion leaves the hive",
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "name": "PRIMARY SWARM SEASON",
+      "type": "CONCEPT', 'description': 'The main period for swarming occurring in late spring and early summer accounting for about 80 percent of swarms",
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "name": "SECONDARY SWARM SEASON",
+      "type": "CONCEPT', 'description': 'A lesser-known period for swarming extending for about a month starting in August accounting for 20 percent of swarms",
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ORGANISM', 'description': 'The reproductive female bee of the colony whose age and egg-laying rate influence swarming",
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY', 'description': 'The structure housing the bee colony where population and congestion are perceived",
+      "source_chunk": "chunk_2848"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COLONY",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "source": "QUEEN",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "source": "PRIMARY SWARM SEASON",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2848"
+    },
+    {
+      "source": "SECONDARY SWARM SEASON",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2848"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "MICHELLE",
+      "type": "PERSON\", \"description\": \"A community member involved in the garden and the corner store project who notes the positive social and health impacts.",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "AGNES",
+      "type": "PERSON\", \"description\": \"A community member who connects with others through the garden.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION\", \"description\": \"An organization associated with the community-managed corner store project.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "PASCAL ANANOUKO",
+      "type": "PERSON\", \"description\": \"An immigrant from Togo whose family is heavily involved in Food Works and the community gardens.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "EGVEBADO",
+      "type": "PERSON\", \"description\": \"Pascal Ananouko's son who started as a youth gardener, worked on the Food Works team, and leads the Little Apricot Garden Club.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "FOOD WORKS",
+      "type": "ORGANIZATION\", \"description\": \"A program or team involving youth and community members in gardening activities.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "LITTLE APRICOT GARDEN CLUB",
+      "type": "ORGANIZATION\", \"description\": \"A kids' garden program led by Egvebado.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "HOUSING AUTHORITY",
+      "type": "ORGANIZATION\", \"description\": \"An authority that supports the community corner store project by sharing coordinator costs, leasing the building at no cost, and underwriting utilities.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "AMBER BAKER",
+      "type": "PERSON\", \"description\": \"The Village Gardens program director who observes changes in children's diets and vegetable consumption.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "VILLAGE GARDENS",
+      "type": "ORGANIZATION\", \"description\": \"A community garden initiative directing programs like those at St. Johns Woods.\"}",
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "name": "ST. JOHNS WOODS",
+      "type": "LOCATION\", \"description\": \"A location where the first garden started.\"}",
+      "source_chunk": "chunk_1205"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PASCAL ANANOUKO",
+      "target": "EGVEBADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "source": "EGVEBADO",
+      "target": "FOOD WORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "source": "EGVEBADO",
+      "target": "LITTLE APRICOT GARDEN CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "source": "HOUSING AUTHORITY",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "source": "AMBER BAKER",
+      "target": "VILLAGE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1205"
+    },
+    {
+      "source": "VILLAGE GARDENS",
+      "target": "ST. JOHNS WOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1205"
+    }
+  ]
+}

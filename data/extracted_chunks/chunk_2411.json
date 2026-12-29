@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Insects that make honey, pollinate plants, and can sting",
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Individual mentioned who makes deductions about hair color and curliness regarding bee stings",
+      "name": "SCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Sweet food substance produced by bees",
+      "name": "HONEY",
+      "type": "PRODUCT",
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Two French horses attacked by a swarm of bees",
+      "name": "FRENCH HORSES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Medical treatment administered to the attacked horses",
+      "name": "CORTISONE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Plant that makes fabulous honey but behaves like a weed",
+      "name": "BLACKBERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Plant that makes fabulous honey but acts aggressively like a weed",
+      "name": "STAR THISTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Fruit crop that historically had a symbiotic relationship with bees",
+      "name": "ORANGES",
+      "type": "CROP",
+      "source_chunk": "chunk_2411"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees produce honey",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Bees attacked the French horses with thousands of stings",
+      "source": "BEES",
+      "target": "FRENCH HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Blackberry plants produce fabulous honey",
+      "source": "BLACKBERRY",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Star thistle plants produce fabulous honey",
+      "source": "STAR THISTLE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Oranges and bees were once a symbiotic team, with bees helping oranges taste and look better and providing nectar to bees",
+      "source": "BEES",
+      "target": "ORANGES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2411"
+    },
+    {
+      "description": "Oranges help bees create some of the best honey around",
+      "source": "ORANGES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2411"
+    }
+  ]
+}

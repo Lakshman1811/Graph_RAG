@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "COWS",
+      "type": "CROP_ANIMAL_LIVESTOCKISTIC_LIVESTOCK",
+      "source_chunk": "chunk_2575"
+    },
+    {
+      "name": "JOHN HANCOCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2575"
+    },
+    {
+      "name": "EXTERNAL TEMPERATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2575"
+    },
+    {
+      "name": "DOG",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2575"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2575"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHN HANCOCK",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2575"
+    },
+    {
+      "source": "EXTERNAL TEMPERATURE",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2575"
+    },
+    {
+      "source": "DOG",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2575"
+    },
+    {
+      "source": "GRASS",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2575"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Tractor driver employed to clear land, identified as Al Davis's boy",
+      "name": "AL DAVIS'S BOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Financial institution associated with land ownership and evictions",
+      "name": "BANK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Nameless farmer displaced from his land",
+      "name": "OKLAHOMA FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Author of the book depicting the agricultural displacement",
+      "name": "JOHN STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Joads' neighbor who lost his farm and narrates the flashback in the film",
+      "name": "MULEY JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Main character in the story who encounters Muley Jones",
+      "name": "TOM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Companion character who encounters Muley Jones alongside Tom",
+      "name": "CASY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Director of the Dust Bowl documentary The Plow That Broke the Plains",
+      "name": "PARE LORENTZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Dust Bowl documentary film from 1936 depicting machinery and environmental impact",
+      "name": "THE PLOW THAT BROKE THE PLAINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Large machinery used for operating on large tracts of land and causing environmental degradation",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2084"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Al Davis's boy operates a tractor to demolish land and homes",
+      "source": "AL DAVIS'S BOY",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Al Davis's boy talks with the Oklahoma farmer who is being run off the land",
+      "source": "AL DAVIS'S BOY",
+      "target": "OKLAHOMA FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Muley Jones threatens Al Davis's boy in a scene from the film version",
+      "source": "MULEY JONES",
+      "target": "AL DAVIS'S BOY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Tom and Casy encounter Muley Jones in an abandoned farmstead",
+      "source": "MULEY JONES",
+      "target": "TOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Tom and Casy encounter Muley Jones in an abandoned farmstead",
+      "source": "MULEY JONES",
+      "target": "CASY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "Pare Lorentz directed the documentary film The Plow That Broke the Plains",
+      "source": "PARE LORENTZ",
+      "target": "THE PLOW THAT BROKE THE PLAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2084"
+    },
+    {
+      "description": "The documentary The Plow That Broke the Plains effectively communicates themes regarding the effects of machinery on the plains",
+      "source": "THE PLOW THAT BROKE THE PLAINS",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2084"
+    }
+  ]
+}

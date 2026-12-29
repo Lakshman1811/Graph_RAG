@@ -1,0 +1,106 @@
+{
+  "entities": [
+    {
+      "description": "Program in Seattle where gardeners donate food and community gardening is organized",
+      "name": "P-PATCH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Supervisor of the P-Patch program",
+      "name": "RICHARD MACDONALD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Author of 'City Bountiful' cited regarding community garden history",
+      "name": "LAURA LAWSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Book providing historical evidence on community gardens",
+      "name": "CITY BOUNTIFUL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Community land trust located in Rhode Island",
+      "name": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Community land trust located in Boston",
+      "name": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Community organization located in Madison, Wisconsin",
+      "name": "COMMUNITY GROUNDWORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Farm located in South Egremont, Massachusetts",
+      "name": "INDIAN LINE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Vegetable crop grown in community gardens",
+      "name": "BOK CHOY",
+      "type": "CROP",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Legume crop grown in community gardens",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "National service network utilized to assist low-resource gardening groups",
+      "name": "AMERICORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Researcher contributing to the South End/Lower Roxbury Open Space Land Trust section",
+      "name": "BENJAMIN CHRISINGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3947"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Richard MacDonald serves as the supervisor of the P-Patch program",
+      "source": "RICHARD MACDONALD",
+      "target": "P-PATCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Laura Lawson wrote the book City Bountiful",
+      "source": "LAURA LAWSON",
+      "target": "CITY BOUNTIFUL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Richard MacDonald cites Laura Lawson's book City Bountiful as evidence for community garden success",
+      "source": "RICHARD MACDONALD",
+      "target": "CITY BOUNTIFUL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3947"
+    },
+    {
+      "description": "Benjamin Chrisinger conducted research for the South End/Lower Roxbury Open Space Land Trust",
+      "source": "BENJAMIN CHRISINGER",
+      "target": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3947"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "WOBURN EXPERIMENT STATION",
+      "type": "ORGANIZATION N LOCATION",
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "name": "ROTHAMSTED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "name": "H. E. ARMSTRONG",
+      "type": "PERSON",
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "name": "CEREALS",
+      "type": "CROP",
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "name": "EQUISETUM ARVENSE",
+      "type": "CROP",
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "name": "PIG MUCK",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "name": "ARTIFICIALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3277"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ROTHAMSTED",
+      "target": "WOBURN EXPERIMENT STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "source": "H. E. ARMSTRONG",
+      "target": "WOBURN EXPERIMENT STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "source": "ARTIFICIALS",
+      "target": "CEREALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3277"
+    },
+    {
+      "source": "PIG MUCK",
+      "target": "LUCERNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3277"
+    }
+  ]
+}

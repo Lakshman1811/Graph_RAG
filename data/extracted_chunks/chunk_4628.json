@@ -1,0 +1,141 @@
+{
+  "entities": [
+    {
+      "description": "An ethno-religious group known for traditional farming methods and use of horses instead of modern machinery.",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Draft animals used by the Amish as a cost-competitive alternative to modern machinery.",
+      "name": "HORSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Farm machinery used for various tasks such as plowing, hauling, and operating implements.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Attachments used with tractors categorized by size and horsepower compatibility.",
+      "name": "TRACTOR IMPLEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Category I tractor implements rated for 20 to 45 horsepower, best for small operations.",
+      "name": "CATEGORY I IMPLEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Category II tractor implements rated for 50 to 100 horsepower, often too expensive and unwieldy for small farms.",
+      "name": "CATEGORY II IMPLEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Tillage tools including moldboard plows, chisel plows, disks, harrows, and mulchers.",
+      "name": "TILLAGE TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Planting implements including drills, corn planters, and broadcast seeders.",
+      "name": "PLANTING IMPLEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Cultivation tools including cultivators and rotary hoes.",
+      "name": "CULTIVATION TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Alternative farming tools including hoes, shovels, spades, trowels, transplanters, and seeders.",
+      "name": "HAND TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "A vegetable farmer and frequent contributor to Small Farm Today magazine.",
+      "name": "STEVE SALT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "A publication featuring contributions from farmers like Steve Salt.",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4628"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Amish prove that horses can be cost-competitive with modern machinery in agriculture.",
+      "source": "AMISH",
+      "target": "HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Tractors utilize various attached implements to perform farm jobs.",
+      "source": "TRACTOR",
+      "target": "TRACTOR IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Category I implements are a subset of tractor implements best suited for small operations.",
+      "source": "TRACTOR IMPLEMENTS",
+      "target": "CATEGORY I IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Category II implements are a subset of tractor implements for higher horsepower tractors.",
+      "source": "TRACTOR IMPLEMENTS",
+      "target": "CATEGORY II IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Tillage tools are a category of tractor implements used for soil preparation.",
+      "source": "TRACTOR IMPLEMENTS",
+      "target": "TILLAGE TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Planting implements are a category of tractor implements used for sowing seeds.",
+      "source": "TRACTOR IMPLEMENTS",
+      "target": "PLANTING IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Cultivation tools are a category of tractor implements used for crop maintenance.",
+      "source": "TRACTOR IMPLEMENTS",
+      "target": "CULTIVATION TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Steve Salt contributes articles to Small Farm Today magazine praising hand tools.",
+      "source": "STEVE SALT",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    },
+    {
+      "description": "Steve Salt praises hand tools for their low cost and durability.",
+      "source": "STEVE SALT",
+      "target": "HAND TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4628"
+    }
+  ]
+}

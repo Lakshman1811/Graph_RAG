@@ -1,0 +1,126 @@
+{
+  "entities": [
+    {
+      "name": "BERRIES",
+      "type": "CROP|FRUIT_TREE|CROP_TYPE|CROP",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "FRUIT TREES",
+      "type": "CROP|FRUIT_TREE|CROP_TYPE|CROP",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "WALK-IN FREEZERS",
+      "type": "TECHNOLOGY|EQUIPMENT",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "MCRAE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "INTERVALE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "ANDY JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "INTERVALE COMMUNITY FARM",
+      "type": "ORGANIZATION|FARM",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "BURLINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "AMERICAN FLATBREAD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "VERMONT BEEKEEPERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "INTERVALE CENTER",
+      "type": "ORGANIZATION|LOCATION",
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "name": "INTERVALE COMPOST PRODUCTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1180"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MCRAE",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "MCRAE",
+      "target": "FRUIT TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "MCRAE",
+      "target": "WALK-IN FREEZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "ANDY JONES",
+      "target": "INTERVALE COMMUNITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "INTERVALE COMMUNITY FARM",
+      "target": "INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "INTERVALE",
+      "target": "BURLINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "INTERVALE CENTER",
+      "target": "AMERICAN FLATBREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "INTERVALE CENTER",
+      "target": "VERMONT BEEKEEPERS ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "INTERVALE COMPOST PRODUCTS",
+      "target": "INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    },
+    {
+      "source": "INTERVALE COMPOST PRODUCTS",
+      "target": "BURLINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1180"
+    }
+  ]
+}

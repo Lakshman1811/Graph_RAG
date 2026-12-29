@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Public health organization highlighting the obesogenic nature of American society",
+      "name": "CENTERS FOR DISEASE CONTROL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "Author and commentator who has laid out concepts regarding the American food system",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "Author for Time magazine discussing food economics and obesity",
+      "name": "BRYAN WALSH",
+      "type": "PERSON",
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "Major commodity crop heavily subsidized by the federal system leading to cheap processed foods",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "Major publication covering news and opinion",
+      "name": "TIME",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "United States Environmental Protection Agency responsible for environmental protection and cleanup cost estimates",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "Health condition linked by the text to intensive farming systems and subsidized low-cost foods",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "Chemicals associated with agricultural exposure linked to cancers and neurodegenerative disorders",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_603"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michael Pollan laid out concepts regarding the federal system of incentives leading farmers to grow corn and mass-produced commodities",
+      "source": "MICHAEL POLLAN",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "Bryan Walsh wrote for Time regarding the cost of food and obesity",
+      "source": "BRYAN WALSH",
+      "target": "TIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_603"
+    },
+    {
+      "description": "EPA estimated the high annual cost of cleaning nutrient-polluted waterways",
+      "source": "EPA",
+      "target": "NUTRIENT-POLLUTED WATERWAYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_603"
+    }
+  ]
+}

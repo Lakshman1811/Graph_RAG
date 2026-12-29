@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "CLOSE FOLDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "STRIP GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "SCOTTISH WORKERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "HANNAH DAIRY INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "HOLMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_960"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_960"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HOLMES",
+      "target": "STRIP GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_960"
+    },
+    {
+      "source": "HOLMES",
+      "target": "CLOSE FOLDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_960"
+    },
+    {
+      "source": "CLOSE FOLDING",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_960"
+    },
+    {
+      "source": "HANNAH DAIRY INSTITUTE",
+      "target": "SCOTTISH WORKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_960"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_960"
+    }
+  ]
+}

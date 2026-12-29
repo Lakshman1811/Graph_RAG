@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "A type of vegetable crop mentioned for machinery consideration",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4441"
+    },
+    {
+      "description": "A type of tree fruit mentioned in comparison for machinery prioritization",
+      "name": "CHERRY TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_4441"
+    },
+    {
+      "description": "An organization providing agricultural engineering services and used farm equipment publications",
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4441"
+    },
+    {
+      "description": "A major petroleum and lubricant company division",
+      "name": "PHILLIPS 66 COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4441"
+    },
+    {
+      "description": "Lubricants technical director at Phillips 66 Company providing machinery winterization tips",
+      "name": "HAROLD TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4441"
+    },
+    {
+      "description": "General agricultural equipment used for farm operations",
+      "name": "FARM MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4441"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Harold Tucker is the lubricants technical director at Phillips 66 Company",
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS 66 COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4441"
+    },
+    {
+      "description": "Cornell University is associated with Northeast Regional Agricultural Engineering Services publishing used farm equipment data",
+      "source": "CORNELL UNIVERSITY",
+      "target": "FARM MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4441"
+    },
+    {
+      "description": "Farm machinery is considered for crop production including tomatoes",
+      "source": "FARM MACHINERY",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4441"
+    }
+  ]
+}

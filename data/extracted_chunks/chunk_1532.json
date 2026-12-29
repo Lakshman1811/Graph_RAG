@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "German philosopher whose lectures linked smallholder agricultural production to national identity and patriotism.",
+      "name": "W. F. HEGEL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Third President of the United States, known for his agrarian views and promotion of westward expansion.",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Founding Father and Federalist who favored industrial development over agrarian expansion.",
+      "name": "ALEXANDER HAMILTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Political faction advocating for industrial development and opposing Jefferson's agrarian focus.",
+      "name": "FEDERALISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "The 1803 treaty that significantly expanded United States territory and aligned with Jefferson's agrarian policies.",
+      "name": "LOUISIANA PURCHASE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Jefferson's 1781 publication detailing agrarian views and arguments against urban industrial work.",
+      "name": "NOTES ON THE STATE OF VIRGINIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "American statesman and diplomat who received a 1785 letter from Jefferson regarding cultivators of the earth and sea power.",
+      "name": "JOHN JAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Nation whose geopolitical context and postrevolutionary events were discussed in early-nineteenth-century American debates.",
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Country where westward expansion and agricultural development were championed by Jefferson.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1532"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jefferson supported agrarian views that favored westward expansion of the United States over the industrial development advocated by Hamilton's Federalists.",
+      "source": "THOMAS JEFFERSON",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Hamilton's Federalists favored industrial development, standing in contrast to Jefferson's agrarian philosophy.",
+      "source": "FEDERALISTS",
+      "target": "ALEXANDER HAMILTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Jefferson articulated his agrarian arguments and views on urban workers in his publication Notes on the State of Virginia.",
+      "source": "THOMAS JEFFERSON",
+      "target": "NOTES ON THE STATE OF VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "Jefferson wrote a 1785 letter to John Jay discussing cultivators of the earth as valuable citizens and addressing sea power.",
+      "source": "THOMAS JEFFERSON",
+      "target": "JOHN JAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1532"
+    },
+    {
+      "description": "The Louisiana Purchase was a major policy decision executed on the scale of a treaty, supporting Jefferson's vision for adding more land and farmers.",
+      "source": "THOMAS JEFFERSON",
+      "target": "LOUISIANA PURCHASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1532"
+    }
+  ]
+}

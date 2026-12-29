@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Traditional variety of corn grown by the Hopi people, planted deep in sandy soil.",
+      "name": "HOPI CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "A village elder approaching 80 years old who works hard in the fields.",
+      "name": "LUTHER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "Luther's son who farms alongside him and discusses the changing climate and crops.",
+      "name": "CARL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "An indigenous individual who explains the central cultural and spiritual importance of corn to the Hopi.",
+      "name": "MARIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "An indigenous group of people whose lives, culture, weddings, dances, and food revolve around corn.",
+      "name": "HOPI",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "Rodents and squirrels that cause damage to the cornfields after windstorms.",
+      "name": "RODENTS AND SQUIRRELS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "A pest bird species with an orange spot that has been hurting other farmers' crops.",
+      "name": "BLACK BIRD WITH ORANGE SPOT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "An animal historically hunted for diet by local people, noted as no longer alive or seen.",
+      "name": "JACKRABBIT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4119"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Luther and Carl work together as father and son to plant and protect the Hopi corn fields.",
+      "source": "LUTHER",
+      "target": "CARL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "Luther and Carl cultivate Hopi corn in the sandy soil.",
+      "source": "LUTHER",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "Carl works with and cares for the Hopi corn, noting it is a good crop this year.",
+      "source": "CARL",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "Marie explains that corn is at the center of Hopi life and everything revolves around it.",
+      "source": "MARIE",
+      "target": "HOPI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "The Hopi people consider corn to be central to their life, culture, food, weddings, and dances.",
+      "source": "HOPI",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4119"
+    },
+    {
+      "description": "Rodents and squirrels damage the Hopi corn fields.",
+      "source": "RODENTS AND SQUIRRELS",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4119"
+    }
+  ]
+}

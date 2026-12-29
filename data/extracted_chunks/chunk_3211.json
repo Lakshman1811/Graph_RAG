@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "CONCEPT DYNAMICS / BIOLOGY RELATIONS",
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "name": "CONIFERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "name": "TEA SHRUBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "name": "HUMUS",
+      "type": "ORGANIC MATTER",
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "name": "SOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "name": "BACTERIA",
+      "type": "MICROORGANISM",
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "name": "PLANT NUTRITION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3211"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MYCORRHIZAL ASSOCIATION",
+      "target": "CONIFERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "source": "MYCORRHIZAL ASSOCIATION",
+      "target": "TEA SHRUBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "source": "HUMUS",
+      "target": "MYCORRHIZAL ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3211"
+    },
+    {
+      "source": "HUMUS",
+      "target": "BACTERIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3211"
+    }
+  ]
+}

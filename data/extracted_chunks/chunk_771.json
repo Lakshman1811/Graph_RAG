@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Author of the foreword, expressing views on pasture management and interacting with André Voisin's ideas",
+      "name": "M. MCG. COOPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Agronomist and author whose ideas on grassland management and permanent grass are discussed",
+      "name": "ANDR VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Educational institution associated with M. McG. Cooper",
+      "name": "UNIVERSITY OF DURHAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Geographical region practicing ley farming and holding twelve million acres of permanent grass",
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Agricultural practice involving short-term pastures rotated with tillage crops",
+      "name": "LEY FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Established grassland that has resisted attempts to be ploughed, representing a major productivity focus",
+      "name": "PERMANENT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Book title covering conservation classics and Voisin's agricultural principles",
+      "name": "CONSERVATION CLASSICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Legume plant functioning as a factory for free nitrogen production",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Nutrient produced naturally by white clover for pasture enhancement",
+      "name": "FREE NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Fertilizers applied to pastures that are buried by soil organisms",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_771"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "M. McG. Cooper is affiliated with the University of Durham as indicated in the text signature",
+      "source": "M. MCG. COOPER",
+      "target": "UNIVERSITY OF DURHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "M. McG. Cooper discusses and evaluates the grassland management theories and permanent grass practices of Andr Voisin",
+      "source": "M. MCG. COOPER",
+      "target": "ANDR VOISIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Britain is noted as having an emphasis on ley farming and twelve million acres of permanent grass",
+      "source": "BRITAIN",
+      "target": "LEY FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "Britain contains twelve million acres of permanent grass that present a significant agricultural problem",
+      "source": "BRITAIN",
+      "target": "PERMANENT GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_771"
+    },
+    {
+      "description": "White clover acts as a factory for the production of free nitrogen",
+      "source": "WHITE CLOVER",
+      "target": "FREE NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_771"
+    }
+  ]
+}

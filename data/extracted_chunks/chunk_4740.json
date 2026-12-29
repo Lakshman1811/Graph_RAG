@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Refers to the vegetation or pasture managed for livestock grazing",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4740"
+    },
+    {
+      "description": "Established grassland that has been in place for a long time",
+      "name": "PERMANENT PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_4740"
+    },
+    {
+      "description": "Grassland that has been recently planted or sown again",
+      "name": "NEW SWARD",
+      "type": "CROP",
+      "source_chunk": "chunk_4740"
+    },
+    {
+      "description": "Agricultural region in France mentioned for its pasture rotations and grass yield",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4740"
+    },
+    {
+      "description": "Researcher whose work on grass yield and utilization is cited in the text",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4740"
+    },
+    {
+      "description": "Researcher who studied swards as referenced in the text",
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4740"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Waite's work provides data on the total grass amount and harvestable proportions in permanent pastures.",
+      "source": "WAITE",
+      "target": "PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4740"
+    },
+    {
+      "description": "Normandy is noted for rotations and high utilisable fresh grass yields in old permanent pastures during periods of strong growth.",
+      "source": "NORMANDY",
+      "target": "PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4740"
+    }
+  ]
+}

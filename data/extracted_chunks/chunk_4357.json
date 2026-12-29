@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Livestock animals mentioned in the text including cattle, sheep, hogs, and poultry",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4357"
+    },
+    {
+      "description": "Natural material used for bedding in animal shelters",
+      "name": "STRAW",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_4357"
+    },
+    {
+      "description": "Material used to build shelters, sometimes referenced as bales",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4357"
+    },
+    {
+      "description": "Natural windbreak and shelter option for calving or lambing",
+      "name": "CEDAR GROVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4357"
+    },
+    {
+      "description": "Small livestock including sheep, hogs, and poultry",
+      "name": "SMALL LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4357"
+    },
+    {
+      "description": "Structures used to protect animals from rough weather",
+      "name": "ANIMAL SHELTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4357"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Animal shelters are recommended to be well bedded with straw for livestock comfort",
+      "source": "ANIMAL SHELTERS",
+      "target": "STRAW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4357"
+    },
+    {
+      "description": "Cedar groves serve as excellent natural shelters for calving or lambing livestock",
+      "source": "CEDAR GROVE",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4357"
+    },
+    {
+      "description": "Small livestock benefit from specific shelters under 40 inches high to prevent elements blow-in",
+      "source": "ANIMAL SHELTERS",
+      "target": "SMALL LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4357"
+    }
+  ]
+}

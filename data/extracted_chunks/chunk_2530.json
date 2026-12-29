@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "Farming animals that graze on grass, whose grazing patterns and continuous grazing affect grass productivity",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "The specific duration allowed for grass to re-grow before being grazed or cut, varying by season",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "The maximum output of grass per unit area achieved by observing optimum rest periods",
+      "name": "MAXIMUM PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "Specific months representing a period of the year with an optimum rest period of 18 days",
+      "name": "MAY-JUNE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "Specific months representing a period of the year with an optimum rest period of 36 days",
+      "name": "AUGUST-SEPTEMBER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "An implement used to shear or cut the grass",
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2530"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cattle graze on the grass, and their continuous grazing affects grass growth and rest periods",
+      "source": "CATTLE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "The rest period directly determines and optimizes the maximum productivity of the grass",
+      "source": "REST PERIOD",
+      "target": "MAXIMUM PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "During May-June, the optimum rest period for grass to reach maximum productivity is 18 days",
+      "source": "MAY-JUNE",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "During August-September, the optimum rest period for grass to reach maximum productivity is 36 days",
+      "source": "AUGUST-SEPTEMBER",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2530"
+    },
+    {
+      "description": "A mower is used to cut the grass just as an animal's teeth shear it",
+      "source": "MOWER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2530"
+    }
+  ]
+}

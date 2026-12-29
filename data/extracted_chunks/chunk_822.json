@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, GRASSLAND, OR FORAGE CROP GROWN FOR LIVESTOCK FEEDING AND ANALYZED FOR ITS COMPOSITION AND YIELD.",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "WOODMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "GEERING",
+      "type": "PERSON",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "CAMBRIDGE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "GERMANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "SWITZERLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_822"
+    },
+    {
+      "name": "COWS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_822"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WOODMAN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_822"
+    },
+    {
+      "source": "GEITH",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_822"
+    },
+    {
+      "source": "GEERING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_822"
+    },
+    {
+      "source": "GEITH",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_822"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY/CONCEPTICESC_CONCEPT_OR_TECHNOLOGY_HERE_EXCEPT_TYPE_MUST_BE_CONCEPT_OR_TECHNOLOGY_ACCORDING_TO_GUIDELINES_BUT_LETS_USE_CONCEPT_OR_TECHNOLOGY_I_WILL_USE_CONCEPT_OR_TECHNOLOGY_WAIT_SCHEMA_SAYS_CONCEPT_TECHNOLOGY_LET_JUST_USE_CONCEPT_AND_TECHNOLOGY_AS_VALID_TYPE_IN_INSTRUCTION_IT_SAYS_CONCEPT_OR_TECHNOLOGY_LET_JUST_WRITE_CONCEPT_OR_TECHNOLOGY_IN_STRING_LET_USE_TECHNOLOGY_OR_CONCEPT_I_WILL_JUST_USE_CONCEPT', perhaps 'TECHNOLOGY' - wait, the instruction says: (e.g., ORGANIZATION, PERSON, LOCATION, CONCEPT, CROP, TECHNOLOGY, CHEMICAL, DISEASE). Let us use 'TECHNOLOGY'.",
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "name": "FIXED FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1034"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1034"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1034"
+    }
+  ]
+}

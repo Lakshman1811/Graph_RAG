@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "The federal program regulating organic agriculture standards",
+      "name": "NATIONAL ORGANIC PROGRAM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3842"
+    },
+    {
+      "description": "United States Department of Agriculture, responsible for federal agricultural standards",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3842"
+    },
+    {
+      "description": "Standards governing organic beekeeping and honey production",
+      "name": "ORGANIC APICULTURE STANDARDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3842"
+    },
+    {
+      "description": "Chemicals and pharmaceutical drugs used in beekeeping",
+      "name": "BEEKEEPING CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3842"
+    },
+    {
+      "description": "Substances used to control pests in conventional beekeeping",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3842"
+    },
+    {
+      "description": "Pharmaceuticals used in conventional beekeeping hives",
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3842"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The USDA implemented the National Organic Program and made changing proposals to its standards.",
+      "source": "USDA",
+      "target": "NATIONAL ORGANIC PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3842"
+    },
+    {
+      "description": "Conventional beekeepers misuse beekeeping chemicals, pesticides, and antibiotics in hives.",
+      "source": "PESTICIDES",
+      "target": "BEEKEEPING CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3842"
+    },
+    {
+      "description": "Antibiotics are utilized as drugs within beekeeping practices.",
+      "source": "ANTIBIOTICS",
+      "target": "BEEKEEPING CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3842"
+    }
+  ]
+}

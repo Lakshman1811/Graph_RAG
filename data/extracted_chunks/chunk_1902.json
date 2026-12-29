@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION / CONCEPTAPPAREL AND VENUE IN AGRICULTURE MARKETING DIRECTLY TO CONSUMERS AND SELLING PRODUCE",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION / LOCATION",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "ROADSIDE STANDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "RED CUP",
+      "type": "CROP",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "HEIRLOOM STUFFING TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "GARDEN CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "name": "ADVERTISING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1902"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RED CUP",
+      "target": "HEIRLOOM STUFFING TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "source": "HOGS",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1902"
+    },
+    {
+      "source": "ADVERTISING",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1902"
+    }
+  ]
+}

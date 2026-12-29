@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Author and commentator who writes about agriculture and food systems",
+      "name": "POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "An agricultural economist who wrote about research and development policy and social values",
+      "name": "JAMES T. BONNEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "The practice and science of cultivating soil, growing crops, and raising livestock",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "A paradigm focusing on long-term ecological balance and social goals within farming",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "An academic discipline addressing ethical and value choices in technology policy",
+      "name": "HUMANITIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "The interconnected network of agricultural production and food consumption",
+      "name": "AGRIFOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2163"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "James T. Bonnen discussed the changes in society values and social agenda in relation to agricultural policy in a 1983 essay.",
+      "source": "JAMES T. BONNEN",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "Agriculture matters significantly to the broader concept and implementation of sustainability.",
+      "source": "AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "Bonnen recognized the need for humanities research to address ethical and value choices in technology and agricultural policies.",
+      "source": "HUMANITIES",
+      "target": "JAMES T. BONNEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2163"
+    },
+    {
+      "description": "The agrifood system's contribution and goals must be evaluated to understand sustainability.",
+      "source": "AGRIFOOD SYSTEM",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2163"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "name": "VETTI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "HUBBARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "WARREN WILSON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "STEER",
+      "type": "CROP",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "BEEF COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1281"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VETTI",
+      "target": "WARREN WILSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "source": "VETTI",
+      "target": "PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "source": "PIGS",
+      "target": "ANTIBIOTICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "source": "HUBBARD",
+      "target": "WARREN WILSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "BEEF COws",
+      "weight": 1.0,
+      "source_chunk": "chunk_1281"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1281"
+    }
+  ]
+}

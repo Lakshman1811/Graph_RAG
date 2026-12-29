@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "NUC",
+      "type": "TECHNOLOGYING SYSTEM/CONCEPT or CONCEPT (BEEKEEPING EQUIPMENT/COLONY PARTITION PROCESS), specifically nucleus colony used in beekeeping splits for queen rearing and hive expansion.",
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "name": "MOTHER COLONY",
+      "type": "ORGANIZATION/CONCEPT (BEEKEEPING), the original beehive from which frames and bees are taken to create a nucleus colony.",
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT/BIOLOGICAL ENTITY, the reproductive female bee essential for colony survival and egg laying.",
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "name": "FORAGING BEES",
+      "type": "CONCEPT/BIOLOGICAL ENTITY, older worker bees responsible for gathering nectar, pollen, and water outside the hive.",
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT/BIOLOGICAL ENTITY, developing bees in the egg, larva, or pupa stage.",
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "name": "HILDE WHALLEY",
+      "type": "PERSON, the photographer credited for the double nuc system photo.",
+      "source_chunk": "chunk_3650"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NUC",
+      "target": "MOTHER COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "source": "FORAGING BEES",
+      "target": "MOTHER COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "source": "FORAGING BEES",
+      "target": "NUC",
+      "weight": 1.0,
+      "source_chunk": "chunk_3650"
+    },
+    {
+      "source": "QUEEN",
+      "target": "NUC",
+      "weight": 1.0,
+      "source_chunk": "chunk_3650"
+    }
+  ]
+}

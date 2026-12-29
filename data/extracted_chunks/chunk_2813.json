@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "name": "BEES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "name": "DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "name": "DROUGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2813"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPING",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "source": "BEES",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "source": "POLLINATION",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "source": "DISEASE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2813"
+    },
+    {
+      "source": "DROUGHT",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2813"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "An expert in intensive grazing located at the University of Missouri",
+      "name": "JIM GERRISH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "An academic institution where Jim Gerrish works",
+      "name": "UNIVERSITY OF MISSOURI",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "A grazing method involving a minimum of sixteen grazing paddocks and frequent rotation of livestock",
+      "name": "MANAGEMENT-INTENSIVE GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Livestock used in the management-intensive grazing system to harvest grass",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Livestock mentioned as alternatives to cattle for grazing",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Livestock mentioned as alternatives to cattle for grazing",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "A country where farmers achieve high beef yields using intensive systems",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "A US state where fescue growth patterns and university expertise are referenced",
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "A grass variety that requires specific rest periods in Missouri",
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "An irrigated crop mentioned in relation to high beef yields per acre",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "A nutrient found in highest amounts in legumes at early bloom",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1851"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jim Gerrish is affiliated with the University of Missouri as an intensive-grazing expert",
+      "source": "JIM GERRISH",
+      "target": "UNIVERSITY OF MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Jim Gerrish provides expert guidelines on pasture height and grazing practices",
+      "source": "JIM GERRISH",
+      "target": "MANAGEMENT-INTENSIVE GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Cattle are moved across paddocks in the management-intensive grazing system",
+      "source": "MANAGEMENT-INTENSIVE GRAZING",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Farmers in New Zealand utilize management-intensive grazing systems",
+      "source": "NEW ZEALAND",
+      "target": "MANAGEMENT-INTENSIVE GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Fescue rest periods are discussed within the context of Missouri's climate",
+      "source": "MISSOURI",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1851"
+    },
+    {
+      "description": "Legumes contain the highest amount of nitrogen at the early bloom stage",
+      "source": "NITROGEN",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1851"
+    }
+  ]
+}

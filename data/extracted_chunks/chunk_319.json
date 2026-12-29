@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "SMALL FARM",
+      "type": "ORGANIZATION/CONCEPTTION/CONCEPTANIZATION/CONCEPTION/CONCEPTION/CONCEPTION/CONCEPTTION/CONCEPTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTION/CONCEPTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPTTION/CONCEPT",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "description": "An agricultural enterprise focusing on raising pigs and selling them processed as sausage for higher retail profit.",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "description": "A vegetable crop characterized by a short one- to two-day window of harvest requiring careful timing.",
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "description": "A publication providing information and serving as a community platform for small-scale farmers.",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "description": "A method of selling products directly to consumers to capture retail prices rather than wholesale packer prices.",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "description": "The foundational roadmap and strategy for enterprise selection, budgeting, and reaching agricultural destination goals.",
+      "name": "FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "description": "Labor-saving physical devices such as machinery and hand tools used to improve efficiency and timeliness.",
+      "name": "MACHINERY AND HAND TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "name": "AGRIPRENEUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "name": "BUSINESS PLAN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_319"
+    },
+    {
+      "name": "FARMERS' MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_319"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hogs can be processed and sold as sausage through direct marketing to achieve significantly higher net profit compared to selling to packers.",
+      "source": "HOGS",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_319"
+    },
+    {
+      "description": "Sweet corn requires precise planting intervals and machinery or hand tools to manage its short harvest window effectively.",
+      "source": "SWEET CORN",
+      "target": "MACHINERY AND HAND TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_319"
+    },
+    {
+      "source": "AGRIPRENEUR",
+      "target": "BUSINESS PLAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_319"
+    },
+    {
+      "source": "AGRIPRENEUR",
+      "target": "FARMERS' MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_319"
+    }
+  ]
+}

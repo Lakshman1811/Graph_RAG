@@ -1,0 +1,117 @@
+{
+  "entities": [
+    {
+      "description": "An online sales method using digital catalogs to expand business reach",
+      "name": "ON-LINE CATALOG SALES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Recreational activity offered to attract visitors and customers to the farm",
+      "name": "FEE HUNTING OR FISHING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "On-farm lodging service provided to attract visitors",
+      "name": "BED-AND-BREAKFAST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Recreational attraction featuring animals for visitors",
+      "name": "PETTING ZOO",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Food service establishment located on the farm",
+      "name": "RESTAURANT OR CAFÉ",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Retail area on the farm selling local or regional art and crafts",
+      "name": "CRAFT SHOP OR ART GALLERY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Play area for kids featuring popular straw mazes",
+      "name": "CHILDREN'S PLAY AREA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Special event hosted at the farm to draw community members and prospective buyers",
+      "name": "FARM DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Educational event showcasing profitable farming methods to other farmers",
+      "name": "FIELD DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Paid educational session teaching skills and marketing farm products",
+      "name": "VALUE-ADDED WORKSHOP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "On-farm kitchen rented out to other food entrepreneurs",
+      "name": "FARM KITCHEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Group organization targeted for farm educational tours",
+      "name": "SCHOOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Group organization targeted for farm visits based on nostalgia",
+      "name": "SENIOR CITIZENS' HOMES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Tourism businesses that can organize group tours to the farm",
+      "name": "TRAVEL AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Holiday-themed promotional event offering pumpkins to children",
+      "name": "SCHOOL DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4600"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Schools can be contacted to organize educational tours of the farm",
+      "source": "SCHOOLS",
+      "target": "FARM DAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Senior citizens enjoy visiting farms for nostalgia and contribute to sales",
+      "source": "SENIOR CITIZENS' HOMES",
+      "target": "BED-AND-BREAKFAST",
+      "weight": 1.0,
+      "source_chunk": "chunk_4600"
+    },
+    {
+      "description": "Travel agencies help bring touring groups and visitors to the farm destination",
+      "source": "TRAVEL AGENCIES",
+      "target": "CHILDREN'S PLAY AREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4600"
+    }
+  ]
+}

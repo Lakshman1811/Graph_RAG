@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element and component of proteins found in foodstuffs and agricultural materials.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Standard laboratory technique used to determine the nitrogen content in organic substances.",
+      "name": "KJELDAHL METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "A chemical substance used in the Kjeldahl method to break down foodstuff samples.",
+      "name": "SULPHURIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Nobel Prize-winning chemist and inventor of paper chromatography, affiliated with the Rowett Research Institute.",
+      "name": "SYNGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "An analytical technique invented by Synge used for separating mixtures.",
+      "name": "PAPER CHROMATOGRAPHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Research institution in Scotland dedicated to studying digestion in animals.",
+      "name": "ROWETT RESEARCH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Director of the Grassland Research Station in New Zealand, commenting on protein and carbohydrate composition in feed.",
+      "name": "MELVILLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Research facility located in Palmerston North, New Zealand.",
+      "name": "GRASSLAND RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Location in New Zealand associated with the Grassland Research Station.",
+      "name": "PALMERSTON NORTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4746"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Synge is a member of the staff at the Rowett Research Institute.",
+      "source": "SYNGE",
+      "target": "ROWETT RESEARCH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Synge is recognized as the inventor of paper chromatography.",
+      "source": "SYNGE",
+      "target": "PAPER CHROMATOGRAPHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "Melville serves as the Director of the Grassland Research Station located in Palmerston North.",
+      "source": "MELVILLE",
+      "target": "GRASSLAND RESEARCH STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "The Grassland Research Station is located in Palmerston North.",
+      "source": "GRASSLAND RESEARCH STATION",
+      "target": "PALMERSTON NORTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "The Kjeldahl method involves burning foodstuff in sulphuric acid to collect nitrogen.",
+      "source": "KJELDAHL METHOD",
+      "target": "SULPHURIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_4746"
+    },
+    {
+      "description": "The Kjeldahl method is used to collect and measure nitrogen in foodstuffs to calculate crude protein.",
+      "source": "KJELDAHL METHOD",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4746"
+    }
+  ]
+}

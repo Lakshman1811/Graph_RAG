@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1721"
+    },
+    {
+      "name": "RESOURCE SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1721"
+    },
+    {
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1721"
+    },
+    {
+      "name": "UTILITARIAN PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1721"
+    },
+    {
+      "name": "FOOD PRODUCTION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1721"
+    },
+    {
+      "name": "AGRICULTURAL APPLICATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1721"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RESOURCE SUFFICIENCY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1721"
+    },
+    {
+      "source": "FUNCTIONAL INTEGRITY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1721"
+    },
+    {
+      "source": "RESOURCE SUFFICIENCY",
+      "target": "FOOD PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1721"
+    }
+  ]
+}

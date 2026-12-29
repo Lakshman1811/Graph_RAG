@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "MADISON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "name": "MAYOR CIESLEWICZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "name": "URBAN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "name": "COMMUNITY FOOD SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "name": "FOOD JUSTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "name": "EGGS",
+      "type": "CROP",
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "name": "MOBILE MINI COOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3908"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MAYOR CIESLEWICZ",
+      "target": "MADISON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "MADISON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "COMMUNITY FOOD SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "source": "MOBILE MINI COOP",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3908"
+    },
+    {
+      "source": "MAYOR CIESLEWICZ",
+      "target": "URBAN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3908"
+    }
+  ]
+}

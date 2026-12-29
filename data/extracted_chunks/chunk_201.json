@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP, CASH CROP, ROW CROP",
+      "source_chunk": "chunk_201"
+    },
+    {
+      "name": "RYE",
+      "type": "COVER CROP, CROP",
+      "source_chunk": "chunk_201"
+    },
+    {
+      "name": "HAIRY VETCH",
+      "type": "COVER CROP, LEGUME, GREEN MANURE",
+      "source_chunk": "chunk_201"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL, NUTRIENT",
+      "source_chunk": "chunk_201"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "COVER CROP, LEGUME, FORAGE",
+      "source_chunk": "chunk_201"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP, CASH CROP, STRAW CROP",
+      "source_chunk": "chunk_201"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CONCEPT, TECHNOLOGY",
+      "source_chunk": "chunk_201"
+    },
+    {
+      "name": "GREEN MANURE",
+      "type": "CONCEPT, TECHNOLOGY",
+      "source_chunk": "chunk_201"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_201"
+    },
+    {
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_201"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_201"
+    },
+    {
+      "source": "COVER CROPS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_201"
+    },
+    {
+      "source": "COVER CROPS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_201"
+    }
+  ]
+}

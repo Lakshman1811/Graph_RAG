@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "CHICKENS",
+      "type": "CROP/LIVESTOCKCTION TYPE AND CONCEPTUAL ANIMAL AS AN AGRICULTURAL ASSET IN BACKYARD FARMING CONTEXTS",
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "name": "ROBIN RIPLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "name": "CHICKEN LITTER",
+      "type": "CHEMICAL/ORGANIC MATERIAL",
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "name": "COMPOST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "name": "AVIAN INFLUENZA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "name": "MOBILE MINI COOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3909"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CHICKEN LITTER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "source": "ROBIN RIPLEY",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3909"
+    },
+    {
+      "source": "MOBILE MINI COOP",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3909"
+    }
+  ]
+}

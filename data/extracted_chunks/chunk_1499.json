@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "The United States and other nations shaped by European farming practices and agrarian cultural themes",
+      "name": "AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Canada, Australia, and temperate regions of Latin America where European farming practices displaced indigenous cultures",
+      "name": "SETTLER NATIONS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "World Commission on Environment and Development, chaired by Gro Brundtland, which published Our Common Future",
+      "name": "WCED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Chair of the WCED who helped popularize the concept of sustainable development",
+      "name": "GRO BRUNDTLAND",
+      "type": "PERSON",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "The seminal report published by the WCED that defined sustainable development",
+      "name": "OUR COMMON FUTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "The guiding light for economic growth defined as meeting present needs without compromising future generations",
+      "name": "SUSTAINABLE DEVELOPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "International organization involved in multinational industrial and technological expansion projects",
+      "name": "UNITED NATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Multinational organization involved in national development agencies and expansion projects",
+      "name": "WORLD BANK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Professionals who deployed economic tools to specify sustainable development following the Brundtland Report",
+      "name": "ECONOMISTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Professionals devoted to the management of natural resources such as fisheries or natural habitats",
+      "name": "NATURAL RESOURCE PROFESSIONALS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1499"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gro Brundtland chaired the WCED, which published Our Common Future",
+      "source": "GRO BRUNDTLAND",
+      "target": "WCED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "The WCED published the report Our Common Future",
+      "source": "WCED",
+      "target": "OUR COMMON FUTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Our Common Future offered the foundational idea of sustainable development",
+      "source": "OUR COMMON FUTURE",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "The United Nations acts as a multinational organization referenced in the context of development projects",
+      "source": "UNITED NATIONS",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "The World Bank operates as a multinational organization involved in development projects",
+      "source": "WORLD BANK",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Economists used tools from development theory to specify sustainable development following the WCED report",
+      "source": "ECONOMISTS",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1499"
+    },
+    {
+      "description": "Natural resource professionals brought their own ideas about sustainability into development planning alongside economists",
+      "source": "NATURAL RESOURCE PROFESSIONALS",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1499"
+    }
+  ]
+}

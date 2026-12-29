@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "TOMATOES",
+      "type": "CROP dakota",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "CHERRY TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "FARM MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "HAROLD TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "PHILLIPS 66 COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "name": "PHILLIPS PETROLEUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4636"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICES",
+      "target": "CORNELL UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS 66 COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "source": "PHILLIPS 66 COMPANY",
+      "target": "PHILLIPS PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4636"
+    },
+    {
+      "source": "FARM MACHINERY",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4636"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "entities": [
+    {
+      "description": "Natural phenomenon involving light precipitation",
+      "name": "LIGHT RAINFALL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Progressive breakdown of rock powder in soils",
+      "name": "WEATHERING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Degraded soils containing harmful accumulation of salts",
+      "name": "ALKALI LANDS",
+      "type": "CROP",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Region in India previously associated with alkali lands",
+      "name": "NORTH-WEST INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Geographical region mentioned regarding arid tracts",
+      "name": "IRAQ",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Geographical region mentioned regarding arid tracts",
+      "name": "NORTHERN AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Province in India with large stretches of alkali lands despite adequate rainfall",
+      "name": "PROVINCE OF OUDH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Region in India where alkali patches are common despite heavy annual rainfall",
+      "name": "NORTH BIHAR",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Lack of soil porosity causing water accumulation and salt appearance",
+      "name": "IMPERMEABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Agricultural practice that can destroy soil crumb structure and lead to alkali land",
+      "name": "OVER-CULTIVATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Chemical inputs that can oxidize organic matter and produce alkali land",
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Tree species known as Tamarindus indica L.",
+      "name": "TAMARIND",
+      "type": "CROP",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Tree species known as Ficus religiosa L.",
+      "name": "PIPUL",
+      "type": "CROP",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Valley containing stiff loess soils with alkali patches",
+      "name": "QUETTA VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Toxic gas indicating a reductive phase in deeper soil layers",
+      "name": "SULPHURETTED HYDROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Valley in Bombay with black soils undergoing subsoil drainage experiments",
+      "name": "NIRA VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Chemical element forming a white deposit at the mouth of drains in the Nira valley experiment",
+      "name": "SULPHUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3292"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Progressive weathering of rock powder leads to the formation of salts in the land",
+      "source": "WEATHERING",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Province of Oudh experiences natural occurrences of alkali lands despite adequate rainfall",
+      "source": "PROVINCE OF OUDH",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "North Bihar features large alkali patches despite receiving fifty to sixty inches of rain a year",
+      "source": "NORTH BIHAR",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Impermeability of soil is identified as a necessary condition for the appearance of alkali salts",
+      "source": "IMPERMEABILITY",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Over-cultivation oxidizes organic matter and destroys crumb structure to produce alkali land",
+      "source": "OVER-CULTIVATION",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Artificial manures over-stimulate and oxidize organic matter, producing alkali land",
+      "source": "ARTIFICIAL MANURES",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Bringing sites of tamarind trees into cultivation gives rise to alkali patches",
+      "source": "TAMARIND",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Bringing sites of pipul trees into cultivation gives rise to alkali patches",
+      "source": "PIPUL",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Quetta valley features stiff loess soils with alkali patches a few inches below the surface",
+      "source": "QUETTA VALLEY",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Perennial irrigation in the Nira valley followed by subsoil drainage led to the formation of alkali land",
+      "source": "NIRA VALLEY",
+      "target": "ALKALI LANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "Drainage water in the Nira valley experiment smelt strongly of sulphuretted hydrogen",
+      "source": "SULPHURETTED HYDROGEN",
+      "target": "NIRA VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    },
+    {
+      "description": "A white deposit of sulphur was formed at the mouth of each drain in the Nira valley experiment",
+      "source": "SULPHUR",
+      "target": "NIRA VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3292"
+    }
+  ]
+}

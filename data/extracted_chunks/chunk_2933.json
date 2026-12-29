@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "An external parasite that feeds on the hemolymph of adult bees and brood, causing serious colony losses.",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Insects that are hosts to mites and are vital for agriculture and pollination.",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Country where Varroa mites and tracheal mites have caused severe problems and colony losses.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Parasite that infests the tracheal tubes of adult honey bees, causing severe colony losses.",
+      "name": "TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Country where tracheal mites were first identified in 1921.",
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Country from which some tracheal mites entered the United States.",
+      "name": "MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Continent from which some tracheal mites were introduced into the United States.",
+      "name": "EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Beekeepers who move hives across regions, spreading tracheal mites throughout the United States.",
+      "name": "MIGRATORY BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2933"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Varroa mite acts as an external parasite that feeds on the hemolymph of honey bees.",
+      "source": "VARROA MITE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Varroa mites have caused the loss of thousands of colonies of honey bees in the United States.",
+      "source": "VARROA MITE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Tracheal mites were first identified in England.",
+      "source": "TRACHEAL MITE",
+      "target": "ENGLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Tracheal mites came into the United States from sources in Mexico and Europe.",
+      "source": "MEXICO",
+      "target": "TRACHEAL MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Tracheal mites came into the United States from sources in Europe.",
+      "source": "EUROPE",
+      "target": "TRACHEAL MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "Migratory beekeepers helped spread the tracheal mite throughout the United States.",
+      "source": "MIGRATORY BEEKEEPERS",
+      "target": "TRACHEAL MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2933"
+    },
+    {
+      "description": "The tracheal mite infests honey bees by entering their tracheal tubes to live, lay eggs, and develop.",
+      "source": "TRACHEAL MITE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2933"
+    }
+  ]
+}

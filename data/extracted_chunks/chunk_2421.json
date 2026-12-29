@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Cell phones whose signals were humorously hypothesized to disorient foraging bees",
+      "name": "CELL PHONES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "A bee researcher who communicated theories about bee decline via email",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "A pathogen suspected by some beekeepers of causing issues in hives",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "Genetically modified corn suspected by some individuals of killing bees",
+      "name": "BT CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "A beekeeper who blamed pesticide use for bee deaths",
+      "name": "HACKENBERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "A class of nicotine-based pesticides used to treat a wide variety of crops",
+      "name": "NEONICOTINOIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "The company that originally developed neonicotinoids",
+      "name": "BAYER CROPSCIENCE, INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "A working group tasked with studying Colony Collapse Disorder through autopsies, surveys, and studies",
+      "name": "CCD WORKING GROUP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2421"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller proposed that a new strain of nosema was the pathogen affecting migratory hives.",
+      "source": "MILLER",
+      "target": "NOSEMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "Hackenberg blamed neonicotinoids for the widespread death of bees.",
+      "source": "HACKENBERG",
+      "target": "NEONICOTINOIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "Bayer CropScience, Inc. developed neonicotinoids in the 1990s.",
+      "source": "BAYER CROPSCIENCE, INC.",
+      "target": "NEONICOTINOIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "Neonicotinoids are chemical insecticides used to treat a wide variety of crops including more than 140 different types.",
+      "source": "NEONICOTINOIDS",
+      "target": "BT CORN",
+      "weight": 0.5,
+      "source_chunk": "chunk_2421"
+    },
+    {
+      "description": "The CCD working group conducts methodical scrutiny, autopsies, and surveys to investigate theories such as the neonicotinoid hypothesis.",
+      "source": "CCD WORKING GROUP",
+      "target": "NEONICOTINOIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2421"
+    }
+  ]
+}

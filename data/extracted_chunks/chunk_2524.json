@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "WHEAT",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "name": "HERBAGE PLANTS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON”, ",
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "name": "OSIECZANSKI",
+      "type": "PERSON”, ",
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "name": "ROOTS",
+      "type": "CONCEPT”, ",
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "name": "RESERVE SUBSTANCES",
+      "type": "CHEMICAL”, ",
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT”, ",
+      "source_chunk": "chunk_2524"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WHEAT",
+      "target": "ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "source": "HERBAGE PLANTS",
+      "target": "ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "HERBAGE PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2524"
+    },
+    {
+      "source": "OSIECZANSKI",
+      "target": "PHOTOSYNTHESIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2524"
+    }
+  ]
+}

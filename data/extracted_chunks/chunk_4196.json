@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "An organization that advises farmers markets, publishes guides, and connects farmers and retailers.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "A farm located in Asheville run by Michael Porterfield.",
+      "name": "GLADHEART FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "A farmer at Gladheart Farms who received assistance with financial projections, grants, and marketing.",
+      "name": "MICHAEL PORTERFIELD",
+      "type": "PERSON",
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "A representative or associated person with ASAP discussing market sustainability.",
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "A crop grown by farmers that can be affected by diseases.",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "A payment system used at farmers markets for electronic benefit transfer users.",
+      "name": "EBT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "Farming methods that avoid synthetic chemicals and focus on ecological balance.",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4196"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP helped Michael Porterfield of Gladheart Farms prepare financial projections and write a grant application.",
+      "source": "ASAP",
+      "target": "MICHAEL PORTERFIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "Michael Porterfield owns and operates Gladheart Farms.",
+      "source": "MICHAEL PORTERFIELD",
+      "target": "GLADHEART FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "ASAP connects Michael Porterfield with other farmers to troubleshoot issues like tomato diseases.",
+      "source": "ASAP",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4196"
+    },
+    {
+      "description": "ASAP works with both organic and conventional growers to support the local food system.",
+      "source": "ASAP",
+      "target": "ORGANIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4196"
+    }
+  ]
+}

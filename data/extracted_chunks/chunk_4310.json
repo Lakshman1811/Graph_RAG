@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Educational and research institutions concerned with federally funded agricultural programs",
+      "name": "UNIVERSITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "An individual engaged in agriculture, cultivating land of any size",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "Land used for agricultural purposes, ranging from small gardens to large acreages",
+      "name": "FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "High-value crops grown on small acreage for commercial sale",
+      "name": "GOURMET VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "Farm animals raised for agricultural purposes alongside crops",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "Government agency responsible for tax collection and defining farmers for tax purposes",
+      "name": "IRS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "Tax guide publication issued by the IRS regarding tax rules for farmers",
+      "name": "FARMER'S TAX GUIDE 225",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4310"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Universities have federally funded programs whose sizes are determined by the number of farmers in their state",
+      "source": "UNIVERSITIES",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "Farmers cultivate and operate farms to make a living from the land",
+      "source": "FARMER",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "Farms can produce gourmet vegetables as part of their agricultural output",
+      "source": "FARM",
+      "target": "GOURMET VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "Farms can combine the production of vegetables and livestock",
+      "source": "FARM",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "The IRS defines farmers strictly to determine eligibility for tax reductions",
+      "source": "IRS",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4310"
+    },
+    {
+      "description": "The IRS publishes and provides explanations regarding tax rules for farmers",
+      "source": "IRS",
+      "target": "FARMER'S TAX GUIDE 225",
+      "weight": 1.0,
+      "source_chunk": "chunk_4310"
+    }
+  ]
+}

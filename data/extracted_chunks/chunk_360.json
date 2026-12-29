@@ -1,0 +1,119 @@
+{
+  "entities": [
+    {
+      "name": "MULTIPLE SCLEROSIS SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "BARKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "FLINT URBAN GARDENING AND LAND USE CORPORATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "FLINT, MICHIGAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "RICHARD DOSS",
+      "type": "PERSON",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "OLYMPIA, WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "EVERGREEN COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "SMITHSONIAN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "SEEDS",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "description": "Organic fertilizer provided to gardeners in the start-up kit",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "COMPOSTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_360"
+    },
+    {
+      "name": "START-UP KIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_360"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BARKER",
+      "target": "FLINT, MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    },
+    {
+      "source": "FLINT URBAN GARDENING AND LAND USE CORPORATION",
+      "target": "FLINT, MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    },
+    {
+      "source": "RICHARD DOSS",
+      "target": "OLYMPIA, WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    },
+    {
+      "source": "RICHARD DOSS",
+      "target": "EVERGREEN COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    },
+    {
+      "description": "Barker provided a start-up kit containing seeds, manure, and composters to gardeners in their second year",
+      "source": "BARKER",
+      "target": "START-UP KIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    },
+    {
+      "description": "The start-up kit includes seeds",
+      "source": "START-UP KIT",
+      "target": "SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    },
+    {
+      "description": "The start-up kit includes manure",
+      "source": "START-UP KIT",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    },
+    {
+      "description": "The start-up kit includes composters",
+      "source": "START-UP KIT",
+      "target": "COMPOSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_360"
+    }
+  ]
+}

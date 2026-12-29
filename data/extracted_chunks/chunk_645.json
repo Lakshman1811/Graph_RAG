@@ -1,0 +1,126 @@
+{
+  "entities": [
+    {
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION, LOCATION, FARM', 'Polyface Farm is a prominent sustainable farm located in Virginia, known for providing meat products to restaurants like Chipotle and running a successful Buying Club.",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION', 'Chipotle is a national restaurant chain that partnered with Polyface Farm to introduce locally sourced pork to its Charlottesville location.",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "PETRILLI",
+      "type": "PERSON', 'Petrilli is a manager or representative associated with Chipotle who worked on the rollout of Polyface meat.",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "SALATIN",
+      "type": "PERSON', 'Salatin is a representative of Polyface Farm who discusses the lessons learned from institutional food partnerships.",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "SHERI SALATIN",
+      "type": "PERSON', 'Sheri Salatin is the Buying Club manager for Polyface Farm, overseeing delivery parameters and customer engagement.",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "VIRGINIA",
+      "type": "LOCATION', 'Virginia is the state where Polyface Farm is located.",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "BUYING CLUB",
+      "type": "CONCEPT', 'A direct-to-consumer delivery service operated by Polyface Farm to distribute local farm products to surrounding communities.",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "POLYFACE MEAT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "POLYFACE PORK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "CHARLOTTESVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "ANNAPOLIS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_645"
+    },
+    {
+      "name": "WILLIAMSBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_645"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CHIPOTLE",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "SHERI SALATIN",
+      "target": "BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "POLYFACE FARM",
+      "target": "BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "POLYFACE FARM",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "CHIPOTLE",
+      "target": "POLYFACE MEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "CHIPOTLE",
+      "target": "CHARLOTTESVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "POLYFACE FARM",
+      "target": "ANNAPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    },
+    {
+      "source": "POLYFACE FARM",
+      "target": "WILLIAMSBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_645"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "name": "NORTH DAKOTA",
+      "type": "LOCATIONINCORRECT",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "State in the United States subject to extreme climate conditions and historical agricultural booms and busts",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Farmer's daughter who lived near Kensal and kept a diary documenting the climate and agricultural struggles",
+      "name": "ANN MARIE LOW",
+      "type": "PERSON",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Town in North Dakota near where Ann Marie Low lived",
+      "name": "KENSAL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Town located near Kensal in North Dakota",
+      "name": "GACKLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Severe weather events involving ice that destroyed most farmers' crops at the end of the summer of 1928",
+      "name": "HAILSTORMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Prolonged dry period starting after 1928 and lasting for a decade, causing severe agricultural crisis",
+      "name": "DROUGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Agricultural pests that swarmed North Dakota farms during the crisis years",
+      "name": "GRASSHOPPERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Severe storms bringing dust that drifted like snow and coated everything during the agricultural depression",
+      "name": "WINDSTORMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Farm machinery used by North Dakota farmers, which were sometimes mortgaged during lean years",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Agricultural yield and hayfields that flourished in wet years like 1928 and baked or blew away during the drought",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2467"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ann Marie Low lived near the town of Kensal",
+      "source": "ANN MARIE LOW",
+      "target": "KENSAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Kensal is located northeast of Gackle",
+      "source": "KENSAL",
+      "target": "GACKLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Ann Marie Low recorded observations about crops, weather, and climate in North Dakota",
+      "source": "ANN MARIE LOW",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Devastating hailstorms struck North Dakota and destroyed farmers' crops",
+      "source": "HAILSTORMS",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Drought conditions caused crops to bake in the fields and fail in North Dakota",
+      "source": "DROUGHT",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "North Dakota farmers suffered from swarms of grasshoppers during the agricultural calamities",
+      "source": "GRASSHOPPERS",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Unceasing windstorms brought dust across North Dakota",
+      "source": "WINDSTORMS",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    },
+    {
+      "description": "Farmers mortgaged their tractors during the lean years of the agricultural depression in North Dakota",
+      "source": "TRACTORS",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2467"
+    }
+  ]
+}

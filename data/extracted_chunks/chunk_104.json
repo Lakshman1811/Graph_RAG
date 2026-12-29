@@ -1,0 +1,152 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees moving through equipment during beekeeping operations",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Device used to clear bees from supers by allowing one-way passage",
+      "name": "PORTER BEE ESCAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Part of the beehive above the brood chamber where honey is stored",
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Device utilized for emptying bees from the super using a simple maze design",
+      "name": "TRIANGULAR ESCAPE BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "General term for a board with a bee escape or escape mechanism",
+      "name": "ESCAPE BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Tool used with a foul-smelling liquid to drive bees quickly from the super",
+      "name": "FUME BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Chemical agent used historically or commercially on fume boards to drive bees out of supers",
+      "name": "FOUL-SMELLING LIQUID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Acid commonly used in earlier years with fume boards",
+      "name": "CARBOLIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Commercial chemical preparations used today instead of carbolic acid to avoid tainting honey",
+      "name": "COMMERCIAL PREPARATIONS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "name": "NURSE BEES",
+      "type": "BEES",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_104"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_104"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Porter bee escape is used to allow bees to move down from the supers.",
+      "source": "PORTER BEE ESCAPE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Bees are located inside the supers and need to be cleared out using escape mechanisms.",
+      "source": "SUPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "The triangular escape board is used to empty bees from the super.",
+      "source": "TRIANGULAR ESCAPE BOARD",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "An escape board functions similarly to the Porter bee escape to provide a one-way passage for bees out of the super.",
+      "source": "ESCAPE BOARD",
+      "target": "PORTER BEE ESCAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "The fume board uses a foul-smelling liquid to drive bees out of the super.",
+      "source": "FUME BOARD",
+      "target": "FOUL-SMELLING LIQUID",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Carbolic acid was commonly used in earlier years with the fume board, known as the acid board.",
+      "source": "FUME BOARD",
+      "target": "CARBOLIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "description": "Commercial preparations are modern chemical alternatives used with fume boards instead of carbolic acid.",
+      "source": "FUME BOARD",
+      "target": "COMMERCIAL PREPARATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "source": "BROOD",
+      "target": "NURSE BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "source": "INNER COVER",
+      "target": "ESCAPE BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    },
+    {
+      "source": "COMMERCIAL PREPARATIONS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_104"
+    }
+  ]
+}

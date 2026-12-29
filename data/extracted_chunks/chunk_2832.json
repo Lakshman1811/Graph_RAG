@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Honey bee hybrid developed by Brother Adam in Great Britain",
+      "name": "BUCKFAST",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Monk who bred the Buckfast hybrid bee at Buckfast abbey",
+      "name": "BROTHER ADAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Abbey in Great Britain where Brother Adam worked",
+      "name": "BUCKFAST ABBEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Native British black bees used in developing the Buckfast hybrid",
+      "name": "APIS MELLIFERA MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Italian bees used in developing the Buckfast hybrid",
+      "name": "APIS MELLIFERA LIGUSTICA",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Technology used to maintain breeding stock for hybrid bees",
+      "name": "ARTIFICIAL INSEMINATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "One of the four readily available honey bee hybrids today",
+      "name": "MIDNITE",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "One of the four readily available honey bee hybrids today",
+      "name": "STARLINE",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "One of the four readily available honey bee hybrids today",
+      "name": "DOUBLE HYBRID",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "The most common race of honey bee found in the country",
+      "name": "ITALIAN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Caste of honey bee found in a hive",
+      "name": "WORKERS",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Caste of honey bee found in a hive",
+      "name": "DRONES",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Caste of honey bee found in a hive",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2832"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Brother Adam created the Buckfast hybrid bee at Buckfast abbey",
+      "source": "BROTHER ADAM",
+      "target": "BUCKFAST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Brother Adam was a monk at Buckfast abbey",
+      "source": "BROTHER ADAM",
+      "target": "BUCKFAST ABBEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "The Buckfast hybrid is derived from a cross of Apis mellifera mellifera and Italian bees",
+      "source": "BUCKFAST",
+      "target": "APIS MELLIFERA MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "The Buckfast hybrid is derived from a cross of native bees and Apis mellifera ligustica",
+      "source": "BUCKFAST",
+      "target": "APIS MELLIFERA LIGUSTICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Breeding stock for hybrid bees is maintained through artificial insemination",
+      "source": "ARTIFICIAL INSEMINATION",
+      "target": "BUCKFAST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Workers, drones, and queens are occupants and castes of the honey bee hive",
+      "source": "WORKERS",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2832"
+    },
+    {
+      "description": "Drones and workers share the hive ecosystem",
+      "source": "DRONES",
+      "target": "WORKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2832"
+    }
+  ]
+}

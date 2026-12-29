@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "American Foulbrood, a bacterial disease of honeybee brood whose strains have developed resistance due to antibiotic use.",
+      "name": "AFB",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Parasitic mites that infest honeybees and are affected by grease patties and essential oils.",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Microscopic mites that infest the trachea of honeybees, whose mobility is hindered by grease.",
+      "name": "TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "A mixture used in beehives to adversely affect the mobility of parasitic mites.",
+      "name": "GREASE PATTIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Plant-derived concentrated oils that can be toxic to mites and used for pest control in beehives.",
+      "name": "ESSENTIAL OILS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "A hive management tool used to catch mites that fall to the bottom of the hive.",
+      "name": "SCREENED BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "A saturated fat used as the base ingredient in grease patties.",
+      "name": "CRISCO VEGETABLE OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "A sweetener used in the preparation of grease patties.",
+      "name": "WHITE SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Natural sweetener that can be added in small amounts to grease patties.",
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Fruit trees affected by mites that can be treated with dormant oil.",
+      "name": "APPLE TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Oil with no noticeable scent or therapeutic qualities used as an effective treatment for apple tree mites.",
+      "name": "DORMANT OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3707"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grease patties are theorized to adversely affect the mobility of varroa mites.",
+      "source": "GREASE PATTIES",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Grease patties affect the mobility of tracheal mites.",
+      "source": "GREASE PATTIES",
+      "target": "TRACHEAL MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Combining grease patties with essential oils proves effective for varroa and tracheal mite control.",
+      "source": "ESSENTIAL OILS",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Essential oils toxic to mites increase the drop rate of mites to the bottom of the hive.",
+      "source": "ESSENTIAL OILS",
+      "target": "SCREENED BOTTOM BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Crisco vegetable oil is used as the saturated fat ingredient in the grease patty recipe.",
+      "source": "CRISCO VEGETABLE OIL",
+      "target": "GREASE PATTIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "White sugar is combined with saturated fat to form grease patties.",
+      "source": "WHITE SUGAR",
+      "target": "GREASE PATTIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3707"
+    },
+    {
+      "description": "Dormant oil is used as an effective treatment for mites on apple trees.",
+      "source": "DORMANT OIL",
+      "target": "APPLE TREE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3707"
+    }
+  ]
+}

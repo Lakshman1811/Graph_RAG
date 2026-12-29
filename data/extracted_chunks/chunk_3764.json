@@ -1,0 +1,42 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY/PRACTICEINGANIZATION/CONCEPT/DISEASE/CROP/CHEMICAL/LOCATION/PERSON/etc. - wait, category CONCEPT or TECHNOLOGY is best. Let us use CONCEPT/PRACTICE or just CONCEPT/TECHNOLOGY. Let us use TECHNOLOGY or CONCEPT. Let us use 'CONCEPT'. Wait, rule says 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. Let's use CONCEPT for beekeeping principles, or TECHNOLOGY for beekeeping practice. Let's use CONCEPT.'description': 'The practice of breeding and caring for honey bees, involving workshops, hives, and disease management.'",
+      "source_chunk": "chunk_3764"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP/ANIMAL/ORGANISM - wait, type 'CROP' or 'ORGANISM' (type is not strictly constrained to the list, but list gives examples like CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE). Let us use 'CROP' or 'ORGANISM'. Let us use 'CROP' since bees are livestock/agricultural organisms, or 'ORGANISM'. Let's use 'CROP'. Wait, let's use 'CROP'.",
+      "source_chunk": "chunk_3764"
+    },
+    {
+      "name": "BACILLUS LARVAE",
+      "type": "DISEASE/BACTERIA/ORGANISM - let us use 'DISEASE' or 'CHEMICAL' or 'ORGANISM'. Let's use 'DISEASE'.",
+      "source_chunk": "chunk_3764"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL/SUBSTANCE - let us use 'CHEMICAL'.",
+      "source_chunk": "chunk_3764"
+    },
+    {
+      "name": "BILL MELLVIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_3764"
+    },
+    {
+      "name": "ORGANIC BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3764"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPING",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3764"
+    }
+  ]
+}

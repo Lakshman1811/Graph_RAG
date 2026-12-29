@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "A sustainable farm involved in various agricultural partnerships and practices",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Beef cattle managed using rotational grazing methods on the farm",
+      "name": "POLYFACE BEEF COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Laying hens used for egg production by the new farmer",
+      "name": "LAYERS",
+      "type": "CROP",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Portable mobile chicken coops used for pastured poultry",
+      "name": "EGGOBILES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Protective structure used during winter for hens",
+      "name": "WINTER HOOP HOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "A prominent farmer, co-owner or manager associated with Polyface",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "A fast-food restaurant chain known for 'Food with Integrity' that sourced pork from Polyface",
+      "name": "CHIPOTLE MEXICAN GRILL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "CEO and founder of Chipotle",
+      "name": "STEVE ELLS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Northeast regional operations director for Chipotle",
+      "name": "PHIL PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Pork raised on pastures, supplied by Polyface to Chipotle",
+      "name": "PASTURE-RAISED PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_4165"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface pays for infrastructure and finances equipment for the new farmer",
+      "source": "POLYFACE",
+      "target": "EGGOBILES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Polyface invests in winter hoop houses and provides financing to the new farmer",
+      "source": "POLYFACE",
+      "target": "WINTER HOOP HOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Salatin emphasizes the agricultural philosophy and goal of healing the land at Polyface",
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Chipotle Mexican Grill began offering pork supplied by Polyface",
+      "source": "CHIPOTLE MEXICAN GRILL",
+      "target": "PASTURE-RAISED PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Steve Ells as CEO and founder thought Polyface was a perfect fit for Chipotle",
+      "source": "STEVE ELLS",
+      "target": "CHIPOTLE MEXICAN GRILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4165"
+    },
+    {
+      "description": "Phil Petrilli worked through logistical challenges between Chipotle and Polyface",
+      "source": "PHIL PETRILLI",
+      "target": "CHIPOTLE MEXICAN GRILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4165"
+    }
+  ]
+}

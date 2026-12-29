@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPINITY (CROP)",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "STRIP GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "STALL FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "DOG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_933"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_933"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIVESTOCK",
+      "target": "GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_933"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_933"
+    },
+    {
+      "source": "DOG",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_933"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "STRIP GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_933"
+    }
+  ]
+}

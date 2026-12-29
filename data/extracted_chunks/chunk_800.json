@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "The geographical region of Normandy, used as a reference point for grassland rest periods and agricultural practices.",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "The geographical region of Austria, providing data on grass rest periods via Professor Zürn.",
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "An expert whose quoted figures on Austrian grass rest periods are referenced in the text.",
+      "name": "PROFESSOR ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "Institutions tasked with studying grass growth figures as a function of soil and climate.",
+      "name": "GRASSLAND RESEARCH STATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "A grazing management strategy for grasslands supported by agriculturalists.",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "The duration of time allowed for grass to recover and grow between grazing rotations.",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_800"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Zürn provided data and figures regarding average rest periods for grass in Austria.",
+      "source": "PROFESSOR ZÜRN",
+      "target": "AUSTRIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "Normandy is associated with specific average rest periods and winter rest periods for grass.",
+      "source": "NORMANDY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "Austria, via Professor Zürn, is associated with average rest periods for grass.",
+      "source": "AUSTRIA",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_800"
+    },
+    {
+      "description": "Grassland Research Stations are tasked with studying the growth of grass as a function of soil and climate.",
+      "source": "GRASSLAND RESEARCH STATIONS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_800"
+    }
+  ]
+}

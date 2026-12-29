@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Pest that infests bee hives, causing damage to combs",
+      "name": "WAX MOTH",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Specific type of wax moth mentioned as a target of control",
+      "name": "GWM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Specific type of wax moth mentioned as a target of control",
+      "name": "LWM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Natural elements used to control wax moth without chemicals",
+      "name": "SUNLIGHT AND FRESH AIR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Insects responsible for maintaining the hive and controlling pests",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Structure used to house honey bee colonies",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Components of a bee hive used for storing honey and brood",
+      "name": "COMBS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3725"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sunlight and fresh air are used to control the damaging effects of the wax moth",
+      "source": "SUNLIGHT AND FRESH AIR",
+      "target": "WAX MOTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Bees act as the best form of control for the GWM and LWM by removing moths and larvae",
+      "source": "BEES",
+      "target": "GWM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Bees act as the best form of control for the GWM and LWM by removing moths and larvae",
+      "source": "BEES",
+      "target": "LWM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Wax moths infest and lay eggs in dark crevices deep within the hive",
+      "source": "WAX MOTH",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3725"
+    },
+    {
+      "description": "Adult moths are reluctant to lay eggs in combs that are exposed to light and fresh air",
+      "source": "WAX MOTH",
+      "target": "COMBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3725"
+    }
+  ]
+}

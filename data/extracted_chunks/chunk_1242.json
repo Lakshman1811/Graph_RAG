@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "SEEDS",
+      "type": "ORGANIZATION or PROGRAM",
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "name": "DIG",
+      "type": "ORGANIZATION or PROGRAM",
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "name": "FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "name": "SHIRLEY-EUSTIS HOUSE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "name": "ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "name": "URBAN LEARNING FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "name": "BLAST",
+      "type": "ORGANIZATION or PROGRAM",
+      "source_chunk": "chunk_1242"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SEEDS",
+      "target": "DIG",
+      "weight": 1.0,
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "source": "FOOD PROJECT",
+      "target": "URBAN LEARNING FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1242"
+    },
+    {
+      "source": "FOOD PROJECT",
+      "target": "BLAST",
+      "weight": 1.0,
+      "source_chunk": "chunk_1242"
+    }
+  ]
+}

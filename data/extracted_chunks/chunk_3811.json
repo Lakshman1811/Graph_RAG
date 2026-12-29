@@ -1,0 +1,141 @@
+{
+  "entities": [
+    {
+      "description": "A tool used by beekeepers to remove wax cappings from honeycomb areas that are hard to reach",
+      "name": "CAPPINGS SCRATCHER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "An alternate name for the cappings scratcher used in honey harvesting",
+      "name": "UNCAPPING FORK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "A blade used to remove wax cappings from honeycomb during honey harvesting",
+      "name": "UNCAPPING KNIFE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "A machine utilized to remove wax cappings from honeycomb",
+      "name": "UNCAPPING MACHINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Natural wax produced by honeybees, often mixed into honey during extraction",
+      "name": "BEESWAX",
+      "type": "CROP",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Fine powder collected by bees, found as debris during honey extraction",
+      "name": "POLLEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "A resinous mixture collected by honeybees, treated as debris in honey extraction",
+      "name": "PROPOLIS",
+      "type": "CROP",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "The sweet food made by bees, the primary product of discussion in harvesting and labeling",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "A tool used to filter out beeswax, pollen, and propolis from honey without heat",
+      "name": "SCREEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "A tool used as an alternative to a screen for filtering honey",
+      "name": "SIEVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Preferred equipment used when harvesting large amounts of honey to allow foreign debris to rise to the surface",
+      "name": "SETTLING TANKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Regulatory program that separates organic foods into categories and dictates labeling requirements",
+      "name": "NATIONAL ORGANIC PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3811"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The cappings scratcher is also known as an uncapping fork",
+      "source": "CAPPINGS SCRATCHER",
+      "target": "UNCAPPING FORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Both the cappings scratcher and uncapping fork are used to remove wax cappings from areas of comb",
+      "source": "CAPPINGS SCRATCHER",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Beeswax, pollen, and propolis get into the honey during the extraction process",
+      "source": "BEESWAX",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Pollen gets into the honey during extraction",
+      "source": "POLLEN",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Propolis gets into the honey during extraction",
+      "source": "PROPOLIS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "A screen or sieve can be used to remove beeswax, pollen, and propolis from honey",
+      "source": "SCREEN",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "A sieve can be used to remove beeswax, pollen, and propolis from honey",
+      "source": "SIEVE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "Settling tanks are used when harvesting large amounts of honey to make the final product presentable",
+      "source": "SETTLING TANKS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    },
+    {
+      "description": "The National Organic Program sets labeling requirements for organic products including honey",
+      "source": "NATIONAL ORGANIC PROGRAM",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3811"
+    }
+  ]
+}

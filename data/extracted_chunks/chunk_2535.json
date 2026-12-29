@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "name": "ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "name": "CRUDE PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "name": "KJEHLDAHL NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "name": "LINEHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2535"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ZÜRN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "source": "ZÜRN",
+      "target": "CRUDE PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "source": "ZÜRN",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2535"
+    },
+    {
+      "source": "LINEHAN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2535"
+    }
+  ]
+}

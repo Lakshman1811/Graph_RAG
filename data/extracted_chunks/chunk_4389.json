@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "USDA KITCHEN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4389"
+    },
+    {
+      "name": "WALNUTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4389"
+    },
+    {
+      "name": "PECANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4389"
+    },
+    {
+      "name": "PROCESSING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4389"
+    },
+    {
+      "name": "RAW COMMODITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4389"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROCESSING",
+      "target": "RAW COMMODITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4389"
+    },
+    {
+      "source": "WALNUTS",
+      "target": "PROCESSING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4389"
+    },
+    {
+      "source": "PECANS",
+      "target": "PROCESSING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4389"
+    }
+  ]
+}

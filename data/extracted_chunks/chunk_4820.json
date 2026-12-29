@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "A fenced area of land used for grazing livestock",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "A collection of livestock managed together for grazing",
+      "name": "HERD GROUP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "The measure of animals present on a specific area of land at a given time",
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "The duration during which a single group of animals grazes a specific paddock",
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "The total duration during which a paddock is grazed by all animal groups combined during a rotation",
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "The time interval between grazing passages when forage is allowed to recover",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "Vegetation grown in paddocks intended for livestock consumption",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4820"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Herd groups graze upon specific paddocks during rotational management",
+      "source": "HERD GROUP",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "Stocking density is determined by the number of animals and the area of the paddock being grazed",
+      "source": "STOCKING DENSITY",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "The period of stay measures the time a group spends grazing a paddock",
+      "source": "PERIOD OF STAY",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "The period of occupation aggregates the time all groups spend on a paddock",
+      "source": "PERIOD OF OCCUPATION",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4820"
+    },
+    {
+      "description": "Rest period is the time grass is left ungrazed between successive grazing passages on a paddock",
+      "source": "REST PERIOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4820"
+    }
+  ]
+}

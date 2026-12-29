@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Toxic heavy metal found in contaminated soils",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Organic matter used in raised beds to neutralize soil pH and bind heavy metals",
+      "name": "COMPOST",
+      "type": "AGRICULTURAL INPUT",
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Gardening technique using frames to limit plant exposure to contaminated ground soil",
+      "name": "RAISED BEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Location in California with a thriving social justice and urban farming movement",
+      "name": "WEST OAKLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Community-based group working to build and support a local food system and social fabric in West Oakland",
+      "name": "PEOPLE'S GROCERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Executive director of People's Grocery",
+      "name": "NIKKI HENDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Program by People's Grocery focused on leadership development and community health",
+      "name": "GROWING JUSTICE INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Historic location in West Oakland where People's Grocery operates a microfarm and greenhouse",
+      "name": "CALIFORNIA HOTEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1164"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Compost binds with lead in the soil, making it less bio-available to plants",
+      "source": "COMPOST",
+      "target": "LEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Raised beds are used to limit plants' exposure to lead-contaminated soil",
+      "source": "RAISED BEDS",
+      "target": "LEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "People's Grocery is located and operates in West Oakland",
+      "source": "PEOPLE'S GROCERY",
+      "target": "WEST OAKLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "Nikki Henderson serves as the executive director of People's Grocery",
+      "source": "NIKKI HENDERSON",
+      "target": "PEOPLE'S GROCERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "The Growing Justice Institute is an initiative established by People's Grocery",
+      "source": "PEOPLE'S GROCERY",
+      "target": "GROWING JUSTICE INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1164"
+    },
+    {
+      "description": "People's Grocery operates a microfarm and greenhouse in the parking lot behind the California Hotel",
+      "source": "PEOPLE'S GROCERY",
+      "target": "CALIFORNIA HOTEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1164"
+    }
+  ]
+}

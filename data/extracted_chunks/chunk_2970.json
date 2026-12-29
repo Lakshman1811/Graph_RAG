@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "MARKET GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "name": "GROWING FOR MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "name": "INTERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "name": "CROP ENTERPRISE BUDGET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "name": "STALE SEEDBED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "name": "CATERPILLAR TUNNEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "name": "COMMERCIAL HORTICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2970"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GROWING FOR MARKET",
+      "target": "MARKET GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "source": "INTERNET",
+      "target": "GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2970"
+    },
+    {
+      "source": "MARKET GARDENING",
+      "target": "COMMERCIAL HORTICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2970"
+    }
+  ]
+}

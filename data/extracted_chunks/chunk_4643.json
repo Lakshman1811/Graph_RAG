@@ -1,0 +1,218 @@
+{
+  "entities": [
+    {
+      "name": "FARM",
+      "type": "LOCATION, CONCEPT",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "DAIRY FARMS",
+      "type": "ORGANIZATION, CONCEPT",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "GRASS-BASED DAIRIES",
+      "type": "ORGANIZATION, CONCEPT",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "SEASONAL DAIRYING",
+      "type": "TECHNOLOGY, CONCEPT",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "HOG LOT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "FEEDER PIGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "VEGETABLE CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "SWINE HANDBOOK OF HOUSING AND EQUIPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "HOG MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "ANNUAL RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL, CONCEPT",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "CORNFIELDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "POULTRY",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "SHEEP",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "name": "HAY FIELD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4643"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRASS-BASED DAIRIES",
+      "target": "DAIRY FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "SEASONAL DAIRYING",
+      "target": "DAIRY FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "FEEDER PIGS",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "FEEDER PIGS",
+      "target": "VEGETABLE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "FEEDER PIGS",
+      "target": "HOG MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "SWINE HANDBOOK OF HOUSING AND EQUIPMENT",
+      "target": "HOG MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "HOG MANURE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "HOG MANURE",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "HOG MANURE",
+      "target": "POTASSIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "ANNUAL RYEGRASS",
+      "target": "VEGETABLE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "HAIRY VETCH",
+      "target": "VEGETABLE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "ANNUAL RYEGRASS",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "HAIRY VETCH",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "POULTRY",
+      "target": "FEEDER PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "SHEEP",
+      "target": "FEEDER PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "CATTLE",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    },
+    {
+      "source": "SHEEP",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4643"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Government department that enforces organic standards and authorizes certification agencies.",
+      "name": "UNITED STATES DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3563"
+    },
+    {
+      "description": "Program under the USDA working on national regulations for apiculture.",
+      "name": "USDA NATIONAL ORGANIC PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3563"
+    },
+    {
+      "description": "Insects that require diverse flowering plants, nectar, and pollen for nutrition.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3563"
+    },
+    {
+      "description": "Location in New York State where pussy willows flowered early during an unusual winter.",
+      "name": "NEW YORK STATE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3563"
+    },
+    {
+      "description": "Plant species that provide early spring pollen but whose bloom cycles can be disrupted by weather fluctuations.",
+      "name": "PUSSY WILLOW",
+      "type": "CROP",
+      "source_chunk": "chunk_3563"
+    },
+    {
+      "description": "Hardware and housing used for beekeeping, including hives and frames.",
+      "name": "HIVE EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3563"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The USDA enforces organic standards that govern apiary and foraging locations through various agencies.",
+      "source": "UNITED STATES DEPARTMENT OF AGRICULTURE",
+      "target": "USDA NATIONAL ORGANIC PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3563"
+    },
+    {
+      "description": "Pussy willows serve as a critical source of early spring pollen for honey bees in regions like New York State.",
+      "source": "PUSSY WILLOW",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3563"
+    },
+    {
+      "description": "Pussy willow blooms were observed flowering early in March in New York State due to mild winter temperatures.",
+      "source": "NEW YORK STATE",
+      "target": "PUSSY WILLOW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3563"
+    }
+  ]
+}

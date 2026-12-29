@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "TBH",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "Top bar hive management practices and techniques",
+      "name": "TOP BAR HIVE MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "A standard beehive type that typically uses full sheets of foundation",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "Material used to guide bees in comb building",
+      "name": "BEESWAX FOUNDATION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "A device used to divide the hive and restrict colony access",
+      "name": "FOLLOWER BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "Unwanted comb built across multiple bars in a hive",
+      "name": "CROSS-COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3578"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers work on developing an extractor specifically for combs from a TBH",
+      "source": "TBH",
+      "target": "EXTRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "Top bar beekeepers utilize the shape of the top bar instead of using foundation",
+      "source": "TOP BAR HIVE MANAGEMENT",
+      "target": "BEESWAX FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "A follower board is used in TBHs to reduce cross-comb problems",
+      "source": "FOLLOWER BOARD",
+      "target": "TBH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3578"
+    },
+    {
+      "description": "Using a follower board helps in limiting cross-comb production in TBHs",
+      "source": "FOLLOWER BOARD",
+      "target": "CROSS-COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3578"
+    }
+  ]
+}

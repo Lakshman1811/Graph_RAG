@@ -1,0 +1,110 @@
+{
+  "chunk_id": "chunk_1269",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "OBESITY TASK FORCE",
+      "type": "ORGANIZATION",
+      "description": "An organization working with cafeteria staff on nutrition strategies and fresh food implementation before the school year starts.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "MARTY",
+      "type": "PERSON",
+      "description": "An individual reporting on the county school system requirements, JVUF's training program, and the food system.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "JVUF",
+      "type": "ORGANIZATION",
+      "description": "An organization whose training program was made mandatory for all school cafeteria workers and that focuses on Farm to School initiatives.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "BENJAMIN CHRISINGER",
+      "type": "PERSON",
+      "description": "A researcher who conducted research for the Farm to College Movements section.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "description": "An initiative focused on bringing healthy, local, fresh food into school cafeterias and integrating nutrition into education.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "FARM TO COLLEGE",
+      "type": "CONCEPT",
+      "description": "Movements on college campuses focused on increasing locally grown food, creating campus gardens, and promoting sustainability.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "CAFETERIA STAFF",
+      "type": "ORGANIZATION",
+      "description": "School food service workers who participated in nutrition training programs.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "HEALTHY, LOCAL, FRESH FOOD",
+      "type": "PRODUCT",
+      "description": "Locally sourced and fresh food items brought into school cafeterias through Farm to School initiatives.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "COLLEGE CAMPUSES",
+      "type": "LOCATION",
+      "description": "Centers for experimentation and transformation experiencing student and faculty interest in food-related issues.",
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "name": "OBESITY EPIDEMIC",
+      "type": "PEST_DISEASE",
+      "description": "Public health concern related to weight gain and malnourishment on college campuses.",
+      "source_chunk": "chunk_1269"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MARTY",
+      "target": "JVUF",
+      "description": "Marty reports on JVUF's training program and its impact on school cafeteria workers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "source": "JVUF",
+      "target": "FARM TO SCHOOL",
+      "description": "JVUF operates as part of its Farm to School focus to bring local food into school cafeterias.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "source": "BENJAMIN CHRISINGER",
+      "target": "FARM TO COLLEGE",
+      "description": "Benjamin Chrisinger conducted research for the Farm to College Movements section.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "source": "OBESITY TASK FORCE",
+      "target": "CAFETERIA STAFF",
+      "description": "The Obesity Task Force works with cafeteria staff to train them in serving fresh foods and decreasing fat and salt usage.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "source": "JVUF",
+      "target": "HEALTHY, LOCAL, FRESH FOOD",
+      "description": "JVUF works to bring healthy, local, fresh food into school cafeterias as part of its Farm to School focus.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1269"
+    },
+    {
+      "source": "COLLEGE CAMPUSES",
+      "target": "OBESITY EPIDEMIC",
+      "description": "College campuses experience issues related to the burgeoning obesity epidemic among students.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1269"
+    }
+  ]
+}

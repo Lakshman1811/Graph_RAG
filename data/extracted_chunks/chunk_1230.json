@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "An organization offering a training course for prospective farmers in western Massachusetts",
+      "name": "RAÍCES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "A region in Massachusetts where Raíces operates and training takes place",
+      "name": "WESTERN MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "A farm plot location where high-scoring farmers are eligible to farm",
+      "name": "LA FINCA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "A representative or associated person of Raíces mentioned in the text",
+      "name": "ANDALUZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "A long-standing community nonprofit focused on food in Holyoke with a nearly 20-year tenure",
+      "name": "NUESTRAS RAÍCES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "Center for Creative Community Development, a research center that evaluated the economic impact of Nuestras Raíces",
+      "name": "C3D",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "The city where Nuestras Raíces operates and generates economic impacts",
+      "name": "HOLYOKE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "An organization on a mission to green St. Louis, stabilize neighborhoods, and combat homelessness since 1984",
+      "name": "GATEWAY GREENING",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "The city targeted by Gateway Greening for neighborhood stabilization and greening",
+      "name": "ST. LOUIS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1230"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Raíces offers a training course in western Massachusetts for prospective farmers",
+      "source": "RAÍCES",
+      "target": "WESTERN MASSACHUSETTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "Farmers who receive a high score in the Raíces course are eligible for a plot at La Finca",
+      "source": "RAÍCES",
+      "target": "LA FINCA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "Andaluz provides commentary on the success rate and graduation numbers of the Raíces training course",
+      "source": "ANDALUZ",
+      "target": "RAÍCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "C3D conducted a study on Nuestras Raíces, concluding it has a major annual economic impact on the community",
+      "source": "C3D",
+      "target": "NUESTRAS RAÍCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "Nuestras Raíces creates measurable positive economic impacts for the city of Holyoke",
+      "source": "NUESTRAS RAÍCES",
+      "target": "HOLYOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1230"
+    },
+    {
+      "description": "Gateway Greening has been working to green St. Louis and stabilize its neighborhoods since 1984",
+      "source": "GATEWAY GREENING",
+      "target": "ST. LOUIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1230"
+    }
+  ]
+}

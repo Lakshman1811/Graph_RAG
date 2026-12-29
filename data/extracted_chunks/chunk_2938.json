@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Adult female mites that parasitize honey bees, going through a specific life cycle within beehives",
+      "name": "VARROA MITE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "Host insects for the Varroa mite, including drone and worker castes",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "The western honey bee species that serves as a host for Varroa mites",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "A specific African race of honey bee with shorter development time",
+      "name": "A.M. SCUTELLATA",
+      "type": "CROP",
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "The Cape bee race of honey bee with shorter development time",
+      "name": "A.M. CAPENSIS",
+      "type": "CROP",
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "Blood-like fluid of bees that Varroa mites feed on",
+      "name": "HEMOLYMPH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "Cell in the beehive where bee larvae develop and mites reproduce",
+      "name": "BROOD CELL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "Damage and death of bee colonies caused by mite infestations",
+      "name": "COLONY MORTALITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2938"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites parasitize honey bees, feeding on hemolymph and reproducing within brood cells",
+      "source": "VARROA MITE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "Apis mellifera races act as good hosts for the Varroa mite due to their pupal development time",
+      "source": "APIS MELLIFERA",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "A.m. scutellata has a shorter development time which restricts mite maturation",
+      "source": "A.M. SCUTELLATA",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "A.m. capensis features a shorter development time resulting in fewer mature mites",
+      "source": "A.M. CAPENSIS",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "Varroa mites feed on adult bees by sucking hemolymph",
+      "source": "VARROA MITE",
+      "target": "HEMOLYMPH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2938"
+    },
+    {
+      "description": "Varroa mite infestations lead to colony damage and mortality",
+      "source": "VARROA MITE",
+      "target": "COLONY MORTALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2938"
+    }
+  ]
+}

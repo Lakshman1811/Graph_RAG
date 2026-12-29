@@ -1,0 +1,117 @@
+{
+  "entities": [
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Natural method of breaking up hardpan and improving soil structure",
+      "name": "SUBSOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Biological process of incorporating atmospheric nitrogen into compounds usable by plants",
+      "name": "NITROGEN FIXATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Artificial substances used for fertilization, whose use should be preceded by natural methods",
+      "name": "CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Agricultural produce grown in zones surrounding towns and cities",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Agricultural produce grown near towns and cities to feed the population",
+      "name": "FRUIT",
+      "type": "CROP",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Agricultural produce produced in agricultural zones round towns and cities",
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Dark organic material in soil formed by the decomposition of plant and animal matter",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Agricultural material brought in from outside to supplement town wastes for humus manufacture",
+      "name": "BALED STRAW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Urban refuse that can be converted into compost instead of being buried or burnt",
+      "name": "DUSTBIN REFUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Untreated sewage from mains used as an activator to convert urban wastes into compost",
+      "name": "CRUDE SEWAGE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Solid matter settled from sewage, used as a powder substitute for animal activators",
+      "name": "SLUDGE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Country where successful nation-wide organization for converting town and city wastes is in operation",
+      "name": "SOUTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Contributor who provided an account of waste conversion in South Africa",
+      "name": "MR. J. P. J. VAN VUREN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3405"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Crude sewage acts as an activator to turn dustbin refuse and baled straw into compost",
+      "source": "CRUDE SEWAGE",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Sludge dried into powder can be used as a substitute for animal activators to activate vegetable wastes into compost",
+      "source": "SLUDGE",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Mr. J. P. J. van Vuren contributed an account regarding the waste conversion organization in South Africa",
+      "source": "MR. J. P. J. VAN VUREN",
+      "target": "SOUTH AFRICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3405"
+    },
+    {
+      "description": "Baled straw is brought in from outside to supplement town wastes for conversion into humus",
+      "source": "BALED STRAW",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3405"
+    }
+  ]
+}

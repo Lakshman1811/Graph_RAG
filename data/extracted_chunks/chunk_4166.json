@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Northeast regional operations director for Chipotle",
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Major fast-casual restaurant chain seeking to localize food sources",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Sustainable farm supplying pasture-raised pork to Chipotle",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Farmer at Polyface who collaborated with Chipotle",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Head chef at Chipotle who adjusted recipes for Polyface pork",
+      "name": "JOEL HOLLAND",
+      "type": "PERSON",
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Founder and original recipe creator for Chipotle",
+      "name": "STEVE ELLS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Staff member in Chipotle's purchasing department who solved transportation temperature issues",
+      "name": "HEIDI WEDERQUIST",
+      "type": "PERSON",
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Microchip thermometers used to audit and record transport temperature of meat",
+      "name": "TEMPERATURE LOG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4166"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Petrilli works as the northeast regional operations director for Chipotle",
+      "source": "PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Petrilli traveled to Polyface frequently to work out a supply system",
+      "source": "PETRILLI",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Chipotle partnered with Polyface to source pasture-raised pork",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Joel Salatin is a farmer at Polyface who collaborated with Chipotle",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Joel Holland visited Charlottesville to adjust Steve Ells's original recipe for Chipotle",
+      "source": "JOEL HOLLAND",
+      "target": "STEVE ELLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Heidi Wederquist developed the temperature log solution for transporting meat to Chipotle",
+      "source": "HEIDI WEDERQUIST",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4166"
+    },
+    {
+      "description": "Temperature logs are used during the transportation of meat to ensure safety",
+      "source": "TEMPERATURE LOG",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4166"
+    }
+  ]
+}

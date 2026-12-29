@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "SULLIVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "name": "BRUSSELS SPROUTS",
+      "type": "CROP",
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "name": "FRUITS AND VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "name": "PORTLAND, OREGON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "name": "DEBRA LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "name": "SCHOOL GARDEN PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "name": "SCHOOL GARDEN COMMITTEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1262"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SULLIVAN",
+      "target": "BRUSSELS SPROUTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "source": "GROWING GARDENS",
+      "target": "PORTLAND, OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "source": "DEBRA LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "source": "GROWING GARDENS",
+      "target": "SCHOOL GARDEN PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1262"
+    },
+    {
+      "source": "SCHOOL GARDEN COMMITTEE",
+      "target": "SCHOOL GARDEN PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1262"
+    }
+  ]
+}

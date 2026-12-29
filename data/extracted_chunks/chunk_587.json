@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "HOPI CORN",
+      "type": "CROP dakota corn variety used by Hopi people planted deep in sandy soil",
+      "source_chunk": "chunk_587"
+    },
+    {
+      "name": "LUTHER",
+      "type": "PERSON village elder near 80 years old working in the fields",
+      "source_chunk": "chunk_587"
+    },
+    {
+      "name": "CARL",
+      "type": "PERSON farmer and son of Luther discussing farming and climate changes",
+      "source_chunk": "chunk_587"
+    },
+    {
+      "name": "MARIE",
+      "type": "PERSON Hopi community member discussing the cultural importance of corn",
+      "source_chunk": "chunk_587"
+    },
+    {
+      "name": "RODENTS AND SQUIRRELS",
+      "type": "CONCEPT agricultural pests causing damage to the cornfields",
+      "source_chunk": "chunk_587"
+    },
+    {
+      "name": "CHICKEN WIRE",
+      "type": "TECHNOLOGY barrier erected around the field to keep out rodents and squirrels",
+      "source_chunk": "chunk_587"
+    },
+    {
+      "name": "BLACK BIRD WITH AN ORANGE SPOT",
+      "type": "DISEASE or pest harming other farmers' crops",
+      "source_chunk": "chunk_587"
+    },
+    {
+      "name": "JACKRABBIT",
+      "type": "CONCEPT wildlife that used to be part of the local diet",
+      "source_chunk": "chunk_587"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LUTHER",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_587"
+    },
+    {
+      "source": "CARL",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_587"
+    },
+    {
+      "source": "RODENTS AND SQUIRRELS",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_587"
+    },
+    {
+      "source": "CHICKEN WIRE",
+      "target": "RODENTS AND SQUIRRELS",
+      "weight": 1.0,
+      "source_chunk": "chunk_587"
+    },
+    {
+      "source": "MARIE",
+      "target": "HOPI CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_587"
+    }
+  ]
+}

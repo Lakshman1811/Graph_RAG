@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "MITICUR",
+      "type": "TECHNOLOGY::PESTICIDE::TREATMENT::CHEMICAL::ORGANIZATION::PERSON::LOCATION::CONCEPT::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::DISEASE::CROP::Type string corrected for schema standard: CHEMICAL",
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Parasitic pests that affect honey bee colonies and are targeted by treatments like Miticur and menthol.",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "A medication used to treat bees, requiring warm weather conditions for application.",
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Insects kept in hives, which are treated for mites and whose honey is protected from contamination.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Specific types of mites that affect bees and sparked discussions around restricting bee movement.",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Alcohol used to immerse and preserve bee samples for mite diagnosis.",
+      "name": "ALCOHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2936"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miticur is applied to hives to kill mites.",
+      "source": "MITICUR",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Menthol is used as a treatment on bees to manage mite populations during warm weather.",
+      "source": "MENTHOL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Bees are sampled and immersed in alcohol for mite diagnosis.",
+      "source": "BEES",
+      "target": "ALCOHOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Tracheal mites are a specific type of mite affecting bees.",
+      "source": "TRACHEAL MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2936"
+    },
+    {
+      "description": "Miticur is a chemical medication applied to hives containing bees.",
+      "source": "MITICUR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2936"
+    }
+  ]
+}

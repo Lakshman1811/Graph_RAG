@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Livestock that graze on pastures, causing potential damage such as trampling and eating immature grass",
+      "name": "GRAZING ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "Agricultural land used for grazing livestock, subject to potential damage by animals",
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "Plant material consumed by grazing animals, subject to re-growth issues if eaten prematurely",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "Organic fertilizer produced by livestock, useful for agricultural purposes",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "The practice of feeding livestock with freshly cut grass in a stall rather than letting them graze",
+      "name": "GREEN FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "Universal scientific and management principles governing how pastures should be grazed efficiently",
+      "name": "UNIVERSAL LAWS OF RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "Researcher whose measurements translated historical observations on grass consumption into figures",
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "The continuous and unrestricted grazing method that can lead to faults rectified by rational management",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_979"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grazing animals cause harm to the pasture by eating grass prematurely, trampling, and creating uneven surfaces",
+      "source": "GRAZING ANIMALS",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "Grazing animals consume grass before it is mature, which retards its re-growth",
+      "source": "GRAZING ANIMALS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_979"
+    },
+    {
+      "description": "Green feeding in the stall increases the supply of manure compared to traditional grazing methods",
+      "source": "GREEN FEEDING",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_979"
+    }
+  ]
+}

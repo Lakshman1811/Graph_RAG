@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Natural geological processes involving the breakdown of rocks at the Earth's surface",
+      "name": "WEATHERING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "The geological process of wearing away or rearranging rock and soil forms",
+      "name": "DENUDATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "The degradation and loss of fertile topsoil caused by natural or human factors",
+      "name": "SOIL EROSION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "Microscopic organisms living in the soil that feed on humus and produce cementing substances",
+      "name": "SOIL BACTERIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "Organic matter in the soil that provides nourishment for bacterial life",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "A binding substance produced by soil bacteria that aggregates mineral particles into compound soil particles",
+      "name": "BACTERIAL CEMENT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "A structural unit of soil formed by mineral fragments bound together by bacterial cement",
+      "name": "COMPOUND SOIL PARTICLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "A condition of the soil characterized by a lack of nutrients and productivity, preceding soil erosion",
+      "name": "INFERTILITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3283"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Humus provides the food source necessary to sustain the population of soil bacteria",
+      "source": "HUMUS",
+      "target": "SOIL BACTERIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "Soil bacteria produce the cementing substance required for soil aggregation",
+      "source": "SOIL BACTERIA",
+      "target": "BACTERIAL CEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "Bacterial cement binds mineral fragments together to form compound soil particles",
+      "source": "BACTERIAL CEMENT",
+      "target": "COMPOUND SOIL PARTICLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "Infertility acts as the precursor condition that always precedes soil erosion",
+      "source": "INFERTILITY",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3283"
+    },
+    {
+      "description": "Weathering and denudation are widespread natural processes that generate mineral fragments for soil",
+      "source": "WEATHERING",
+      "target": "DENUDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3283"
+    }
+  ]
+}

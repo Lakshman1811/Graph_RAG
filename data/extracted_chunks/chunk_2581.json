@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "A tool used for cutting grass, referenced in the text to illustrate the challenges of harvesting long grass.",
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "An animal that grazes on grass, used as a biological comparison for harvesting efficiency.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "A fictional or allegorical union representing cows and their grazing limitations.",
+      "name": "UNION OF COWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "A researcher who carried out pioneer investigations on grass harvesting by cattle in 1942-43.",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "A researcher who conducted observations in Scotland regarding grass quantities harvested by cattle.",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "A researcher who made observations at the Hohenheim Institute in Germany regarding grass harvested by different breeds of cows.",
+      "name": "SCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "An agricultural research institution in Germany where Schmidt and other researchers measured grass harvesting quantities.",
+      "name": "HOHENHEIM INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "Researchers who conducted a recent study at the Hohenheim Institute on cow weight and fresh grass gathering.",
+      "name": "MEHNER AND GRABISCH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2581"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Johnstone-Wallace carried out pioneer investigations on the quantities of grass harvested by cattle.",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "Waite conducted observations in Scotland measuring the average results of grass harvested by cattle.",
+      "source": "WAITE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "Schmidt measured the quantities of grass harvested by different breeds of cows at the Hohenheim Institute.",
+      "source": "SCHMIDT",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "Schmidt measured the quantities of fresh grass harvested by three different breeds of cows.",
+      "source": "SCHMIDT",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "Mehner and Grabisch conducted a study at the Hohenheim Institute measuring fresh grass gathered by cows.",
+      "source": "MEHNER AND GRABISCH",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2581"
+    },
+    {
+      "description": "Mehner and Grabisch found that cows weighing approximately 8 cwt. gathered about 88 lb. of fresh grass.",
+      "source": "MEHNER AND GRABISCH",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2581"
+    }
+  ]
+}

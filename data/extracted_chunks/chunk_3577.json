@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "TBH",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "description": "A standard traditional beehive design with strict dimension requirements based on bee space.",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "name": "FOLLOWER BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "name": "BEESWAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "name": "PATHOGEN",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3577"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Follower boards are used in hives like the TBH to adjust the size of the cavity and accommodate a feeder.",
+      "source": "FOLLOWER BOARD",
+      "target": "TBH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "description": "Feeders are placed inside the hive with follower boards to provide feed to the bees.",
+      "source": "FEEDER",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3577"
+    },
+    {
+      "description": "Regular removal and replacement of comb helps reduce pathogen and chemical buildup in beeswax.",
+      "source": "PATHOGEN",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3577"
+    }
+  ]
+}

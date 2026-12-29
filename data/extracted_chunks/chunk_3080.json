@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "ELECTRIC HEAT MAT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "PROPAGATION MAT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "MOLDED BLACK POLYSTYRENE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "RIGID PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "CHANNEL TRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "PLUG TRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "ACRYLIC DOME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "DAMPING-OFF",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "name": "SEED GERMINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3080"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC HEAT MAT",
+      "target": "PROPAGATION MAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "source": "CHANNEL TRAY",
+      "target": "SEED GERMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "source": "CHANNEL TRAY",
+      "target": "DAMPING-OFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "source": "PLUG TRAY",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3080"
+    },
+    {
+      "source": "PLUG TRAY",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3080"
+    }
+  ]
+}

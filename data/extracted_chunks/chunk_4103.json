@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "A family-based agricultural co-op and community farm working to restore American Indian farming traditions",
+      "name": "NORTH LEUPP FAMILY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4103"
+    },
+    {
+      "description": "Manager of the North Leupp Family Farm in 2009 and landscape architect by training",
+      "name": "STACEY JENSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4103"
+    },
+    {
+      "description": "Aquifer that feeds the well used by the farm for irrigation",
+      "name": "COCONINO AQUIFER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4103"
+    },
+    {
+      "description": "River in whose flood plains the North Leupp Family Farm is situated",
+      "name": "LITTLE COLORADO RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4103"
+    },
+    {
+      "description": "Irrigation technology used by the farm to water crops down each row",
+      "name": "SURFACE DRIP-LINE IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4103"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Stacey Jensen serves as the manager of the North Leupp Family Farm",
+      "source": "STACEY JENSEN",
+      "target": "NORTH LEUPP FAMILY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4103"
+    },
+    {
+      "description": "The North Leupp Family Farm is situated in the flood plains of the Little Colorado River",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "LITTLE COLORADO RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4103"
+    },
+    {
+      "description": "The North Leupp Family Farm uses a well fed by the Coconino Aquifer for irrigation",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "COCONINO AQUIFER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4103"
+    },
+    {
+      "description": "The North Leupp Family Farm utilizes surface drip-line irrigation to water crops",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "SURFACE DRIP-LINE IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4103"
+    }
+  ]
+}

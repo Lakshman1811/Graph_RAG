@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Measures used to evaluate farm economics and performance",
+      "name": "COST OF PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Poultry product sold directly to consumers and local businesses",
+      "name": "FRESH BROWN EGGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Financial planning tool utilizing 5-year averages",
+      "name": "CASH FLOW BUDGET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Uncertainties and hazards impacting agricultural profitability such as weather, prices, and diseases",
+      "name": "AGRICULTURAL RISKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Strategy of selling products directly to consumers to increase profits",
+      "name": "DIRECT MARKETING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Agricultural practice of building soil health through various conservation methods",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Plants grown to cover the soil and improve its fertility and structure",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Plant material plowed under to improve soil fertility",
+      "name": "GREEN MANURES",
+      "type": "CROP",
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Farm animals integrated into farming operations to help manage fertility and production",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1873"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Direct marketing helps farmers reduce agricultural risks by securing reliable revenue streams",
+      "source": "DIRECT MARKETING",
+      "target": "AGRICULTURAL RISKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Cover crops are utilized as a method to build and maintain soil fertility",
+      "source": "COVER CROPS",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Green manures are used to improve and build soil fertility",
+      "source": "GREEN MANURES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1873"
+    },
+    {
+      "description": "Livestock integration is used as a technique to build soil fertility",
+      "source": "LIVESTOCK",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1873"
+    }
+  ]
+}

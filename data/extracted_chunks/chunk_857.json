@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "FINISTERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "ELORN VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "AGRICULTURAL ADVISORS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "BRETON FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "BULLOCKS",
+      "type": "CROP",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "SOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_857"
+    },
+    {
+      "name": "GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_857"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FINISTERE",
+      "target": "ELORN VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    },
+    {
+      "source": "ELORN VALLEY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    },
+    {
+      "source": "AGRICULTURAL ADVISORS",
+      "target": "BRETON FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    },
+    {
+      "source": "BRETON FARMERS",
+      "target": "SOILING",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    },
+    {
+      "source": "BRETON FARMERS",
+      "target": "GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    },
+    {
+      "source": "SOILING",
+      "target": "BULLOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    },
+    {
+      "source": "SOILING",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "FINISTERE",
+      "weight": 1.0,
+      "source_chunk": "chunk_857"
+    }
+  ]
+}

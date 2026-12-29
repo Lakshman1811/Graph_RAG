@@ -1,0 +1,169 @@
+{
+  "chunk_id": "chunk_4004",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "CORBOY",
+      "type": "PERSON",
+      "description": "A firm believer in learning by doing who keeps bees, leads Greensgrow, and advocates for fresh and nutritious food access for all people.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "BEE",
+      "type": "ANIMAL",
+      "description": "Insects kept by Corboy that feed on urban plants like clover and trees to produce delicious honey.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "description": "Plants found in the city that serve as a food source for bees.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "TREES",
+      "type": "CROP",
+      "description": "Urban plants that provide food for bees.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "HONEY",
+      "type": "PRODUCT",
+      "description": "Delicious product made by bees in the city that people clamor for.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "description": "An urban farm and organization led by Corboy that improves food access, accepts FMNP coupons, holds markets at senior centers, and launched Philly LIFE.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "FARMERS MARKET NUTRITION PROGRAM",
+      "type": "CONCEPT",
+      "description": "A federal program providing low-income mothers and seniors with supplemental funds for purchasing fresh food, whose coupons are accepted by Greensgrow.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "LOCAL INITIATIVE FOR FOOD EDUCATION",
+      "type": "ORGANIZATION",
+      "description": "Also known as Philly LIFE, a CSA launched by Greensgrow in 2010 that provides food shares to low-income families eligible for SNAP.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "type": "CONCEPT",
+      "description": "A federal program providing food assistance benefits used by members to pay for their CSA shares at Greensgrow.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "MALIK YAKINI",
+      "type": "PERSON",
+      "description": "An activist from Detroit who suggests that vacant urban land can be transformed into farms to produce a significant portion of local food.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "DETROIT",
+      "type": "LOCATION",
+      "description": "A city with vacant land that could potentially be transformed into farms to produce significant food for its residents.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "PHILLY LIFE",
+      "type": "ORGANIZATION",
+      "description": "Also known as Local Initiative for Food Education, a CSA providing food shares to low-income families.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "description": "A market where fresh produce and food items are sold to the public.",
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "name": "SENIOR CENTER",
+      "type": "LOCATION",
+      "description": "A local center where Greensgrow brings fresh produce for seniors who cannot visit the farmers' market.",
+      "source_chunk": "chunk_4004"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CORBOY",
+      "target": "BEE",
+      "description": "Corboy keeps bees and manages beekeeping while noting that they do not bother you if you do not bother them.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "BEE",
+      "description": "Greensgrow hosts bees, though it does not maintain any special plantings for them.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "BEE",
+      "target": "CLOVER",
+      "description": "Bees feed on clover found in the city.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "BEE",
+      "target": "TREES",
+      "description": "Bees feed on all kinds of trees found in the city.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "BEE",
+      "target": "HONEY",
+      "description": "Bees produce delicious honey in the city.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "FARMERS MARKET NUTRITION PROGRAM",
+      "description": "Greensgrow has learned how to accept coupons from the Farmers Market Nutrition Program.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "LOCAL INITIATIVE FOR FOOD EDUCATION",
+      "description": "Greensgrow launched the Local Initiative for Food Education, also known as Philly LIFE, in 2010.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "LOCAL INITIATIVE FOR FOOD EDUCATION",
+      "target": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "description": "Philly LIFE provides food shares to low-income families and charges members by automatically withdrawing fees from their SNAP accounts.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "MALIK YAKINI",
+      "target": "DETROIT",
+      "description": "Malik Yakini suggests transforming the vacant acres of Detroit into farms to produce local food.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "SENIOR CENTER",
+      "description": "Greensgrow holds a special market at a local senior center to bring fresh produce to seniors.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    },
+    {
+      "source": "PHILLY LIFE",
+      "target": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "description": "Philly LIFE provides food shares to low-income families eligible for SNAP.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4004"
+    }
+  ]
+}

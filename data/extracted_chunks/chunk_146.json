@@ -1,0 +1,179 @@
+{
+  "entities": [
+    {
+      "name": "ACARAPIS WOODII",
+      "type": "DISEASE/PEST ORGANIZATION/SPECIES ??? Wait, it's a pest/mite organism. Let's use ORGANISM or PEST or DISEASE category, or just CONCEPT/ORGANISM. Let's use PEST or ORGANISM or DISEASE. Let's use ORGANISM/PEST. Wait, instructions say: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use DISEASE or CONCEPT or PEST (not in list, so DISEASE or CONCEPT). Let's use DISEASE for mites/bacteria if pathogenic, or ORGANISM. Let's use DISEASE/PEST or just DISEASE since it infests honey bees as a parasite/disease agent, or CONCEPT. Let's use DISEASE for mite/bacteria descriptions or ORGANISM. Let's use ORGANISM for living things or DISEASE for parasitic mites/pathogens. Let's use DISEASE for Acarapis woodii, American foulbrood, Chalkbrood, European foulbrood since they are diseases/infestations, or just DISEASE/PEST.",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Scientific name of the tracheal mite that infests the honey bee.",
+      "name": "ACARAPIS WOODII",
+      "type": "DISEASE",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Common name of Apis mellifera scutellata, the subspecies of honey bee brought to Brazil in 1957 for research purposes.",
+      "name": "AFRICAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "A disease of bacterial origin that can infect the brood stage of honey bees.",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Scientific name for the European or Western honey bee, the bee commonly kept by beekeepers.",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "A beeyard; a place where one or more hives of bees are kept.",
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Pollen as collected by the bee, mixed with small amounts of honey and stored in the hive.",
+      "name": "BEE BREAD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The open space that bees maintain throughout the hive to provide passageways through the combs.",
+      "name": "BEE SPACE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Collectively, the immature stages of the bee, including eggs larvae, and pupae.",
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "A section of the hive used by the bees for brood rearing and storage of their food reserves.",
+      "name": "BROOD CHAMBER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The specific part of the brood chamber in which brood is raised.",
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The portion of the brood that has been covered with wax cappings; specifically, the pupae.",
+      "name": "CAPPED BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "A fungal infection that can infect honey bee brood.",
+      "name": "CHALKBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The completed cells in a frame or in the hive where the bees raise brood and store food.",
+      "name": "COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The birth of an adult bee; the point in a bee's life cycle where it completes its pupal development and leaves its natal cell as an adult.",
+      "name": "EMERGENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "A disease of bacterial origin that can infect the brood stage of honey bees.",
+      "name": "EUROPEAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The thin sheets of pure beeswax embossed with hexagons given to the bees in frames as a base for their comb.",
+      "name": "FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The sweet material produced by bees from the nectar of flowers and stored in the hive as their food reserve.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "An organ in the bee's abdomen in which is carried honey, nectar, water, or any liquid that the bee is transporting.",
+      "name": "HONEY STOMACH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Glands in a worker bee's head that secretes royal jelly or bee milk.",
+      "name": "HYPOPHARYNGEAL GLANDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "The second or feeding stage of the brood development cycle.",
+      "name": "LARVA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Sugary solution secreted by flowers and collected by bees to be converted into honey.",
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_146"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Acarapis woodii is a tracheal mite that infests the honey bee (Apis mellifera).",
+      "source": "ACARAPIS WOODII",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "American foulbrood is a bacterial disease that can infect the brood stage of honey bees.",
+      "source": "AMERICAN FOULBROOD",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Chalkbrood is a fungal infection that can infect honey bee brood.",
+      "source": "CHALKBROOD",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "European foulbrood is a bacterial disease that can infect the brood stage of honey bees.",
+      "source": "EUROPEAN FOULBROOD",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Honey is produced by bees from the nectar of flowers.",
+      "source": "NECTAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_146"
+    },
+    {
+      "description": "Bee bread is made from pollen collected by the bee and mixed with small amounts of honey.",
+      "source": "HONEY",
+      "target": "BEE BREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_146"
+    }
+  ]
+}

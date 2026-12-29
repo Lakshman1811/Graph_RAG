@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "CAFOS",
+      "type": "ORGANIZATION ZONE / CONCEPT CAFOs are concentrated animal feeding operations that violate ecological principles by generating excess waste.",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "TYSON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "CHICKEN",
+      "type": "CROP",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "BROILERS",
+      "type": "CROP",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_641"
+    },
+    {
+      "name": "ANIMAL MANURE",
+      "type": "CHEMICAL/WASTE_PRODUCT::CONCEPT",
+      "source_chunk": "chunk_641"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_641"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "TYSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_641"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "CHICKEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_641"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_641"
+    }
+  ]
+}

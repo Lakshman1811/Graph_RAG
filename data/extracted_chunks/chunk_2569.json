@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Livestock animal that feeds on grass and pasture",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Vegetation found on pastures and grazed by animals",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Plant materials used as feed for livestock",
+      "name": "FORAGE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Academic institution in the United States where agricultural research was conducted",
+      "name": "UNIVERSITY OF CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Researcher who conducted studies on cow grazing behavior at the University of Cornell",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Method of preserving green forage crops through fermentation",
+      "name": "SILAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2569"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows consume and harvest grass from pastures",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Professor Johnstone-Wallace carried out research work at the University of Cornell",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "UNIVERSITY OF CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Professor Johnstone-Wallace studied the behavior and feeding methods of cows",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2569"
+    },
+    {
+      "description": "Forage crops are harvested and processed into silage",
+      "source": "FORAGE CROPS",
+      "target": "SILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2569"
+    }
+  ]
+}

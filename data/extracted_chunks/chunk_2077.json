@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "AGRARIAN VISION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2077"
+    },
+    {
+      "name": "INDUSTRIAL VISION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2077"
+    },
+    {
+      "name": "EFFICIENT FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2077"
+    },
+    {
+      "name": "PATRIARCHAL SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2077"
+    },
+    {
+      "name": "SOCIAL POLICIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2077"
+    },
+    {
+      "name": "COMMUNITY COVENANTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2077"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRARIAN VISION",
+      "target": "EFFICIENT FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2077"
+    },
+    {
+      "source": "INDUSTRIAL VISION",
+      "target": "AGRARIAN VISION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2077"
+    },
+    {
+      "source": "SOCIAL POLICIES",
+      "target": "AGRARIAN VISION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2077"
+    }
+  ]
+}

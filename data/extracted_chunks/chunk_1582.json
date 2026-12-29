@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Ecologist who rechristened the prisoner's dilemma as 'the tragedy of the commons'",
+      "name": "GARRETT HARDIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Fictional family representing the victims of property rules and agricultural policy failures in the novel",
+      "name": "JOAD FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Author of The Grapes of Wrath who favored an egalitarian interpretation of the events",
+      "name": "JOHN STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Geographic region where farmers plowed fragile lands and exposed dry soils to wind",
+      "name": "GREAT PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Continent that purchased agricultural goods from North American farmers during windfall years",
+      "name": "EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Game theory concept used to model economic circumstances where individual and collective interests conflict regarding resource conservation",
+      "name": "PRISONER'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Concept describing how individual users of a commonly held fragile resource have no incentive to conserve",
+      "name": "TRAGEDY OF THE COMMONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Novel depicting the struggles of the Joad family and Great Plains agriculture",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1582"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Garrett Hardin borrowed the prisoner's dilemma from game theory and rechristened it 'the tragedy of the commons'",
+      "source": "GARRETT HARDIN",
+      "target": "PRISONER'S DILEMMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Garrett Hardin rechristened the prisoner's dilemma as the tragedy of the commons",
+      "source": "GARRETT HARDIN",
+      "target": "TRAGEDY OF THE COMMONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "The events of The Grapes of Wrath involve the Joad family as victims of economic and property rules",
+      "source": "THE GRAPES OF WRATH",
+      "target": "JOAD FAMILY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "John Steinbeck appears to favor an egalitarian interpretation of the socioeconomic analysis reflected in the novel",
+      "source": "JOHN STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1582"
+    },
+    {
+      "description": "Great Plains farmers engaged in intensive plowing and farming practices that led to environmental and economic crises",
+      "source": "GREAT PLAINS",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1582"
+    }
+  ]
+}

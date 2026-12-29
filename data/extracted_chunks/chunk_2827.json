@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Standard honey bee race recommended for beginners due to availability and gentle nature",
+      "name": "ITALIAN BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2827"
+    },
+    {
+      "description": "A starter configuration of honey bees often used by beginners",
+      "name": "PACKAGE OF BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2827"
+    },
+    {
+      "description": "A small honey bee colony used as a starting point for beekeeping",
+      "name": "NUCLEUS HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2827"
+    },
+    {
+      "description": "An established group of bees living together",
+      "name": "COLONY",
+      "type": "CROP",
+      "source_chunk": "chunk_2827"
+    },
+    {
+      "description": "Standard tools and gear used in beekeeping operations",
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2827"
+    },
+    {
+      "description": "Experienced individual who provides guidance to novice beekeepers",
+      "name": "MENTOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2827"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Novices are advised to start beekeeping operations using Italian bees",
+      "source": "ITALIAN BEES",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2827"
+    },
+    {
+      "description": "Beginners can start with a package of bees or a nucleus hive instead of an established colony",
+      "source": "PACKAGE OF BEES",
+      "target": "NUCLEUS HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2827"
+    },
+    {
+      "description": "An experienced mentor assists beginners in learning about bees and beekeeping",
+      "source": "MENTOR",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2827"
+    }
+  ]
+}

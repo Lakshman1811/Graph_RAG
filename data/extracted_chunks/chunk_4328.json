@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "State in the United States known for its wheat production",
+      "name": "KANSAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "State in the United States known for cattle and large number of small farms",
+      "name": "TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "State in the United States known for cattle and large number of small farms",
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "Cereal grain crop associated with Kansas production",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "Livestock species associated with Texas and Missouri",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "Livestock species mentioned in the context of breeding stock distance in western mountains",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "Geological survey organization providing information on well water flow and quantity",
+      "name": "STATE GEOLOGICAL SURVEY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4328"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kansas is known for the production of wheat",
+      "source": "KANSAS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "Texas is noted for cattle production and small farms",
+      "source": "TEXAS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "Missouri is noted for cattle production and small farms",
+      "source": "MISSOURI",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4328"
+    },
+    {
+      "description": "The State Geological Survey provides information on well water flow and quantity for agricultural properties",
+      "source": "STATE GEOLOGICAL SURVEY",
+      "target": "WELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4328"
+    }
+  ]
+}

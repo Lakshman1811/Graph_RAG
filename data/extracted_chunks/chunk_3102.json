@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGYING SYSTEM AND WATER DELIVERY METHOD MENTIONED IN THE TEXT AS THE MOST EFFICIENT WAY TO WATER CROPS DIRECTLY TO THE ROOT ZONE.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "SPRINKLER IRRIGATION",
+      "type": "TECHNOLOGYRHEAD IRRIGATION METHOD THAT SUFFERS FROM WATER LOSS THROUGH EVAPORATION AND WIND.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "FERTIGATION",
+      "type": "CONCEPTRACT OF DELIVERING FERTILIZERS THROUGH DRIP IRRIGATION SYSTEMS.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "MEADOWLARK FARM",
+      "type": "LOCATIONMENTIONED AS A FARM LOCATED IN MICHIGAN UTILIZING DRIP IRRIGATION ON CONTOURED FIELDS.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "MICHIGAN",
+      "type": "LOCATIONSTATE WHERE MEADOWLARK FARM IS LOCATED.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATIONCOUNTRY WHERE CERTAIN DRIP TAPE WASTE PRODUCTS CANNOT BE RECYCLED IN MOST AREAS.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "DRIP TAPE",
+      "type": "TECHNOLOGYIENT COMPONENT OF DRIP IRRIGATION SYSTEMS WITH EMITTERS PLACED EVERY 8 TO 12 INCHES.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "HEADER HOSE",
+      "type": "TECHNOLOGYIN 1/2-INCH OR 3/4-INCH BLACK POLY HOSE USED ACROSS BEDS TO SUPPLY WATER TO DRIP TAPE.",
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "name": "FOLIAR DISEASE",
+      "type": "DISEASEEASE AFFECTING PLANT FOLIAGE, WHICH CAN BE PREVENTED BY USING DRIP IRRIGATION INSTEAD OF OVERHEAD WATERING.",
+      "source_chunk": "chunk_3102"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DRIP IRRIGATION",
+      "target": "FERTIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "source": "MEADOWLARK FARM",
+      "target": "MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "source": "DRIP IRRIGATION",
+      "target": "MEADOWLARK FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "source": "DRIP IRRIGATION",
+      "target": "FOLIAR DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "source": "DRIP TAPE",
+      "target": "HEADER HOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3102"
+    },
+    {
+      "source": "DRIP IRRIGATION",
+      "target": "DRIP TAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3102"
+    }
+  ]
+}

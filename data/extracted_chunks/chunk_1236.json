@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "An initiative in Boston farmers' markets that matches SNAP purchases to provide more fresh produce",
+      "name": "BOUNTY BUCKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1236"
+    },
+    {
+      "description": "Government assistance program providing nutrition benefits to low-income individuals",
+      "name": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1236"
+    },
+    {
+      "description": "An organization that employs teens in agricultural and community leadership programs across urban and suburban environments",
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1236"
+    },
+    {
+      "description": "Communications director at The Food Project",
+      "name": "JEN JAMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1236"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bounty Bucks allows individuals to spend Supplemental Nutrition Assistance Program dollars at farmers' markets",
+      "source": "BOUNTY BUCKS",
+      "target": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1236"
+    },
+    {
+      "description": "Jen James serves as the communications director for The Food Project",
+      "source": "JEN JAMES",
+      "target": "THE FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1236"
+    }
+  ]
+}

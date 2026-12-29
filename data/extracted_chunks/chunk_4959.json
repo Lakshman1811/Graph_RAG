@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "A simple instrument used in rational grazing without introducing complex machinery",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "An agricultural management practice that alters the rest time of grass to increase productivity",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "The primary plant species managed for pasture productivity",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "Concept comparing industrial motion studies to pasture management for increasing output",
+      "name": "MOTION STUDIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "General measure of efficiency and output applied to agriculture and industry",
+      "name": "PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "President of the French Académie d'Agriculture",
+      "name": "M. JEAN LEFEVRE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "Professor whose poems sing of sylvan beauty",
+      "name": "PROFESSOR BLAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "Institution holding its annual reunion at Harcourt",
+      "name": "FRENCH ACADEMIE D'AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4959"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing utilizes the electric fence as a simple instrument instead of costly machinery",
+      "source": "RATIONAL GRAZING",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "Rational grazing alters the rest time motion of grass to increase pasture productivity",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "Grass motion studies are applied to pastures to increase output without high expenditure",
+      "source": "MOTION STUDIES",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4959"
+    },
+    {
+      "description": "M. Jean Lefevre presided over the annual reunion of the French Academie d'Agriculture",
+      "source": "M. JEAN LEFEVRE",
+      "target": "FRENCH ACADEMIE D'AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4959"
+    }
+  ]
+}

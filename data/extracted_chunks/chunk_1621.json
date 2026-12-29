@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Founding figure in environmental philosophy known for the last person argument regarding intrinsic value in nature.",
+      "name": "RICHARD SYLVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1621"
+    },
+    {
+      "description": "Environmental philosopher who uses a Kantian approach to environmental ethics and community.",
+      "name": "MARK SAGOFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_1621"
+    },
+    {
+      "description": "Philosopher who established doctrines regarding values, scientific inquiry, and moral duty.",
+      "name": "IMMANUEL KANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1621"
+    },
+    {
+      "description": "Philosophical approach relying on doctrines established by Immanuel Kant, applied by Mark Sagoff.",
+      "name": "KANTIAN APPROACH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1621"
+    },
+    {
+      "description": "Value that things have in themselves, independently of their instrumental use to minded creatures.",
+      "name": "INTRINSIC VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1621"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Richard Sylvan developed an argument for the intrinsic value of nature.",
+      "source": "RICHARD SYLVAN",
+      "target": "INTRINSIC VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1621"
+    },
+    {
+      "description": "Mark Sagoff utilizes a Kantian approach in his environmental philosophy.",
+      "source": "MARK SAGOFF",
+      "target": "KANTIAN APPROACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1621"
+    },
+    {
+      "description": "Immanuel Kant established the philosophical doctrines that form the basis of the Kantian approach.",
+      "source": "IMMANUEL KANT",
+      "target": "KANTIAN APPROACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1621"
+    }
+  ]
+}

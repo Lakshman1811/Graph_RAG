@@ -1,0 +1,67 @@
+{
+  "entities": [
+    {
+      "name": "HESIOD",
+      "type": "PERSON\", \"description\": \"Ancient Greek poet and author of 'Works and Days', whose agrarian mentality viewed human character and outcomes through a moral lens rather than rational economic calculation.",
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "name": "WORKS AND DAYS",
+      "type": "CONCEPT\", \"description\": \"Poem by Hesiod containing warnings against neglecting farms and engaging in indolence or grabbing.",
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "name": "AGRARIAN MENTALITY",
+      "type": "CONCEPT\", \"description\": \"A worldview emphasizing traditional agrarian habits of character, moral righteousness, and warnings against vice, contrasted with industrial mind-sets.",
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "name": "INDUSTRIAL MENTALITY",
+      "type": "CONCEPT\", \"description\": \"A philosophical approach to agriculture that emphasizes rational calculation, economic outcomes, and ethical significance through environmental or social impacts.\" \u001b[0m}\u001b[0m, { \"name\": \"SUSTAINABILITY\", \"type\": \"CONCEPT\", \"description\": \"A central theme of inquiry exploring the relationship between human choices, agricultural philosophies, and long-term environmental and social impacts.",
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT\", \"description\": \"The practice of farming and cultivating the land, discussed in terms of both agrarian and industrial philosophical commitments.\" \u001b[0m}\u001b[0m, { \"name\": \"ENVIRONMENTAL IMPACT\", \"type\": \"CONCEPT\", \"description\": \"The dogmatic framework within industrial philosophy that evaluates human choices based on their outcomes regarding health, wealth, well-being, rights, and freedom.",
+      "source_chunk": "chunk_1527"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HESIOD",
+      "target": "WORKS AND DAYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "source": "HESIOD",
+      "target": "AGRARIAN MENTALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "source": "INDUSTRIAL MENTALITY",
+      "target": "AGRARIAN MENTALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "source": "INDUSTRIAL MENTALITY",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "source": "AGRARIAN MENTALITY",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1527"
+    },
+    {
+      "source": "ENVIRONMENTAL IMPACT",
+      "target": "INDUSTRIAL MENTALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1527"
+    }
+  ]
+}

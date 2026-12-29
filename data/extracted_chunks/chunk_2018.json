@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "CATHEDRAL PINES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "name": "POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "name": "WILLIAM CRONON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "name": "EUROPEAN SETTLERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "name": "NATIVE AMERICANS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "name": "PINE TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "name": "HARDWOODS",
+      "type": "CROP",
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "name": "ENVIRONMENTAL IMPACT STATEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2018"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "POLLAN",
+      "target": "CATHEDRAL PINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "source": "WILLIAM CRONON",
+      "target": "EUROPEAN SETTLERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "source": "EUROPEAN SETTLERS",
+      "target": "CATHEDRAL PINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "source": "NATIVE AMERICANS",
+      "target": "CATHEDRAL PINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2018"
+    },
+    {
+      "source": "PINE TREES",
+      "target": "CATHEDRAL PINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2018"
+    }
+  ]
+}

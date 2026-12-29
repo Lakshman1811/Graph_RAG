@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON\", \"description\": \"Environmental philosopher and pioneer of 'adaptive management', trained at Yale University's School of Forestry.",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "YALE UNIVERSITY",
+      "type": "ORGANIZATION\", \"description\": \"Academic institution housing the School of Forestry where key environmental figures trained.",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "SCHOOL OF FORESTRY",
+      "type": "ORGANIZATION\", \"description\": \"Educational institution associated with Yale, founded by Pinchot and attended by Leopold.\"}",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "JOHN MUIR",
+      "type": "PERSON\", \"description\": \"Environmental advocate who founded the Sierra Club and championed the preservation of American wilderness.\"}",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "GIFFORD PINCHOT",
+      "type": "PERSON\", \"description\": \"Founder of the Yale School of Forestry, leader of the U.S. Forest Service, and advocate for resource conservation.\"}",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "SIERRA CLUB",
+      "type": "ORGANIZATION\", \"description\": \"Environmental organization founded by disciples of John Muir to preserve woodlands and wild areas.\"}",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "U.S. FOREST SERVICE",
+      "type": "ORGANIZATION\", \"description\": \"Government agency led by Gifford Pinchot focusing on the conservation and wise use of nature.\"}",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT\", \"description\": \"Farming and food production activity often neglected in traditional environmental philosophy.\"}",
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "name": "ADAPTIVE MANAGEMENT",
+      "type": "CONCEPT\", \"description\": \"Philosophical and practical approach developed by Aldo Leopold regarding resource management and sustainability.\"}",
+      "source_chunk": "chunk_2016"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ALDO LEOPOLD",
+      "target": "YALE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "source": "ALDO LEOPOLD",
+      "target": "ADAPTIVE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "source": "GIFFORD PINCHOT",
+      "target": "SCHOOL OF FORESTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "source": "GIFFORD PINCHOT",
+      "target": "U.S. FOREST SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2016"
+    },
+    {
+      "source": "JOHN MUIR",
+      "target": "SIERRA CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2016"
+    }
+  ]
+}

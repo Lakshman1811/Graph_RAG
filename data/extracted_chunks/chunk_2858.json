@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Insects that communicate via a dance language to locate resources and ensure colony success",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Person who manages and keeps bees for honey and pollination",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "A sophisticated communication method used by bees to share information about resource quality and location",
+      "name": "DANCE LANGUAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Harmful chemicals that represent a hazard to foragers",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Toxic nectar or pollen encountered by foragers in the environment",
+      "name": "TOXIC NECTAR OR POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Natural predators that pose a hazard to foragers",
+      "name": "PREDATORS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "The crucial ecological service enhanced by bee colony activities supporting diet and lifestyle",
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "The structure where bees are kept and managed",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2858"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The dance language is extremely important to the bees and the success of their colony",
+      "source": "DANCE LANGUAGE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Bee colony success through the dance language is beneficial to the beekeeper",
+      "source": "BEES",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Foragers are subjected to hazards such as pesticides in their environment",
+      "source": "PESTICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Foragers are subjected to hazards such as toxic nectar or pollen",
+      "source": "TOXIC NECTAR OR POLLEN",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Foragers are subjected to hazards such as predators",
+      "source": "PREDATORS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Colony activities and behaviors enhance the pollination process",
+      "source": "BEES",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2858"
+    },
+    {
+      "description": "Beekeepers must determine the appropriate location to keep their new hive",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2858"
+    }
+  ]
+}

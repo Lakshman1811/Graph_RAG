@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Leguminous plants that fix nitrogen in the soil and act as forage crops",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Chemical element put back into the soil by legumes and maintained via crop rotation",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Agricultural practice of alternating different crops on the same fields",
+      "name": "CROP ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Crop used in a short-term rotation example, fall-planted and overseeded with red clover",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Crop used in a short-term rotation example to overseed wheat in the spring",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Crop mentioned as part of crop rotation examples alongside hay",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Crop mentioned as part of crop rotation examples alongside soybeans",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Author of the text excerpt from 'Soils and Men'",
+      "name": "CLYDE E. LEIGHTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1844"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Legumes fix nitrogen in the soil when used as forage crops in rotation",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Crop rotation utilizes legumes to put nitrogen back into the soil",
+      "source": "CROP ROTATION",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1844"
+    },
+    {
+      "description": "Red clover is used in short-term rotation by being overseeded onto fall-planted wheat",
+      "source": "RED CLOVER",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1844"
+    }
+  ]
+}

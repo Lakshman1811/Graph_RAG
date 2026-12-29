@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Livestock that grazes on pastures and selects feed based on fibre and water content",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Vegetation consumed by cows, varying in maturity and fibre content",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Plant variety sown in tilled hill pastures, noted for low dry matter percentage",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Water contained within food itself as distinct from drunk water",
+      "name": "EATABLE WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Solid plant material content in the animal diet",
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Nutrient component analyzed in grass samples alongside dry matter",
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Author who reported an experience regarding cows grazing on tilled hill pasture versus old pasture",
+      "name": "W. ELLISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Author who explained how animals graze with discretion to balance eatable water and dry matter",
+      "name": "STAPLEDON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2605"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows graze on grass and estimate its fibre content to balance rumination pleasure",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "W. Ellison reported an experiment involving cows grazing on a rye-grass mixture versus old pasture",
+      "source": "W. ELLISON",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Stapledon explains that animals graze with discretion to find a balance between eatable water and dry matter",
+      "source": "STAPLEDON",
+      "target": "EATABLE WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2605"
+    },
+    {
+      "description": "Rye-grass contains protein in relation to dry matter and a specific percentage of dry matter",
+      "source": "RYE-GRASS",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2605"
+    }
+  ]
+}

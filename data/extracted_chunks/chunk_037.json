@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "Insects critical for pollination and honey production",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "Sweet substance collected by bees from plants",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "Protein-rich substance collected by bees from flowers",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "The egg-laying female bee responsible for colony reproduction",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "Natural sweet food produced by honey bees from nectar",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "The natural reproductive process where a colony divides to form a new one",
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "The practice of raising and managing honey bees",
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "name": "SUMMER SOLSTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "name": "HIVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_037"
+    },
+    {
+      "name": "COLONY POPULATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_037"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees collect nectar and pollen from blooming plants to support colony growth and food stores.",
+      "source": "HONEY BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "Honey bees gather pollen which is essential for brood rearing and colony sustenance.",
+      "source": "HONEY BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "The queen lays eggs which develop into the new bee population within the colony.",
+      "source": "QUEEN",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "Beekeepers manage colonies and produce honey as part of their operations.",
+      "source": "HONEY",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "description": "Swarming is a natural phenomenon and a major part of managing honey bees in beekeeping.",
+      "source": "SWARMING",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "source": "SUMMER SOLSTICE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "source": "BROOD REARING",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "source": "QUEEN",
+      "target": "BROOD REARING",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    },
+    {
+      "source": "HIVE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_037"
+    }
+  ]
+}

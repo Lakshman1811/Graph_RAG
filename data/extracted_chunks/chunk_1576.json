@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "AL DAVIS'S BOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "OKLAHOMA FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "MULEY JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "BANK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "THE PLOW THAT BROKE THE PLAINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "name": "PARE LORENTZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_1576"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AL DAVIS'S BOY",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "source": "AL DAVIS'S BOY",
+      "target": "OKLAHOMA FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "source": "BANK",
+      "target": "OKLAHOMA FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "source": "PARE LORENTZ",
+      "target": "THE PLOW THAT BROKE THE PLAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1576"
+    },
+    {
+      "source": "TRACTOR",
+      "target": "GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1576"
+    }
+  ]
+}

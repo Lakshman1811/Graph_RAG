@@ -1,0 +1,142 @@
+{
+  "entities": [
+    {
+      "description": "An annual garden tour showcasing private and public gardens in Boston's South End neighborhood",
+      "name": "SOUTH END GARDEN TOUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Neighborhood in Boston hosting the South End Garden Tour",
+      "name": "BOSTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Nonprofit land trust that organizes the South End Garden Tour and preserves neighborhood gardens",
+      "name": "SELROSLT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Legal entity that protects land by purchasing it, using long-term leases, or holding conservation easements",
+      "name": "LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "National land trust focused on conserving land with rare and endangered species and habitats",
+      "name": "THE NATURE CONSERVANCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "National land trust focusing on important farmland conservation",
+      "name": "AMERICAN FARMLAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "National land trust focused on wilderness conservation",
+      "name": "THE WILDERNESS LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "National land trust focused on wildlife conservation",
+      "name": "WILDLIFE LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Cofounder and director of SELROSLT and former president of the American Community Gardening Association",
+      "name": "BETSY JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Association related to community gardening, where Betsy Johnson was formerly president",
+      "name": "AMERICAN COMMUNITY GARDENING ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Urban gardens cultivated by local communities",
+      "name": "COMMUNITY GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_418"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "SELROSLT organizes the South End Garden Tour as its signature fund-raising event.",
+      "source": "SELROSLT",
+      "target": "SOUTH END GARDEN TOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "The South End Garden Tour takes place in Boston's South End neighborhood.",
+      "source": "SOUTH END GARDEN TOUR",
+      "target": "BOSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "SELROSLT is specifically identified as a neighborhood-based nonprofit land trust.",
+      "source": "SELROSLT",
+      "target": "LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "The Nature Conservancy is an example of a national land trust.",
+      "source": "THE NATURE CONSERVANCY",
+      "target": "LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "American Farmland Trust is an example of a national land trust.",
+      "source": "AMERICAN FARMLAND TRUST",
+      "target": "LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "The Wilderness Land Trust is an example of a national land trust.",
+      "source": "THE WILDERNESS LAND TRUST",
+      "target": "LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Wildlife Land Trust is an example of a national land trust.",
+      "source": "WILDLIFE LAND TRUST",
+      "target": "LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Betsy Johnson serves as the cofounder and director of SELROSLT.",
+      "source": "BETSY JOHNSON",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "Betsy Johnson is the former president of the American Community Gardening Association.",
+      "source": "BETSY JOHNSON",
+      "target": "AMERICAN COMMUNITY GARDENING ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    },
+    {
+      "description": "SELROSLT is noted as one of the few land trusts that preserve community gardens.",
+      "source": "SELROSLT",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_418"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "LIPPOLDT",
+      "type": "PERSON\", \"description\": \"A representative or spokesperson for Growing Gardens discussing gardener expertise levels",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION\", \"description\": \"An organization that provides gardening support, mentorship, workshops, and seeds to home gardeners",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION\", \"description\": \"A for-profit enterprise providing garden design, installation, maintenance, and pest management services\" }, { \"name\": \"ROBIN PROEBSTING\", \"type\": \"PERSON\", \"description\": \"Conducted research for the Seattle Urban Farm Company section",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "COLIN MCCRATE",
+      "type": "PERSON\", \"description\": \"Co-founder of Seattle Urban Farm Company and former resident of Denison University's Homestead",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "BRAD HALM",
+      "type": "PERSON\", \"description\": \"Co-founder of Seattle Urban Farm Company and former resident of Denison University's Homestead",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "DENISON UNIVERSITY",
+      "type": "ORGANIZATION\", \"description\": \"University that hosts 'Homestead', an intentional community focused on ecological sustainability\" }, { \"name\": \"SEATTLE\", \"type\": \"LOCATION\", \"description\": \"Geographic location context for the Seattle Urban Farm Company",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "TOMATO",
+      "type": "CROP\", \"description\": \"Vegetable associated with tomato cages provided to first-year gardeners",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "RASPBERRIES",
+      "type": "CROP\", \"description\": \"Fruit supplied to first-year gardeners by Growing Gardens",
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "name": "BLUEBERRIES",
+      "type": "CROP\", \"description\": \"Fruit supplied to first-year gardeners by Growing Gardens",
+      "source_chunk": "chunk_3902"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "source": "BRAD HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "DENISON UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3902"
+    },
+    {
+      "source": "BRAD HALM",
+      "target": "DENISON UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3902"
+    }
+  ]
+}

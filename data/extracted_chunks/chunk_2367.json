@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "description": "The beekeeper whose hives suffered massive losses due to varroa mites",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "A parasitic mite that attacks honey bees and vectors viruses, causing severe colony losses",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "A major agricultural crop in California that requires bees for pollination",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "A location in California where Miller unloaded bees for the almond bloom",
+      "name": "LOS BANOS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "An ineffective chemical treatment previously used against mites",
+      "name": "COUMAPHOS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "Miller's experimental apiary used for daily mite counts and testing treatments",
+      "name": "FRANKENSTEIN YARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "A chemical material used to kill mites in hives under specific temperature conditions",
+      "name": "FORMIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2367"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller experienced a devastating loss of his bee hives due to the varroa mite infestation",
+      "source": "MILLER",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "Miller brought semi loads of bees to Los Banos in preparation for the almond bloom",
+      "source": "MILLER",
+      "target": "LOS BANOS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "Bee colonies are brought to orchards in Los Banos for the pollination of almonds",
+      "source": "LOS BANOS",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "Coumaphos was used by Miller as a mite treatment, but proved to be ineffective",
+      "source": "MILLER",
+      "target": "COUMAPHOS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "Miller established and operates the Frankenstein yard to test treatments and monitor hive health",
+      "source": "MILLER",
+      "target": "FRANKENSTEIN YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "Formic acid is tested and used by Miller in his apiary as a treatment against mites",
+      "source": "MILLER",
+      "target": "FORMIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_2367"
+    },
+    {
+      "description": "Formic acid is utilized specifically to kill and control varroa mites under certain temperature conditions",
+      "source": "FORMIC ACID",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2367"
+    }
+  ]
+}

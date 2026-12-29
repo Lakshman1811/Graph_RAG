@@ -1,0 +1,194 @@
+{
+  "entities": [
+    {
+      "description": "Foods rooted in specific places, cultures, and climates that contribute to food security and resilience",
+      "name": "HERITAGE FOODS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "The variety of plant and animal life in a particular habitat, supporting resilience",
+      "name": "BIODIVERSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "The state of having reliable access to a sufficient quantity of affordable, nutritious food",
+      "name": "FOOD SECURITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "The capacity of a community to resist, absorb, recover from, and successfully adapt to adversity",
+      "name": "COMMUNITY RESILIENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Seeds and animal breeds that have withstood the test of time and are adapted to local environments",
+      "name": "HERITAGE SEEDS AND BREEDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Crops that have been modified through genetic engineering, posing threats to native seed races",
+      "name": "GENETICALLY ENGINEERED CROPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "A public health condition linked to replacing local heritage foods with imported commercial foods",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "A chronic disease associated with poor diet and the shift toward commercial food",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Indigenous peoples of the Americas seeking to preserve cultural food knowledge and enhance resilience",
+      "name": "NATIVE AMERICANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Ethnobotanist who chronicled the life of Nikolay Vavilov and the survival strategies of indigenous groups",
+      "name": "GARY NABHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Russian pioneer in seed and plant banking",
+      "name": "NIKOLAY VAVILOV",
+      "type": "PERSON",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Native American group that achieved high food self-sufficiency in the Painted Desert",
+      "name": "HOPI",
+      "type": "PERSON",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Native American group that survived extreme drought and famine through mixed subsistence strategies",
+      "name": "NAVAJO",
+      "type": "PERSON",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Geographic area where the Hopi and Navajo maintained food self-sufficiency",
+      "name": "TUBA CITY AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Harsh historical drought period survived by the Hopi and Navajo",
+      "name": "DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_567"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Support for heritage foods and biodiversity is important for achieving greater food security",
+      "source": "HERITAGE FOODS",
+      "target": "FOOD SECURITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Biodiversity and heritage foods contribute to community resilience",
+      "source": "HERITAGE FOODS",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Supporting biodiversity and heritage seeds enhances local resilience",
+      "source": "HERITAGE SEEDS AND BREEDS",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Genetically engineering crops threatens resilience by destroying native and heritage seed races",
+      "source": "GENETICALLY ENGINEERED CROPS",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Importing foods to replace local heritage foods threatens resilience in the form of public health epidemics like obesity and diabetes",
+      "source": "HERITAGE FOODS",
+      "target": "OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Importing foods to replace local heritage foods leads to public health epidemics such as diabetes",
+      "source": "HERITAGE FOODS",
+      "target": "DIABETES",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Native Americans seek to preserve cultural food knowledge to reverse diet-induced obesity and diabetes and enhance resilience",
+      "source": "NATIVE AMERICANS",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Gary Nabhan chronicled the life of Nikolay Vavilov",
+      "source": "GARY NABHAN",
+      "target": "NIKOLAY VAVILOV",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Gary Nabhan explains how the Hopi and Navajo survived the extreme Dust Bowl drought",
+      "source": "GARY NABHAN",
+      "target": "HOPI",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "Gary Nabhan explains how the Hopi and Navajo survived the extreme Dust Bowl drought",
+      "source": "GARY NABHAN",
+      "target": "NAVAJO",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "The Hopi and Navajo of the Tuba City area continued to be food self-sufficient",
+      "source": "HOPI",
+      "target": "TUBA CITY AREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "The Navajo lived in the Tuba City area and maintained food self-sufficiency",
+      "source": "NAVAJO",
+      "target": "TUBA CITY AREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "The Hopi and Navajo were buffered from famine during the Dust Bowl",
+      "source": "HOPI",
+      "target": "DUST BOWL",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    },
+    {
+      "description": "The Navajo were buffered from famine during the Dust Bowl",
+      "source": "NAVAJO",
+      "target": "DUST BOWL",
+      "weight": 1.0,
+      "source_chunk": "chunk_567"
+    }
+  ]
+}

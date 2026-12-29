@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Philosophical concept distinguishing between human-centered and nature-centered valuation of the environment.",
+      "name": "ENVIRONMENTAL PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Philosopher who analyzed the difference between weak and strong sustainability in terms of anthropocentric and ecocentric philosophies.",
+      "name": "ALAN HOLLAND",
+      "type": "PERSON",
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Economist associated with sustainability models focused on resource sufficiency and human welfare.",
+      "name": "SOLOW",
+      "type": "PERSON",
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Ecologist associated with sustainability models focused on ecological resilience, stability, and functional integrity.",
+      "name": "HOLLING",
+      "type": "PERSON",
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Sustainability approach linked to resource sufficiency and weak sustainability.",
+      "name": "SOLOW SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Sustainability approach linked to ecological resilience, functional integrity, and strong sustainability.",
+      "name": "HOLLING SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "An approach to sustainability that aligns with resource sufficiency and anthropocentric views.",
+      "name": "WEAK SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "An approach to sustainability that aligns with ecological integrity and ecocentric views.",
+      "name": "STRONG SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1708"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Alan Holland argued that weak and strong sustainability correspond to anthropocentric and ecocentric environmental philosophies.",
+      "source": "ALAN HOLLAND",
+      "target": "ENVIRONMENTAL PHILOSOPHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Solow developed Solow sustainability, which is closely associated with weak sustainability and resource sufficiency.",
+      "source": "SOLOW",
+      "target": "SOLOW SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Holling developed Holling sustainability, which is grounded in ecosystem resilience and functional integrity.",
+      "source": "HOLLING",
+      "target": "HOLLING SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Solow sustainability is understood as representing weak sustainability.",
+      "source": "SOLOW SUSTAINABILITY",
+      "target": "WEAK SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1708"
+    },
+    {
+      "description": "Holling sustainability is understood as representing strong sustainability.",
+      "source": "HOLLING SUSTAINABILITY",
+      "target": "STRONG SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1708"
+    }
+  ]
+}

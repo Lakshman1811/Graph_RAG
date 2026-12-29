@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "An expert or consultant guiding farmers on agricultural practices",
+      "name": "AGRICULTURAL ADVISER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "An agricultural producer implementing or trying to apply management systems",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "A rotational grazing management strategy requiring ongoing supervision and time factor understanding",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "The practice of cultivating and maintaining land for grazing livestock",
+      "name": "PASTURE MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "Technology used in rotational grazing systems to control animal movement",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "The degradation or negative change in plant species composition in a pasture",
+      "name": "FLORA DETERIORATION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2773"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agricultural advisers need to guide and visit farmers repeatedly to help them apply rational grazing",
+      "source": "AGRICULTURAL ADVISER",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "Agricultural advisers must gain practical experience and knowledge in pasture management",
+      "source": "AGRICULTURAL ADVISER",
+      "target": "PASTURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "Advisers must understand and apply the principles of rational grazing to diagnose and fix pasture issues",
+      "source": "AGRICULTURAL ADVISER",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "Farmers must be taught and practice good pasture management instead of relying on constant re-seeding",
+      "source": "FARMER",
+      "target": "PASTURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2773"
+    },
+    {
+      "description": "Poor management and improper use of systems like electric fencing can lead to flora deterioration in specific pasture sections",
+      "source": "ELECTRIC FENCE",
+      "target": "FLORA DETERIORATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2773"
+    }
+  ]
+}

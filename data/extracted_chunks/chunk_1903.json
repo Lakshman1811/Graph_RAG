@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "name": "FARM",
+      "type": "CONCEPT-LOCATION-ORGANIZATION",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "An agricultural property that can use advertising and community networks to increase profit.",
+      "name": "FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "A method of advertising based on personal recommendations from friends, neighbors, and acquaintances.",
+      "name": "WORD OF MOUTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Printed materials like business cards, brochures, maps, and recipe cards used to provide directions and info.",
+      "name": "PROMOTIONAL MATERIALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Community organizations such as 4-H, garden societies, churches, and schools where farmers can give talks for publicity.",
+      "name": "COMMUNITY CLUBS AND ORGANIZATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Printed sheets placed on community bulletin boards and service places for advertising.",
+      "name": "FLYERS AND NOTICES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "An organization that can receive calendar items for seasonal or one-time farm events.",
+      "name": "CHAMBER OF COMMERCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Local media outlets like newspapers, magazines, and radio stations used to submit calendar items and advertisements.",
+      "name": "LOCAL MEDIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "An agricultural advisory body that offers advertising opportunities and assistance.",
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "State-level government body that may offer advertising opportunities for agricultural operations.",
+      "name": "STATE DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Roadside signs and boards used for direct marketing at stands and markets.",
+      "name": "ROADSIDE SIGNS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1903"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farms utilize word of mouth as the first and best way to advertise their produce.",
+      "source": "FARM",
+      "target": "WORD OF MOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Promotional materials are distributed to provide directions and information about the farm.",
+      "source": "FARM",
+      "target": "PROMOTIONAL MATERIALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Farmers can give talks or slide shows to community clubs and organizations to gain free publicity.",
+      "source": "FARM",
+      "target": "COMMUNITY CLUBS AND ORGANIZATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Farmers submit seasonal or one-time event items to the chamber of commerce.",
+      "source": "FARM",
+      "target": "CHAMBER OF COMMERCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Farms submit event notices and calendar items to local media for publicity.",
+      "source": "FARM",
+      "target": "LOCAL MEDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Farmers can check with their extension office regarding advertising opportunities.",
+      "source": "FARM",
+      "target": "EXTENSION OFFICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Farmers can check with the state department of agriculture regarding advertising opportunities.",
+      "source": "FARM",
+      "target": "STATE DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    },
+    {
+      "description": "Roadside signs are utilized at roadside stands and farmers markets for simple and direct advertising.",
+      "source": "FARM",
+      "target": "ROADSIDE SIGNS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1903"
+    }
+  ]
+}

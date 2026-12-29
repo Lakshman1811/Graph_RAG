@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "BEE SUPPLIERS",
+      "type": "ORGANIZATION Sisters/People selling bees and nucleus colonies to beekeepers in the United States",
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "name": "TREATMENT-FREE BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "name": "NUCLEUS COLONIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "name": "SCREENED BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3675"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE SUPPLIERS",
+      "target": "TREATMENT-FREE BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "source": "BEE SUPPLIERS",
+      "target": "NUCLEUS COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "source": "VARROA MITES",
+      "target": "NUCLEUS COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3675"
+    },
+    {
+      "source": "SCREENED BOTTOM BOARD",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3675"
+    }
+  ]
+}

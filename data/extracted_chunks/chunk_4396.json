@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURAL SHOWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4396"
+    },
+    {
+      "name": "FOOD FESTIVALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4396"
+    },
+    {
+      "name": "GOURMET FOOD FAIRS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4396"
+    },
+    {
+      "name": "U-PICK FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4396"
+    },
+    {
+      "name": "JAM",
+      "type": "CROP",
+      "source_chunk": "chunk_4396"
+    },
+    {
+      "name": "EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4396"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOOD FESTIVALS",
+      "target": "GOURMET FOOD FAIRS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4396"
+    },
+    {
+      "source": "U-PICK FARMS",
+      "target": "EXTENSION SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4396"
+    }
+  ]
+}

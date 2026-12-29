@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Indigenous group facing health and cultural preservation challenges linked to diet and land disconnection",
+      "name": "NAVAJO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Staple crop grown in community fields by the Navajo and traditional farmers",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Traditional agricultural crop cultivated on community farms",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Local agricultural site where community members farm, lose weight, and improve health conditions",
+      "name": "COMMUNITY FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Medical condition managed or improved by farming and dietary changes at the community farm",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Individual who observes and manages community farm activities and farmer health improvements",
+      "name": "JENSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Traditional seeds preserved and planted at the farm to grow unique produce",
+      "name": "HEIRLOOM SEEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_573"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Navajo people are concerned about diet, land connectivity, and the preservation of their culture",
+      "source": "NAVAJO",
+      "target": "COMMUNITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Farmers cultivate squash in the community fields",
+      "source": "COMMUNITY FARM",
+      "target": "SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Farmers cultivate corn in the community fields",
+      "source": "COMMUNITY FARM",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Jensen manages and observes the activities and health benefits at the community farm",
+      "source": "JENSEN",
+      "target": "COMMUNITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "The farm encourages the use and preservation of heirloom seeds to grow traditional crops",
+      "source": "COMMUNITY FARM",
+      "target": "HEIRLOOM SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_573"
+    },
+    {
+      "description": "Working on the farm and eating grown food helps farmers manage and recover from diabetes",
+      "source": "COMMUNITY FARM",
+      "target": "DIABETES",
+      "weight": 1.0,
+      "source_chunk": "chunk_573"
+    }
+  ]
+}

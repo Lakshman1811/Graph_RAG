@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "IRS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "name": "SCHEDULE F",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "name": "IRS PUBLICATION 225",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "name": "POWER MEASUREMENT TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "name": "ELECTRIC HEATER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3136"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "IRS",
+      "target": "SCHEDULE F",
+      "weight": 1.0,
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "source": "IRS",
+      "target": "IRS PUBLICATION 225",
+      "weight": 1.0,
+      "source_chunk": "chunk_3136"
+    },
+    {
+      "source": "ELECTRIC HEATER",
+      "target": "POWER MEASUREMENT TOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3136"
+    }
+  ]
+}

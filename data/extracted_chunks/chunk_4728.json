@@ -1,0 +1,78 @@
+{
+  "chunk_id": "chunk_4728",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "description": "Chemical fertilizers containing nitrogen used on pastures and experimental plots.",
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "name": "WOODMAN",
+      "type": "PERSON",
+      "description": "Researcher who conducted pasture experiments in 1932 regarding fertilizer usage.",
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "name": "UNDERWOOD",
+      "type": "PERSON",
+      "description": "Researcher who collaborated on pasture experiments in 1932 regarding fertilizer usage.",
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "name": "SULPHATE OF AMMONIA",
+      "type": "CHEMICAL",
+      "description": "A nitrogenous fertilizer applied in the described experiments at specific rates.",
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "description": "A plant described as a marvellous factory for the free production of nitrogen, which gets depressed or smothered by excessive nitrogenous fertilizers and grass growth.",
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "description": "Fertilizers containing phosphorus and potassium that quickly become insoluble in the soil.",
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "description": "Pasture grass whose growth is accelerated by nitrogen dressings.",
+      "source_chunk": "chunk_4728"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WOODMAN",
+      "target": "SULPHATE OF AMMONIA",
+      "description": "Woodman, along with Underwood, conducted experiments evaluating the production effects of sulphate of ammonia.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "source": "UNDERWOOD",
+      "target": "SULPHATE OF AMMONIA",
+      "description": "Underwood, along with Woodman, conducted experiments evaluating the production effects of sulphate of ammonia.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "source": "SULPHATE OF AMMONIA",
+      "target": "WHITE CLOVER",
+      "description": "The application of sulphate of ammonia and the resulting accelerated grass growth depressed white clover under the experimental conditions.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4728"
+    },
+    {
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "WHITE CLOVER",
+      "description": "Nitrogenous fertilisers under specific experimental conditions depressed white clover.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4728"
+    }
+  ]
+}

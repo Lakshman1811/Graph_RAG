@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "A community-supported fishery connecting fishermen and consumers in North Carolina",
+      "name": "WALKING FISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Coastal community in North Carolina where Walking Fish is based",
+      "name": "BEAUFORT, NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Co-founder of Walking Fish and former Duke graduate student",
+      "name": "JOSH STOLL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Owner of Beaufort's Fishtowne fish market who helped start Walking Fish",
+      "name": "BILL RICE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Fish market in Beaufort owned by Bill Rice",
+      "name": "FISHTOWNE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Local resident who ran a seafood processing company and whose wife works for Walking Fish",
+      "name": "CLARK CALLAWAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Coordinator and operations manager for Walking Fish and wife of Clark Callaway",
+      "name": "DEBRA CALLAWAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "A business model focused on local agricultural products, which inspired the CSF model",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1333"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Josh Stoll met Bill Rice to collaborate on supporting local fishermen, leading to the creation of Walking Fish.",
+      "source": "JOSH STOLL",
+      "target": "BILL RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Bill Rice is the owner of Fishtowne fish market in Beaufort.",
+      "source": "BILL RICE",
+      "target": "FISHTOWNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Walking Fish operates out of the coastal community of Beaufort, North Carolina.",
+      "source": "WALKING FISH",
+      "target": "BEAUFORT, NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Debra Callaway works as the coordinator and operations manager for Walking Fish.",
+      "source": "DEBRA CALLAWAY",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Clark Callaway is married to Debra Callaway.",
+      "source": "CLARK CALLAWAY",
+      "target": "DEBRA CALLAWAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1333"
+    },
+    {
+      "description": "Walking Fish was spun off from the community-supported agriculture model.",
+      "source": "WALKING FISH",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1333"
+    }
+  ]
+}

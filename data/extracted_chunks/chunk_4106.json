@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Traditional squash grown using heirloom seeds at the farm",
+      "name": "TRADITIONAL SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Seeds saved and used by farmers to grow traditional and heirloom crops",
+      "name": "HEIRLOOM SEEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Proposed facility to store and preserve heirloom seeds",
+      "name": "SEED BANK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Location in Arizona where the outreach program is based",
+      "name": "CAMERON, ARIZONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Program based in Cameron, Arizona, aimed at increasing knowledge of traditional dryland agriculture and food self-reliance",
+      "name": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Geographic location and reservation where the agricultural programs and health initiatives take place",
+      "name": "NAVAJO NATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Nonprofit organization that houses the Navajo Nation Traditional Agricultural Outreach program",
+      "name": "DEVELOPING INNOVATIONS IN NAVAJO EDUCATION (DINÉ), INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Lead coordinator for the Navajo Nation Traditional Agricultural Outreach program",
+      "name": "JAMESCITA PESHLAKAI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Health condition and epidemic targeted for combat by the agricultural programs",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Health condition and epidemic targeted for combat by the agricultural programs",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4106"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The farm encourages farmers to grow traditional squash using heirloom seeds",
+      "source": "HEIRLOOM SEEDS",
+      "target": "TRADITIONAL SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "A seed bank is desired to store and secure sources of heirloom seeds",
+      "source": "SEED BANK",
+      "target": "HEIRLOOM SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "The Navajo Nation Traditional Agricultural Outreach program is based in Cameron, Arizona",
+      "source": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH",
+      "target": "CAMERON, ARIZONA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "The Navajo Nation Traditional Agricultural Outreach program operates within the Navajo Nation to address food self-reliance and health concerns",
+      "source": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH",
+      "target": "NAVAJO NATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Developing Innovations In Navajo Education (DINÉ), Inc. operates the Navajo Nation Traditional Agricultural Outreach program",
+      "source": "DEVELOPING INNOVATIONS IN NAVAJO EDUCATION (DINÉ), INC.",
+      "target": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "Jamescita Peshlakai serves as the lead coordinator for the Navajo Nation Traditional Agricultural Outreach program under DINÉ, Inc.",
+      "source": "JAMESCITA PESHLAKAI",
+      "target": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "The agricultural outreach program aims to combat the epidemics of obesity and diabetes on the reservation",
+      "source": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH",
+      "target": "OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    },
+    {
+      "description": "The agricultural outreach program aims to combat the epidemics of obesity and diabetes on the reservation",
+      "source": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH",
+      "target": "DIABETES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4106"
+    }
+  ]
+}

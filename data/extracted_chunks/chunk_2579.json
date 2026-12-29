@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL taxon or livestock entity representing cattle used in grazing trials described in the text",
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "name": "CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2579"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "source": "COW",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2579"
+    },
+    {
+      "source": "GRASS",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2579"
+    }
+  ]
+}

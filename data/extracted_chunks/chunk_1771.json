@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "DAIRY PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1771"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1771"
+    },
+    {
+      "name": "SOYBEAN",
+      "type": "CROP",
+      "source_chunk": "chunk_1771"
+    },
+    {
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_1771"
+    },
+    {
+      "name": "ANIMAL FEED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1771"
+    },
+    {
+      "name": "U.S. FARM POLICY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1771"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "U.S. FARM POLICY",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1771"
+    },
+    {
+      "source": "CORN",
+      "target": "ANIMAL FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1771"
+    },
+    {
+      "source": "SOYBEAN",
+      "target": "ANIMAL FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1771"
+    }
+  ]
+}

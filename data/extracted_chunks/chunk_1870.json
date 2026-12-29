@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Vegetables or field crops grown on slopes",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Porous soils that warm up quickly in spring",
+      "name": "SANDY SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Soils that hold water and dry slowly in spring",
+      "name": "CLAY SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Agricultural method used on sloping land to prevent erosion and water flow",
+      "name": "STRIP-CROPPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Animal manure used to furnish fertilizer on the slope",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Cereal crop used in strip-cropping",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Legume crop used in strip-cropping",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Thick crop used in strip-cropping to prevent erosion and provide organic matter",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Livestock that might be kept out of corn using electric fence",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Livestock that might be kept out of corn using electric fence",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1870"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Strip-cropping uses alternating strips of crops like corn and soybeans or corn and hay",
+      "source": "STRIP-CROPPING",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Strip-cropping utilizes soybeans in alternating strips on gentler slopes",
+      "source": "STRIP-CROPPING",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Strip-cropping utilizes hay as a thick crop to prevent water flow and erosion",
+      "source": "STRIP-CROPPING",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1870"
+    },
+    {
+      "description": "Manure from livestock operations on the slope furnishes the needed fertilizer",
+      "source": "MANURE",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1870"
+    }
+  ]
+}

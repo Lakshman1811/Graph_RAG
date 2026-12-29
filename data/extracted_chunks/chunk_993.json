@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Author or researcher who provided a Bavarian pasture division plan with seventeen paddocks and two watering points.",
+      "name": "STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "Practitioner of rotational grazing at Gonneville-sur-Scie.",
+      "name": "M. JEAN FABULET-LAINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "Location in Seine-Maritime where M. Jean Fabulet-Laine practices rotational grazing.",
+      "name": "GONNEVILLE-SUR-SCIE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "French department where M. Jean Fabulet-Laine's farm is located.",
+      "name": "SEINE-MARITIME",
+      "type": "LOCATION",
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "Owner of a pasture in Meurthe-et-Moselle featured in a French Ministry of Agriculture brochure.",
+      "name": "M. BOUVIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "French department containing M. Bouvier's pasture.",
+      "name": "MEURTHE-ET-MOSELLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "Organization that issued a brochure in 1951 as propaganda for pasture rotation.",
+      "name": "FRENCH MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "Agricultural practice involving dividing land into paddocks for livestock grazing in turns.",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_993"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Staehler provided a pasture plan divided into seventeen paddocks with two watering points.",
+      "source": "STAEHLER",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "M. Jean Fabulet-Laine practices rotational grazing at Gonneville-sur-Scie in Seine-Maritime.",
+      "source": "M. JEAN FABULET-LAINE",
+      "target": "GONNEVILLE-SUR-SCIE",
+      "weight": 1.0,
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "Gonneville-sur-Scie is located within the Seine-Maritime department.",
+      "source": "GONNEVILLE-SUR-SCIE",
+      "target": "SEINE-MARITIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "M. Bouvier owns a pasture in Meurthe-et-Moselle featuring pasture rotation.",
+      "source": "M. BOUVIER",
+      "target": "MEURTHE-ET-MOSELLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_993"
+    },
+    {
+      "description": "The French Ministry of Agriculture issued a brochure promoting pasture rotation, featuring M. Bouvier's pasture.",
+      "source": "FRENCH MINISTRY OF AGRICULTURE",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_993"
+    }
+  ]
+}

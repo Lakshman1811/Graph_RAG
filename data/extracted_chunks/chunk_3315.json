@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY NORMALISED AS AGRICULTURAL PRACTICE / INPUT AND PRODUCT OF COMPOST MAKING USING ANIMAL DUNG AND URINE TO FORM HUMUS",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "Cattle and other animals kept on plantations for producing dung and urine",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "TEA",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "COFFEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "CACAO",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "SISAL",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "COCONUTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "BANANAS",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "CITRUS FRUIT",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "GRAPES",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "PEARS",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "PEACHES",
+      "type": "CROP",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "ROOT DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "ROOT FUNGUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "name": "SWEDISH PILLAR-DRAINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3315"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIVESTOCK",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "source": "COMPOST",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "source": "TEA",
+      "target": "ROOT DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "source": "ROOT FUNGUS",
+      "target": "ROOT DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3315"
+    },
+    {
+      "source": "SWEDISH PILLAR-DRAINS",
+      "target": "ROOT DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3315"
+    }
+  ]
+}

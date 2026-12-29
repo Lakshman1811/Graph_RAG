@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Ancient Greek philosopher who had specific views on agrarianism, manual labor, and human excellence",
+      "name": "ARISTOTLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Historical figure who worked in cattle ranching in the American West to develop leadership character traits",
+      "name": "ROOSEVELT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Agricultural worker engaged in producing commodities and practicing virtues such as industriousness and stewardship",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Agricultural worker engaged in raising cattle and living in rural societies",
+      "name": "RANCHER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Geographical region where Roosevelt engaged in cattle ranching",
+      "name": "AMERICAN WEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Moral philosophy and lifestyle associated with farming communities, rural virtue, and self-reliance",
+      "name": "AGRARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Key agricultural practice involving the responsible care and management of the soil to prevent depletion",
+      "name": "STEWARDSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2074"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Aristotle held views on manual labor and agrarian life that differed from later American perspectives",
+      "source": "ARISTOTLE",
+      "target": "AGRARIANISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Roosevelt engaged in cattle ranching in the American West to acquire character traits",
+      "source": "ROOSEVELT",
+      "target": "AMERICAN WEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Farmers practice stewardship to prevent soil depletion and balance industriousness",
+      "source": "FARMER",
+      "target": "STEWARDSHIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2074"
+    },
+    {
+      "description": "Agrarianism is embodied in the lifestyle, poetry, and literature surrounding farm communities",
+      "source": "AGRARIANISM",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2074"
+    }
+  ]
+}

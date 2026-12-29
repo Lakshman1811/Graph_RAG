@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Female chickens that lay eggs and can be defensive of their nests and young.",
+      "name": "HEN",
+      "type": "CROP",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Objects gathered from hens in nest boxes.",
+      "name": "EGGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Large farm livestock that can pose threats to small children who resemble predators.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Large livestock that children should be kept away from until their teens.",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Large livestock requiring caution around children due to potential danger.",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Heavy machinery used in farming, such as tractors and mowers, which can be dangerous for children.",
+      "name": "FARM EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Venues where farm products are marketed and sold.",
+      "name": "FARMERS' MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Youth organization that encourages children to develop crops or raise animals and interact with other farm families.",
+      "name": "4-H PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "External workers hired to assist with farm tasks.",
+      "name": "HIRED LABOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Financial professional consulted when hiring outside labor to handle taxes and Social Security.",
+      "name": "TAX ACCOUNTANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4652"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hens protect their property, which consists of the eggs in the nest box.",
+      "source": "HEN",
+      "target": "EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Sheep view small children as predators and will protect their young.",
+      "source": "SHEEP",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Children are advised not to be around hogs and cattle until they reach their teens due to safety risks.",
+      "source": "HOGS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Children are warned to stay away from engine-powered farm equipment like tractors and mowers until old enough.",
+      "source": "FARM EQUIPMENT",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "The 4-H program encourages children to develop their own crops or raise animals.",
+      "source": "4-H PROGRAM",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4652"
+    },
+    {
+      "description": "Farmers must consult a tax accountant when employing outside labor to handle tax withholdings.",
+      "source": "HIRED LABOR",
+      "target": "TAX ACCOUNTANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4652"
+    }
+  ]
+}

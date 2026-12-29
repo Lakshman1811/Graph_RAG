@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Headquarters location of St. Andrew in Virginia",
+      "name": "LYNCHBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "State in the United States where St. Andrew is located",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Organization that runs the largest nation-wide gleaning operation",
+      "name": "ST. ANDREW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "City north of which Marin Organic operates its farm gleaning operation",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Organization operating an efficient farm gleaning operation to bring organic food into schools",
+      "name": "MARIN ORGANIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "County where Marin Organic brings locally produced organic food into schools",
+      "name": "MARIN COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Executive director of the Society of St. Andrew",
+      "name": "MICHAEL WALDMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Also known as Society of St. Andrew, an organization focused on gleaning and feeding the hungry",
+      "name": "SOCIETY OF ST. ANDREW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "United States government agency providing data on food waste and municipal solid waste stream",
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Institute that conducted a 2008 study concluding that losses between field and fork may reach 50 percent",
+      "name": "STOCKHOLM INTERNATIONAL WATER INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_711"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "St. Andrew has its headquarters outside Lynchburg in Virginia",
+      "source": "ST. ANDREW",
+      "target": "LYNCHBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Lynchburg is located in Virginia",
+      "source": "LYNCHBURG",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Marin Organic operates north of San Francisco",
+      "source": "MARIN ORGANIC",
+      "target": "SAN FRANCISCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Marin Organic brings food into schools in Marin County",
+      "source": "MARIN ORGANIC",
+      "target": "MARIN COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_711"
+    },
+    {
+      "description": "Michael Waldmann serves as the executive director of the Society of St. Andrew",
+      "source": "MICHAEL WALDMANN",
+      "target": "SOCIETY OF ST. ANDREW",
+      "weight": 1.0,
+      "source_chunk": "chunk_711"
+    }
+  ]
+}

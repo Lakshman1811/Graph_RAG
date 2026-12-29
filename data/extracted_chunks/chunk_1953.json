@@ -1,0 +1,112 @@
+{
+  "entities": [
+    {
+      "description": "Exotic animal raised on farms for diversification",
+      "name": "EMU",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Exotic animal raised on farms as an alternative to traditional livestock",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Heavy feeding crop that depletes soil fertility and requires large amounts of N-P-K",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Major crop often rotated in farming systems",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Small-grain crop used in crop rotations",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Small-grain crop used in crop rotations",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Legume crop used to build soil and furnish nitrogen",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Cover crop used after corn to prevent erosion and nutrient leaching",
+      "name": "WINTER RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Vegetable crop that can be combined with traditional field crops",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Chemical nutrients including nitrogen, phosphorus, and potassium heavily used by crops like corn",
+      "name": "N-P-K",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Essential nutrient provided by legumes and captured by cover crops",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Author of Organic Farming cited regarding the purposes of crop rotations",
+      "name": "NICOLAS LAMPKIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Book on organic farming methods and rotation systems",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1953"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn is a heavy feeder crop that uses large amounts of N-P-K and depletes soil fertility.",
+      "source": "CORN",
+      "target": "N-P-K",
+      "weight": 1.0,
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Winter rye is planted after corn to soak up residual nitrogen and prevent leaching.",
+      "source": "WINTER RYE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Hairy vetch is a legume that furnishes nitrogen useful for subsequent crops.",
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1953"
+    },
+    {
+      "description": "Nicolas Lampkin authored Organic Farming discussing the management goals of rotations.",
+      "source": "NICOLAS LAMPKIN",
+      "target": "ORGANIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1953"
+    }
+  ]
+}

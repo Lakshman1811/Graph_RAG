@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "The national association created in 1979 to support and promote community gardening movements.",
+      "name": "AMERICAN COMMUNITY GARDENING ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "An expert with decades of experience discussing the trends, successes, and challenges of community gardens.",
+      "name": "JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "An organization mentioned as an example that used community gardens to lead to youth and women's empowerment and a farmer incubator.",
+      "name": "NUESTRAS RAICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "An organization mentioned as an example that used community gardens to lead to a community store and local jobs.",
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "Programs focused on local food production, social benefits, and community building.",
+      "name": "COMMUNITY GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "A workshop offered by the ACGA focusing on community organizing, facilitation, and leadership rather than just gardening.",
+      "name": "ACGA WORKSHOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_429"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The American Community Gardening Association was created in 1979 as the community gardening movement gained momentum.",
+      "source": "AMERICAN COMMUNITY GARDENING ASSOCIATION",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "Johnson analyzes the trends, history, and leadership requirements of community gardens.",
+      "source": "JOHNSON",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "The ACGA offers a two-day workshop focused on leadership development for community gardening.",
+      "source": "AMERICAN COMMUNITY GARDENING ASSOCIATION",
+      "target": "ACGA WORKSHOP",
+      "weight": 1.0,
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "Nuestras Raíces uses community gardens to lead to youth and women's empowerment and a farmer incubator.",
+      "source": "NUESTRAS RAICES",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_429"
+    },
+    {
+      "description": "Janus Youth uses community gardens to lead to a community store and provide local jobs.",
+      "source": "JANUS YOUTH",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_429"
+    }
+  ]
+}

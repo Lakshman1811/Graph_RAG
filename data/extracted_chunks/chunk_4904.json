@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "A high-yielding cow mentioned as the highest milk yielder in England",
+      "name": "BEAUTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "An academic institution visited by the author, associated with high milk yield feeding methods",
+      "name": "ROYAL COLLEGE AT CIRENCESTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "A professor whose calculations determined the feed requirements for high milk-yielding cows",
+      "name": "PROFESSOR BOUTFLOUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "A professor who described the daily timetable of the cow Beauty",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "Then Vice-Principal of the College who provided an illustration of the feeding method",
+      "name": "KENNETH RUSSELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "A daily food component provided to high-yielding dairy cows",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "A specialized feed mixture consumed in large quantities by high milk-yielding cows",
+      "name": "CONCENTRATE MIXTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "High milk output achieved by specialized feeding systems",
+      "name": "MILK YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4904"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beauty was residing and producing milk at the Royal College at Cirencester",
+      "source": "BEAUTY",
+      "target": "ROYAL COLLEGE AT CIRENCESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "Professor Boutflour calculated the nutritional requirements and concentrate feed amounts for Beauty",
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "BEAUTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "Professor Johnstone-Wallace described the daily timetable of the cow Beauty",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "BEAUTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "Kenneth Russell served as Vice-Principal of the Royal College at Cirencester",
+      "source": "KENNETH RUSSELL",
+      "target": "ROYAL COLLEGE AT CIRENCESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "Beauty consumed both grass and a special concentrate mixture to achieve her milk yield",
+      "source": "BEAUTY",
+      "target": "CONCENTRATE MIXTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "Beauty harvested and consumed grass as part of her daily diet",
+      "source": "BEAUTY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4904"
+    },
+    {
+      "description": "The combination of grass and concentrate mixture enabled Beauty's colossal milk yield",
+      "source": "CONCENTRATE MIXTURE",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4904"
+    }
+  ]
+}

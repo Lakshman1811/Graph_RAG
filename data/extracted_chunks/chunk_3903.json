@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Founders of Seattle Urban Farm Company who met at Denison University",
+      "name": "COLIN MCCRATE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "Co-founder of Seattle Urban Farm Company and business partner of Colin McCrate",
+      "name": "BRAD HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "An intentional community at Denison University focusing on ecological sustainability",
+      "name": "DENISON UNIVERSITY HOMESTEAD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "Urban farming and garden installation business founded by Colin McCrate in Seattle",
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "City in Washington where Seattle Urban Farm Company operates",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "Common root vegetable grown in urban gardens mentioned in the text",
+      "name": "CARROTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3903"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colin McCrate and Brad Halm lived and learned ecological sustainability at the Homestead",
+      "source": "COLIN MCCRATE",
+      "target": "DENISON UNIVERSITY HOMESTEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "Brad Halm and Colin McCrate lived and learned ecological sustainability at the Homestead",
+      "source": "BRAD HALM",
+      "target": "DENISON UNIVERSITY HOMESTEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "Colin McCrate founded the Seattle Urban Farm Company in 2007",
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "Brad Halm joined Colin McCrate as a business partner in running the Seattle Urban Farm Company",
+      "source": "BRAD HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3903"
+    },
+    {
+      "description": "Seattle Urban Farm Company is based and operates in Seattle",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3903"
+    }
+  ]
+}

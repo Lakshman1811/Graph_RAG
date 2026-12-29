@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPINCORPORATEDFORHERBAGEPLANTFEEDINGSTUFFSORDISCOVERYORCULTIVATIONANDANALYTICALCOMPOSITIONSTUDIESINTHEFARMINGINDUSTRYASREVIEWEDINTHECHUNKVIAWOODMANGEERINGANDOTHERSANDMANAGEMENTPRACTICESLIKEGRAZINGANDCUTTINGINTERVALSNOTEDHEREINEXHAUSTIVELYORELSESIMPLYREFERREDTOASGRASSORHERBAGEPLANTGENERALREPRESENTATIONASAMAINAGRICULTURALENTITYINTHISCONTEXTFOREXAMPLEFORYIELDGROWTHFEEDINGSTUFFANDCHEMICALCOMPOSITIONSTUDIESETCENCOMPASSINGALLMENTIONSOFTHECROPANDPLANTTYPEINTHETEXT",
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Researcher who carried out extensive research on the composition of grass defoliated at regular intervals before the last war at Cambridge.",
+      "name": "WOODMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "German researcher who grazed grass with cows to determine its composition as an improvement over laboratory cutting methods.",
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Swiss researcher who obtained results by cutting herbage every 1, 2, and 8 weeks in the course of the season.",
+      "name": "GEERING",
+      "type": "PERSON",
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Location where Woodman carried out extensive research on grass composition.",
+      "name": "CAMBRIDGE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Country where Geith conducted research involving grazing grass with cows.",
+      "name": "GERMANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Agricultural practice involving the timing and methods of cutting, grazing, and rest periods applied to grassland.",
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4744"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Woodman carried out extensive research at Cambridge examining the composition of grass defoliated at fixed intervals.",
+      "source": "WOODMAN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Geith grazed grass with cows in Germany to determine its composition as an alternative to laboratory cutting methods.",
+      "source": "GEITH",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Geering cut herbage at various intervals in the course of the season to study the composition of grass.",
+      "source": "GEERING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4744"
+    },
+    {
+      "description": "Analyses of grass must take grassland management into account, as management practices directly affect yield, growth, and composition.",
+      "source": "GRASSLAND MANAGEMENT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4744"
+    }
+  ]
+}

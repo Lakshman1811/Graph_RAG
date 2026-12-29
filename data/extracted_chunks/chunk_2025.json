@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Author or commentator discussing trends in modern agriculture and historical perspectives from ancient Greece",
+      "name": "HANSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "Geographic region where very small farms have experienced recent prosperity",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "Historical city-state referenced by Hanson regarding the shift away from family farms",
+      "name": "ANCIENT ATHENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "A perspective that views agriculture as another sector in the industrial economy focused on low-cost production",
+      "name": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "An opposing perspective that sees agriculture performing broader social, environmental, and ethical functions",
+      "name": "AGRARIAN PHILOSOPHY OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "Alternative terms associated with the agrarian way of thinking and broader social functions of farming",
+      "name": "MULTIFUNCTIONAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "A concept associated with the agrarian way of thinking about agricultural sustainability",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "The central ethical debate involving the opposition between industrial and agrarian views of agriculture",
+      "name": "AGRICULTURAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "A trend in modern farming emphasizing fewer, larger, and more specialized operations",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2025"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hanson has written books and commentaries on the trend of industrialization in modern agriculture",
+      "source": "HANSON",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "Hanson drew parallels between the decline of family farms in ancient Athens and modern agricultural trends",
+      "source": "HANSON",
+      "target": "ANCIENT ATHENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "Multifunctional agriculture is presented as an alternative term and perspective within the agrarian philosophy of agriculture",
+      "source": "MULTIFUNCTIONAL AGRICULTURE",
+      "target": "AGRARIAN PHILOSOPHY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "Sustainability is associated with the agrarian way of thinking about agriculture",
+      "source": "SUSTAINABILITY",
+      "target": "AGRARIAN PHILOSOPHY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "The opposition between industrial and agrarian philosophies forms the heart of agricultural ethics",
+      "source": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "target": "AGRICULTURAL ETHICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2025"
+    },
+    {
+      "description": "The agrarian philosophy opposes the industrial philosophy and industrial agriculture trends",
+      "source": "AGRARIAN PHILOSOPHY OF AGRICULTURE",
+      "target": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2025"
+    }
+  ]
+}

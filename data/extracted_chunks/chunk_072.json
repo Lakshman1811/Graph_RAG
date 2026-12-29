@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees involved in the installation process and managed in hives",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "Container used to provide nourishment to the bees during transport",
+      "name": "FEEDER CAN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "Specialized cage that houses the queen bee inside the package",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "The primary egg-laying female bee being introduced to the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "Worker bees that attend, groom, and feed the queen",
+      "name": "ATTENDANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "Structure built by bees inside the package that fastens to internal components",
+      "name": "COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "The home or structure where bees eventually reside and are installed",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_072"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The feeder can and queen cage are components contained inside the package with the bees",
+      "source": "BEES",
+      "target": "FEEDER CAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "The queen cage holds the queen bee and her attendants",
+      "source": "QUEEN CAGE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "Attendant worker bees surround, groom, and feed the queen inside the queen cage",
+      "source": "ATTENDANTS",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "Bees sometimes build comb inside the package that fastens to the queen cage",
+      "source": "BEES",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_072"
+    },
+    {
+      "description": "Bees eventually find their way into the hive during the installation process",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_072"
+    }
+  ]
+}

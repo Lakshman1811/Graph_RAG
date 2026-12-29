@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "PERMANENT PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "RESEEDED SWARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "ACADEMIE D'AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "SOCIETE ROYALE D'AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "GILBERT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "ECOLE NATIONALE VETERINAIRE D'ALFORT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "CROP/ANIMAL",
+      "source_chunk": "chunk_2583"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "source": "SOCIETE ROYALE D'AGRICULTURE",
+      "target": "GILBERT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "source": "GILBERT",
+      "target": "ECOLE NATIONALE VETERINAIRE D'ALFORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2583"
+    },
+    {
+      "source": "BULLOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2583"
+    }
+  ]
+}

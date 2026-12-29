@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A fungal organism being studied as a potential biocontrol tool against mites in honey bee management.",
+      "name": "METARHIZIUM ANISOPLIAE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "Parasitic pests that affect honey bees and require management or control options in hives.",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "Honey bees bred or selected to naturally resist varroa mites.",
+      "name": "VARROA-RESISTANT HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "Beekeeping management practices focused on suppressing mite populations without introducing foreign chemical substances.",
+      "name": "TREATMENT-FREE BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "A strain of honey bee proven to have an established level of mite tolerance.",
+      "name": "RUSSIAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "A strain of honey bee known for hygienic behavior and mite tolerance.",
+      "name": "HYGIENIC HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "Varroa-sensitive hygienic honey bee strain with proven mite tolerance.",
+      "name": "VARROA-SENSITIVE HYGIENIC",
+      "type": "CROP",
+      "source_chunk": "chunk_3704"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "METARHIZIUM ANISOPLIAE is considered a tool for organic beekeepers to manage VARROA MITES until VARROA-RESISTANT HONEY BEE becomes widely available.",
+      "source": "METARHIZIUM ANISOPLIAE",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "RUSSIAN HONEY BEE provides genetic stock used in TREATMENT-FREE BEEKEEPING to achieve mite tolerance.",
+      "source": "RUSSIAN HONEY BEE",
+      "target": "TREATMENT-FREE BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "HYGIENIC HONEY BEE provides genetic stock used in TREATMENT-FREE BEEKEEPING to achieve mite tolerance.",
+      "source": "HYGIENIC HONEY BEE",
+      "target": "TREATMENT-FREE BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3704"
+    },
+    {
+      "description": "VARROA-SENSITIVE HYGIENIC provides genetic stock used in TREATMENT-FREE BEEKEEPING to achieve mite tolerance.",
+      "source": "VARROA-SENSITIVE HYGIENIC",
+      "target": "TREATMENT-FREE BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3704"
+    }
+  ]
+}

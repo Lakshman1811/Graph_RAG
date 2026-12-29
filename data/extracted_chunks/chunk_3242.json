@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "EGYPT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "NILE VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "GAUL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "MOLD BOARD PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "BELGIC TRIBES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "name": "ROMANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3242"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COTTON",
+      "target": "EGYPT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "source": "ROMANS",
+      "target": "GREAT BRITAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "source": "WHEAT",
+      "target": "ROMANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "source": "MOLD BOARD PLOUGH",
+      "target": "GREAT BRITAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3242"
+    },
+    {
+      "source": "BELGIC TRIBES",
+      "target": "MOLD BOARD PLOUGH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3242"
+    }
+  ]
+}

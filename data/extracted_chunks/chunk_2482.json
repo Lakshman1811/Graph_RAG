@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "BEE-GO",
+      "type": "CHEMICAL / TECHNOLOGYUSED IN BEEKEEPING TO DRIVE BEES DOWNWARD",
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "name": "WILLIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "name": "SOUTH AFRICANS",
+      "type": "ORGANIZATION / GROUP",
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "name": "HONEY HOUSE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "name": "HOT ROOM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "name": "CENTRIFUGAL EXTRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2482"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILLER",
+      "target": "BEE-GO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "source": "SOUTH AFRICANS",
+      "target": "HONEY HOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "source": "MILLER",
+      "target": "HONEY HOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2482"
+    },
+    {
+      "source": "HOT ROOM",
+      "target": "HONEY HOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2482"
+    }
+  ]
+}

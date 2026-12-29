@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Fertile topsoil layer rich in organic matter across various new continents",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Geographical region in North America used extensively for agriculture",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Geographical region encompassing southern parts of the American continent",
+      "name": "SOUTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Geographical region encompassing central parts of the American continent",
+      "name": "CENTRAL AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Country located in the southwestern Pacific Ocean",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Country and continent in the Southern Hemisphere",
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Region situated at the southern tip of the African continent",
+      "name": "SOUTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Agricultural system characterized by large-scale production of cash crops",
+      "name": "PLANTATION SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Major crop widely cultivated in the great agricultural belt of North America",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "An agricultural practice analogous to mineral extraction, denoting the depletion of stored soil fertility",
+      "name": "MINING THE LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "The economic incentive driving agricultural and industrial production",
+      "name": "PROFIT MOTIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3258"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Settlers in North America drew the plough over prairies to exploit natural wealth and humus",
+      "source": "NORTH AMERICA",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "The plantation system expanded significantly across regions such as South and Central America, Ceylon, Assam, and East Africa",
+      "source": "SOUTH AMERICA",
+      "target": "PLANTATION SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "The great wheat belt of North America produced successive crops by drawing upon accumulated soil humus",
+      "source": "NORTH AMERICA",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "The exhaustion of stored soil fertility through intensive agriculture without replenishment is described as mining the land",
+      "source": "HUMUS",
+      "target": "MINING THE LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3258"
+    },
+    {
+      "description": "Agriculture adopted the profit motive from industry, shifting focus toward monetary returns",
+      "source": "PROFIT MOTIVE",
+      "target": "MINING THE LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3258"
+    }
+  ]
+}

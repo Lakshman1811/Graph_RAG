@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Prominent sustainable farmer and co-owner of Polyface Farm",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "A pioneering sustainable farm in Virginia run by the Salatin family",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "State in the United States where Polyface and potential food clusters are located",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "An alternative agricultural model proposed to group small farmers and centralize operations like processing, marketing, and accounting",
+      "name": "FOOD CLUSTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "A mobile chicken coop used for pastured poultry production at Polyface",
+      "name": "EGGMOBILE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "Livestock raised for meat production",
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "Poultry raised specifically for meat",
+      "name": "BROILER SHELTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4162"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin is associated with and speaks on behalf of Polyface farm",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "Polyface is located in Virginia, which is envisioned as a region for multiple food clusters",
+      "source": "POLYFACE",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4162"
+    },
+    {
+      "description": "Model A of Polyface utilizes Eggmobiles operated by a contract farmer",
+      "source": "POLYFACE",
+      "target": "EGGMOBILE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4162"
+    }
+  ]
+}

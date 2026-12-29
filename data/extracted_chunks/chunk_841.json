@@ -1,0 +1,85 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP_ANIMAL",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "PERMANENT PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "RESEEDED SWARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "ACADEMIE D'AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "SOCIETE ROYALE D' AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "GILBERT",
+      "type": "PERSON",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "ECOLE NATIONALE VETERINAIRE D'ALFORT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "CROP_ANIMAL",
+      "source_chunk": "chunk_841"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_841"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_841"
+    },
+    {
+      "source": "BULLOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_841"
+    },
+    {
+      "source": "GILBERT",
+      "target": "ECOLE NATIONALE VETERINAIRE D'ALFORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_841"
+    },
+    {
+      "source": "SOCIETE ROYALE D' AGRICULTURE",
+      "target": "GILBERT",
+      "weight": 1.0,
+      "source_chunk": "chunk_841"
+    }
+  ]
+}

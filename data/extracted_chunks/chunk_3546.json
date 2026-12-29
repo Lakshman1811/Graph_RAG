@@ -1,0 +1,142 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey and are managed in hives by beekeepers",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Tool used by beekeepers to generate smoke to calm and distract bees",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Substance used to confuse, distract, and disrupt the communication of bees",
+      "name": "SMOKE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Acceptable natural smoker fuel consisting of fine wood particles",
+      "name": "WOOD SHAVINGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Acceptable natural smoker fuel gathered from pine trees",
+      "name": "PINE NEEDLES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Acceptable natural smoker fuel from deciduous trees and plants",
+      "name": "LEAVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Acceptable natural smoker fuel made from dried flora",
+      "name": "DRIED GRASSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Acceptable natural smoker fuel consisting of small wood particles",
+      "name": "SAWDUST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Prohibited smoker fuel containing synthetic substances",
+      "name": "NEWSPAPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Prohibited smoker fuel that often contains petroleum-based treatments",
+      "name": "CARDBOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Prohibited treated material containing synthetic substances",
+      "name": "TREATED BURLAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3546"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers use the smoker to generate smoke for managing honey bees",
+      "source": "SMOKER",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Smoke is applied to honey bees to confuse and distract them",
+      "source": "SMOKE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Wood shavings are used as an acceptable natural smoker fuel",
+      "source": "WOOD SHAVINGS",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Pine needles serve as an approved natural fuel for the smoker",
+      "source": "PINE NEEDLES",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Leaves are considered acceptable natural fuel materials for the smoker",
+      "source": "LEAVES",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Dried grasses are listed as acceptable natural fuels for the smoker",
+      "source": "DRIED GRASSES",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Sawdust is an acceptable natural material used as smoker fuel",
+      "source": "SAWDUST",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Newspaper is prohibited as a smoker fuel due to synthetic substances",
+      "source": "NEWSPAPER",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Cardboard is prohibited for use in smokers because of chemical treatments",
+      "source": "CARDBOARD",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    },
+    {
+      "description": "Treated burlap is prohibited from being used as smoker fuel under organic standards",
+      "source": "TREATED BURLAP",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3546"
+    }
+  ]
+}

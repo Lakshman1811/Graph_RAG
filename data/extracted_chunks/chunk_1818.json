@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "VALUE-ADDED CROPS",
+      "type": "CROP daketa product classification or processing concept related to farm commodities like cornmeal, jams, and tomato juice",
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "name": "FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "name": "RESOURCE LIST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "name": "CAPITAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "name": "LAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "name": "MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1818"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM PLANNING",
+      "target": "RESOURCE LIST",
+      "weight": 1.0,
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "source": "CAPITAL",
+      "target": "EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1818"
+    },
+    {
+      "source": "VALUE-ADDED CROPS",
+      "target": "MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1818"
+    }
+  ]
+}

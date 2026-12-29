@@ -1,0 +1,86 @@
+{
+  "chunk_id": "chunk_920",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "description": "The primary forage plant cultivated and studied for yield, dry matter content, and response to nitrogen applications.",
+      "source_chunk": "chunk_920"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "description": "Nutrient and fertilizer applied in various distributions and dressings to study its effects on grass yield and grazing season extension.",
+      "source_chunk": "chunk_920"
+    },
+    {
+      "name": "SCHULZE",
+      "type": "PERSON",
+      "description": "Author or researcher cited for the trial data regarding grass and nitrogen applications.",
+      "source_chunk": "chunk_920"
+    },
+    {
+      "name": "WATSON",
+      "type": "PERSON",
+      "description": "Researcher cited for claims regarding the extension of the grazing season using nitrogenous fertilisers in Yorkshire.",
+      "source_chunk": "chunk_920"
+    },
+    {
+      "name": "NITROGENOUS FERTILISER",
+      "type": "CHEMICAL",
+      "description": "Fertilizers containing nitrogen used to promote grass growth and extend the grazing season.",
+      "source_chunk": "chunk_920"
+    },
+    {
+      "name": "TABLE 46",
+      "type": "PRODUCT",
+      "description": "Table demonstrating the influence of the distribution of nitrogen applications on the total yield of grass.",
+      "source_chunk": "chunk_920"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "description": "Nitrogen applications and distribution strategies directly influence the total yield and growth periods of grass.",
+      "weight": 1.0,
+      "source_chunk": "chunk_920"
+    },
+    {
+      "source": "SCHULZE",
+      "target": "GRASS",
+      "description": "Schulze provided trials and data concerning grass dry matter and nitrogen application cases.",
+      "weight": 1.0,
+      "source_chunk": "chunk_920"
+    },
+    {
+      "source": "WATSON",
+      "target": "NITROGEN",
+      "description": "Watson claims that nitrogenous fertilisers enabled the grazing season to be extended by 27 days in Yorkshire.",
+      "weight": 1.0,
+      "source_chunk": "chunk_920"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "TABLE 46",
+      "description": "Table 46 demonstrates how nitrogen applications influence the total yield of grass.",
+      "weight": 1.0,
+      "source_chunk": "chunk_920"
+    },
+    {
+      "source": "NITROGENOUS FERTILISER",
+      "target": "GRASS",
+      "description": "Nitrogenous fertilisers help grass to grow at the beginning and end of the season and extend the grazing season.",
+      "weight": 1.0,
+      "source_chunk": "chunk_920"
+    },
+    {
+      "source": "WATSON",
+      "target": "NITROGENOUS FERTILISER",
+      "description": "Watson claims that in Yorkshire nitrogenous fertilisers enabled the grazing season to be extended by 27 days.",
+      "weight": 1.0,
+      "source_chunk": "chunk_920"
+    }
+  ]
+}

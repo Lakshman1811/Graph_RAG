@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPIZED",
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "name": "HERBAGE YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2533"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "source": "REST PERIOD",
+      "target": "HERBAGE YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2533"
+    },
+    {
+      "source": "PERIOD OF OCCUPATION",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2533"
+    }
+  ]
+}

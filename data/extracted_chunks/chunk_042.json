@@ -1,0 +1,132 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP/PRODUCT",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CROP/PRODUCT",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "HONEY BEE BROOD",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "ROYAL JELLY",
+      "type": "CHEMICAL/PRODUCT",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "WORKER BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CHEMICAL/PRODUCT",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "SUCROSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "GLUCOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "FRUCTOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_042"
+    },
+    {
+      "name": "HIVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_042"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "POLLEN",
+      "target": "HONEY BEE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "ROYAL JELLY",
+      "target": "HONEY BEE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "WORKER BEES",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "NECTAR",
+      "target": "SUCROSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "NECTAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "SUCROSE",
+      "target": "GLUCOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "SUCROSE",
+      "target": "FRUCTOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "POLLEN",
+      "target": "BROOD REARING",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "NECTAR",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    },
+    {
+      "source": "POLLEN",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_042"
+    }
+  ]
+}

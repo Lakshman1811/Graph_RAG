@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised for beef production",
+      "name": "BEEF CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Livestock raised for wool and meat",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Poultry raised for egg production",
+      "name": "LAYING CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Cereal crop grown for grain and livestock feed",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Forage crop consisting of grass and legume mixtures",
+      "name": "GRASS/LEGUME HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Land covered with grass and other herbaceous plants suitable for grazing",
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Farming system involving multiple agricultural enterprises on a single farm",
+      "name": "DIVERSIFIED FAMILY FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Specific agricultural crop grown in fields",
+      "name": "FIELD CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "Livestock production system involving hogs raised for meat",
+      "name": "BUTCHER HOG SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4517"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A diversified family farm can allocate labor to grow 20 acres of corn",
+      "source": "DIVERSIFIED FAMILY FARM",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "A diversified family farm can allocate labor to manage 20 acres of grass/legume hay",
+      "source": "DIVERSIFIED FAMILY FARM",
+      "target": "GRASS/LEGUME HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "A diversified family farm can manage 420 acres of pasture",
+      "source": "DIVERSIFIED FAMILY FARM",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "A diversified family farm maintains 100 beef cattle",
+      "source": "DIVERSIFIED FAMILY FARM",
+      "target": "BEEF CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "A diversified family farm maintains 100 sheep",
+      "source": "DIVERSIFIED FAMILY FARM",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4517"
+    },
+    {
+      "description": "A diversified family farm maintains 2,000 laying hens",
+      "source": "DIVERSIFIED FAMILY FARM",
+      "target": "LAYING CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4517"
+    }
+  ]
+}

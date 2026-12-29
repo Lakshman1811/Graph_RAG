@@ -1,0 +1,200 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural crop mentioned in the text alongside tea and fruit",
+      "name": "TEA",
+      "type": "CROP",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Principal preoccupation of the author during his time at Quetta",
+      "name": "FRUIT",
+      "type": "CROP",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Location in Baluchistan where the author spent nine seasons",
+      "name": "QUETTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Region where Quetta is located",
+      "name": "BALUCHISTAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Pest that attacks peach and almond trees, induced by over-irrigation",
+      "name": "GREEN-FLY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Fruit crop susceptible to green-fly attacks",
+      "name": "PEACH",
+      "type": "CROP",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Fruit crop susceptible to green-fly attacks",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Book written by the author detailing agricultural observations",
+      "name": "AN AGRICULTURAL TESTAMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Physical condition of the ground that prevents or cures green-fly attacks when restored",
+      "name": "SOIL AERATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Excessive watering practice that induces heavy green-fly attacks",
+      "name": "OVER-IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Outdoor crop successfully grown at Quetta and Pusa",
+      "name": "TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Location where outdoor tomatoes were also grown",
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Organic fertilizer used for growing tomatoes",
+      "name": "CATTLE MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Distant market where tomatoes from Quetta were successfully sent",
+      "name": "CALCUTTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Desert region through which tomatoes were transported by railway",
+      "name": "SIND DESERT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Plain characterized by moist, hot conditions during the Indian monsoon",
+      "name": "GANGETIC PLAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Person who wrote a letter to the author about tomato haulm disposal",
+      "name": "MR. A. R. WILLS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Nursery managed by Mr. A. R. Wills in Romsey, Hampshire",
+      "name": "TADBURN NURSERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Location in Hampshire",
+      "name": "ROMSEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "County where Romsey and Tadburn Nursery are located",
+      "name": "HAMPSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Disease that attacked the tomato haulm at Tadburn Nursery",
+      "name": "WILT DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Agricultural practice recommended by the author for diseased tomato haulm",
+      "name": "COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Government body whose expert opposed the author composting diseased tomato haulm",
+      "name": "MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3341"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Over-irrigation caused a heavy attack of green-fly on peach and almond trees.",
+      "source": "OVER-IRRIGATION",
+      "target": "GREEN-FLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Green-fly attacks on peach and almond were checked by restoring soil aeration.",
+      "source": "SOIL AERATION",
+      "target": "GREEN-FLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Cattle manure was the only manure used to grow tomatoes successfully.",
+      "source": "CATTLE MANURE",
+      "target": "TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Mr. A. R. Wills is associated with Tadburn Nursery in Romsey, Hampshire.",
+      "source": "MR. A. R. WILLS",
+      "target": "TADBURN NURSERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Tadburn Nursery is located in Romsey, Hampshire.",
+      "source": "TADBURN NURSERY",
+      "target": "HAMPSHIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "Tomato haulm at Tadburn Nursery was attacked by the common wilt disease.",
+      "source": "TOMATO",
+      "target": "WILT DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "The author recommended composting to deal with the tomato haulm affected by wilt disease.",
+      "source": "COMPOSTING",
+      "target": "WILT DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    },
+    {
+      "description": "An expert connected with the Ministry of Agriculture opposed the composting proposal.",
+      "source": "MINISTRY OF AGRICULTURE",
+      "target": "COMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3341"
+    }
+  ]
+}

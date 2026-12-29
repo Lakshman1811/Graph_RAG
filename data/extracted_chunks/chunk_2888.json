@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "name": "SMOKER",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Equipment used to emit smoke to calm bees during hive inspections.",
+      "name": "HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "The insects managed inside the hive, which react to smoke and build comb.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "The primary female bee being introduced to the colony.",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Container used to hold and transport the queen during introduction.",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Food source provided inside the queen cage for the queen and attendants.",
+      "name": "CANDY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Irregular wax structure built by bees in unauthorized spaces.",
+      "name": "WILD COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "The specific anatomical spacing required by bees for movement between structures.",
+      "name": "BEE SPACE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Area where the queen lays eggs and brood is raised.",
+      "name": "BROOD AREA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Equipment used to provide liquid feed to the bees.",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2888"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The smoker is used to puff smoke into the hive to calm the bees.",
+      "source": "SMOKER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Smoke is puffed into the hive to influence the behavior of the bees.",
+      "source": "SMOKER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "The queen cage contains candy used as food for the queen.",
+      "source": "QUEEN CAGE",
+      "target": "CANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "The queen is housed inside the queen cage prior to release.",
+      "source": "QUEEN",
+      "target": "QUEEN CAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Excess space left by the queen cage leads to the bees building wild comb.",
+      "source": "QUEEN CAGE",
+      "target": "WILD COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "Bees construct wild comb when bee space is violated.",
+      "source": "BEES",
+      "target": "WILD COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2888"
+    },
+    {
+      "description": "The queen may lay eggs inside the wild comb.",
+      "source": "QUEEN",
+      "target": "WILD COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2888"
+    }
+  ]
+}

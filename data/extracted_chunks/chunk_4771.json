@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "MILK",
+      "type": "CROP_PRODUCTIZED_GOOD",
+      "source_chunk": "chunk_4771"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4771"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4771"
+    },
+    {
+      "name": "CONCENTRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4771"
+    },
+    {
+      "name": "PROTEINS OF GRASS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4771"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4771"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4771"
+    },
+    {
+      "source": "CONCENTRATES",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4771"
+    }
+  ]
+}

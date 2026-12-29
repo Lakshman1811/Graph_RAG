@@ -1,0 +1,126 @@
+{
+  "entities": [
+    {
+      "description": "Experimental pasture area used to study intensive grazing methods and pasture improvement",
+      "name": "PADDOCK 1",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Experimental pasture area grazed until late spring",
+      "name": "PADDOCK 2",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Experimental pasture area subjected to late spring defoliation, close grazing, and rest periods",
+      "name": "PADDOCK 3",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Experimental pasture area grazed according to common local methods with sheep stocking",
+      "name": "PADDOCK 4",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Livestock used for grazing in the experimental paddocks",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Chemical inputs applied to pastures alongside grazing methods for improvement",
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Grass species found in the original pasture flora",
+      "name": "BENT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Grass species found in high proportion in the original pasture",
+      "name": "YORKSHIRE FOG",
+      "type": "CROP",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Grass species found in the original pasture",
+      "name": "SHEEP'S FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Beneficial plant species that replaced weeds on Paddock 1",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Desirable grass species that developed vigorously under specific grazing management",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Researcher who conducted grassland management and grazing experiments",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Congress event where Martin Jones presented findings on grassland management",
+      "name": "FOURTH INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1009"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sheep were used for grazing across Paddock 4 according to local methods",
+      "source": "SHEEP",
+      "target": "PADDOCK 4",
+      "weight": 1.0,
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Fertilisers were applied to pastures to achieve improvements combined with grazing methods",
+      "source": "FERTILISERS",
+      "target": "PADDOCK 1",
+      "weight": 1.0,
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Intensive grazing on Paddock 1 resulted in a reduction of weeds and a rise in white clover and rye-grass",
+      "source": "PADDOCK 1",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Intensive grazing on Paddock 1 led to the establishment of rye-grass",
+      "source": "PADDOCK 1",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Late defoliation and close grazing on Paddock 3 led to the vigorous development of rye-grass",
+      "source": "PADDOCK 3",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1009"
+    },
+    {
+      "description": "Martin Jones conducted experiments and addressed the Fourth International Grassland Congress on grassland management",
+      "source": "MARTIN JONES",
+      "target": "FOURTH INTERNATIONAL GRASSLAND CONGRESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1009"
+    }
+  ]
+}

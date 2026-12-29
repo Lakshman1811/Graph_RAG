@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Agricultural land used for growing crops.",
+      "name": "ARABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "Land covered with grass and other low plants suitable for grazing animals, often classified as old or permanent.",
+      "name": "PERMANENT PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "A specific agricultural region in France mentioned for its crop and pasture yields.",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "A country in Europe with referenced pasture and crop yields.",
+      "name": "GERMANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "A country in Europe with referenced pasture and herbage yields.",
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "A root crop used as the basis of comparison due to its high gross cash production.",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "Chemical fertilizer applied to crops such as sugar beet.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1025"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Yields of permanent pastures are compared against the yields obtained from arable crops.",
+      "source": "PERMANENT PASTURES",
+      "target": "ARABLE CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "Sugar beet is used as a baseline for comparing gross cash production against rational grazing management in pastures.",
+      "source": "SUGAR BEET",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1025"
+    },
+    {
+      "description": "Nitrogen fertilizer is applied in the growing process of sugar beet.",
+      "source": "NITROGEN",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1025"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "entities": [
+    {
+      "description": "Honey and pollen stored within the hive as a food source for the colony",
+      "name": "FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Honey stored in the hive as energy reserves",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Pollen stored in the hive for rearing brood",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "The immature stages of bees developing inside the hive",
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Brood that develops into male bees (drones)",
+      "name": "DRONE BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Brood that develops into female worker bees",
+      "name": "WORKER BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "A person who manages and keeps bees in hives",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "A fully fertile queen bee capable of laying fertilized eggs",
+      "name": "FERTILE LAYING QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "A chemical signal released by brood that inhibits the development of worker bees' ovaries",
+      "name": "PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Female worker bees that develop functional ovaries and lay unfertilized eggs in the absence of a queen",
+      "name": "LAYING WORKERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Worker bees responsible for feeding and caring for the brood, as well as cannibalizing unfertilized eggs from laying workers",
+      "name": "NURSE BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Author of the book 'Wisdom of the Hive: The Social Physiology of Honey Bee Colonies'",
+      "name": "TOM SEELEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Book discussing the social physiology and behavior of honey bee colonies",
+      "name": "WISDOM OF THE HIVE: THE SOCIAL PHYSIOLOGY OF HONEY BEE COLONIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3615"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An absence of food like honey and pollen can result in an absence of brood in a colony",
+      "source": "FOOD",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Honey is a type of food stored within the hive",
+      "source": "HONEY",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Pollen is a type of food stored within the hive",
+      "source": "POLLEN",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "The presence of only drone brood signals to the beekeeper that the colony lacks a fertile laying queen",
+      "source": "DRONE BROOD",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "In a healthy hive, brood releases pheromones that inhibit the development of worker bees' ovaries",
+      "source": "BROOD",
+      "target": "PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Pheromones inhibit the development of ovaries in worker bees",
+      "source": "PHEROMONES",
+      "target": "LAYING WORKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Tom Seeley wrote the book 'Wisdom of the Hive: The Social Physiology of Honey Bee Colonies'",
+      "source": "TOM SEELEY",
+      "target": "WISDOM OF THE HIVE: THE SOCIAL PHYSIOLOGY OF HONEY BEE COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    },
+    {
+      "description": "Nurse bees cannibalize unfertilized eggs produced by laying workers in a queen-right colony",
+      "source": "NURSE BEES",
+      "target": "LAYING WORKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3615"
+    }
+  ]
+}

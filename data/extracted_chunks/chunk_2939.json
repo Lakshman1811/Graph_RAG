@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Parasitic mite species that infests honey bees, causing serious harm and mortality to colonies",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2939"
+    },
+    {
+      "description": "Honey bees that serve as the host for Varroa mites",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2939"
+    },
+    {
+      "description": "Male bees that experience reduced spermatozoa and flight activity when infested",
+      "name": "DRONE",
+      "type": "CROP",
+      "source_chunk": "chunk_2939"
+    },
+    {
+      "description": "Testing method using ether to detect mites on adult bees",
+      "name": "ETHER ROLL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2939"
+    },
+    {
+      "description": "Tool used to remove and uncap drone brood for mite detection",
+      "name": "CAPPING SCRATCHER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2939"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites infest bees, causing weight loss, shortened life, puncture wounds, and secondary infections",
+      "source": "VARROA MITE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2939"
+    },
+    {
+      "description": "Varroa mite infestation leads to reduced spermatozoa and flight activity in drones",
+      "source": "VARROA MITE",
+      "target": "DRONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2939"
+    },
+    {
+      "description": "The ether roll method is used to test adult bees for the presence of Varroa mites",
+      "source": "ETHER ROLL",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2939"
+    },
+    {
+      "description": "A capping scratcher is used to uncap drone brood to detect Varroa mites",
+      "source": "CAPPING SCRATCHER",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2939"
+    }
+  ]
+}

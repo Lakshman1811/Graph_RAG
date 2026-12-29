@@ -1,0 +1,132 @@
+{
+  "entities": [
+    {
+      "description": "The practice of keeping and breeding bees, initially suggested as a hobby before potentially becoming a sideline business",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "The sweet food made by bees, harvested as surplus and sold or produced during seasons",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "The agricultural service of pollinating crops using managed bee colonies",
+      "name": "CROP POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Structure housing bee colonies, including components like honey supers",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Protective equipment used by beekeepers to prevent bee stings on the face",
+      "name": "VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Tool used by beekeepers to calm bees with smoke during hive inspections",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Standard tool used in managing hives and prying apart hive bodies",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "The physical location or apiary where beehives are kept and managed",
+      "name": "BEEYARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Apis mellifera, the insects kept in hives for honey production and pollination",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "name": "HONEY SUPER",
+      "type": "TECHNOLOGY & EQUIPMENT IN BEEKEEPING SUPPLIES AND PARTS FOR HIVES TO STORE HONEY SURPLUS OR CROPS FROM COLONIES OF HONEYBEES COLLECTED DURING THE SEASON TO PROCESS AND SELL OR USE BY BEEKEEPERS AS A HOBBY OR SIDELINE BUSINESS IN AGRICULTURE AND HORTICULTURE SETTINGS ACROSS APIARIES OR BEE YARDS WHERE BEEKEEPING OPERATIONS TAKE PLACE GLOBALLY OR LOCALLY. THE TERM REFERS TO THE SPECIFIC EQUIPMENT MENTIONED IN THE TEXT AS PART OF SETTING UP A COMPLETE HIVE ALONG WITH BEES INCLUDED IN THE INITIAL PURCHASE OR EXPENSES REQUIRED FOR BEEKEEPERS STARTING OUT IN THE FIRST SEASON OF THE HOBBY OR BUSINESS Venture. IT PLAYS A CRITICAL ROLE IN APICULTURE AND BEEKEEPING MANAGEMENT SYSTEMS.",
+      "source_chunk": "chunk_006"
+    },
+    {
+      "name": "BEEKEEPING EQUIPMENT",
+      "type": "TECHNOLOGY & EQUIPMENT",
+      "source_chunk": "chunk_006"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeeping involves managing and maintaining hives to produce honey",
+      "source": "BEEKEEPING",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Hives are populated and maintained with bees",
+      "source": "HIVE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Bees produce honey inside the hives",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Successful beekeeping can eventually lead to participating in crop pollination",
+      "source": "BEEKEEPING",
+      "target": "CROP POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Veils are protective equipment worn by beekeepers while working in the beeyard with bees",
+      "source": "VEIL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Smokers are used as equipment in the beeyard to manage bees",
+      "source": "SMOKER",
+      "target": "BEEYARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Hive tools are used as equipment during the management of hives in the beeyard",
+      "source": "HIVE TOOL",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "description": "Beekeeping activities such as inspecting hives take place in the beeyard",
+      "source": "BEEKEEPING",
+      "target": "BEEYARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    },
+    {
+      "source": "BEEKEEPING EQUIPMENT",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_006"
+    }
+  ]
+}

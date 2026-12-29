@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Philosophical concept relating to ethics and human substance mentioned in the text",
+      "name": "SUBSTANCE ETHIQUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Philosophical approach emphasizing harmony, integration, and dependence on nature",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Historical figure and American statesman referenced for promoting sustainability through farming",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Ancient Greek philosopher referenced in the context of moral ontology and virtues",
+      "name": "ARISTOTLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Philosophical concept emphasizing doing and practice over thinking",
+      "name": "TEKHNE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Author of 'Wendell Berry and the Agrarian Tradition'",
+      "name": "KIMBERLY SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Author and agrarian writer whose tradition is analyzed by Kimberly Smith",
+      "name": "WENDELL BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Book by Kimberly Smith exploring agrarian political theory",
+      "name": "WENDELL BERRY AND THE AGRARIAN TRADITION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2267"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jefferson attempted to promote sustainability through the encouragement of farming, linking the mode d'assujettissement to agricultural practices.",
+      "source": "JEFFERSON",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Kimberly Smith authored a book focusing on Wendell Berry and the agrarian tradition.",
+      "source": "KIMBERLY SMITH",
+      "target": "WENDELL BERRY AND THE AGRARIAN TRADITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2267"
+    },
+    {
+      "description": "Wendell Berry is the subject of Kimberly Smith's book on the agrarian tradition.",
+      "source": "WENDELL BERRY",
+      "target": "WENDELL BERRY AND THE AGRARIAN TRADITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2267"
+    }
+  ]
+}

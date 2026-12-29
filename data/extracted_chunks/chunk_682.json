@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "name": "ACENET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_682"
+    },
+    {
+      "description": "An umbrella brand used by ACEnet to market various client-manufactured food products and assure local provenance.",
+      "name": "FOOD WE LOVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_682"
+    },
+    {
+      "description": "Location in Ohio where ACEnet opened a business incubation center in 2006 for manufacturing and distribution companies.",
+      "name": "NELSONVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_682"
+    },
+    {
+      "description": "Director of programming for ACEnet who advises on inclusive planning and stakeholder engagement.",
+      "name": "LESLIE SCHALLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_682"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ACEnet created and utilizes the 'Food We Love' label as an umbrella brand for its clients' products.",
+      "source": "ACENET",
+      "target": "FOOD WE LOVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_682"
+    },
+    {
+      "description": "Leslie Schaller serves as the director of programming for ACEnet.",
+      "source": "LESLIE SCHALLER",
+      "target": "ACENET",
+      "weight": 1.0,
+      "source_chunk": "chunk_682"
+    },
+    {
+      "description": "ACEnet opened a business incubation center in Nelsonville, Ohio.",
+      "source": "ACENET",
+      "target": "NELSONVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_682"
+    }
+  ]
+}

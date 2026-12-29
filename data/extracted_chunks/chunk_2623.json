@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Chemical compound often used as a supplement to provide supplementary nitrogen in animal diets",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Category of ruminant livestock that showed the best results with urea supplementation",
+      "name": "BEEF CATTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Category of ruminant livestock requiring higher protein concentration in the diet",
+      "name": "DAIRY CATTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Geographical region where favorable experiences with urea supplementation mainly occurred due to maize feeding",
+      "name": "U.S.A.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Cereal crop that plays a large part in cattle feeding in the U.S.A.",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Geographical region where maize plays a smaller part in cattle feeding compared to the U.S.A.",
+      "name": "NORTHERN EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Ruminant animal species used in studies regarding the conversion of proteins to ammonia in the rumen",
+      "name": "SHEEP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Chief protein found in maize, known to be converted very slowly into ammonia in the rumen",
+      "name": "ZEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Basic amino acid used to study the disappearance of zein and formation of microbial protein",
+      "name": "LYSINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Research institution in Scotland that carried out experiments about the digestion of nitrogenous substances by the ruminant",
+      "name": "ROWETT INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Milk protein whose rapid conversion into ammonia in the rumen was observed by Chalmers and co-workers",
+      "name": "CASEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2623"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Supplementation of certain diets with urea can lead to good use being made of this supplementary nitrogen in beef cattle",
+      "source": "UREA",
+      "target": "BEEF CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Favorable experiences with urea supplements have mainly been in the U.S.A. where maize plays a large part in cattle feeding",
+      "source": "U.S.A.",
+      "target": "MAIZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "McDonald studied sheep to observe the rates at which different proteins were converted to ammonia in the rumen",
+      "source": "SHEEP",
+      "target": "ZEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Zein is identified as the chief protein of maize",
+      "source": "MAIZE",
+      "target": "ZEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Workers of the Rowett Institute carried out experiments about the digestion of nitrogenous substances by the ruminant",
+      "source": "ROWETT INSTITUTE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2623"
+    },
+    {
+      "description": "Chalmers and co-workers observed the rapid conversion of the nitrogen of casein into ammonia in the rumen",
+      "source": "CASEIN",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2623"
+    }
+  ]
+}

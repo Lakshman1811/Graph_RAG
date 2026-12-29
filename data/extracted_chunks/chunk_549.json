@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "MARTY",
+      "type": "PERSON\", \"description\": \"A speaker and local advocate in Birmingham discussing school food reform and obesity task force strategies.",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "BIRMINGHAM",
+      "type": "LOCATION\", \"description\": \"A city where school food reform and obesity task force initiatives are taking place.",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "JAMIE OLIVER",
+      "type": "PERSON\", \"description\": \"Celebrity chef known as 'The Naked Chef' and host of 'The Food Revolution', who campaigned against unhealthy school food.",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "THE NAKED CHEF",
+      "type": "CONCEPT\", \"description\": \"Television show and fame associated with Jamie Oliver.",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "THE FOOD REVOLUTION",
+      "type": "CONCEPT\", \"description\": \"Spring 2010 television show by Jamie Oliver highlighting unhealthy school food.\" } }, { \"name\": \"JVUF\", \"type\": \"ORGANIZATION\", \"description\": \"A core partner in the local citizen-led Obesity Task Force.\" } }, { \"name\": \"OBESITY TASK FORCE\", \"type\": \"ORGANIZATION\", \"description\": \"A citizen-led task force authorized by the Jefferson County Department of Health to lead efforts against childhood obesity.\" } }, { \"name\": \"JEFFERSON COUNTY DEPARTMENT OF HEALTH\", \"type\": \"ORGANIZATION\", \"description\": \"The government health department that authorized the Obesity Task Force.\" } }, { \"name\": \"VIRGINIA UNIVERSITY\", \"type\": \"ORGANIZATION\", \"description\": \"A university where cafeteria staff encountered issues handling fresh, locally grown heirloom tomatoes.\" } }, { \"name\": \"TOMATOES\", \"type\": \"CROP\", \"description\": \"Fresh, locally grown heirloom tomatoes used in the university cafeteria example.\" } ], \"relationships\": [ { \"source\": \"MARTY\", \"target\": \"BIRMINGHAM\", \"weight\": 1.0, \"description\": \"Marty discusses the food consumption and school food quality of students and youth in Birmingham.\" } }, { \"source\": \"JAMIE OLIVER\", \"target\": \"THE FOOD REVOLUTION\", \"weight\": 1.0, \"description\": \"Jamie Oliver hosted the spring 2010 show 'The Food Revolution' to expose unhealthy school food.\" }, { \"source\": \"OBESITY TASK FORCE\", \"target\": \"JEFFERSON COUNTY DEPARTMENT OF HEALTH\", \"weight\": 1.0, \"description\": \"The Jefferson County Department of Health authorized the Obesity Task Force to lead county efforts against childhood obesity.\" }, { \"source\": \"JVUF\", \"target\": \"OBESITY TASK FORCE\", \"weight\": 1.0, \"description\": \"JVUF acts as a core partner in the local citizen-led Obesity Task Force.\" }, { \"source\": \"VIRGINIA UNIVERSITY\", \"target\": \"TOMATOES\", \"weight\": 1.0, \"description\": \"Cafeteria staff at a Virginia university worked with fresh, locally grown heirloom tomatoes.\" } ] }' + '\n' + '```' }",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "JVUF",
+      "type": "ORGANIZATION, PARTNER GROUP, COMMUNITY ORGANIZATION, NONPROFIT OR CIVIC GROUP",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "OBESITY TASK FORCE",
+      "type": "ORGANIZATION, TASK FORCE, HEALTH COALITION",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "JEFFERSON COUNTY DEPARTMENT OF HEALTH",
+      "type": "ORGANIZATION, GOVERNMENT AGENCY, HEALTH DEPARTMENT",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "VIRGINIA",
+      "type": "LOCATION, STATE",
+      "source_chunk": "chunk_549"
+    },
+    {
+      "name": "TOMATOES",
+      "type": "CROP, PRODUCE",
+      "source_chunk": "chunk_549"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JVUF",
+      "target": "OBESITY TASK FORCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_549"
+    },
+    {
+      "source": "JEFFERSON COUNTY DEPARTMENT OF HEALTH",
+      "target": "OBESITY TASK FORCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_549"
+    },
+    {
+      "source": "OBESITY TASK FORCE",
+      "target": "BIRMINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_549"
+    },
+    {
+      "source": "MARTY",
+      "target": "OBESITY TASK FORCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_549"
+    }
+  ]
+}

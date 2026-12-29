@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON\", \"description\": \"Key individual leading the restaurant cooperative and advocating for local, grass-fed meat sourcing.",
+      "source_chunk": "chunk_4225"
+    },
+    {
+      "name": "CATHERINE CASH",
+      "type": "PERSON\", \"description\": \"Staff member of the Virginia Department of Agriculture and Consumer Services who worked with Molovinsky on animal welfare and labeling rules.",
+      "source_chunk": "chunk_4225"
+    },
+    {
+      "name": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "type": "ORGANIZATION\", \"description\": \"State agency involved in developing specific animal welfare rules and labeling criteria for farms.\" ",
+      "source_chunk": "chunk_4225"
+    },
+    {
+      "name": "SHENANDOAH VALLEY",
+      "type": "LOCATION\", \"description\": \"Geographic region where local farms supplying the cooperative are located.\" ",
+      "source_chunk": "chunk_4225"
+    },
+    {
+      "name": "GRASS-FED MEAT",
+      "type": "CROP\", \"description\": \"Locally produced meat from grass-fed animals distributed by the cooperative.\" ",
+      "source_chunk": "chunk_4225"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL\", \"description\": \"Substances given to animals, restricted by the cooperative's 'all natural' labeling criteria.\" ",
+      "source_chunk": "chunk_4225"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CATHERINE CASH",
+      "target": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4225"
+    },
+    {
+      "source": "MOLOVINSKY",
+      "target": "CATHERINE CASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4225"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "INSECTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "FORAGERS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "INSECTICIDE POISONING",
+      "type": "DISEASE",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_142"
+    },
+    {
+      "name": "PUBLICATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_142"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "INSECTICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_142"
+    },
+    {
+      "source": "INSECTICIDES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_142"
+    },
+    {
+      "source": "NECTAR",
+      "target": "INSECTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_142"
+    },
+    {
+      "source": "POLLEN",
+      "target": "INSECTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_142"
+    },
+    {
+      "source": "INSECTICIDE POISONING",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_142"
+    },
+    {
+      "source": "PUBLICATIONS",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_142"
+    }
+  ]
+}

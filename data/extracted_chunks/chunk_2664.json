@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Chemical nutrient essential for plant growth, utilized efficiently at the beginning and end of the grazing season",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Nitrogenous fertilizer containing 15% nitrogen, used for top-dressing in agricultural systems",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Geographical region referenced for agricultural application methods and systems of fertilizer apportionment",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Geographical location where the author lives and temporary pastures are maintained",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Crop species used in temporary pastures, grazed once in the first year and mown in the second",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Cereal crop under which young clover is sown out in the first year",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Fungal pathogen or disease affecting crops, attacks of which are reduced by soil compression from animal hooves during grazing",
+      "name": "SCLEROTINIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Agricultural practice of grazing animals tethered in a specific area",
+      "name": "TETHER GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2664"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrate of lime serves as a source of nitrogen applied as dressings in North-West Europe",
+      "source": "NITRATE OF LIME",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Systems of apportioning dressings of nitrate of lime are discussed for agricultural conditions in North-West Europe",
+      "source": "NORTH-WEST EUROPE",
+      "target": "NITRATE OF LIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Red clover is grown in temporary pastures within the Pays de Caux region",
+      "source": "PAYS DE CAUX",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Oats are harvested as a cereal crop alongside the establishment of young clover in temporary pastures",
+      "source": "OATS",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "Tether grazing is practiced on the second cut of red clover and on young clover sown out under oats",
+      "source": "TETHER GRAZING",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2664"
+    },
+    {
+      "description": "The act of grazing reduces attacks by Sclerotinia thanks to compression of the soil by animal hooves",
+      "source": "TETHER GRAZING",
+      "target": "SCLEROTINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2664"
+    }
+  ]
+}

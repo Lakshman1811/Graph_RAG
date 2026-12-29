@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "The practices involving soil preparation, crop planting, and harvesting discussed as human interventions in nature.",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3389"
+    },
+    {
+      "description": "The practice of applying fertilizers to the soil to resolve fertility problems.",
+      "name": "FERTILIZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3389"
+    },
+    {
+      "description": "The continuous cycle governing growth, decay, and fertility in the natural world.",
+      "name": "NATURAL CYCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3389"
+    },
+    {
+      "description": "The principle stating that human interventions in agriculture require definite duties to maintain land and soil reserves.",
+      "name": "LAW OF RETURN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3389"
+    },
+    {
+      "description": "The person engaged in farming and agricultural practices.",
+      "name": "AGRICULTURIST",
+      "type": "PERSON",
+      "source_chunk": "chunk_3389"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agriculture is described as an interference or interruption of the natural cycle.",
+      "source": "AGRICULTURE",
+      "target": "NATURAL CYCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3389"
+    },
+    {
+      "description": "The problem of fertilizing arises from human interference with the natural cycle of fertility.",
+      "source": "FERTILIZING",
+      "target": "NATURAL CYCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3389"
+    },
+    {
+      "description": "The law of return sums up the definite duties to the land required during agricultural interventions.",
+      "source": "AGRICULTURE",
+      "target": "LAW OF RETURN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3389"
+    },
+    {
+      "description": "The agriculturist must understand their relationship to nature and obey its rules.",
+      "source": "AGRICULTURIST",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3389"
+    }
+  ]
+}

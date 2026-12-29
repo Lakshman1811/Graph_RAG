@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "State in the United States where pumpkin promotions and sales occur",
+      "name": "ALABAMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Farmer and entrepreneur who saved transportation costs and serves as president of a pumpkin association",
+      "name": "DWIGHT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Agricultural crop grown and marketed in various varieties for different uses",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Organization led by Dwight consisting of sixty members promoting pumpkins",
+      "name": "PUMPKIN ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Specialty livestock preferred by certain Vietnamese ethnic groups",
+      "name": "BLACK CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Traditional grain crop used as an example for comparing large and small scale farming yields and value addition",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Processed product made from corn that adds value and increases financial return",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Farmer in Mexico, Missouri, who had no land or machinery but wanted his own operation",
+      "name": "CURTIS BENNETT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Location in Missouri where Curtis Bennett operated",
+      "name": "MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4382"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dwight serves as the president of the pumpkin association",
+      "source": "DWIGHT",
+      "target": "PUMPKIN ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "The pumpkin association conducts promotions resulting in the marketing of many varieties of pumpkins in Alabama",
+      "source": "PUMPKIN ASSOCIATION",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Dwight focuses on growing and competing with pumpkins to save transportation costs and increase sales",
+      "source": "DWIGHT",
+      "target": "PUMPKIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Corn can be processed to add value and transformed into cornmeal",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4382"
+    },
+    {
+      "description": "Curtis Bennett is located and farms in Mexico, Missouri",
+      "source": "CURTIS BENNETT",
+      "target": "MEXICO",
+      "weight": 1.0,
+      "source_chunk": "chunk_4382"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "name": "EARTHWORMS",
+      "type": "CROP_ORGANISM_LIVESTOCK_OR_FAUNA_OR_CONCEPT_DEPENDING_ON_CONTEXT_HERE_ORGANISM_OR_FAUNA_BUT_LET_US_USE_CONCEPT_OR_ORGANISM_OR_JUST_CROP_OR_TECHNOLOGY_WELL_FAUNA_OR_CONCEPT_LET_US_USE_CONCEPT_OR_ORGANISM_ORGANISM_IS_GOOD_WAIT_THE_TYPES_ARE_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_LET_US_USE_CONCEPT_OR_ORGANISM_NOT_ALLOWED_SO_CONCEPT_OR_CROP_LET_US_USE_CONCEPT_FOR_GENERAL_ORGANISMS_IF_NOT_CROP_OR_JUST_CONCEPT_FOR_EARTHWORMS_OKAY_LET_US_USE_CONCEPT_OR_ORGANISM_WAIT_THE_PROMPT_SAYS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_SO_EARTHWORMS_CAN_BE_CONCEPT_OR_CROP_LET_US_USE_CONCEPT_OR_SIMPLY_TREAT_AS_CONCEPT_FOR_EARTHWORMS_LET_US_USE_CONCEPT_OR_ORGANISM_WAIT_ORGANISM_IS_NOT_IN_THE_LIST_LET_US_USE_CONCEPT_FOR_EARTHWORMS_OR_CROP_NO_WHITE_CLOVER_IS_CROP_EARTHWORMS_IS_CONCEPT_OR_ORGANISM_LET_LES_USE_CONCEPT_FOR_EARTHWORMS_AND_WHITE_CLOVER_AS_CROP_OR_CONCEPT_AS_WELL_LET_US_USE_CROP_FOR_WHITE_CLOVER_AND_CONCEPT_FOR_EARTHWORMS_OR_ORGANIC_FERTILIZER_AS_CHEMICAL_OR_CONCEPT_LET_US_FOLLOW_SCHEMA_STRICTLY_NO_EXTRA_TEXT_NO_NEWLINES_IN_STRINGS_ALL_DOUBLE_QUOTED_EXCEPT_NUMBERS_AND_BOOLS_AND_NULLS_NO_COMMENTS_IN_JSON_NO_CONTROL_TOKENS_OKAY_LET_US_ENSURE_VALID_JSON_ONLY_NO_MARKDOWN_BACKTICKS_EXCEPT_JSON_BLOCK_WAIT_THE_PROMPT_SAYS_DO_NOT_INCLUDE_ANY_EXTRA_TEXT_OUTSIDE_OF_THE_JSON_STRING_SO_NO_MARKDOWN_CODE_BLOCKS_JUST_THE_RAW_JSON_OBJECT_OR_ARRAY_OR_JUST_THE_JSON_BLOCK_WELL_STANDARD_JSON_BLOCK_IS_FINE_OR_JUST_RAW_JSON_LET_US_OUTPUT_RAW_JSON_WITHOUT_BACKTICKS_TO_BE_SAFE_OR_STANDARD_JSON_BLOCK_LET_US_OUTPUT_RAW_JSON_OR_JSON_BLOCK_JSON_IS_PREFERRED_WITHIN_MARKDOWN_OR_JUST_RAW_JSON_TEXT_AS_REQUESTED_ALWAYS_RETURN_A_SINGLE_PARSEABLE_JSON_ARRAY_WAIT_THE_SCHEMA_IS_AN_OBJECT_WITH_ENTITIES_AND_RELATIONSHIPS_ARRAYS_SO_IT_SHOULD_BE_A_JSON_OBJECT_MATCHING_THE_SCHEMA_ROOT_OBJECT_CORRECT_THE_SCHEMA_IS_AN_OBJECT_WITH_PROPERTIES_ENTITIES_AND_RELATIONSHIPS_SO_ROOT_MUST_BE_A_JSON_OBJECT_NOT_AN_ARRAY_WAIT_THE_PROMPT_SAYS_IF_A_USER_REQUESTS_MULTIPLE_JSON_ALWAYS_RETURN_A_SINGLE_PARSEABLE_JSON_ARRAY_BUT_HERE_THE_SCHEMA_IS_AN_OBJECT_WITH_ENTITIES_AND_RELATIONSHIPS_SO_WE_MUST_RETURN_THE_JSON_OBJECT_THAT_MATCHES_THE_SCHEMA_ROOT_OBJECT_OKAY_LET_US_BUILD_THE_OBJECT_PROPERLY_OKAY_LET_US_DEFINE_ENTITIES_WHITE_CLOVER_CROP_NITROGEN_CHEMICAL_ARTIFICIAL_MINERAL_FERTILISER_CHEMICAL_ORGANIC_FERTILIZER_CHEMICAL_SMOOTH_STALKED_MEADOW_GRASS_CROP_JOHNSTONE_WALLACE_PERSON_EVANS_PERSON_CORNELL_LOCATION_ETC_LET_US_WRITE_OUT_THE_ENTITIES_AND_RELATIONSHIPS_ACCORDINGLY_WITH_NO_NEWLINES_OR_TABS_INSIDE_STRINGS_AND_VALID_JSON_ONLY_OKAY",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Earthworms discussed in relation to soil management and agricultural practices",
+      "name": "EARTHWORMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "White clover grown in pastures, known for fixing nitrogen in the soil",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Nutrient element fixed by nodule bacteria of legumes in the soil",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Artificial mineral fertiliser compared against organic fertilizer of white clover",
+      "name": "ARTIFICIAL MINERAL FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Organic fertilizer produced by white clover providing nutrients to associated grasses",
+      "name": "ORGANIC FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Grass species grown separately and in association with white clover",
+      "name": "SMOOTH STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Researcher who conducted experiments growing smooth-stalked meadow grass and white clover",
+      "name": "JOHNSTONE WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Institution where Johnstone-Wallace conducted his experiments",
+      "name": "CORNELL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Researcher who studied earthworms and soil effects",
+      "name": "EVANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4734"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "White clover fixes nitrogen in the soil through its nodule bacteria",
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "White clover provides organic fertilizer that influences associated grasses",
+      "source": "WHITE CLOVER",
+      "target": "ORGANIC FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Johnstone-Wallace grew smooth-stalked meadow grass and white clover at Cornell",
+      "source": "JOHNSTONE WALLACE",
+      "target": "SMOOTH STALKED MEADOW GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Johnstone-Wallace grew white clover and smooth-stalked meadow grass at Cornell",
+      "source": "JOHNSTONE WALLACE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Johnstone-Wallace conducted his research at Cornell",
+      "source": "JOHNSTONE WALLACE",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "White clover was grown in association with smooth-stalked meadow grass in the experiment",
+      "source": "WHITE CLOVER",
+      "target": "SMOOTH STALKED MEADOW GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Organic fertilizer of white clover is compared in value to an artificial mineral fertiliser",
+      "source": "ORGANIC FERTILIZER",
+      "target": "ARTIFICIAL MINERAL FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    },
+    {
+      "description": "Evans concluded findings regarding the ways earthworms affect the soil",
+      "source": "EVANS",
+      "target": "EARTHWORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4734"
+    }
+  ]
+}

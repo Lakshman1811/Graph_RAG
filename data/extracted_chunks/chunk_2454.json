@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A specialist leading the lab's genome group, focusing on social insects like ants and bees",
+      "name": "JAY EVANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "A parasitic disease affecting honey bees",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "Parasitic mites that affect honey bees and whose genome is being decoded",
+      "name": "VARROA",
+      "type": "CROP",
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "Colony Collapse Disorder, a major syndrome affecting honey bee populations",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "The subject of study and the primary insect affected by various pathogens, mites, and CCD",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "An Italian bee breed that historically created a monoculture",
+      "name": "ITALIAN BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "A traditional hive type mentioned in the context of human selection in beekeeping",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2454"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jay Evans leads the lab's genome group that studies bees and their ailments",
+      "source": "JAY EVANS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "Nosema is cited as one of the ailments that sicken honey bees",
+      "source": "NOSEMA",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "Varroa mites parasitize and threaten honey bees",
+      "source": "VARROA",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2454"
+    },
+    {
+      "description": "CCD is a major affliction causing honey bees to die off",
+      "source": "CCD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2454"
+    }
+  ]
+}

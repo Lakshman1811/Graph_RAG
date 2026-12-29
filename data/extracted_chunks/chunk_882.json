@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "ZEIN",
+      "type": "PROTEINURIC COMPOUND",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "CASEIN",
+      "type": "PROTEINURIC COMPOUND",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "RUMEN",
+      "type": "ORGAN",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "EWES",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "MICRO-ORGANISMS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "DUODENUM",
+      "type": "ORGAN",
+      "source_chunk": "chunk_882"
+    },
+    {
+      "name": "HARDENED CASEIN",
+      "type": "PROTEINURIC COMPOUND",
+      "source_chunk": "chunk_882"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ZEIN",
+      "target": "MAIZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_882"
+    },
+    {
+      "source": "CASEIN",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_882"
+    },
+    {
+      "source": "MICRO-ORGANISMS",
+      "target": "CASEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_882"
+    },
+    {
+      "source": "DUODENUM",
+      "target": "CASEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_882"
+    },
+    {
+      "source": "HARDENED CASEIN",
+      "target": "CASEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_882"
+    }
+  ]
+}

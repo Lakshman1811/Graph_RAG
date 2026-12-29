@@ -1,0 +1,157 @@
+{
+  "chunk_id": "chunk_161",
+  "model": "gemini:gemini-3.5-flash",
+  "entities": [
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "description": "Country where the number of farmers declined significantly between the 1930s and 1990s.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "UNIVERSITY OF MISSOURI",
+      "type": "ORGANIZATION",
+      "description": "Educational institution whose Rural Sociology Department conducted a study on farmer motivations in the 1950s.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "RURAL SOCIOLOGY DEPARTMENT",
+      "type": "ORGANIZATION",
+      "description": "Academic department at the University of Missouri that surveyed large and small farmers regarding why they chose to farm.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "EWE",
+      "type": "ANIMAL",
+      "description": "Female sheep mentioned as livestock that gives birth to newborn triplets on a farm.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "OPEN-POLLINATED CORN",
+      "type": "CROP",
+      "description": "Crop strain grown on farms, highlighted for producing large ears of corn.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "description": "Crops planted by farmers that are susceptible to weather conditions like heavy rain.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "HERB",
+      "type": "CROP",
+      "description": "Specialty plant grown on quarter-acre small specialty farms.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "SMALL FARM",
+      "type": "CONCEPT",
+      "description": "Agricultural operation ranging from quarter-acre herb farms to traditional multi-acre livestock and crop operations.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "description": "Agricultural practice and lifestyle chosen for lifestyle benefits, outdoor work, and living security despite financial challenges.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "PLANTER",
+      "type": "TECHNOLOGY",
+      "description": "Agricultural machinery used for planting crops, which can experience mechanical breakdowns during field operations.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ANIMAL",
+      "description": "Farm animals raised in agricultural operations alongside crops.",
+      "source_chunk": "chunk_161"
+    },
+    {
+      "name": "VALUE-ADDED PRODUCT",
+      "type": "PRODUCT",
+      "description": "Processed or enhanced agricultural goods sold directly to consumers by small farms.",
+      "source_chunk": "chunk_161"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RURAL SOCIOLOGY DEPARTMENT",
+      "target": "UNIVERSITY OF MISSOURI",
+      "description": "The Rural Sociology Department is an academic department within the University of Missouri.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "RURAL SOCIOLOGY DEPARTMENT",
+      "target": "FARMING",
+      "description": "The department conducted a study in the 1950s examining why people choose farming as a career.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "FARMING",
+      "target": "EWE",
+      "description": "Farming involves tending to livestock animals like ewes.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "FARMING",
+      "target": "OPEN-POLLINATED CORN",
+      "description": "Farming includes cultivating crop strains such as open-pollinated corn.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "FARMING",
+      "target": "VEGETABLES",
+      "description": "Farmers engage in the planting and management of vegetable crops.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "SMALL FARM",
+      "target": "HERB",
+      "description": "Small farms can be dedicated to specialty crops like herbs.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "FARMING",
+      "target": "UNITED STATES",
+      "description": "Farming in the United States has seen a sharp drop in total active farmers from the 1930s to the 1990s.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "SMALL FARM",
+      "target": "UNITED STATES",
+      "description": "Small farms in the United States face economic pressures, with economists predicting their demise.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "SMALL FARM",
+      "target": "LIVESTOCK",
+      "description": "Small farms often raise livestock as part of their agricultural operations.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "SMALL FARM",
+      "target": "VALUE-ADDED PRODUCT",
+      "description": "Small farms sell value-added products directly to consumers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    },
+    {
+      "source": "FARMING",
+      "target": "PLANTER",
+      "description": "Farming utilizes machinery like planters for crop establishment.",
+      "weight": 1.0,
+      "source_chunk": "chunk_161"
+    }
+  ]
+}

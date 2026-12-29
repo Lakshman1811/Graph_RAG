@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Water supplied by municipalities, often considered as a cost-effective solution for small-scale farms",
+      "name": "MUNICIPAL WATER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "Natural sources of irrigation water including ponds, streams, and wells",
+      "name": "GROUNDWATER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "An irrigation method preferred for most vegetable and fruit crops, requiring 15 to 30 psi",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "An organization providing help with irrigation planning and agricultural guidance",
+      "name": "EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "An herbicide used to kill weeds in agricultural crops that persists in the environment and can damage horticultural crops",
+      "name": "CLOPYRALID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "An herbicide that does not biodegrade quickly and can persist in compost",
+      "name": "PICLORAM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "An herbicide that persists in the environment and can cause damage to various crops",
+      "name": "AMINOPYRALID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "Agricultural crop including wheat, timothy hay, corn, and sugar beets",
+      "name": "AGRICULTURAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "Horticultural crops such as tomatoes, beans, peas, and potatoes that can be damaged by residual chemicals",
+      "name": "HORTICULTURAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2983"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Drip irrigation is preferred and used for irrigating vegetable and fruit crops",
+      "source": "DRIP IRRIGATION",
+      "target": "HORTICULTURAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "Clopyralid is used as an herbicide to kill weeds in agricultural crops",
+      "source": "CLOPYRALID",
+      "target": "AGRICULTURAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2983"
+    },
+    {
+      "description": "Residual amounts of clopyralid can damage many horticultural crops",
+      "source": "CLOPYRALID",
+      "target": "HORTICULTURAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2983"
+    }
+  ]
+}

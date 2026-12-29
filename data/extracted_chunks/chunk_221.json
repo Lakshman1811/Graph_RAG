@@ -1,0 +1,202 @@
+{
+  "entities": [
+    {
+      "name": "KATAHDIN HAIR SHEEP",
+      "type": "CROP_ANIMAL_BREED",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP_ANIMAL_BREED",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP_ANIMAL_BREED",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "HOGS",
+      "type": "CROP_ANIMAL_BREED",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "RABBITS",
+      "type": "CROP_ANIMAL_BREED",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "POULTRY",
+      "type": "CROP_ANIMAL_BREED",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "HORSES",
+      "type": "CROP_ANIMAL_BREED",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "EAR CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "FORAGE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "WINDBREAKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "TERRACES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "BREEDING STOCK",
+      "type": "CROP/LIVESTOCK CONCEPT (LIVESTOCK CATEGORY: CONCEPT/LIVESTOCK GROUP - USING CONCEPT/LIVESTOCK broadly as entity category CROP/LIVESTOCK or ANIMAL/LIVESTOCK since it represents hardy breeding stock, let's use LIVESTOCK/CONCEPT or CONCEPT. The schema suggests CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE, etc.) Let's use CONCEPT for hardy breeding stock and LIVESTOCK generally. Let's stick strictly to CONCEPT or CROP for crops. For animals already extracted. Let's extract specific new entities like WINTER FEEDING, FALL-SOWN COVER CROPS, FARM PLANNING, GOALS, etc.",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "WINTER FEEDING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "FALL-SOWN COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_221"
+    },
+    {
+      "name": "GOALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_221"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "KATAHDIN HAIR SHEEP",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "SHEEP",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "CATTLE",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "HOGS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "RABBITS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "POULTRY",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "HORSES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "EAR CORN",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "WINDBREAKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "TERRACES",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "WINTER FEEDING",
+      "target": "EAR CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "WINTER FEEDING",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "WINTER FEEDING",
+      "target": "FORAGE CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "FALL-SOWN COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    },
+    {
+      "source": "FARM PLANNING",
+      "target": "GOALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_221"
+    }
+  ]
+}

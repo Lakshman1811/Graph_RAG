@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "BOARDMAN FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_084"
+    },
+    {
+      "name": "BEE COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_084"
+    },
+    {
+      "name": "SUMMER MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_084"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_084"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_084"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_084"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BOARDMAN FEEDER",
+      "target": "BEE COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_084"
+    },
+    {
+      "source": "BEE COLONY",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_084"
+    },
+    {
+      "source": "BEE COLONY",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_084"
+    },
+    {
+      "source": "BOARDMAN FEEDER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_084"
+    }
+  ]
+}

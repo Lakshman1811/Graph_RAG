@@ -1,0 +1,110 @@
+{
+  "entities": [
+    {
+      "description": "An annual event where people show off snigging abilities and farming activities",
+      "name": "PLOW DAY EVENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "A college garden situated on 5 acres producing vegetables, fruits, flowers, and herbs",
+      "name": "COLLEGE GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Manager of the college garden who works with students",
+      "name": "GARDEN MANAGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Manager of the college garden who uses double-digging as a teaching tool",
+      "name": "KAREN JOSLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Individual who created the larger garden in 1981 and guided its development",
+      "name": "ROBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Institution where the garden and agricultural production programs are located",
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Agricultural method used by Robertson to prepare the soil through intensive manual work",
+      "name": "BIODYNAMIC METHOD OF DOUBLE-DIGGING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Livestock raised on the farm for students",
+      "name": "CHICKENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Animals raised on the farm alongside chickens and garden fields",
+      "name": "BELGIAN DRAFT HORSES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "name": "ALAN CHADWICK",
+      "type": "PERSON\", \"description\": \"Creator of the biodynamic method of double-digging used at the college garden.",
+      "source_chunk": "chunk_558"
+    },
+    {
+      "name": "MEDICINAL HERB GARDEN",
+      "type": "LOCATION\", \"description\": \"A section of the garden dedicated to growing medicinal herbs used for teas and hand salves.",
+      "source_chunk": "chunk_558"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Karen Joslin works as the garden manager at the college garden",
+      "source": "KAREN JOSLIN",
+      "target": "COLLEGE GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Robertson was invited to create a larger garden at Warren Wilson College",
+      "source": "ROBERTSON",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "Robertson used the biodynamic method of double-digging to prepare the soil at the garden",
+      "source": "ROBERTSON",
+      "target": "BIODYNAMIC METHOD OF DOUBLE-DIGGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_558"
+    },
+    {
+      "description": "The college garden is managed and maintained as part of Warren Wilson College",
+      "source": "COLLEGE GARDEN",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_558"
+    },
+    {
+      "source": "BIODYNAMIC METHOD OF DOUBLE-DIGGING",
+      "target": "ALAN CHADWICK",
+      "weight": 1.0,
+      "source_chunk": "chunk_558"
+    },
+    {
+      "source": "MEDICINAL HERB GARDEN",
+      "target": "COLLEGE GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_558"
+    }
+  ]
+}

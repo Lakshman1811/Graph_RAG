@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURIST",
+      "type": "PERSON_ROLE शेतकऱ्यांचा संदर्भ घेतलेला आहे कारण शेतीत माणूस ही मध्यवर्ती भूमिका बजावतो आणि निसर्गाशी जोडलेला असतो आणि तो शेतीतील विविध निर्णय घेतो आणि कृषी पद्धती हाताळतो त्यामुळे ही संज्ञा अत्यंत महत्त्वाची ठरते.",
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "name": "NATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "name": "HYDROPONICS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "name": "WATER AND MINERAL DOPE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "name": "ARTIFICIAL INSEMINATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "name": "CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "name": "CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3390"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRICULTURIST",
+      "target": "NATURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "source": "HYDROPONICS",
+      "target": "WATER AND MINERAL DOPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "source": "AGRICULTURIST",
+      "target": "HYDROPONICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3390"
+    },
+    {
+      "source": "CHEMICALS",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3390"
+    }
+  ]
+}

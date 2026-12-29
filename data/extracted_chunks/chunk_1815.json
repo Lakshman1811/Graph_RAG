@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1815"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1815"
+    },
+    {
+      "name": "PROFITABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1815"
+    },
+    {
+      "name": "FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1815"
+    },
+    {
+      "name": "CONVENTIONAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1815"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRIPRENEURSHIP",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1815"
+    },
+    {
+      "source": "SUSTAINABILITY",
+      "target": "PROFITABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1815"
+    },
+    {
+      "source": "FARM",
+      "target": "PROFITABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1815"
+    }
+  ]
+}

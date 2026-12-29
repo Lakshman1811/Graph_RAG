@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Smooth-stalked meadow grass used in the pasture mixture",
+      "name": "KENTUCKY BLUE GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "White clover legume sown alongside grass in the pasture",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "Location in Germany where common grazings and estates are studied",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "Location in Germany mentioned in relation to the Eifel plateau",
+      "name": "RHINELAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "Wooded plateau in the Rhineland north of the Moselle",
+      "name": "EIFEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "River located south of the Eifel plateau",
+      "name": "MOSELLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "Leguminous plant species represented by white clover in the text",
+      "name": "LEGUME",
+      "type": "CROP",
+      "source_chunk": "chunk_2743"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "White clover and Kentucky Blue Grass together form the pure stand of the sward",
+      "source": "WHITE CLOVER",
+      "target": "KENTUCKY BLUE GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "The Rengen estates and grazings are located in the Eifel region",
+      "source": "RENGEN",
+      "target": "EIFEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "The Eifel plateau is located in the Rhineland",
+      "source": "EIFEL",
+      "target": "RHINELAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "The Eifel plateau lies to the north of the Moselle",
+      "source": "EIFEL",
+      "target": "MOSELLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2743"
+    },
+    {
+      "description": "White clover serves as the legume species in the described pasture mixture",
+      "source": "WHITE CLOVER",
+      "target": "LEGUME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2743"
+    }
+  ]
+}

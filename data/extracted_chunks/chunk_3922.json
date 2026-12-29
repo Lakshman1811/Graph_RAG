@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "BRITISH COLUMBIA HONEY PRODUCERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "MID-ATLANTIC APICULTURE RESEARCH AND EXTENSION CONSORTIUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3922"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COLONY COLLAPSE DISORDER",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3922"
+    },
+    {
+      "source": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3922"
+    }
+  ]
+}

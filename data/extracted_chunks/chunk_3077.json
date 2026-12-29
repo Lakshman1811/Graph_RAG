@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "description": "Crops sensitive to frost such as corn, beans, cucumbers, tomatoes, and squash",
+      "name": "FROST TENDER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3077"
+    },
+    {
+      "description": "A frost tender crop variety used as an example for calculating planting dates",
+      "name": "BUSH BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3077"
+    },
+    {
+      "description": "Protective material used as a special treatment in crop production",
+      "name": "ROW COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3077"
+    },
+    {
+      "description": "Plastic material used for mulching as a special treatment in crop production",
+      "name": "PLASTIC MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3077"
+    },
+    {
+      "description": "Organization providing extension services and agricultural publications",
+      "name": "VIRGINIA COOPERATIVE EXTENSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3077"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bush beans are used as a specific example of a frost tender crop in the planting date calculation formula",
+      "source": "BUSH BEANS",
+      "target": "FROST TENDER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3077"
+    }
+  ]
+}

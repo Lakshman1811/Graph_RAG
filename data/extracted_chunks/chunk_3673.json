@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE / PEST CATEGORY OR CONCEPT DEPENDING ON PREFERENCE, LET'S USE DISEASE/PEST OR CONCEPT. LET'S USE 'PEST' OR 'DISEASE'. LET'S USE 'DISEASE'. ACTUALLY 'ORGANISM' OR 'PEST' ARE NOT EXPLICITLY IN THE SCHEMA EXAMPLES, LET'S USE 'DISEASE'. WAIT, 'PEST' IS A GOOD CATEOGRY, OR 'CONCEPT'. LET'S USE 'DISEASE'. LET'S USE 'ORGANISM' OR JUST 'PEST'. THE PROMPT SAYS: 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. LET'S USE 'DISEASE' OR 'CONCEPT'. LET'S USE 'DISEASE'. WAIT, MITES ARE PARASITES/PESTS. LET'S USE 'DISEASE' OR 'ORGANISM' NOT IN LIST, LET'S USE 'DISEASE'. IN AGRICULTURE, MITES ARE OFTEN CLASSIFIED UNDER PESTS/DISEASES. LET'S USE 'DISEASE'. DESCRIPTION: 'Parasitic mites that infest honey bee colonies, reproduce in brood cells, and cause colony collapse.'",
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "name": "DRONE BROOD",
+      "type": "CROP / BIOLOGICAL ENTITY - LET'S USE 'CONCEPT' OR 'CROP' OR 'ORGANISM'. LET'S USE 'CONCEPT'. DESCRIPTION: 'Brood cells of male drone bees preferred by varroa mites for reproduction.'",
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "name": "WORKER BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "name": "VIRUSES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "name": "VSH GENES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3673"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITES",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "source": "VARROA MITES",
+      "target": "WORKER BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "source": "VARROA MITES",
+      "target": "VIRUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3673"
+    },
+    {
+      "source": "VARROA MITES",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3673"
+    }
+  ]
+}

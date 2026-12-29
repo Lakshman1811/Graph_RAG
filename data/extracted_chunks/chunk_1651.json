@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "SOCRATES",
+      "type": "PERSON\", \"description\": \"Ancient Greek philosopher who insisted that dialogue implies an overarching form or 'right answer'.",
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "name": "PLATO",
+      "type": "PERSON\", \"description\": \"Ancient Greek philosopher associated with Socrates regarding the essence of politics and dialogue.",
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "name": "THOMAS HOBBES",
+      "type": "PERSON\", \"description\": \"Philosopher whose presumption that all values can be defined as expressions of individual interests was criticized by Rousseau.",
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "name": "JEAN-JACQUES ROUSSEAU",
+      "type": "PERSON\", \"description\": \"Philosopher who believed some values bind individuals into a community and wrote 'The Social Contract'.",
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "name": "THE SOCIAL CONTRACT",
+      "type": "CONCEPT\", \"description\": \"Book by Jean-Jacques Rousseau published in 1762 arguing that community formation requires recognizing a common good.",
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT\", \"description\": \"Human activity whose symbolic value, homeland security, and international relations matter for sustainability and common goods.",
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "name": "FOOD SECURITY",
+      "type": "CONCEPT\", \"description\": \"Involves the preservation and advancement of a common fate shared as a people and imposed on others.\" } }, { \"name\": \"UNITED STATES\", \"type\": \"LOCATION\", \"description\": \"A nation and agent in determining other nations' ability to feed their peoples through agriculture and global markets.",
+      "source_chunk": "chunk_1651"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PLATO",
+      "target": "SOCRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "source": "JEAN-JACQUES ROUSSEAU",
+      "target": "THOMAS HOBBES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "source": "JEAN-JACQUES ROUSSEAU",
+      "target": "THE SOCIAL CONTRACT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "source": "AGRICULTURE",
+      "target": "FOOD SECURITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1651"
+    },
+    {
+      "source": "UNITED STATES",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1651"
+    }
+  ]
+}

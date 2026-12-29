@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey and pollination, whose behavior is influenced by weather and clothing colors.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2876"
+    },
+    {
+      "description": "Natural substance produced by plants that controls bee foraging behavior.",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2876"
+    },
+    {
+      "description": "Protective gear worn by beekeepers, including suits, helmets, and veils.",
+      "name": "BEE SUIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2876"
+    },
+    {
+      "description": "Protective face covering recommended for beekeepers.",
+      "name": "VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2876"
+    },
+    {
+      "description": "Mammals that can harass beehives and cause bees to react adversely to animal-like materials.",
+      "name": "SKUNK OR BEAR",
+      "type": "CROP",
+      "source_chunk": "chunk_2876"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Weather conditions control nectar flows which in turn dictate the foraging behavior and busyness of bees.",
+      "source": "NECTAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2876"
+    },
+    {
+      "description": "Beekeepers wear protective clothing like a bee suit or veil when interacting with bees.",
+      "source": "BEE SUIT",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2876"
+    },
+    {
+      "description": "Harassment by animals like skunks or bears makes bees more sensitive to animal-like textures in clothing.",
+      "source": "SKUNK OR BEAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2876"
+    }
+  ]
+}

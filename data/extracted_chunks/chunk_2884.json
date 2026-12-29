@@ -1,0 +1,110 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees placed inside a hive, the primary subject of beekeeping management in the text.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "A structure housing a bee colony, including components like inner cover, frames, and bottom board.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "Wooden or plastic structures inside the hive where bees build comb and raise brood.",
+      "name": "FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "A device used to provide sugar water or feed to the bee colony.",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "Liquid nutrition, typically sugar water, provided to bees via a feeder.",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "Insects attracted to leaking syrup from the feeder.",
+      "name": "ANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "Feral or neighboring bees attempting to steal feed from the hive.",
+      "name": "ROBBER BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "A small, established honeybee colony purchased in a temporary or permanent container.",
+      "name": "NUCLEUS HIVE",
+      "type": "CROP",
+      "source_chunk": "chunk_2884"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees are housed inside the hive during installation and feeding.",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "Frames are placed inside the hive among the bees.",
+      "source": "FRAMES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "The feeder is placed on the hive to provide nutrition to the bees.",
+      "source": "FEEDER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "Syrup is contained within and dispensed by the feeder.",
+      "source": "SYRUP",
+      "target": "FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "Bees consume the syrup provided by the feeder.",
+      "source": "BEES",
+      "target": "SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "A leaky feeder can attract ants due to syrup spillage.",
+      "source": "ANTS",
+      "target": "FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "A leaky feeder can attract robber bees looking for exposed syrup.",
+      "source": "ROBBER BEES",
+      "target": "FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    },
+    {
+      "description": "A nucleus hive is an alternative way to start or populate a permanent hive.",
+      "source": "NUCLEUS HIVE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2884"
+    }
+  ]
+}

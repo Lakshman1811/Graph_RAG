@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/ANIMAL insect central to beekeeping and pollination studied in the text chunk for its complex social behavior and life cycle.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "CROP/ANIMAL caste of female honey bees responsible for the vast majority of tasks within and outside the hive such as brood rearing, foraging, and honey production.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "DRONE",
+      "type": "CROP/ANIMAL male honey bee whose role is critical to the hive lifecycle, primarily for mating with the queen.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "QUEEN BEE",
+      "type": "CROP/ANIMAL female honey bee responsible for egg laying and leading the colony's reproductive efforts.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "COLONY",
+      "type": "ORGANIZATION social grouping or family unit of honey bees living together in a hive structure.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY/LOCATION constructed or natural structure where honey bee colonies live, containing the brood nest and honey stores.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "LOCATION the central, dark, and warm area inside the hive where young bees are born and reared.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "HOUSE BEE",
+      "type": "CROP/ANIMAL developmental phase of the worker bee where duties are performed inside the hive close to or within the brood nest.",
+      "source_chunk": "chunk_032"
+    },
+    {
+      "name": "FIELD BEE",
+      "type": "CROP/ANIMAL developmental phase of the worker bee where she undertakes foraging and trips outside the hive.",
+      "source_chunk": "chunk_032"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WORKER BEE",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_032"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_032"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_032"
+    },
+    {
+      "source": "HOUSE BEE",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_032"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "HOUSE BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_032"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "FIELD BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_032"
+    }
+  ]
+}

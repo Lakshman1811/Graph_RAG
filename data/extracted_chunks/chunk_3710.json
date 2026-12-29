@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "API LIFE",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "description": "Essential oil-based product used as a pesticide and mite control mechanism in bee hives",
+      "name": "API LIFE VAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "name": "THYMOL",
+      "type": "CHEMICAL\", ",
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "description": "Primary active ingredient of Api Life, recognized as safe and used in food products",
+      "name": "ESSENTIAL OILS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE\", ",
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "description": "Parasitic mites controlled by treatments like Api Life",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "name": "BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3710"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thymol serves as the primary active ingredient in Api Life",
+      "source": "API LIFE",
+      "target": "THYMOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "description": "Api Life is used as a mite control mechanism against varroa mites",
+      "source": "API LIFE",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3710"
+    },
+    {
+      "description": "High temperatures combined with Api Life application can cause the queen bee to stop laying eggs",
+      "source": "API LIFE",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3710"
+    }
+  ]
+}

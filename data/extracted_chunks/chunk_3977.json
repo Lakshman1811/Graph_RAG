@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Toxic heavy metal found in contaminated soils that poses health risks to plants and humans",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Organic matter used to fill raised beds, neutralize pH, and bind heavy metals",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Gardening structure used to limit plant exposure to contaminated soils",
+      "name": "RAISED BEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Inner-city neighborhood in California known for social justice movements and urban agriculture",
+      "name": "WEST OAKLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Community-based organization working to build a local food system and social fabric through grassroots activism",
+      "name": "PEOPLE'S GROCERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Executive director of People's Grocery",
+      "name": "NIKKI HENDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Initiative by People's Grocery that works with residents to support community health and leadership development",
+      "name": "GROWING JUSTICE INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3977"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Compost binds with heavy metals such as lead, making them less bio-available to plants",
+      "source": "COMPOST",
+      "target": "LEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Raised beds are used to limit plants' exposure to lead-contaminated soil",
+      "source": "RAISED BEDS",
+      "target": "LEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "People's Grocery operates in West Oakland, building a local food system and community activism",
+      "source": "PEOPLE'S GROCERY",
+      "target": "WEST OAKLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "Nikki Henderson serves as the executive director of People's Grocery",
+      "source": "NIKKI HENDERSON",
+      "target": "PEOPLE'S GROCERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3977"
+    },
+    {
+      "description": "The Growing Justice Institute is an initiative established by People's Grocery",
+      "source": "PEOPLE'S GROCERY",
+      "target": "GROWING JUSTICE INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3977"
+    }
+  ]
+}

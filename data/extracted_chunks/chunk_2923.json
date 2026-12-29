@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Honey produced inside the comb, cut and packaged for consumption.",
+      "name": "CUT COMB HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Natural substance produced by bees used to strengthen comb.",
+      "name": "WAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Resinous substance collected by bees used to strengthen comb.",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Sweet food substance produced by bees, harvested from cut comb.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Equipment used by beekeepers to hold honeycombs.",
+      "name": "SHALLOW FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "The practice of keeping and raising bees.",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Natural wax produced by bees, used in various products like candles and cosmetics.",
+      "name": "BEESWAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Flower dust collected by bees, listed as a hive product.",
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Substance secreted by worker bees, listed as a hive product.",
+      "name": "ROYAL JELLY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Bee defense secretion, listed as a hive product.",
+      "name": "VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2923"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees strengthen comb using wax and propolis.",
+      "source": "WAX",
+      "target": "CUT COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Bees use propolis alongside wax to strengthen comb.",
+      "source": "PROPOLIS",
+      "target": "CUT COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Cut comb honey contains honey that runs out when cells are cut open.",
+      "source": "CUT COMB HONEY",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "A shallow frame yields sections of comb honey.",
+      "source": "SHALLOW FRAME",
+      "target": "CUT COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2923"
+    },
+    {
+      "description": "Beeswax is one of the five other products of the hive.",
+      "source": "BEESWAX",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2923"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "Insects that forage for nectar and pollen, responsible for honey production and pollination.",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Sweet fluid gathered by bees from blossoms to be processed into honey.",
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Sweet food made by bees using nectar from flowers.",
+      "name": "HONEY",
+      "type": "PRODUCT",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Bees responsible for gathering nectar and pollen from the field.",
+      "name": "FIELD BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Bees that remain inside the hive and process incoming nectar into honey.",
+      "name": "HOUSE BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "A bee that searches the countryside for new nectar sources and communicates their location through dance.",
+      "name": "SCOUT BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Behavioral communication method used by bees to inform hivemates of nectar availability, quality, and location.",
+      "name": "THE DANCE LANGUAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Fine powdery substance gathered by bees from flowers.",
+      "name": "POLLEN",
+      "type": "SUBSTANCE",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "name": "SUGAR CONCENTRATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "name": "CROP AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_046"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_046"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Field bees gather nectar from blossoms and bring it back to the hive.",
+      "source": "FIELD BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "House bees process incoming nectar to convert it into honey.",
+      "source": "HOUSE BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "House bees convert nectar into honey inside the colony.",
+      "source": "HOUSE BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Scout bees discover new sources of nectar and communicate them to hivemates using the dance language.",
+      "source": "SCOUT BEE",
+      "target": "THE DANCE LANGUAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Bees use the dance language to inform other bees about nectar, honey, pollen, and other resources.",
+      "source": "BEES",
+      "target": "THE DANCE LANGUAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "description": "Bees gather pollen from flowers just as they gather nectar.",
+      "source": "BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "source": "BEES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    },
+    {
+      "source": "BEES",
+      "target": "SUGAR CONCENTRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_046"
+    }
+  ]
+}

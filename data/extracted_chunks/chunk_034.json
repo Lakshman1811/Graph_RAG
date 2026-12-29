@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees that perform tasks inside the hive such as building cells, feeding larvae, and guarding.",
+      "name": "HOUSE BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Bees that have transitioned from house duties to foraging for resources outside the hive.",
+      "name": "FIELD BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "The biological process by which pollen is transferred from like-flower to like-flower, facilitated by bees.",
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Raw material collected by bees from flowers during foraging activities.",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Raw material collected by bees from flowers used in colony life.",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Substance collected by field bees alongside nectar and pollen.",
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "name": "SCOUT BEE",
+      "type": "CROP CONCEPT",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_034"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_034"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "House bees graduate and transition into field bees to spend the rest of their days foraging.",
+      "source": "HOUSE BEE",
+      "target": "FIELD BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Field bees collect nectar, pollen, water, or propolis during their foraging period.",
+      "source": "FIELD BEE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Field bees collect pollen and move it from like-flower to like-flower, accomplishing pollination.",
+      "source": "FIELD BEE",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Field bees collect pollen exclusively on given trips to facilitate pollination.",
+      "source": "FIELD BEE",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_034"
+    },
+    {
+      "description": "Field bees collect propolis as one of the specific raw materials of colony life.",
+      "source": "FIELD BEE",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_034"
+    },
+    {
+      "source": "FIELD BEE",
+      "target": "WATER",
+      "weight": 100000.0,
+      "source_chunk": "chunk_034"
+    }
+  ]
+}

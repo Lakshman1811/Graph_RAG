@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Contemporary scholar of the ancient Greeks who analyzed agrarian ideals and their influence on Greek philosophy.",
+      "name": "HANSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Ancient Greek philosopher whose works must be read in light of agrarian ideals.",
+      "name": "SOCRATES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Ancient Greek philosopher connected to the agrarian foundations of Greek city-states.",
+      "name": "PLATO",
+      "type": "PERSON",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Ancient Greek city-state specifically highlighted as embodying agrarian ideals.",
+      "name": "ATHENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Book by Hanson arguing that the Greek worldview incorporates nature and society into an enveloping environment.",
+      "name": "THE OTHER GREEKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Ancient Greek philosopher whose work _Politics_ describes webs working as interacting hierarchies.",
+      "name": "ARISTOTLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Work by Aristotle describing interacting hierarchies and webs establishing feedback loops for personal character.",
+      "name": "POLITICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "City-state typical of ancient Greece with a social organization depending on a unique type of agriculture.",
+      "name": "POLIS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Geographical region characterized by a mountainous landscape ill suited to large-scale, top-down irrigated agriculture.",
+      "name": "GREECE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Tree crop cultivated in Greece enabled by the nature of Greek soils and rainfall.",
+      "name": "OLIVE TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_2022"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hanson authored 'The Other Greeks', which argues that the Greek worldview incorporates nature and society.",
+      "source": "HANSON",
+      "target": "THE OTHER GREEKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Hanson believes that philosophers such as Socrates must be read in light of agrarian ideals.",
+      "source": "HANSON",
+      "target": "SOCRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Hanson believes that philosophers such as Plato must be read in light of agrarian ideals.",
+      "source": "HANSON",
+      "target": "PLATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Agrarian ideals were the foundations of life throughout Greek city-states and at Athens in particular.",
+      "source": "ATHENS",
+      "target": "HANSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "Aristotle described interacting hierarchies and feedback loops in his work 'Politics'.",
+      "source": "ARISTOTLE",
+      "target": "POLITICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "The unique mountainous geography of Greece was ill suited to large-scale, top-down irrigated agriculture.",
+      "source": "GREECE",
+      "target": "POLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2022"
+    },
+    {
+      "description": "The nature of Greek soils and rainfall permitted the cultivation of a broader variety of crops, including olive trees.",
+      "source": "GREECE",
+      "target": "OLIVE TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2022"
+    }
+  ]
+}

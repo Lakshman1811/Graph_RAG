@@ -1,0 +1,211 @@
+{
+  "entities": [
+    {
+      "description": "An aquaponic system used to produce fish at a low cost compared to conventional aquaculture",
+      "name": "AQUAPONIC SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "A fish-producing system that uses chemical processes to clean water",
+      "name": "CONVENTIONAL AQUACULTURE SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Researcher working with GLWI to raise yellow perch",
+      "name": "ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Great Lakes WATER Institute, partner with Allen to raise yellow perch",
+      "name": "GREAT LAKES WATER INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "University where GLWI is located",
+      "name": "UNIVERSITY OF WISCONSIN IN MADISON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "A native Lake Michigan fish species experiencing a catastrophic decline since the 1980s",
+      "name": "YELLOW PERCH",
+      "type": "CROP",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Native lake in which yellow perch experienced a decline",
+      "name": "LAKE MICHIGAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Scientist at GLWI noting fish farming trends",
+      "name": "FRED BINKOWSKI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Warm-water fish raised in tanks by Growing Power",
+      "name": "TILAPIA",
+      "type": "CROP",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Organization running tanks and greenhouses with tilapia and plants",
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Cooperative created by Will Allen and four other farmers in 1993",
+      "name": "RAINBOW FARMER'S COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Founder of Rainbow Farmer's Cooperative and participant in Growing Power",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Partner providing food waste for composting",
+      "name": "CHILDREN'S HOSPITAL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Partner providing food waste for composting",
+      "name": "ROCKWELL AUTOMATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Partner providing food waste for composting",
+      "name": "MAGLIO PRODUCE WHOLESALER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Partner providing food waste for composting",
+      "name": "UNIVERSITY OF WISCONSIN–MILWAUKEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Coffee supplier providing coffee grounds for compost",
+      "name": "ALTERRA COFFEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Coffee supplier providing coffee grounds for compost",
+      "name": "STONE CREEK COFFEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Brewery providing brewery wastes for compost",
+      "name": "LAKEFRONT BREWERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1157"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Allen works with the Great Lakes WATER Institute to raise yellow perch",
+      "source": "ALLEN",
+      "target": "GREAT LAKES WATER INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Great Lakes WATER Institute is located at the University of Wisconsin in Madison",
+      "source": "GREAT LAKES WATER INSTITUTE",
+      "target": "UNIVERSITY OF WISCONSIN IN MADISON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Allen and GLWI raise yellow perch, a native species of Lake Michigan",
+      "source": "YELLOW PERCH",
+      "target": "LAKE MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Fred Binkowski is a scientist at GLWI discussing fish farming trends",
+      "source": "FRED BINKOWSKI",
+      "target": "GREAT LAKES WATER INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Growing Power maintains tanks for tilapia",
+      "source": "GROWING POWER",
+      "target": "TILAPIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Will Allen joined four other farmers to create the Rainbow Farmer's Cooperative",
+      "source": "WILL ALLEN",
+      "target": "RAINBOW FARMER'S COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Children's Hospital provides food waste to Growing Power for composting",
+      "source": "CHILDREN'S HOSPITAL",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Rockwell Automation provides food waste to Growing Power for composting",
+      "source": "ROCKWELL AUTOMATION",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Maglio Produce Wholesaler provides food waste to Growing Power for composting",
+      "source": "MAGLIO PRODUCE WHOLESALER",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "University of Wisconsin–Milwaukee residence halls provide food waste to Growing Power for composting",
+      "source": "UNIVERSITY OF WISCONSIN–MILWAUKEE",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Alterra Coffee provides coffee grounds to Growing Power for composting",
+      "source": "ALTERRA COFFEE",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Stone Creek Coffee provides coffee grounds to Growing Power for composting",
+      "source": "STONE CREEK COFFEE",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    },
+    {
+      "description": "Lakefront Brewery provides brewery wastes to Growing Power for composting",
+      "source": "LAKEFRONT BREWERY",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1157"
+    }
+  ]
+}

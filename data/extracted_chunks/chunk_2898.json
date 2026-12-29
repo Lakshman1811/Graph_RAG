@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees that form colonies and must survive through the winter season",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2898"
+    },
+    {
+      "description": "The home provided for the colony of bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2898"
+    },
+    {
+      "description": "The female bee responsible for egg laying within the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2898"
+    },
+    {
+      "description": "The young bees raised in the hive during winter and spring",
+      "name": "BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2898"
+    },
+    {
+      "description": "The grouping behavior of bees to maintain mutual warmth as temperatures drop",
+      "name": "CLUSTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2898"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees are confined to the hive for prolonged periods during the winter season.",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2898"
+    },
+    {
+      "description": "The queen takes a vacation from egg laying in early winter and resumes during cold weather to raise brood.",
+      "source": "QUEEN",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2898"
+    },
+    {
+      "description": "Bees form a cluster inside the hive to maintain mutual warmth and survive cold temperatures.",
+      "source": "BEES",
+      "target": "CLUSTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2898"
+    }
+  ]
+}

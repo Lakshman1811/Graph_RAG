@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/ANIMAL/INSECT",
+      "source_chunk": "chunk_3514"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT/SUBSTANCE",
+      "source_chunk": "chunk_3514"
+    },
+    {
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE/PEST",
+      "source_chunk": "chunk_3514"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3514"
+    },
+    {
+      "name": "TOXIC CHEMICAL TREATMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3514"
+    },
+    {
+      "name": "BEEKEEPING COMMUNITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3514"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY BEE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3514"
+    },
+    {
+      "source": "VARROA DESTRUCTOR",
+      "target": "BEEKEEPING COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3514"
+    },
+    {
+      "source": "TOXIC CHEMICAL TREATMENTS",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3514"
+    }
+  ]
+}

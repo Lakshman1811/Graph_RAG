@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, PLANT, CONCEPT, GENERAL CROP TYPE Grassland vegetation and forage crops discussed in the context of grazing management, resistance to drought, and recovery periods.",
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT, TECHNOLOGY, FARMING METHOD Grazing management system involving regulated occupation and rest periods designed to protect grasslands and improve production.",
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "name": "TRANSHUMANCE",
+      "type": "CONCEPT, FARMING PRACTICE A large-scale seasonal movement of livestock between lowland and mountain pastures, functioning as a grand-scale pasture rotation.",
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "name": "LADY EVE BALFOUR",
+      "type": "PERSON, RESEARCHER An individual who visited the Texas Research Foundation and observed grassland re-establishment efforts.",
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "name": "TEXAS RESEARCH FOUNDATION",
+      "type": "ORGANIZATION, RESEARCH INSTITUTION An organization located near Dallas, Texas, working on re-establishing permanent pastures on bare soils.",
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "name": "RENNER",
+      "type": "LOCATION, GEOGRAPHICAL LOCATION A location in Texas associated with the Texas Research Foundation.",
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "name": "TEXAS",
+      "type": "LOCATION, GEOGRAPHICAL LOCATION A region prone to dry summers and hot climates where pasture restoration and drought management are studied.",
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "name": "SOUTHERN FRANCE",
+      "type": "LOCATION, GEOGRAPHICAL LOCATION A region in France where herdsmen traditionally practiced transhumance as a form of large-scale rotation.",
+      "source_chunk": "chunk_4719"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "source": "TRANSHUMANCE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "source": "LADY EVE BALFOUR",
+      "target": "TEXAS RESEARCH FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "source": "TEXAS RESEARCH FOUNDATION",
+      "target": "RENNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "source": "TEXAS RESEARCH FOUNDATION",
+      "target": "TEXAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4719"
+    },
+    {
+      "source": "SOUTHERN FRANCE",
+      "target": "TRANSHUMANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4719"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "An individual mentioned in the context who is at risk of breaking his leg on the CSA farm.",
+      "name": "JIMMY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Community Supported Agriculture farm or operation where visitors and workers can be present.",
+      "name": "CSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Organization representing direct-marketing farmers and studying direct-marketing insurance.",
+      "name": "NORTH AMERICAN FARMERS DIRECT MARKETING ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Director of the North American Farmers Direct Marketing Association who studied direct-marketing insurance.",
+      "name": "CHARLIE TOUCHETTE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "A specific agricultural business sector involving cut-your-own operations.",
+      "name": "CHRISTMAS TREE BUSINESS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "An agricultural enterprise where customers pick their own fruit.",
+      "name": "APPLE ORCHARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Geographic location where liability insurance coverage for farmers markets was managed.",
+      "name": "MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Markets bringing local farmers together to sell directly to consumers.",
+      "name": "FARMERS MARKETS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3149"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Charlie Touchette serves as the director of the North American Farmers Direct Marketing Association.",
+      "source": "CHARLIE TOUCHETTE",
+      "target": "NORTH AMERICAN FARMERS DIRECT MARKETING ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Charlie Touchette studied claims history within the cut-your-own Christmas tree business.",
+      "source": "CHARLIE TOUCHETTE",
+      "target": "CHRISTMAS TREE BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Charlie Touchette managed liability insurance coverage for farmers markets in Massachusetts.",
+      "source": "CHARLIE TOUCHETTE",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "Farmers markets operated in the state of Massachusetts under managed liability insurance coverage.",
+      "source": "FARMERS MARKETS",
+      "target": "MASSACHUSETTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3149"
+    },
+    {
+      "description": "The North American Farmers Direct Marketing Association surveyed its members for anecdotal information about insurance claims.",
+      "source": "NORTH AMERICAN FARMERS DIRECT MARKETING ASSOCIATION",
+      "target": "CHARLIE TOUCHETTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3149"
+    }
+  ]
+}

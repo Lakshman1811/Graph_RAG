@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Governmental and legislative frameworks governing farming and agriculture in the United States",
+      "name": "U.S. FARM POLICY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Philosophy and social movement emphasizing rural life, farming as a way of life, and sustainable connection to the land",
+      "name": "AGRARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "The practice of agriculture that meets present needs without compromising future generations, closely tied to social and environmental goals",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Landmark 1987 document that shaped global thinking on sustainable development",
+      "name": "BRUNDTLAND REPORT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs",
+      "name": "SUSTAINABLE DEVELOPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Agricultural system focused on ecological balance, natural inputs, and avoiding synthetic fertilizers and pesticides",
+      "name": "ORGANIC FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Approach to sustainability based on economics and the availability of resources",
+      "name": "RESOURCE SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Approach to sustainability drawn from ecology focusing on ecosystem health and resilience",
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2012"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agrarian ideals provide alternative models and values that transcend self-interest in debates surrounding U.S. farm policy.",
+      "source": "AGRARIANISM",
+      "target": "U.S. FARM POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Agrarian ideals serve as foundational concepts that inform and set the stage for understanding the deeper meaning of sustainability.",
+      "source": "AGRARIANISM",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "The Brundtland Report heavily shaped the modern conceptualization and thinking on sustainable development.",
+      "source": "BRUNDTLAND REPORT",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Organic farming is connected to early twentieth-century ideas and forms part of the historical and philosophical roots of modern sustainability thinking.",
+      "source": "ORGANIC FARMING",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Resource sufficiency and functional integrity represent two distinct theoretical approaches to defining and understanding sustainability.",
+      "source": "RESOURCE SUFFICIENCY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2012"
+    },
+    {
+      "description": "Functional integrity provides an ecological approach to understanding the concept of sustainability alongside resource sufficiency.",
+      "source": "FUNCTIONAL INTEGRITY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2012"
+    }
+  ]
+}

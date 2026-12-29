@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "SUGAR",
+      "type": "CONCEPT-CHEMICAL-FEEDBACK-SUBSTANCE-FOR-BEES-AND-THEIR-DIET-WHICH-INCLUDES-GRANULATED-SUGAR-AND-HIGH-FRUCTOSE-CORN-SYRUP-AS-SAFE-OPTIONS-VERSUS-IMPURE-FORMS-THAT-CAN-HARM-THEM-AS-DESCRIBED-IN-THE-TEXT-TO-SUPPORT-THEIR-NUTRITIONAL-NEEDS-WHEN-FED-BY-BEEKEEPERS.",
+      "source_chunk": "chunk_044"
+    },
+    {
+      "name": "GRANULATED SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_044"
+    },
+    {
+      "name": "HIGH-FRUCTOSE CORN SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_044"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_044"
+    },
+    {
+      "name": "POLLEN SUBSTITUTE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_044"
+    },
+    {
+      "name": "POLLEN SUPPLEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_044"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_044"
+    },
+    {
+      "name": "PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_044"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRANULATED SUGAR",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_044"
+    },
+    {
+      "source": "HIGH-FRUCTOSE CORN SYRUP",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_044"
+    },
+    {
+      "source": "SUGAR",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_044"
+    },
+    {
+      "source": "POLLEN",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_044"
+    },
+    {
+      "source": "POLLEN SUBSTITUTE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_044"
+    },
+    {
+      "source": "POLLEN SUPPLEMENT",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_044"
+    },
+    {
+      "source": "PHEROMONES",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_044"
+    }
+  ]
+}

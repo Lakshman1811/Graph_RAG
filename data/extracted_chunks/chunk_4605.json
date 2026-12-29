@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "name": "FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "SNAP BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "INDIAN CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "TUNNELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "CLOCHES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "CONVENTIONAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "name": "MANAGEMENT-INTENSIVE GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4605"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CROPS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "source": "HOGS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "source": "GREENHOUSES",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "source": "TUNNELS",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4605"
+    },
+    {
+      "source": "CLOCHES",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4605"
+    }
+  ]
+}

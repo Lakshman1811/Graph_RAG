@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Grazing management technique where livestock have access to both fresh grass and an already grazed area",
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Technology used to contain livestock and manage rationed grazing systems",
+      "name": "ELECTRIC FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Livestock animals, specifically dairy or beef cattle, used in the grazing system",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Specific section of pasture or land allocated for grazing",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Designated location where livestock can drink water within the pasture system",
+      "name": "WATERING POINT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Grazing management system involving cyclical movement of livestock between pastures",
+      "name": "ROTATIONAL SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_968"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Electric fences are shifted to allow stock simultaneous access to fresh and grazed areas in rationed grazing",
+      "source": "ELECTRIC FENCES",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Cows are forced to graze both fresh grass and fibrous previously grazed portions in rationed grazing",
+      "source": "COWS",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Paddocks are divided into smaller sections using electric fences in rotational systems",
+      "source": "PADDOCK",
+      "target": "ROTATIONAL SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_968"
+    },
+    {
+      "description": "Access to the watering point is a critical factor and obstacle when dividing paddocks in a rotational system",
+      "source": "ROTATIONAL SYSTEM",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_968"
+    }
+  ]
+}

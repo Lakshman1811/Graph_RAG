@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Tool used by beekeepers, mentioned in the context of removing a stinger",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "Chemical compound used in a paste with water as a folk remedy for bee stings",
+      "name": "BAKING SODA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "Natural sweet substance produced by bees, sometimes used as a folk remedy for stings",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "State-level programs that regulate beekeeping, inspections, and disease control",
+      "name": "APIARY INSPECTION PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "Diseases affecting the brood of honey bees, historically regulated by beehive inspections",
+      "name": "HONEY BEE BROOD DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "Parasitic species affecting honey bee colonies that have entered the country in recent years",
+      "name": "PARASITIC MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "A potentially serious threat to humans and a species spreading in recent years",
+      "name": "AFRICANIZED BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "The practice of raising and managing bees, regulated by various state and municipal codes",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2820"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Apiary inspection programs historically regulate beehives for the detection and control of honey bee brood diseases",
+      "source": "APIARY INSPECTION PROGRAM",
+      "target": "HONEY BEE BROOD DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "Parasitic mites and diseases pose severe threats that can kill honey bee colonies",
+      "source": "PARASITIC MITES",
+      "target": "HONEY BEE BROOD DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2820"
+    },
+    {
+      "description": "Beekeeping is regulated to some extent by state apiary inspection programs and municipal codes",
+      "source": "APIARY INSPECTION PROGRAM",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2820"
+    }
+  ]
+}

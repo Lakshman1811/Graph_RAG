@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Agricultural land used for growing crops",
+      "name": "ARABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Land covered with grass and other low plants suitable for grazing animals",
+      "name": "PERMANENT PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Country located in Europe mentioned in the context of pasture yields",
+      "name": "GERMANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Country located in Europe mentioned in the context of pasture yields and herbage production",
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Geographical region mentioned as the location for comparative crop and pasture yields",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Specific agricultural management approach involving systematic control of grazing",
+      "name": "CONTINUOUS GRAZING MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Efficient and well-organized management strategy applied to grasslands and pastures",
+      "name": "RATIONALLY MANAGED PASTURES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Agricultural crop used as a basis of comparison due to high gross cash production",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Chemical fertilizer applied to crops such as sugar beet",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Nutritional and energy measure used to evaluate agricultural production of pastures",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2767"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Yields of arable crops are compared against those of permanent pastures in Germany and Britain",
+      "source": "ARABLE CROPS",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Pastures under continuous grazing management yield inferior results compared to arable crops in the Pays de Caux",
+      "source": "CONTINUOUS GRAZING MANAGEMENT",
+      "target": "ARABLE CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Rationally managed pastures produced a yield superior to that of any arable crop",
+      "source": "RATIONALLY MANAGED PASTURES",
+      "target": "ARABLE CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Sugar beet is utilized as the basis of comparison for gross cash production against rational grazing management",
+      "source": "SUGAR BEET",
+      "target": "RATIONALLY MANAGED PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Sugar beet crops have probably received nitrogen applications in their growing process",
+      "source": "SUGAR BEET",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2767"
+    },
+    {
+      "description": "Starch equivalent is used to measure the annual yield from different types of pasture in Germany and Britain",
+      "source": "STARCH EQUIVALENT",
+      "target": "GERMANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2767"
+    }
+  ]
+}

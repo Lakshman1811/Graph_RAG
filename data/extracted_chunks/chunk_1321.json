@@ -1,0 +1,85 @@
+{
+  "entities": [
+    {
+      "name": "GREEN REVOLUTION",
+      "type": "TECHNOLOGYANdMOVEMENTORCONLEPTORPHASEISAGRICULTUREWHICHTRANSFORMEDFARMINGSYSTEMSWITHNEWHIGHYIELDSEEDSCHEMICALSANDMACHINESANDINCREASEDABUNDANCE",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "MOSQUITOES",
+      "type": "DISEASEVECTOR",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "MALARIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "POTATO BUGS",
+      "type": "PEST",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "COTTON BOLL WEEVILS",
+      "type": "PEST",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "GPS SATELLITE EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "UNION OF CONCERNED SCIENTISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "CENTERS FOR DISEASE CONTROL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1321"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MOSQUITOES",
+      "target": "MALARIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "source": "GREEN REVOLUTION",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "source": "GREEN REVOLUTION",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1321"
+    },
+    {
+      "source": "GPS SATELLITE EQUIPMENT",
+      "target": "GREEN REVOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1321"
+    }
+  ]
+}

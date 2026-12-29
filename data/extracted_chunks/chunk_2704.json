@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP,CONCEPT",
+      "source_chunk": "chunk_2704"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2704"
+    },
+    {
+      "name": "BARBED WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2704"
+    },
+    {
+      "name": "HOHENHEIM SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2704"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2704"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2704"
+    },
+    {
+      "source": "BARBED WIRE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2704"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "entities": [
+    {
+      "description": "Crops grown as feed for livestock",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Livestock raised on the farm",
+      "name": "SAUSAGE HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Poultry raised on the farm",
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Hair sheep breed well-suited to the farm conditions",
+      "name": "KATAHDIN HAIR SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Ruminant livestock capable of consuming roughage and forage",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Ruminant livestock capable of forage-only diets",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Value-added agricultural products produced on farms",
+      "name": "VALUE-ADDED PRODUCTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Japanese farmer famous for his natural farming methods",
+      "name": "MASANOBU FUKUOKA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Book authored by Masanobu Fukuoka describing natural farming",
+      "name": "ONE STRAW REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Book authored by Masanobu Fukuoka describing natural farming",
+      "name": "NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Grain crop grown by Masanobu Fukuoka",
+      "name": "RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Winter grain crop grown by Masanobu Fukuoka",
+      "name": "WINTER GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Philosophical farming method described by Masanobu Fukuoka representing the farming of Nature",
+      "name": "MAHAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Farming method categorized by Masanobu Fukuoka",
+      "name": "HINAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4378"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn is grown as feed for sausage hogs and poultry",
+      "source": "CORN",
+      "target": "SAUSAGE HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Masanobu Fukuoka authored the book One Straw Revolution",
+      "source": "MASANOBU FUKUOKA",
+      "target": "ONE STRAW REVOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Masanobu Fukuoka authored the book Natural Farming",
+      "source": "MASANOBU FUKUOKA",
+      "target": "NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Masanobu Fukuoka grows rice using natural farming methods",
+      "source": "MASANOBU FUKUOKA",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Masanobu Fukuoka grows winter grain using natural farming methods",
+      "source": "MASANOBU FUKUOKA",
+      "target": "WINTER GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Mahayana natural farming is a concept categorized by Masanobu Fukuoka",
+      "source": "MASANOBU FUKUOKA",
+      "target": "MAHAYANA NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4378"
+    },
+    {
+      "description": "Hinayana natural farming is a concept categorized by Masanobu Fukuoka",
+      "source": "MASANOBU FUKUOKA",
+      "target": "HINAYANA NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4378"
+    }
+  ]
+}

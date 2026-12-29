@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Global movement focusing on sustainable food systems, local economies, and environmental health",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Historical agricultural movement focused on high productivity through technology, chemicals, and hybrid seeds",
+      "name": "GREEN REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Chemical agents used to kill pests, mentioned in the context of the Green Revolution",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Chemical agents used to kill unwanted plants or weeds",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Chemical nutrients applied to crops to boost productivity",
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Insect pests targeted during the Green Revolution era",
+      "name": "MOSQUITOES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Agricultural pests that damage potato crops",
+      "name": "POTATO BUGS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Insects that feed on cotton plants",
+      "name": "COTTON BOLL WEEVILS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Infectious disease spread by mosquitoes",
+      "name": "MALARIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4133"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Green Revolution introduced pesticides as part of its technological package for agriculture",
+      "source": "GREEN REVOLUTION",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "The Green Revolution utilized herbicides to increase agricultural efficiency",
+      "source": "GREEN REVOLUTION",
+      "target": "HERBICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Fertilizers were a core component of the productivity strategy in the Green Revolution",
+      "source": "GREEN REVOLUTION",
+      "target": "FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Pesticides were used to beat back mosquitoes which spread malaria",
+      "source": "PESTICIDES",
+      "target": "MOSQUITOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4133"
+    },
+    {
+      "description": "Mosquitoes are identified as the vector that spreads malaria",
+      "source": "MOSQUITOES",
+      "target": "MALARIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4133"
+    }
+  ]
+}

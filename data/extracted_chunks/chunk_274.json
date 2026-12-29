@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "description": "Quick-growing tree variety suitable for profitable cultivation",
+      "name": "PAWLONIA",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Quick-growing alternative crop variety mentioned for cultivation",
+      "name": "BAMBOO",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Tree crops with excellent seasonal sales potential",
+      "name": "CHRISTMAS TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Alternative crop mentioned as an option for farmers",
+      "name": "FAVA BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Alternative aquaculture product mentioned for farming",
+      "name": "SHRIMP",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Alternative livestock mentioned for farming enterprises",
+      "name": "LIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Alternative crop option for agricultural enterprises",
+      "name": "SWEET SORGHUM",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Livestock enterprise consisting of a sow and sixteen pigs, marketed directly as sausage",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Processed meat product from hogs used for direct marketing",
+      "name": "SAUSAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Expenditure related to feeding livestock such as hogs",
+      "name": "FEED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Total revenue generated from the sale of fed hogs",
+      "name": "GROSS INCOME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_274"
+    },
+    {
+      "name": "EXTENSION SERVICE",
+      "type": "ORGANIZATIONNOWLEDGE_BASE_OR_AGENCY_OR_DEPARTMENT_RELATED_TO_AGRICULTURE_AND_FORESTRY_EVALUATIONS_AND_ADVICE_FOR_FARMERS_AND_LANDOWNERS_IN_THE_TEXT_CONTEXT_SUCH_AS_WHEN_CONSIDERING_CLEARING_TREES_OR_EVALUATING_ENTERPRISES_1_0_ENTITY_NAME_EXTENSION_SERVICE_TYPE_ORGANIZATION_DESCRIPTION_A_GOVERNMENT_OR_UNIVERSITY_AFFILIATED_SERVICE_THAT_PROVIDES_AGRICULTURAL_AND_FORESTRY_ADVICE_AND_EVALUATIONS_TO_LANDOWNERS_2_ENTITY_NAME_FORESTRY_DEPARTMENT_TYPE_ORGANIZATION_DESCRIPTION_A_DEPARTMENT_THAT_CAN_BE_CALLED_TO_EVALUATE_AREAS_OF_TREES_BEFORE_CLEARING_3_ENTITY_NAME_VEGETABLES_TYPE_CROP_DESCRIPTION_EDIBLE_PLANTS_MENTIONED_AS_POTENTIAL_FARM_CROPS_4_ENTITY_NAME_LIVESTOCK_TYPE_CROP_DESCRIPTION_FARM_ANIMALS_RAISED_FOR_MARKET_5_ENTITY_NAME_SOW_TYPE_CROP_DESCRIPTION_ADULT_FEMALE_PIG_RAISED_IN_AN_ENTERPRISE_FOR_PRODUCING_PIGS_AND_SAUSAGE_6_ENTITY_NAME_PIGS_TYPE_CROP_DESCRIPTION_YOUNG_SWINE_RAISED_FOR_MARKET_RELATIONSHIPS_1_SOURCE_SOW_TARGET_PIGS_DESCRIPTION_A_SOW_AND_SIXTEEN_PIGS_ARE_MANAGED_TOGETHER_AS_PART_OF_AN_ENTERPRISE_ANALYSIS_WEIGHT_1_0_2_SOURCE_HOGS_TARGET_SAUSAGE_DESCRIPTION_HOGS_ARE_DIRECT_MARKETED_AS_SAUSAGE_WEIGHT_1_0_3_SOURCE_FEED_COSTS_TARGET_GROSS_INCOME_DESCRIPTION_FEED_COSTS_ARE_COMPARED_AGAINST_GROSS_INCOME_TO_DETERMINE_EXPENSE_RATIOS_WEIGHT_1_0_EOF",
+      "source_chunk": "chunk_274"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hogs are processed and direct-marketed as sausage",
+      "source": "HOGS",
+      "target": "SAUSAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_274"
+    },
+    {
+      "description": "Feed costs represent a percentage of the gross income generated from fed hogs",
+      "source": "FEED COSTS",
+      "target": "GROSS INCOME",
+      "weight": 1.0,
+      "source_chunk": "chunk_274"
+    }
+  ]
+}

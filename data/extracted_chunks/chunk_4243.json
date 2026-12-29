@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "Headquarters of the Society of St. Andrew",
+      "name": "LYNCHBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "State in the United States located in the Blue Ridge mountains",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "City in California near where Marin Organic operates",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Organization operating an efficient farm gleaning operation to supply local organic food to schools",
+      "name": "MARIN ORGANIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "County in California where Marin Organic brings organic food to schools",
+      "name": "MARIN COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Global historical period of extreme scarcity of wartime resources",
+      "name": "WORLD WAR II",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Capital of France whose residents historically practiced intensive reuse and gleaning",
+      "name": "PARIS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Historical agricultural transformation accompanied by profligate wastefulness",
+      "name": "GREEN REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Executive director of the Society of St. Andrew",
+      "name": "MICHAEL WALDMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Organization that runs the largest nationwide gleaning operation",
+      "name": "SOCIETY OF ST. ANDREW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "United States federal agency that tracks municipal solid waste and food waste data",
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Institute that conducted a 2008 study concluding food losses between field and fork reach up to 50 percent",
+      "name": "STOCKHOLM INTERNATIONAL WATER INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4243"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Society of St. Andrew has its headquarters outside Lynchburg in Virginia",
+      "source": "SOCIETY OF ST. ANDREW",
+      "target": "LYNCHBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Lynchburg is located in the state of Virginia",
+      "source": "LYNCHBURG",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Marin Organic operates north of San Francisco",
+      "source": "MARIN ORGANIC",
+      "target": "SAN FRANCISCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Marin Organic brings locally produced organic food into Marin County schools",
+      "source": "MARIN ORGANIC",
+      "target": "MARIN COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "Michael Waldmann serves as the executive director of the Society of St. Andrew",
+      "source": "MICHAEL WALDMANN",
+      "target": "SOCIETY OF ST. ANDREW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "The Environmental Protection Agency provides statistics regarding food waste and municipal solid waste",
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "SOCIETY OF ST. ANDREW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4243"
+    },
+    {
+      "description": "The Stockholm International Water Institute published a 2008 study regarding losses between field and fork in the industrial food system",
+      "source": "STOCKHOLM INTERNATIONAL WATER INSTITUTE",
+      "target": "GREEN REVOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4243"
+    }
+  ]
+}

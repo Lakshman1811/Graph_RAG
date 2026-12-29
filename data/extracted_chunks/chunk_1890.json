@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "STATE AGRICULTURE DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "LOCAL HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "UNIVERSITY EXTENSION OFFICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "VALUE-ADDED FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "PROCESSING KITCHEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "MEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1890"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VALUE-ADDED FOOD",
+      "target": "PROCESSING KITCHEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "source": "USDA",
+      "target": "MEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "source": "STATE AGRICULTURE DEPARTMENT",
+      "target": "VALUE-ADDED FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1890"
+    },
+    {
+      "source": "LOCAL HEALTH DEPARTMENT",
+      "target": "PROCESSING KITCHEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1890"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3705"
+    },
+    {
+      "name": "SOFT CHEMICAL TREATMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3705"
+    },
+    {
+      "name": "COUMAPHOS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3705"
+    },
+    {
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3705"
+    },
+    {
+      "name": "BEEKEEPING OPERATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3705"
+    },
+    {
+      "name": "HORSE MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3705"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SOFT CHEMICAL TREATMENTS",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3705"
+    },
+    {
+      "source": "COUMAPHOS",
+      "target": "SOFT CHEMICAL TREATMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3705"
+    },
+    {
+      "source": "ORGANIC FARMING",
+      "target": "HORSE MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3705"
+    }
+  ]
+}

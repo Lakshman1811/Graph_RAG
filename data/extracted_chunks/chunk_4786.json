@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "Farm animals studied for their feeding habits and palatability preferences",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Domestic ruminant animals studied for grass preferences in Swedish experiments",
+      "name": "SHEEP",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Domestic ruminant animals evaluated for palatability index of pasture plants",
+      "name": "CATTLE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Domestic animals noted for having the least exacting tastes among species tested",
+      "name": "GOAT",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Researchers who undertook the study of the tastes of domestic animals for different grasses in 1747",
+      "name": "SWEDISH BOTANISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Author who reported the Swedish experiments regarding the indices of palatability",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Research worker of Nottingham University who carried out remarkable work on palatability index",
+      "name": "PROFESSOR IVINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "University where Professor Ivins conducted research work",
+      "name": "NOTTINGHAM UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Co-worker of Dr. Klapp who provided a complete index of palatability",
+      "name": "BARBARA MOTT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Researcher whose co-worker was Barbara Mott",
+      "name": "DR. KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Plant species studied by botanists and animals for palatability and feeding habits",
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4786"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Swedish botanists studied the tastes of sheep, cattle, goats and other animals for different grasses",
+      "source": "SWEDISH BOTANISTS",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "James Anderson reported the Swedish experiments and plant palatability indices",
+      "source": "JAMES ANDERSON",
+      "target": "SWEDISH BOTANISTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Professor Ivins carried out remarkable work on the palatability index of pasture plants at Nottingham University",
+      "source": "PROFESSOR IVINS",
+      "target": "NOTTINGHAM UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4786"
+    },
+    {
+      "description": "Barbara Mott worked alongside or as a co-worker of Dr. Klapp to provide an index of palatability",
+      "source": "BARBARA MOTT",
+      "target": "DR. KLAPP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4786"
+    }
+  ]
+}

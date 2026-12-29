@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Greenhouse gases contributing to global climate instability through agricultural production and forest land destruction",
+      "name": "GREENHOUSE GASES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Industrial agriculture system characterized by high external inputs, government subsidies, and corporate control",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Sustainable agricultural practices including organic, biodynamic, and permaculture methods",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Artificial fertilizers subsidized by governments to deflate costs in the industrial system",
+      "name": "ARTIFICIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Diesel fuel used in farming, artificially deflated by indirect government subsidies",
+      "name": "DIESEL FUEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Almond crop produced primarily in California, representing a major industrial-scale agricultural product",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Location in the United States known for large-scale almond production using diverted river water",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "River from which large amounts of water are diverted for irrigating almond trees in California",
+      "name": "COLORADO RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3788"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Industrial agriculture produces greenhouse gases that contribute to global climate instability",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "GREENHOUSE GASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Industrial agriculture relies on artificial fertilizers whose costs are artificially deflated by subsidies",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "ARTIFICIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Industrial agriculture utilizes diesel fuel whose cost is artificially deflated by indirect subsidies",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "DIESEL FUEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "California is the primary location for large-scale almond crop production",
+      "source": "CALIFORNIA",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3788"
+    },
+    {
+      "description": "Water is diverted from the Colorado River to irrigate almond crops in California",
+      "source": "COLORADO RIVER",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3788"
+    }
+  ]
+}

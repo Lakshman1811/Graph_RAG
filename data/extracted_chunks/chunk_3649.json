@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "QUEEN BEE",
+      "type": "CROP/ORGANISM context equivalent (INSECT/ANIMAL in general, but kept as general entity or organism concept. Let's use ORGANISM or CROP/LIVESTOCK equivalent. We will use CONCEPT or ORGANIZATION/ANIMAL. Let's use ANIMAL or CONCEPT or INSECT as standard, or simply CROP/LIVESTOCK style context. Let's use ORGANISM.) Alternatively, standard is CONCEPT or ANIMAL. Let's use ORGANISM for queen bee or honeybee). Let's use 'HONEYBEE'. Wait, the prompt lists CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's map bees to CONCEPT or ORGANISM. Wait, let's use CROP/ORGANISM style. Let's use 'HONEYBEES'. Let's use 'QUEEN BEE'. Description: 'The female leader of the honeybee colony whose location is critical during hive inspections and nucleus colony creation.' Type: 'CONCEPT' or 'ORGANISM' (since schema says 'e.g., ORGANIZATION, PERSON, LOCATION, CONCEPT, CROP, TECHNOLOGY, CHEMICAL, DISEASE', let's stick closely to these or use them broadly). Let's use 'CONCEPT' for general management or 'ORGANISM'. Let's use 'CONCEPT'.",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "QUEEN EXCLUDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "NUCLEUS COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "name": "NURSE BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3649"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SMOKE",
+      "target": "HONEYBEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "source": "QUEEN EXCLUDER",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3649"
+    },
+    {
+      "source": "NUCLEUS COLONY",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3649"
+    }
+  ]
+}

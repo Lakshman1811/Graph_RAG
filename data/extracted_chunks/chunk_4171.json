@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural farm known for its unique business model and stewardship, managed by Joel Salatin",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "A well-known fast-casual restaurant chain mentioned in the context of supply possibilities",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "Co-owner or prominent figure at Polyface Farm advocating for transparency and sustainable business practices",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "Author who visited Polyface Farm and featured it in a prominent book",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "The physical farm location of Polyface, famous for local delivery boundaries and sustainable practices",
+      "name": "POLYFACE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "A book featuring Salatin and Polyface Farm, propelling it into national limelight",
+      "name": "THE OMNIVORE'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4171"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface considers whether to supply products to Chipotle based on demand rather than aggressive sales targets",
+      "source": "POLYFACE",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "Salatin manages and explains the operational and ethical philosophy of Polyface Farm",
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "Michael Pollan visited Polyface Farm after Salatin refused to ship him a T-bone steak",
+      "source": "MICHAEL POLLAN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "Michael Pollan featured Salatin in the book The Omnivore's Dilemma, bringing national attention to Polyface Farm",
+      "source": "MICHAEL POLLAN",
+      "target": "THE OMNIVORE'S DILEMMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4171"
+    },
+    {
+      "description": "The book The Omnivore's Dilemma propelled Polyface Farm into the national limelight",
+      "source": "THE OMNIVORE'S DILEMMA",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4171"
+    }
+  ]
+}

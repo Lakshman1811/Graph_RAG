@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "The reproductive female in a honeybee colony, essential for egg-laying and colony survival.",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2442"
+    },
+    {
+      "description": "Worker bees responsible for feeding, grooming, and tending to the queen bee.",
+      "name": "NURSE BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2442"
+    },
+    {
+      "description": "Standard worker bees that make up the majority of the colony population.",
+      "name": "WORKER BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2442"
+    },
+    {
+      "description": "A nutrient-rich, creamy substance secreted by nurse bees and fed exclusively to queen larvae.",
+      "name": "ROYAL JELLY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2442"
+    },
+    {
+      "description": "Early-stage bees that develop into either workers or queens depending on their diet.",
+      "name": "LARVAE",
+      "type": "CROP",
+      "source_chunk": "chunk_2442"
+    },
+    {
+      "description": "Pioneering apiarist mentioned in the text regarding queenless colonies.",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2442"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nurse bees feed royal jelly to developing larvae to raise new queens.",
+      "source": "NURSE BEES",
+      "target": "LARVAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2442"
+    },
+    {
+      "description": "Nurse bees secrete royal jelly and feed it to queen larvae.",
+      "source": "NURSE BEES",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2442"
+    },
+    {
+      "description": "Exclusive and continuous feeding of royal jelly to larvae causes them to develop into queen bees.",
+      "source": "ROYAL JELLY",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2442"
+    }
+  ]
+}

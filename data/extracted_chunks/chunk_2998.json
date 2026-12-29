@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Government agency that started collecting information about farmers markets in 1994 in the United States",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "Retail venue where farmers sell products directly to consumers",
+      "name": "FARMERS MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "State in the United States with the greatest number of farmers markets per capita in 2004",
+      "name": "IOWA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "State in the United States referenced in the Local Food Shift organization calculations",
+      "name": "COLORADO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "Organization that asks shoppers to pledge to spend 10 percent of their food dollars on local food",
+      "name": "LOCAL FOOD SHIFT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "Specific market located in Colorado where the Local Food Shift organization operates pledges",
+      "name": "BOULDER FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2998"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The USDA collected information and tracked the number of farmers markets in the United States",
+      "source": "USDA",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "Iowa is a state noted for having a high density and significant economic data regarding farmers markets",
+      "source": "IOWA",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "The organization Local Food Shift engages with shoppers at the Boulder Farmers Market",
+      "source": "LOCAL FOOD SHIFT",
+      "target": "BOULDER FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2998"
+    },
+    {
+      "description": "Colorado is the state where the Local Food Shift organization calculated potential job growth and wage increases from food localization",
+      "source": "LOCAL FOOD SHIFT",
+      "target": "COLORADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2998"
+    }
+  ]
+}

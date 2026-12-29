@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "A forage legume crop mentioned for comparison in grazing management",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A cereal crop compared against pasture production yields",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A region in France where rationally managed pastures have shown high productivity",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A region in North-West Europe mentioned regarding regional validity of pasture comparisons",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "An agricultural management practice involving controlled animal grazing to maximize pasture yield",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A research station in Germany providing supporting results on pasture yields",
+      "name": "NORTH RHINE-WESTPHALIA GRASSLAND RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "Director of the North Rhine-Westphalia Grassland Research Station at Cleves",
+      "name": "DR. SCHÜTZHOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A root crop evaluated for yield in cereal units by Dr. Schützhold",
+      "name": "BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A unit used by Dr. Schützhold to calculate and compare crop and pasture yields",
+      "name": "CEREAL UNIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A method of grazing where animals have continuous access to pasture without controlled rest periods",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "A managed grazing approach offering improved yields compared to continuous grazing",
+      "name": "SEMI-RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2769"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dr. Schützhold serves as the Director of the North Rhine-Westphalia Grassland Research Station",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "NORTH RHINE-WESTPHALIA GRASSLAND RESEARCH STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "Dr. Schützhold uses cereal units to calculate and evaluate the yields of wheat",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "Dr. Schützhold calculates the yield of beet using cereal units",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "Normandy is cited as a region where rational grazing and pasture management yield high returns",
+      "source": "NORMANDY",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "Wheat yield is measured and expressed in cereal units",
+      "source": "WHEAT",
+      "target": "CEREAL UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2769"
+    },
+    {
+      "description": "Beet yield is measured and expressed in cereal units",
+      "source": "BEET",
+      "target": "CEREAL UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2769"
+    }
+  ]
+}

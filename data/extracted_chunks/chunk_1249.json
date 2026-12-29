@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "First Lady who planted a backyard garden at the White House and launched the Let's Move campaign",
+      "name": "MICHELLE OBAMA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "Campaign launched in February 2010 to combat childhood obesity and promote health",
+      "name": "LET'S MOVE!",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "Official residence and workplace of the U.S. President where a backyard garden was planted",
+      "name": "WHITE HOUSE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "Broad social movement focused on food choices, health, and community connections",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "Author of the section 'Nourishing Kids by Connecting Farms and Schools' and the Farm to School movement",
+      "name": "DEBRA ESCHMEYER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "Programs that build connections between schools and farms to introduce fresh, local food into school menus",
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "United States Department of Agriculture, which reimburses schools for free lunches",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1249"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michelle Obama launched the Let's Move! campaign in February 2010",
+      "source": "MICHELLE OBAMA",
+      "target": "LET'S MOVE!",
+      "weight": 1.0,
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "First Lady Michelle Obama planted a backyard garden at the White House",
+      "source": "MICHELLE OBAMA",
+      "target": "WHITE HOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "Michelle Obama's actions supported the broader grassroots food movement",
+      "source": "MICHELLE OBAMA",
+      "target": "GRASSROOTS FOOD MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "Debra Eschmeyer wrote about and advocates for the Farm to School movement",
+      "source": "DEBRA ESCHMEYER",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1249"
+    },
+    {
+      "description": "The USDA reimburses schools for lunches as part of the school food system",
+      "source": "USDA",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1249"
+    }
+  ]
+}

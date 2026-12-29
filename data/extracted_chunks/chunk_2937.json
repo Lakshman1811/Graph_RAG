@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Chemical used for preserving and diagnosing dead bees",
+      "name": "ALCOHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Parasitic mite affecting honey bees",
+      "name": "TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Honey bees evaluated or kept by beekeepers",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Destructive parasitic mite affecting honey bees originating in Southeast Asia",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Eastern honey bee, the original host of the Varroa mite",
+      "name": "APIS CERANA",
+      "type": "CROP",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Western honey bee, affected by the Varroa mite",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Country where Varroa mites spread significantly across at least 40 states by 1992",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Continent where Varroa mites are not found",
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Region of origin for the Varroa mite",
+      "name": "SOUTHEAST ASIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2937"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dead bees are immersed in alcohol for diagnosis of colony death",
+      "source": "ALCOHOL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Varroa mite is a parasite of the Eastern honey bee",
+      "source": "VARROA MITE",
+      "target": "APIS CERANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Varroa mite parasitizes the Western honey bee",
+      "source": "VARROA MITE",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Varroa mite originated in Southeast Asia",
+      "source": "VARROA MITE",
+      "target": "SOUTHEAST ASIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2937"
+    },
+    {
+      "description": "Varroa mites spread to and across the United States",
+      "source": "VARROA MITE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2937"
+    }
+  ]
+}

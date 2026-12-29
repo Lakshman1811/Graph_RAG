@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "name": "CATTLE",
+      "type": "CROP/LIVESTOCK GROUP GENERALIZATION OR LIVESTOCK CATEGORY - LIVESTOCK IS NOT IN SCHEMA, USING CROP CONCEPT OR ANIMAL AS CONCEPT/CROP/LIVESTOCK EQUIVALENT OR SIMPLY CROP/CONCEPT. LET'S USE CONCEPT OR CROP FOR LIVESTOCK IF NO LIVESTOCK. LET'S USE CONCEPT OR CROP. ACTUALLY, LET'S USE CROP FOR CATTLE AND GRASSES, OR CONCEPT. LET'S USE CROP FOR CATTLE IN AGRICULTURAL CONTEXT OR ANIMAL AS CONCEPT. LET'S USE CONCEPT FOR CATTLE AND LIVESTOCK OR CROP. LET'S USE LIVESTOCK AS CROP CATEGORY OR CONCEPT. LET'S USE CONCEPT FOR GENERAL CATEGORY OR CROP FOR LIVESTOCK. WE CAN USE CONCEPT FOR GENERAL AGRICULTURAL ENTITIES OR CROP FOR PLANTS. LET'S USE CROP FOR CATTLE AND FORAGES. WAIT, CATTLE IS AN ANIMAL. LET'S USE CONCEPT FOR CATTLE AND LIVESTOCK.",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "KENTUCKY BLUEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "PERENNIAL RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "WARM-SEASON GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "SOD PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "EROSION CONTROL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "ALLAN NATION",
+      "type": "PERSON",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "IOWA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "MANAGEMENT-INTENSIVE GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_206"
+    },
+    {
+      "name": "WEAVER AND NOLL",
+      "type": "PERSON",
+      "source_chunk": "chunk_206"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FESCUE",
+      "target": "MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_206"
+    },
+    {
+      "source": "KENTUCKY BLUEGRASS",
+      "target": "SOD PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_206"
+    },
+    {
+      "source": "PERENNIAL RYEGRASS",
+      "target": "SOD PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_206"
+    },
+    {
+      "source": "SOD PASTURES",
+      "target": "EROSION CONTROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_206"
+    },
+    {
+      "source": "USDA",
+      "target": "IOWA",
+      "weight": 1.0,
+      "source_chunk": "chunk_206"
+    },
+    {
+      "source": "CORN",
+      "target": "IOWA",
+      "weight": 1.0,
+      "source_chunk": "chunk_206"
+    },
+    {
+      "source": "MANAGEMENT-INTENSIVE GRAZING SYSTEM",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_206"
+    }
+  ]
+}

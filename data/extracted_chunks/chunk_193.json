@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "SANDY SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "CLAY SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "LOAM SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "SAND",
+      "type": "CROP_COMPONENT",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "CLAY",
+      "type": "CROP_COMPONENT",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "SILT",
+      "type": "CROP_COMPONENT",
+      "source_chunk": "chunk_193"
+    },
+    {
+      "name": "MICROBIAL LIFE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_193"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ORGANIC MATTER",
+      "target": "SANDY SOILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_193"
+    },
+    {
+      "source": "CLAY SOILS",
+      "target": "CLAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_193"
+    },
+    {
+      "source": "SANDY SOILS",
+      "target": "SAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_193"
+    },
+    {
+      "source": "LOAM SOILS",
+      "target": "SAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_193"
+    },
+    {
+      "source": "LOAM SOILS",
+      "target": "SILT",
+      "weight": 1.0,
+      "source_chunk": "chunk_193"
+    },
+    {
+      "source": "LOAM SOILS",
+      "target": "CLAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_193"
+    },
+    {
+      "source": "TRACTOR",
+      "target": "SANDY SOILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_193"
+    }
+  ]
+}

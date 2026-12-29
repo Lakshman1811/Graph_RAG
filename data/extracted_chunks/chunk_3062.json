@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "description": "Protective agricultural structure used for extending the growing season",
+      "name": "HOOPHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Alternative protective structure similar to a hoophouse",
+      "name": "COLD FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Structure used for growing plants under controlled temperature conditions",
+      "name": "HIGH TUNNEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Leafy green vegetable commonly grown in hoophouses",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Tall growing vine crop suitable for hoophouse production",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Vining vegetable crop grown in greenhouses",
+      "name": "CUCUMBERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Heating fuel used for backup heaters in hoophouses",
+      "name": "PROPANE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Heating device used as a backup during unseasonable cold snaps",
+      "name": "PROPANE HEATER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Protective fabric placed over plants inside tunnels",
+      "name": "ROW COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Agricultural expert known for estimating microclimate temperature differences in inner tunnels",
+      "name": "ELIOT COLEMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3062"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hoophouses and cold frames are evaluated together by farmers looking at catalogs",
+      "source": "HOOPHOUSE",
+      "target": "COLD FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "High tunnels are synonymous with hoophouses in greenhouse catalogs",
+      "source": "HOOPHOUSE",
+      "target": "HIGH TUNNEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Lettuce is grown inside hoophouses",
+      "source": "HOOPHOUSE",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Tomatoes are grown inside hoophouses",
+      "source": "HOOPHOUSE",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Cucumbers are grown inside hoophouses",
+      "source": "HOOPHOUSE",
+      "target": "CUCUMBERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Propane heaters are utilized inside hoophouses for backup heat",
+      "source": "HOOPHOUSE",
+      "target": "PROPANE HEATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Propane is used as a fuel source for heaters inside hoophouses",
+      "source": "PROPANE HEATER",
+      "target": "PROPANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Row covers are deployed inside hoophouses to protect crops",
+      "source": "HOOPHOUSE",
+      "target": "ROW COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    },
+    {
+      "description": "Eliot Coleman provides estimates on growing under inner tunnels inside hoophouses",
+      "source": "ELIOT COLEMAN",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3062"
+    }
+  ]
+}

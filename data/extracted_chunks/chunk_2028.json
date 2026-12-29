@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Economic concept regarding the division of labor and expertise, applied to various economic sectors including farming",
+      "name": "SPECIALIZATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Tools, machinery, and innovations used to increase agricultural productivity",
+      "name": "PRODUCTIVE TECHNOLOGIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "The dominant model of modern farming characterized by high productivity, specialization, and technology use",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Economist associated with the adaptation of Adam Smith's economic theories to agriculture",
+      "name": "SACHS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Historical economist whose economic principles are adapted by Sachs",
+      "name": "ADAM SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Technological advancements that increased agricultural yields in India",
+      "name": "GREEN REVOLUTION TECHNOLOGIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Country where green revolution technologies increased farmer yields",
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Critic of industrial agriculture who argues that calculations of efficiency neglect older farming methods and soil nutrient replenishment",
+      "name": "VANDANA SHIVA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Chemical inputs used in modern farming whose costs are tied to energy prices",
+      "name": "ARTIFICIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Commentator who highlights the immense fossil fuel energy used in the industrial food system for fertilizers, pesticides, and transport",
+      "name": "BILL MCKIBBEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Non-renewable energy sources heavily relied upon by the industrial food system",
+      "name": "FOSSIL FUELS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Chemicals used in industrial farming to control pests",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Author of 'The Omnivore's Dilemma' who discusses the hidden costs and animal production in the food system",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Book by Michael Pollan discussing the food system and its dilemmas",
+      "name": "THE OMNIVORE'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2028"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sachs adapts the economic theories of Adam Smith, creating a burden of proof regarding agriculture",
+      "source": "SACHS",
+      "target": "ADAM SMITH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Sachs praises green revolution technologies for increasing farmers' yields",
+      "source": "SACHS",
+      "target": "GREEN REVOLUTION TECHNOLOGIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Green revolution technologies were applied and increased yields in India",
+      "source": "GREEN REVOLUTION TECHNOLOGIES",
+      "target": "INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Vandana Shiva criticizes the calculations associated with green revolution technologies",
+      "source": "VANDANA SHIVA",
+      "target": "GREEN REVOLUTION TECHNOLOGIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Rising energy costs can increase the cost of artificial fertilizers",
+      "source": "FOSSIL FUELS",
+      "target": "ARTIFICIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Bill McKibben notes that enormous quantities of fossil fuel energy are used for synthetic fertilizers, pesticides, and transport",
+      "source": "BILL MCKIBBEN",
+      "target": "FOSSIL FUELS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Bill McKibben points out the heavy use of pesticides in the industrial food system",
+      "source": "BILL MCKIBBEN",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    },
+    {
+      "description": "Michael Pollan authored The Omnivore's Dilemma",
+      "source": "MICHAEL POLLAN",
+      "target": "THE OMNIVORE'S DILEMMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2028"
+    }
+  ]
+}

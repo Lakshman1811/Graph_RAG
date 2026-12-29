@@ -1,0 +1,170 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "BEE STING",
+      "type": "DISEASE",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "FRAGRANCE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "FLOWER",
+      "type": "CROP_PARTοrCONCEPTοrLOCATIONοrORGANIC_ENTITY? wait, let's use CROP or CONCEPT. Let's use CONCEPT/LOCATION as flower where bees sip nectar is part of nature context, but let's stick to CROP or CONCEPT. Let's classify FLOWER as CONCEPT or CROP since bees interact with it for nectar in agriculture/nature context. Let's use CONCEPT or CROP. Let's use CONCEPT to be safe, or CROP. Let's use CONCEPT since it is general nature/plant part in this context: 'FLOWER'. Wait, let's use CROP for plants/flowers as it fits agriculture best, or CONCEPT. Let's use CONCEPT for FLOWER, and CHEMICAL for FRAGRANCE which was already extracted. Let's look at ANIMALS, PHYSICIANS, BODY CHEMISTRY, SYSTEMIC REACTIONS, LOCAL REACTIONS, BEEKEEPER, STINGER, NECTAR, ODORS. Let's extract new key entities: PHYSICIAN, ANIMAL, SYSTEMIC REACTION, LOCAL REACTION, BODY CHEMISTRY, ODOR, STINGER, NECTAR, FLOWER, BEEKEEPER, ALLERGY, WEXT/WELT.",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "PHYSICIAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "ANIMAL",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "SYSTEMIC REACTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "LOCAL REACTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "BODY CHEMISTRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "ODOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "STINGER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "ALLERGY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_008"
+    },
+    {
+      "name": "WELT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_008"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE",
+      "target": "BEE STING",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE",
+      "target": "FLOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE",
+      "target": "ANIMAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE",
+      "target": "ODOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE STING",
+      "target": "LOCAL REACTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE STING",
+      "target": "SYSTEMIC REACTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE STING",
+      "target": "WELT",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEE STING",
+      "target": "STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "PHYSICIAN",
+      "target": "ALLERGY",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BODY CHEMISTRY",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEE STING",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    },
+    {
+      "source": "FRAGRANCE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_008"
+    }
+  ]
+}

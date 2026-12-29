@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "name": "CATTLE",
+      "type": "CROP/ANIMAL taxon category - treated as livestock here for agricultural entities context purposes or livestock category generally (using Livestock as standard type or CROP/LIVESTOCK conceptually, let us use LIVESTOCK or CROP interchangeably, let us stick to standard types like LIVESTOCK / CROP broadly, or CROP for farm produce, LIVESTOCK for animals). Let us label LIVESTOCK as CROP/ANIMAL or just LIVESTOCK. Wait, the instructions suggest CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let us use LIVESTOCK under CROP or CONCEPT. Let us use CROP for corn / feed and LIVESTOCK as a generalized category or CONCEPT/ANIMAL. Let us use LIVESTOCK as CROP or ANIMAL entity type: CROP/LIVESTOCK. Let us stick strictly to the suggested types: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. We can map livestock to CROP or CONCEPT. Let us use CROP or CONCEPT for livestock and crops like corn, grass, hay, animal manures, organic matter, soil fertility, water system, etc.",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Farm animals raised for meat, milk, or labor, which benefit from proper treatment, shelter, feed, and water.",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Farm infrastructure and equipment that require regular inspection and maintenance to reduce costs and replacement frequency.",
+      "name": "BUILDINGS AND MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Essential infrastructure required to supply water to livestock and crops efficiently across the farm.",
+      "name": "WATER SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Organic material in the soil that increases its water absorption capacity and prevents erosion and runoff.",
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "The fertility of the agricultural soil, maintained through practices like composting, animal manures, and green manures.",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Natural or organic fertilizers derived from animals, useful for improving soil fertility.",
+      "name": "ANIMAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Cover crops used as green manures to improve and help soil fertility.",
+      "name": "GREEN MANURES",
+      "type": "CROP",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Machinery used to spread piles of manure, requiring fuel and labor.",
+      "name": "MANURE SPREADER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Winter feed harvested and stored for livestock, requiring time, money, and equipment.",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Grass fields stockpiled for winter feed so that livestock can graze on their own.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Crop used as feed for livestock.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1835"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Livestock respond well to better treatment, leading to quicker weight gain and better overall health.",
+      "source": "LIVESTOCK",
+      "target": "WATER SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Organic matter in the soil helps absorb rain and prevents runoff and soil erosion.",
+      "source": "ORGANIC MATTER",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Animal manures are used as a method to maintain or improve soil fertility.",
+      "source": "ANIMAL MANURES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Green manures for cover crops improve and help maintain soil fertility.",
+      "source": "GREEN MANURES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Livestock on pasture naturally spread animal manures across the field, eliminating the need for a manure spreader.",
+      "source": "LIVESTOCK",
+      "target": "ANIMAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Manure spreaders are expensive machinery used to haul and spread animal manures across fields.",
+      "source": "MANURE SPREADER",
+      "target": "ANIMAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Stockpiled grass serves as winter feed, allowing livestock to do feed harvesting on their own instead of relying solely on harvested hay.",
+      "source": "GRASS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    },
+    {
+      "description": "Hay is put up as winter forage for livestock, requiring time, money, and equipment.",
+      "source": "HAY",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1835"
+    }
+  ]
+}

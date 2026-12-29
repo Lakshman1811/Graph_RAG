@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Family-run farm known for beyond organic practices and portable infrastructure.",
+      "name": "SHERI SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Co-owner and manager of Polyface Farm, innovator of bioregional food clusters and sustainable farming methods.",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Livestock raised on Polyface farm including broilers, turkeys, chickens, and rabbits.",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Concept proposed by Joel Salatin to support small family farms through local food systems, distribution, and marketing.",
+      "name": "BIOREGIONAL FOOD CLUSTERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Farming system utilized by Polyface featuring portable infrastructure and multi-culture livestock management.",
+      "name": "POLYFACE MODEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_628"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sheri Salatin describes the apprentice program and family integration at Polyface.",
+      "source": "SHERI SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Joel Salatin manages Polyface and faces challenges in scaling up the business while healing the land.",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Joel Salatin envisions and proposes the bioregional food clusters model.",
+      "source": "JOEL SALATIN",
+      "target": "BIOREGIONAL FOOD CLUSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "Polyface farm utilizes a complex multi-culture of livestock such as rabbits, turkeys, chickens, hogs, and cows.",
+      "source": "POLYFACE",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_628"
+    },
+    {
+      "description": "The Polyface model features portable infrastructure and supports new farmers through expansion models.",
+      "source": "POLYFACE",
+      "target": "POLYFACE MODEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_628"
+    }
+  ]
+}

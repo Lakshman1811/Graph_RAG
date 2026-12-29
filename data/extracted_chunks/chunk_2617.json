@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Plant species commonly found in pastures, grazed by the first group of cattle",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Pasture grass species grazed alongside white clover",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Legume species found in the sward, grazed by cattle",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Grazing management method involving dividing the herd and selective grazing",
+      "name": "PROGRESSIVE DEFOLIATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Grazing technique where leading animals select higher quality parts of the sward",
+      "name": "CREAMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Systematic grazing management approach to divide herds and optimize sward utilization",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Microorganisms inside the cow's stomach that adapt to digest higher fiber rations",
+      "name": "MICRO-FLORA OF THE RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Livestock species discussed in the context of milk production and selective grazing",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2617"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The first group of cattle grazes selectively on rye-grass and white clover while leaving long stems of cocksfoot",
+      "source": "COW",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Cattle graze on rye-grass during progressive defoliation and selective harvesting",
+      "source": "COW",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Cattle selectively graze white clover in the pasture sward",
+      "source": "COW",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Rational grazing utilizes progressive defoliation and creaming to manage the herd and pasture",
+      "source": "RATIONAL GRAZING",
+      "target": "PROGRESSIVE DEFOLIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "Rational grazing incorporates creaming of the sward to allow leader groups to harvest better rations",
+      "source": "RATIONAL GRAZING",
+      "target": "CREAMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2617"
+    },
+    {
+      "description": "The micro-flora of the rumen modifies to help the cow digest rations richer in fiber from tougher stems like cocksfoot",
+      "source": "COW",
+      "target": "MICRO-FLORA OF THE RUMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2617"
+    }
+  ]
+}

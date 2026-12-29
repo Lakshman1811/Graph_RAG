@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Vegetation grown for forage and measured for yield and daily growth rates",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Geographical region used as a reference for average rest periods for grass",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Geographical region where Professor Zürn quoted rest periods for grass",
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Expert who quoted rest periods for grass in Austria",
+      "name": "PROFESSOR ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Institutions proposed to study figures for grass growth as a function of soil and climate",
+      "name": "GRASSLAND RESEARCH STATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Concept of managing grazing practices and rest periods for optimal agricultural outcomes",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2542"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Normandy is associated with specific average rest periods for grass as outlined in Table 7",
+      "source": "NORMANDY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Professor Zürn provided rest periods for grass in Austria",
+      "source": "PROFESSOR ZÜRN",
+      "target": "AUSTRIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2542"
+    },
+    {
+      "description": "Grassland Research Stations are tasked with studying grass growth and rest periods",
+      "source": "GRASSLAND RESEARCH STATIONS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2542"
+    }
+  ]
+}

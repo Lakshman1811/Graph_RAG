@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Founder and leader associated with Greensgrow who champions urban agriculture and education",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "An urban farm known for its CSA program, sustainability practices, and community education",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Major city where Greensgrow operates and feeds the local population",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Manager of biodiesel production at Greensgrow farm",
+      "name": "CODY RICHTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Alternative fuel produced and used at Greensgrow to reduce vehicle emissions",
+      "name": "BIODIESEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Vehicle used by Greensgrow for deliveries and featuring a painted mural",
+      "name": "DELIVERY TRUCK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Sustainable feature on the farm utilizing solar power",
+      "name": "SOLAR-POWERED COMPOSTING TOILET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4000"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy leads and advocates for Greensgrow and its mission to promote urban farming",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Greensgrow is located and operates within the city of Philadelphia",
+      "source": "GREENSGROW",
+      "target": "PHILADELPHIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Cody Richter manages the biodiesel production process at Greensgrow",
+      "source": "CODY RICHTER",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Greensgrow produces and utilizes biodiesel to power farm operations and reduce emissions",
+      "source": "GREENSGROW",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4000"
+    },
+    {
+      "description": "Greensgrow operates a delivery truck featuring a mural to change rural perceptions of urban farming",
+      "source": "GREENSGROW",
+      "target": "DELIVERY TRUCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4000"
+    }
+  ]
+}

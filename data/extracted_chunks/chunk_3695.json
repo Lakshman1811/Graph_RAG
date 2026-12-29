@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Insects responsible for pollination, honey production, and maintaining the hive environment",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Pests that can be killed by specific high temperatures without harming adult bees",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "The internal structure of the hive where bee brood is raised",
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Technology used to provide forced-air ventilation to lower hive temperatures",
+      "name": "SOLAR-POWERED FANS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Covers designed with vents to improve airflow in hot weather",
+      "name": "VENTED HIVE COVERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "A hole drilled in the hive body to improve air movement",
+      "name": "UPPER ENTRANCE HOLE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "A method of cocking the outer cover to provide additional hive ventilation",
+      "name": "OUTER COVER COCKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Essential resource provided to bees for cooling and handling high temperatures",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3695"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees maintain the temperature and humidity of the brood nest",
+      "source": "BEES",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Solar-powered fans are used to provide additional ventilation to hives during hot weather",
+      "source": "SOLAR-POWERED FANS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Vented hive covers provide additional ventilation for bees",
+      "source": "VENTED HIVE COVERS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "An upper entrance hole improves the movement of air through the hive for bees",
+      "source": "UPPER ENTRANCE HOLE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Water is foraged by worker bees and brought into the hive to reduce internal temperatures",
+      "source": "WATER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3695"
+    },
+    {
+      "description": "Exposure to specific high temperatures will kill mites without harming adult bees",
+      "source": "MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3695"
+    }
+  ]
+}

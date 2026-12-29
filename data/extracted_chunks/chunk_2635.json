@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL (LIVESTOCK/ORGANISM/ANIMAL CATEGORY FOR GENERAL LIVESTOCK REFERENCE IN TEXT - REPRESENTED AS ANIMAL/LIVESTOCK OR ANIMAL, HERE 'COW' AS SPECIFIED DIRECTLY OR ANIMAL/CATTLE OR ANIMAL REPRESENTING LIVESTOCK IN TEXT)', 'CROP' or 'ANIMAL' can be categorized under a broader concept; let's use 'ANIMAL' or 'LIVESTOCK' or 'CATTLE', let's use 'CATTLE' / 'COW' as ANIMAL). Let's use 'ANIMAL': 'The animal with the greatest nutritional requirements' / 'cow'. Let's name it 'COW' or 'ANIMAL'. Let's use 'COW'. Wait, schema types suggested: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use 'CONCEPT' or 'ANIMAL' (not restricted to the list strictly, but let's map appropriately). Let's use 'ANIMAL'. Let's check text: 'The animals with the greatest nutritional requirements'. Let's use 'COW'. Description: 'Livestock animal whose milk yield, harvesting capacity, and nutritional requirements are discussed in relation to grazing laws.'",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "THIRD LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "COROLLARY I OF THE THIRD LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "COROLLARY II TO THE THIRD LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "FOURTH LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "name": "FIRST UNIVERSAL LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2635"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "THIRD LAW",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "source": "COROLLARY I OF THE THIRD LAW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "source": "COROLLARY I OF THE THIRD LAW",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "source": "COROLLARY II TO THE THIRD LAW",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "source": "COROLLARY II TO THE THIRD LAW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "source": "FOURTH LAW",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "source": "FOURTH LAW",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    },
+    {
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2635"
+    }
+  ]
+}

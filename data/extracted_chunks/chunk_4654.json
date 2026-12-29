@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "TWO-WHEEL TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "45-HORSEPOWER TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "SAVINGS ACCOUNT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "DEPRECIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4654"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TRACTOR",
+      "target": "45-HORSEPOWER TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "source": "TILLER",
+      "target": "DEPRECIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "source": "CROPS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "source": "CROPS",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4654"
+    },
+    {
+      "source": "CROPS",
+      "target": "POTATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4654"
+    }
+  ]
+}

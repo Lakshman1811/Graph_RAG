@@ -1,0 +1,126 @@
+{
+  "entities": [
+    {
+      "name": "SHB",
+      "type": "ORGANISM / PEST / INSECT / DISEASE (Small Hive Beetle - Aethina tumida / beetles / wax moth context abstracted generally as SHB or beetle pest problems in beekeeping context, though classified generally as PEST/INSECT or equivalent conceptually in agro context if requested, let's use PEST or INSECT concept if possible, or CONCEPT/ORGANISM). Let's use ORGANISM for AETHINA TUMIDA / SHB.",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Small Hive Beetle scientifically known as Aethina tumida, a major pest of honey bee colonies.",
+      "name": "SMALL HIVE BEETLE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "The wax moth, an insect pest contrasted with Aethina tumida based on its hive-entry strategy.",
+      "name": "WAX MOTH",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Honey bees of European stock, bred for gentleness and less aggressive compared to African relatives.",
+      "name": "EUROPEAN HONEY BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "African relatives of European honey bees known for being more aggressive.",
+      "name": "AFRICAN HONEY BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "African Cape honey bee (Apis mellifera capensis) known for exhibiting imprisonment behavior as an SHB defense.",
+      "name": "AFRICAN CAPE HONEY BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Worker bees within honey bee colonies that feed and guard against pests.",
+      "name": "WORKER BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Bee colonies functioning as the habitat and environment where bees and beetles interact.",
+      "name": "COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Homemade traps consisting of small holes and jars filled with attractants used to control SHBs.",
+      "name": "HOMEMADE TRAPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Substance used in homemade traps to attract small hive beetles.",
+      "name": "BEER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Substance used in homemade traps to attract small hive beetles.",
+      "name": "VINEGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Substance used in homemade traps to attract small hive beetles.",
+      "name": "MINERAL OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3731"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "African Cape honey bees exhibit imprisonment behavior as a typical SHB defense.",
+      "source": "AFRICAN CAPE HONEY BEE",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "European honey bees show differences in behavior compared to their African relatives regarding SHB damage severity.",
+      "source": "EUROPEAN HONEY BEES",
+      "target": "AFRICAN HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Worker bees guard and confine small hive beetles in areas built out of wax and propolis.",
+      "source": "WORKER BEES",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Homemade traps are filled with beer, vinegar, or mineral oil to attract and control small hive beetles.",
+      "source": "HOMEMADE TRAPS",
+      "target": "BEER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Homemade traps are filled with beer, vinegar, or mineral oil to attract and control small hive beetles.",
+      "source": "HOMEMADE TRAPS",
+      "target": "VINEGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Homemade traps are filled with beer, vinegar, or mineral oil to attract and control small hive beetles.",
+      "source": "HOMEMADE TRAPS",
+      "target": "MINERAL OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3731"
+    },
+    {
+      "description": "Homemade traps are used as a control method against small hive beetles.",
+      "source": "HOMEMADE TRAPS",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3731"
+    }
+  ]
+}

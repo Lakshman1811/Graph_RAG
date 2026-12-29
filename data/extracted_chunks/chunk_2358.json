@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "European honey bee species widely domesticated and spread globally.",
+      "name": "EUROPEAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Asian honey bee species that shares a common genetic ancestor with European bees.",
+      "name": "ASIAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Parasitic mite that affects honey bees and caused a global decline in bee populations.",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Person who discovered the mite in Wisconsin in 1987.",
+      "name": "GARY ORESKOVIC",
+      "type": "PERSON",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Railroad route facilitating movement from west to east.",
+      "name": "TRANS-SIBERIAN RAILROAD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Geographical region spanning the North American continent.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Geographical region where mites landed in 2008.",
+      "name": "HAWAII",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Major beekeeping nation that has not hosted the varroa mite.",
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Country where mites were found in the 1970s.",
+      "name": "PARAGUAY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "State where a lone mite was found in 1979.",
+      "name": "MARYLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2358"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The varroa mite parasitizes and affects the health of the European honey bee.",
+      "source": "VARROA MITE",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "The varroa mite originally coexisted with the Asian honey bee before jumping to Western honey bees.",
+      "source": "VARROA MITE",
+      "target": "ASIAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Gary Oreskovic spotted the varroa mite in Wisconsin in 1987.",
+      "source": "GARY ORESKOVIC",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "The Trans-Siberian Railroad facilitated the movement of bees and mites from west to east.",
+      "source": "TRANS-SIBERIAN RAILROAD",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Mites spread and blanketed the United States in the late 1980s and early 1990s.",
+      "source": "VARROA MITE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Mites landed in Hawaii in 2008.",
+      "source": "VARROA MITE",
+      "target": "HAWAII",
+      "weight": 1.0,
+      "source_chunk": "chunk_2358"
+    },
+    {
+      "description": "Australia remains the only major beekeeping nation that has not hosted the varroa mite.",
+      "source": "VARROA MITE",
+      "target": "AUSTRALIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2358"
+    }
+  ]
+}

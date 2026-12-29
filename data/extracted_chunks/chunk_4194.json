@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "name": "BROCCOLI PROJECT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "name": "LOCAL FOOD GUIDE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "name": "LOCAL FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4194"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JACKSON",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "source": "ASAP",
+      "target": "BROCCOLI PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "source": "BROCCOLI PROJECT",
+      "target": "BROCCOLI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "source": "ASAP",
+      "target": "LOCAL FOOD GUIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4194"
+    },
+    {
+      "source": "LOCAL FOOD GUIDE",
+      "target": "LOCAL FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4194"
+    }
+  ]
+}

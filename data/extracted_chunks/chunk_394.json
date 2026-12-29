@@ -1,0 +1,219 @@
+{
+  "entities": [
+    {
+      "description": "An organization working to establish foraging as a viable commercial enterprise and educational endeavor.",
+      "name": "FORAGESF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "A program created by ForageSF based on the community-supported agriculture model.",
+      "name": "COMMUNITY-SUPPORTED FORAGING PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "An agricultural model based on pre-paying for a share in a season's harvest.",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE MODEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "An expert who leads foraging walks and teaches about identifying and using wild foods.",
+      "name": "KEVIN FEINSTEIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "A region where Kevin Feinstein leads foraging walks.",
+      "name": "BAY AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "A county located north of the Bay Area.",
+      "name": "MENDOCINO COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "A state park located north of San Francisco known for its mushrooms.",
+      "name": "SALT POINT STATE PARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "A major city near Salt Point State Park.",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "Wild foods gathered from nature, including plants, fungi, and animals.",
+      "name": "WILD FOODS",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "Fungi gathered during seasonal mushroom walks and in state parks.",
+      "name": "MUSHROOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "ACORN FLOUR",
+      "type": "CROP com-ponent or food item derived from acorns, appearing in ForageSF shares",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "RAMPS",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "CURLY DOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "MINER'S LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "WATERCRESS",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "NETTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "PLANTAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "WILD TURKEY",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "EELS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "CRABS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_394"
+    },
+    {
+      "name": "SEAWEED",
+      "type": "CROP",
+      "source_chunk": "chunk_394"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ForageSF runs a community-supported foraging program based on the community-supported agriculture model.",
+      "source": "FORAGESF",
+      "target": "COMMUNITY-SUPPORTED FORAGING PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "The community-supported foraging program is based on the community-supported agriculture model.",
+      "source": "COMMUNITY-SUPPORTED FORAGING PROGRAM",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE MODEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "ForageSF purchases wild foods from independent foragers to supply its subscribers.",
+      "source": "FORAGESF",
+      "target": "WILD FOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "Kevin Feinstein leads foraging walks and educational sessions in the Bay Area.",
+      "source": "KEVIN FEINSTEIN",
+      "target": "BAY AREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "Kevin Feinstein leads foraging walks as far north as Mendocino County.",
+      "source": "KEVIN FEINSTEIN",
+      "target": "MENDOCINO COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "Salt Point State Park is located north of San Francisco.",
+      "source": "SALT POINT STATE PARK",
+      "target": "SAN FRANCISCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "Kevin Feinstein studies and discusses the varying appearance and abundance of mushrooms in Salt Point State Park.",
+      "source": "KEVIN FEINSTEIN",
+      "target": "SALT POINT STATE PARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "description": "Salt Point State Park contains a wide variety of mushrooms.",
+      "source": "SALT POINT STATE PARK",
+      "target": "MUSHROOMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "source": "COMMUNITY-SUPPORTED FORAGING PROGRAM",
+      "target": "ACORN FLOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "source": "COMMUNITY-SUPPORTED FORAGING PROGRAM",
+      "target": "RAMPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "source": "COMMUNITY-SUPPORTED FORAGING PROGRAM",
+      "target": "WILD TURKEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "source": "FORAGESF",
+      "target": "EELS",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "source": "FORAGESF",
+      "target": "CRABS",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "source": "FORAGESF",
+      "target": "SEAWEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    },
+    {
+      "source": "KEVIN FEINSTEIN",
+      "target": "WILD FOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_394"
+    }
+  ]
+}

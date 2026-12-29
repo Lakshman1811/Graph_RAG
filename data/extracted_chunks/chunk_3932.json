@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "description": "Larson is quoted regarding the impact of youth programs, cooking, funding challenges, and partnerships.",
+      "name": "LARSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "An eco-friendly cooking technology used by kids to prepare food they've grown.",
+      "name": "SOLAR OVEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "A manual blending device used to teach energy conservation.",
+      "name": "HAND-CRANKED BLENDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "An institution that donates seedling plants for the Kids' Garden through its horticulture vocational program.",
+      "name": "OAKHILL CORRECTIONAL INSTITUTION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "A garden project that receives seedling donations from the Oakhill Correctional Institution.",
+      "name": "KIDS' GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "An academic medical institution partnering for the 'Garden Fit' pilot program.",
+      "name": "UNIVERSITY OF WISCONSIN SCHOOL OF MEDICINE AND PUBLIC HEALTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "A pilot program aiming to help children avoid becoming less fit during the summer through gardening and outdoor activities.",
+      "name": "GARDEN FIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "Manager of Troy Community Farm and the first person hired at Troy Gardens.",
+      "name": "CLAIRE STRADER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "A 5-acre farm run by Claire Strader set up as a community-supported agriculture project.",
+      "name": "TROY COMMUNITY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "Gardens where Troy Community Farm is located.",
+      "name": "TROY GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "An educational institution where Claire Strader teaches organic gardening classes.",
+      "name": "UNIVERSITY OF WISCONSIN AT MADISON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "An organization whose mission is to foster a meaningful relationship between people and the land, supported by Troy Community Farm.",
+      "name": "COMMUNITY GROUNDWORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3932"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Oakhill Correctional Institution donates seedling plants to the Kids' Garden.",
+      "source": "OAKHILL CORRECTIONAL INSTITUTION",
+      "target": "KIDS' GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "The University of Wisconsin School of Medicine and Public Health partnered to create the Garden Fit pilot program.",
+      "source": "UNIVERSITY OF WISCONSIN SCHOOL OF MEDICINE AND PUBLIC HEALTH",
+      "target": "GARDEN FIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "Claire Strader manages Troy Community Farm.",
+      "source": "CLAIRE STRADER",
+      "target": "TROY COMMUNITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "Troy Community Farm serves as an important pathway for Community GroundWorks to accomplish its mission.",
+      "source": "TROY COMMUNITY FARM",
+      "target": "COMMUNITY GROUNDWORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3932"
+    },
+    {
+      "description": "Claire Strader teaches classes about organic gardening at the University of Wisconsin at Madison.",
+      "source": "CLAIRE STRADER",
+      "target": "UNIVERSITY OF WISCONSIN AT MADISON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3932"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "name": "ADVERTISING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "name": "WORD OF MOUTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "name": "CHAMBER OF COMMERCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "name": "ROADSIDE SIGNS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4403"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ADVERTISING",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "source": "WORD OF MOUTH",
+      "target": "ADVERTISING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "source": "DEPARTMENT OF AGRICULTURE",
+      "target": "ADVERTISING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "source": "EXTENSION OFFICE",
+      "target": "ADVERTISING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "source": "CHAMBER OF COMMERCE",
+      "target": "ADVERTISING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4403"
+    },
+    {
+      "source": "ROADSIDE SIGNS",
+      "target": "ADVERTISING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4403"
+    }
+  ]
+}

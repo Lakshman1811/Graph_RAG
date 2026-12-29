@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Artificial or natural temporary grasslands used in crop rotation systems",
+      "name": "TEMPORARY PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Agricultural system involving controlled movement and timing of livestock grazing",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Farming practice where livestock graze continuously on the same land without rotation",
+      "name": "CONTINUOUS GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Farm animals raised for meat, milk, or labor",
+      "name": "STOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Female cattle kept for milk production",
+      "name": "COWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Essential liquid nutrient required daily by livestock",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Legume crop commonly grown for forage and livestock feed",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Geographic region known for traditional agricultural practices like tethering cows on second-cut clover",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Author and agricultural researcher referenced regarding livestock water consumption",
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Specialized gate used in rotational pasture management systems",
+      "name": "GUILLOTINE GATE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Equipment used for drying forage crops in Rengen",
+      "name": "SWEDISH TENSION WIRE RACK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2732"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing applied to temporary pastures creates complications regarding watering point access",
+      "source": "RATIONAL GRAZING",
+      "target": "TEMPORARY PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Cows consume significant amounts of water daily, especially high yielders in hot weather",
+      "source": "COWS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Farmers practice continuous grazing where stock must be driven to ponds or milking sites for water",
+      "source": "CONTINUOUS GRAZING",
+      "target": "STOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Cows in the Pays de Caux are tethered on clover and watered by bucket",
+      "source": "COWS",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Cows in the Pays de Caux are located in the Pays de Caux region",
+      "source": "COWS",
+      "target": "PAYS DE CAUX",
+      "weight": 1.0,
+      "source_chunk": "chunk_2732"
+    },
+    {
+      "description": "Voisin authored studies on the daily water consumption requirements of high-yielding cows",
+      "source": "VOISIN",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2732"
+    }
+  ]
+}

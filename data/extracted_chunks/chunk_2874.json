@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "description": "Honey bee colonies packaged for starting new hives",
+      "name": "PACKAGE BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2874"
+    },
+    {
+      "description": "A small honey bee colony used to start a new hive, often abbreviated as nuc",
+      "name": "NUC",
+      "type": "CROP",
+      "source_chunk": "chunk_2874"
+    },
+    {
+      "description": "An aggressive hybrid strain of the honey bee",
+      "name": "AFRICANIZED BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2874"
+    },
+    {
+      "description": "Parasitic arachnids that can be carried by unknown swarms",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2874"
+    },
+    {
+      "description": "Wild honey bee colony living outside the control of a beekeeper",
+      "name": "FERAL COLONY",
+      "type": "CROP",
+      "source_chunk": "chunk_2874"
+    },
+    {
+      "description": "Enclosed structure used to house honey bee colonies",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2874"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Unknown swarms may carry mites as an unwanted disadvantage for beginners",
+      "source": "MITES",
+      "target": "AFRICANIZED BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2874"
+    }
+  ]
+}

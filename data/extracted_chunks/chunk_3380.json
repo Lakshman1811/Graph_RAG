@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "description": "A medical approach focusing on curing existing illnesses.",
+      "name": "CURATIVE MEDICINE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "A branch of medicine focusing on public health and community well-being.",
+      "name": "PREVENTIVE MEDICINE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "A field of medicine dealing with tropical diseases.",
+      "name": "TROPICAL MEDICINE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "An educational institution that assisted with tropical diseases.",
+      "name": "SCHOOL OF TROPICAL DISEASES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "A concept of medicine based on the health of the food consumed.",
+      "name": "CREATIVE MEDICINE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "Soil rich in humus and biological life, considered foundational for healthy food.",
+      "name": "RICH HUMUS SOIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "An individual who discussed the idea of keeping people healthy through food grown on rich humus soil.",
+      "name": "LORD BLEDISLOE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "Location of a compost factory related to tea estate operations.",
+      "name": "GANDRAPARA TEA ESTATE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "Location in Southern Rhodesia where composting practices were documented.",
+      "name": "CHIPOLI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "A country in Southern Africa where disease was beaten back and areas transformed into health resorts.",
+      "name": "NORTHERN RHODESIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "An individual who brought important facts about food and health before the House of Lords.",
+      "name": "LORD TEVIOT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "An individual who delivered a speech regarding health, food, and populations in Northern Rhodesia and Prince Edward Island.",
+      "name": "LORD GEDDES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "An island community noted for its very high standard of health, vigorous population, and stable birth rate.",
+      "name": "PRINCE EDWARD ISLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "A gulf location associated with Prince Edward Island.",
+      "name": "GULF OF ST. LAWRENCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "Industrial mining operations in Rhodesia providing a case study on health and food.",
+      "name": "RHODESIAN COPPER MINES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3380"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lord Bledisloe discussed the concept that human health is maintained by giving people food grown on rich humus soil.",
+      "source": "LORD BLEDISLOE",
+      "target": "RICH HUMUS SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "Lord Geddes referenced the health conditions, food, and populations of Prince Edward Island in his speech.",
+      "source": "LORD GEDDES",
+      "target": "PRINCE EDWARD ISLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "Lord Teviot brought forward contentions and facts regarding food as the basis of health to the House of Lords.",
+      "source": "LORD TEVIOT",
+      "target": "CREATIVE MEDICINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "Creative medicine is based on the health of the food grown in rich humus soil.",
+      "source": "CREATIVE MEDICINE",
+      "target": "RICH HUMUS SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3380"
+    },
+    {
+      "description": "The School of Tropical Diseases assisted researchers and communities with tropical medicine.",
+      "source": "SCHOOL OF TROPICAL DISEASES",
+      "target": "TROPICAL MEDICINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3380"
+    }
+  ]
+}

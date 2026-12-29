@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "description": "Publisher of the original 1947 edition",
+      "name": "THE DEVIN-ADAIR COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Agricultural practice focused on natural processes without synthetic inputs",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Gardening practice utilizing natural methods",
+      "name": "ORGANIC GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Pathological conditions affecting plants",
+      "name": "PLANT DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Synthetic fertilizers that increase crop abundance but can exhaust soil elements",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Grains used for food production whose nutritive value can be affected by chemical fertilizers",
+      "name": "CEREAL GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Edible plants whose nutritive value can be affected by chemical fertilizers",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Author and philosopher quoted regarding soil exhaustion",
+      "name": "THOREAU",
+      "type": "PERSON",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Author and physician quoted regarding chemical fertilizers and nutrition",
+      "name": "ALEXIS CARREL",
+      "type": "PERSON",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Author quoted regarding the preservation of fertility and good husbandry",
+      "name": "GEORGE HENDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Modern author providing an introduction to the book",
+      "name": "WENDELL BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Organic matter in soil that plays a significant role in agriculture",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Important nutritional elements found in the soil",
+      "name": "MINERALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3186"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chemical fertilizers have indirectly contributed to changing the nutritive value of cereal grains and vegetables",
+      "source": "CHEMICAL FERTILIZERS",
+      "target": "CEREAL GRAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3186"
+    },
+    {
+      "description": "Chemical fertilizers impact the nutritional composition and quality of vegetables",
+      "source": "CHEMICAL FERTILIZERS",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3186"
+    }
+  ]
+}

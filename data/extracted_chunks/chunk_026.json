@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "DRONE",
+      "type": "CROP/ANIMAL ROLE ANIMAL CASTE (HONEY BEE caste, male honey bee, leaves the hive to mate with queens)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CROP/ANIMAL ROLE ANIMAL CASTE (HONEY BEE caste, female honey bee responsible for laying eggs, fertilizing them, and producing new bees)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "WORKER",
+      "type": "CROP/ANIMAL ROLE ANIMAL CASTE (HONEY BEE caste, female sterile bee that performs colony labor, shortest life span during summer)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "HIVE",
+      "type": "LOCATION (The physical structure or colony home where honey bees live)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT (Developmental stage of honey bees including egg, larval, and pupal stages)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "HOUSE BEE",
+      "type": "CONCEPT (Developmental segment and life stage of a worker honey bee inside the hive)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "FIELD BEE",
+      "type": "CONCEPT (Developmental segment and life stage of a worker honey bee that forages outside the hive)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "PARTHENOGENESIS",
+      "type": "CONCEPT (Virgin birth process where unfertilized eggs develop into drones)",
+      "source_chunk": "chunk_026"
+    },
+    {
+      "name": "EGG",
+      "type": "CONCEPT (Initial stage of life for all honey bee castes)",
+      "source_chunk": "chunk_026"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DRONE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_026"
+    },
+    {
+      "source": "QUEEN",
+      "target": "EGG",
+      "weight": 1.0,
+      "source_chunk": "chunk_026"
+    },
+    {
+      "source": "QUEEN",
+      "target": "DRONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_026"
+    },
+    {
+      "source": "WORKER",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_026"
+    },
+    {
+      "source": "WORKER",
+      "target": "HOUSE BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_026"
+    },
+    {
+      "source": "WORKER",
+      "target": "FIELD BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_026"
+    }
+  ]
+}

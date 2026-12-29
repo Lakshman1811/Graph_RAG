@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Natural wax produced by honey bees, recycled for foundations, candles, cosmetics, and polishes",
+      "name": "BEESWAX",
+      "type": "CROP",
+      "source_chunk": "chunk_2924"
+    },
+    {
+      "description": "Health treatment involving products of the hive such as honey and beeswax",
+      "name": "APITHERAPY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2924"
+    },
+    {
+      "description": "Organization in the United States dedicated to the study and advancement of apitherapy",
+      "name": "AMERICAN APITHERAPY SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2924"
+    },
+    {
+      "description": "Protein-rich substance collected by bees, used as bee feed or sold as a human health food supplement",
+      "name": "POLLEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2924"
+    },
+    {
+      "description": "Petroleum-derived wax sometimes mixed with beeswax in candle making",
+      "name": "PARAFFIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2924"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beeswax is commonly used in candles, either pure or mixed with paraffin",
+      "source": "BEESWAX",
+      "target": "PARAFFIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2924"
+    },
+    {
+      "description": "Apitherapy covers health treatments using products of the hive, including beeswax",
+      "source": "APITHERAPY",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_2924"
+    },
+    {
+      "description": "The American Apitherapy Society is an organization that exists to further the work of apitherapy",
+      "source": "AMERICAN APITHERAPY SOCIETY",
+      "target": "APITHERAPY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2924"
+    },
+    {
+      "description": "Apitherapy covers treatments using hive products, including pollen",
+      "source": "APITHERAPY",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2924"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "name": "MODERN AGRICULTURE",
+      "type": "TECHNOLOGYUAL_PRACTICE",
+      "source_chunk": "chunk_3261"
+    },
+    {
+      "description": "Farming practice of growing a single crop exclusively, criticized for leading to severe ecological and disease issues.",
+      "name": "MONO-CROP FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3261"
+    },
+    {
+      "description": "Agricultural approach integrating both animal and vegetable worlds, advocated as the correct natural method.",
+      "name": "MIXED HUSBANDRY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3261"
+    },
+    {
+      "description": "Adverse health conditions affecting animals, exacerbated by unnatural aggregation and mono-crop farming.",
+      "name": "ANIMAL DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3261"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Modern agriculture committed the fatal error of abandoning mixed husbandry.",
+      "source": "MODERN AGRICULTURE",
+      "target": "MIXED HUSBANDRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3261"
+    },
+    {
+      "description": "Mono-crop farming leads directly to severe animal disease and erosion problems.",
+      "source": "MONO-CROP FARMING",
+      "target": "ANIMAL DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3261"
+    }
+  ]
+}

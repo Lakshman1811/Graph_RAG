@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "name": "API LIFE",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Essential-oil-based varroa treatment containing thymol",
+      "name": "THYMOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Varroa-treatment product containing thymol in a gel formulation",
+      "name": "APIGUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Mineral oil used as a treatment against varroa mites",
+      "name": "FOOD-GRADE MINERAL OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Parasitic mites that affect honey bee colonies",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Parasitic mites controlled by treatments like Apiguard",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Fungal disease that affects honey bee broods",
+      "name": "CHALKBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Equipment used to disperse mineral oil as a fog in hives",
+      "name": "INSECT FOGGER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3711"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Api Life contains essential oil vapors that can slow down queen egg laying in spring",
+      "source": "API LIFE",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Thymol is the active ingredient used in varroa-treatment products",
+      "source": "THYMOL",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Apiguard is a thymol-containing gel effective against varroa mites",
+      "source": "APIGUARD",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Apiguard helps control tracheal mites",
+      "source": "APIGUARD",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Apiguard helps control chalkbrood",
+      "source": "APIGUARD",
+      "target": "CHALKBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "Food-grade mineral oil is used as a treatment against varroa mites",
+      "source": "FOOD-GRADE MINERAL OIL",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3711"
+    },
+    {
+      "description": "An insect fogger is used to disperse food-grade mineral oil into the hive",
+      "source": "INSECT FOGGER",
+      "target": "FOOD-GRADE MINERAL OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3711"
+    }
+  ]
+}

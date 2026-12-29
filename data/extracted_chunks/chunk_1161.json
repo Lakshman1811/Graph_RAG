@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "An organization mentioned in the text that operates urban farms and educational programs",
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "Founder and CEO of Growing Power",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "CEO of Greensgrow",
+      "name": "MARY SETON CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "An urban farm located in Philadelphia",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "An urban farm located in Virginia",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "A fundamental method used for soil building and waste processing on urban farms",
+      "name": "COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "A composting method utilizing worms to break down organic matter",
+      "name": "VERMICOMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "An integrated system used for processing organic waste and generating energy",
+      "name": "BIODIGESTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "An agricultural system used to produce more products for distribution and sales",
+      "name": "VERTICAL FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "The foundational element emphasized by Will Allen for growing healthy food",
+      "name": "HEALTHY SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "Farming initiatives established within city environments",
+      "name": "URBAN FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1161"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Will Allen serves as the founder and CEO of Growing Power",
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "Will Allen prioritizes growing healthy soil as the basis for producing healthy food",
+      "source": "WILL ALLEN",
+      "target": "HEALTHY SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "Growing Power utilizes composting and vermicomposting as key soil-building methods",
+      "source": "GROWING POWER",
+      "target": "COMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "Growing Power utilizes vermicomposting to manage organic material without excessive turning odors",
+      "source": "GROWING POWER",
+      "target": "VERMICOMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "Mary Seton Corboy is the CEO of Greensgrow",
+      "source": "MARY SETON CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1161"
+    },
+    {
+      "description": "Composting and biodigesters utilize collected organic waste as part of the system",
+      "source": "COMPOSTING",
+      "target": "BIODIGESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1161"
+    }
+  ]
+}

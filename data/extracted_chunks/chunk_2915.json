@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Sweet food substance made by bees from the nectar of flowers, which requires careful handling, extraction, and moisture control.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "Insects that produce honey and can become agitated or attempt robbing behavior during extraction processes.",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "Storage boxes used by beekeepers to collect honey, which need to be kept at room temperature and may drip during transport.",
+      "name": "SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "A piece of equipment that whirls frames and removes honey by centrifugal force.",
+      "name": "EXTRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "Appliance used in the same room to maintain or lower the moisture content of stored honey.",
+      "name": "DEHUMIDIFIER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "Alternative method to an extractor involving crushing honey-laden comb in a mesh bag or large strainer.",
+      "name": "MESH BAG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2915"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees attempt to steal honey back from supers if given the opportunity after removal from the hive.",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "Supers contain the honey that needs to be brought inside and stored at room temperature.",
+      "source": "SUPERS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "An extractor is used to remove honey from the supers by centrifugal force.",
+      "source": "EXTRACTOR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "A dehumidifier helps maintain or lower the moisture content of stored honey.",
+      "source": "DEHUMIDIFIER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2915"
+    },
+    {
+      "description": "A mesh bag serves as an alternative to an extractor for straining and crushing honey-laden comb.",
+      "source": "MESH BAG",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2915"
+    }
+  ]
+}

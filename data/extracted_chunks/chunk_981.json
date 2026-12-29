@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Farmers who feed concentrates to dairy cows",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "High-yielding dairy cows fed with concentrates and grass",
+      "name": "DAIRY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Concentrated foodstuffs fed to dairy cows",
+      "name": "CONCENTRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Milk produced by dairy cows",
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Professor who advocated for unique feeding techniques for dairy cows",
+      "name": "PROFESSOR BOUTFLOUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Royal Agricultural College located in Cirencester, England",
+      "name": "ROYAL AGRICULTURAL COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Location in England where the Royal Agricultural College is situated",
+      "name": "CIRENCESTER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Feedingstuffs produced on the farm such as grass or forage crops",
+      "name": "FORAGE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Grass consumed by cows on pasture",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "The highest milk yielder in England at the Royal College",
+      "name": "BEAUTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_981"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers feed concentrates to high-yielding dairy cows at milking time and during the day",
+      "source": "FARMERS",
+      "target": "CONCENTRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Dairy cows transform concentrated foodstuffs into milk",
+      "source": "DAIRY COWS",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Professor Boutflour is lately Principal of the Royal Agricultural College",
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "ROYAL AGRICULTURAL COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "The Royal Agricultural College is located in Cirencester",
+      "source": "ROYAL AGRICULTURAL COLLEGE",
+      "target": "CIRENCESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Professor Boutflour advocated for specific feeding techniques involving concentrates and grass for dairy cows",
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Grass and forage crops act as supplements to ensure concentrates are digested properly by dairy cows",
+      "source": "GRASS",
+      "target": "CONCENTRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_981"
+    },
+    {
+      "description": "Beauty is noted as the highest milk yielder in England at the Royal College",
+      "source": "BEAUTY",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_981"
+    }
+  ]
+}

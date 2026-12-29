@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/ANIMAL/INSECT subclass (Insect/Animal in context, generally treated as insect/animal in AGRO contexts, using CONCEPT or ORGANISM equivalent like ANIMAL/INSECT or generic CONCEPT/TECHNOLOGY category mapping guidelines strictly to standard types: CONCEPT, ORGANIZATION, PERSON, LOCATION, CROP, TECHNOLOGY, CHEMICAL, DISEASE. Let's use CONCEPT or we can treat as INSECT mapped to CONCEPT if strictly restricted, but let's use CONCEPT for broader insect category or just follow standard entity types.) Let us use CONCEPT for BEE as it fits the strict schema types or just use CONCEPT since insects are not explicitly in the prompt's type list, but let's look at the allowed types: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's classify BEE as CONCEPT or ANIMAL if permitted, but stick strictly to the allowed types: CONCEPT.",
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "An Arizona entomologist who invented the sting pain index and wrote Insect Defenses: Adaptive Mechanisms and Strategies of Prey and Predators",
+      "name": "JUSTIN SCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "A scale created by Justin Schmidt that rates the relative pain caused by various insect stings from zero to four",
+      "name": "STING PAIN INDEX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "The book authored by Justin Schmidt on insect defenses, adaptive mechanisms, and strategies",
+      "name": "INSECT DEFENSES: ADAPTIVE MECHANISMS AND STRATEGIES OF PREY AND PREDATORS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "Aggressive insects noted for painful stings compared in the text to bees",
+      "name": "YELLOW JACKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "Aggressive stinging insects mentioned alongside yellow jackets",
+      "name": "WASP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "Toxin delivered by stinging insects and arthropods",
+      "name": "VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2407"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Justin Schmidt invented the sting pain index to rate relative pain caused by various insect stings.",
+      "source": "JUSTIN SCHMIDT",
+      "target": "STING PAIN INDEX",
+      "weight": 1.0,
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "Justin Schmidt authored the book Insect Defenses: Adaptive Mechanisms and Strategies of Prey and Predators.",
+      "source": "JUSTIN SCHMIDT",
+      "target": "INSECT DEFENSES: ADAPTIVE MECHANISMS AND STRATEGIES OF PREY AND PREDATORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "Justin Schmidt samples the venom of numerous species of insects through his research.",
+      "source": "JUSTIN SCHMIDT",
+      "target": "VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2407"
+    },
+    {
+      "description": "The sting pain index rates the pain caused by stings from insects such as bees, yellow jackets, and wasps.",
+      "source": "STING PAIN INDEX",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2407"
+    }
+  ]
+}

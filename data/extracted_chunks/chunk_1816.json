@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "An innovative agricultural approach emphasizing planning, reasoning, and smart working over mere physical labor.",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "A traditional farmer who relies heavily on physical labor rather than strategic planning and thinking.",
+      "name": "CONVENTIONAL FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "Farms that focus on producing a single agricultural product across a large area.",
+      "name": "MONOCULTURE FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "Farms that raise a wide variety of different products rather than focusing on a single crop.",
+      "name": "DIVERSIFIED FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "A specific edible fungus cultivated on logs, highlighted as an example of starting small and scaling up.",
+      "name": "SHIITAKE MUSHROOM",
+      "type": "CROP",
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "A geographic area in the United States mentioned as the location for a successful shiitake mushroom farm.",
+      "name": "SOUTHERN MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1816"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The text contrasts a conventional farmer with an agripreneur, highlighting differences in their approach to physical and mental work.",
+      "source": "AGRIPRENEURSHIP",
+      "target": "CONVENTIONAL FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "Monoculture farms and diversified farms are discussed as two primary categories of farm types that a planner can choose from.",
+      "source": "AGRIPRENEURSHIP",
+      "target": "MONOCULTURE FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "Diversified farms are presented as a farm type option within the broader scope of agricultural planning and starting a farm.",
+      "source": "AGRIPRENEURSHIP",
+      "target": "DIVERSIFIED FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1816"
+    },
+    {
+      "description": "A farmer in Southern Missouri successfully started and scaled the cultivation of shiitake mushrooms.",
+      "source": "SOUTHERN MISSOURI",
+      "target": "SHIITAKE MUSHROOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1816"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "BAKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "name": "ROSALIE KARP",
+      "type": "PERSON",
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "name": "TERA WICK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "name": "SEEDS OF HARMONY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "name": "NEW COLUMBIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "name": "NORTH PORTLAND, OREGON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "name": "VILLAGE GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1211"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ROSALIE KARP",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "source": "VILLAGE GARDENS",
+      "target": "SEEDS OF HARMONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "source": "JANUS YOUTH",
+      "target": "VILLAGE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "source": "SEEDS OF HARMONY",
+      "target": "NEW COLUMBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1211"
+    },
+    {
+      "source": "NEW COLUMBIA",
+      "target": "NORTH PORTLAND, OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1211"
+    }
+  ]
+}

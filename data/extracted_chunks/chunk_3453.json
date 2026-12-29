@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural research station in the United Kingdom representing conventional chemical-based agriculture institutions",
+      "name": "ROTHAMSTED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "Government ministry aligned with conventional agricultural methods and chemical fertilizers",
+      "name": "MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "Inputs produced industrially and sold for use in conventional farming",
+      "name": "CHEMICAL FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "Chemical agents used to protect crops against pests and diseases",
+      "name": "PROTECTIVE POISONS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "An agricultural method based on natural soil fertility, humus, and composting",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "A country where organic farming gained a victory and adopted humus-based methods",
+      "name": "SOUTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "Organic matter in the soil that promotes fertility and plant health",
+      "name": "HUMUS",
+      "type": "SUBSTANCE",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "A nation where conventional agricultural interests currently make the same blunders as in South Africa",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "Properly synthesized proteins in nature that confer immunity and disease resistance on plants, animals, and humans",
+      "name": "PROTEINS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "The biological and chemical cycle of nitrogen between the soil and the crop",
+      "name": "NITROGEN CYCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3453"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rothamsted and other bodies combined forces with vested interests in chemical fertilizers to oppose organic farming",
+      "source": "ROTHAMSTED",
+      "target": "CHEMICAL FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "The Ministry of Agriculture is identified as one of the disciples of Rothamsted opposing organic farming",
+      "source": "MINISTRY OF AGRICULTURE",
+      "target": "ROTHAMSTED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "South Africa converted to the use of humus through the practice of organic farming",
+      "source": "SOUTH AFRICA",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "Organic farming and gardening confer disease resistance on plants and animals",
+      "source": "ORGANIC FARMING",
+      "target": "PROTEINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "Proteins act as agencies that confer immunity on plants, animals, and humans",
+      "source": "PROTEINS",
+      "target": "DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3453"
+    },
+    {
+      "description": "The nitrogen cycle must be studied to ensure the green leaf builds up proper proteins",
+      "source": "NITROGEN CYCLE",
+      "target": "PROTEINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3453"
+    }
+  ]
+}

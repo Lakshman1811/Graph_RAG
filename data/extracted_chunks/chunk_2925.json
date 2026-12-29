@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Fine powder containing vitamins and minerals, collected by bees and consumed as a human food or health product",
+      "name": "POLLEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Chemical substances used on plants which may contaminate pollen collected by bees",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Insects that forage for pollen and nectar and produce honey, propolis, and royal jelly",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Resinous substance collected by bees from trees and plants, used in the hive and as a human health aid",
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Secretion from glands in worker bees used to feed larvae and queens",
+      "name": "ROYAL JELLY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Venom from bees collected and used medically to desensitize allergic individuals and treat arthritis",
+      "name": "BEE VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Pharmaceutical organizations that seek and purchase bee venom for medical applications",
+      "name": "DRUG COMPANIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "A joint disease that some evidence suggests may be treated with bee venom",
+      "name": "ARTHRITIS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2925"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees forage for pollen which may be contaminated with pesticides if plants were recently treated",
+      "source": "BEES",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Bees collect propolis from the bark and buds of trees and plant materials",
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Worker bees secrete royal jelly from head glands to feed larvae",
+      "source": "BEES",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Drug companies seek after and purchase bee venom for medical use",
+      "source": "DRUG COMPANIES",
+      "target": "BEE VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2925"
+    },
+    {
+      "description": "Bee venom has been demonstrated to benefit individuals suffering from arthritis",
+      "source": "BEE VENOM",
+      "target": "ARTHRITIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2925"
+    }
+  ]
+}

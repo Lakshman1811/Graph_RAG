@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "FARMERS MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "name": "ROADSIDE STANDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "name": "CUSTOMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "name": "ADVERTISING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "name": "INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "name": "PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4588"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMERS MARKET",
+      "target": "CUSTOMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "source": "FARMERS MARKET",
+      "target": "ADVERTISING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "source": "ROADSIDE STANDS",
+      "target": "CUSTOMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "source": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "source": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "target": "CUSTOMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4588"
+    },
+    {
+      "source": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4588"
+    }
+  ]
+}

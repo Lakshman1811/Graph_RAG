@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Female chickens raised for eggs and kept in backyard settings",
+      "name": "HENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "An enclosed house with a locking door used for sheltering hens",
+      "name": "COOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Natural material used by hens to clean feathers and remove parasites",
+      "name": "DUST BATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Natural powder used to control parasites in poultry",
+      "name": "DIATOMACEOUS EARTH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Organization founded to advocate and legalize backyard goats",
+      "name": "GOAT JUSTICE LEAGUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Founder of the Goat Justice League and advocate for urban livestock",
+      "name": "JENNIE GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Major city in Washington where backyard goats were legalized",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "One of the founding urban miniature goats in Seattle",
+      "name": "SNOWFLAKE",
+      "type": "CROP",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "A backyard goat providing milk and dairy products",
+      "name": "MAPLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Large lake overlooking Seattle",
+      "name": "LAKE WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Researcher who contributed to the study on urban livestock",
+      "name": "ROBIN PROEBSTING",
+      "type": "PERSON",
+      "source_chunk": "chunk_1098"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jennie Grant founded the Goat Justice League to legalize backyard goats",
+      "source": "JENNIE GRANT",
+      "target": "GOAT JUSTICE LEAGUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "The Goat Justice League operates and advocates for urban livestock in Seattle",
+      "source": "GOAT JUSTICE LEAGUE",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Snowflake is a member of the urban goat herd living in Seattle",
+      "source": "SNOWFLAKE",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Jennie Grant owns and raises Snowflake and Maple",
+      "source": "JENNIE GRANT",
+      "target": "SNOWFLAKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Jennie Grant owns and raises Maple along with chickens",
+      "source": "JENNIE GRANT",
+      "target": "MAPLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Hens require a coop for shelter and protection from predators",
+      "source": "HENS",
+      "target": "COOP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1098"
+    },
+    {
+      "description": "Food-grade diatomaceous earth is used as an ingredient in dust baths to control parasites",
+      "source": "DIATOMACEOUS EARTH",
+      "target": "DUST BATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1098"
+    }
+  ]
+}

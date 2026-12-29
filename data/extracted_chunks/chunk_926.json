@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_926"
+    },
+    {
+      "description": "Chemical fertilizer used to stimulate the vigour of grass re-growth",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_926"
+    },
+    {
+      "description": "Fenced-off areas of pasture where animals graze and rest periods are applied",
+      "name": "PADDOCKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_926"
+    },
+    {
+      "description": "The person managing the grazing livestock and making decisions based on observation",
+      "name": "GRAZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_926"
+    },
+    {
+      "description": "The population of livestock that moves through the grazing system",
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_926"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrate of lime is applied to stimulate the failing vigour of grass re-growth",
+      "source": "NITRATE OF LIME",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_926"
+    },
+    {
+      "description": "The grazier observes the state of the grass in the paddocks to decide when to graze",
+      "source": "GRAZIER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_926"
+    },
+    {
+      "description": "The herd occupies and grazes the paddocks in a flexible sequence determined by grass growth",
+      "source": "HERD",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_926"
+    }
+  ]
+}

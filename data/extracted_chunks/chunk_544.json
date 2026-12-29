@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An organization that works with schools to build gardening programs, integrate gardening into curricula, and provide youth education.",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_544"
+    },
+    {
+      "description": "Youth educator at Growing Gardens who discusses integrating gardening into schools via after-school clubs.",
+      "name": "NELL TESSMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_544"
+    },
+    {
+      "description": "Manager of Growing Gardens' school-based youth program who emphasizes starting small and building trust.",
+      "name": "CAITLIN BLETHEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_544"
+    },
+    {
+      "description": "Representative associated with Growing Gardens who discusses perseverance and sustainability in school gardening programs.",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_544"
+    },
+    {
+      "description": "Educational activity using portable containers for gardening that can be done indoors and outdoors on a low budget.",
+      "name": "AFTER-SCHOOL GARDEN CLUB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_544"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nell Tessman works as the youth educator for Growing Gardens.",
+      "source": "NELL TESSMAN",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_544"
+    },
+    {
+      "description": "Caitlin Blethen manages the school-based youth program for Growing Gardens.",
+      "source": "CAITLIN BLETHEN",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_544"
+    },
+    {
+      "description": "Lippoldt represents Growing Gardens and discusses its three-year commitment and sustainability goals.",
+      "source": "LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_544"
+    },
+    {
+      "description": "Growing Gardens utilizes after-school garden clubs as a low-cost method to integrate gardening into schools.",
+      "source": "GROWING GARDENS",
+      "target": "AFTER-SCHOOL GARDEN CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_544"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "An heirloom variety of pumpkin whose seeds are saved in a seed bank.",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "An endangered corn variety rescued from near extinction, used by the Mvskoke for a traditional cracked-corn soup.",
+      "name": "SOFKEE CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "Foundation supporting social change movements, toxics and environmental justice, and sustainable agricultural and food systems that helped MFSI.",
+      "name": "JESSIE SMITH NOYES FOUNDATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "An agricultural project (Muscogee Food Sovereignty Initiative) working on seed preservation, minority farmer connections, and food systems.",
+      "name": "MFSI",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "The first local farmers' market in Okmulgee since the 1930s established by MFSI.",
+      "name": "OKMULGEE FARMERS MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "A nonprofit advocating prosperity and unity for First Nations people.",
+      "name": "FIRST NATIONS UNITED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "A health issue raised by youth running events among Native peoples.",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "A health issue linked to diet and raised by youth running awareness events.",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "An addiction issue addressed by youth running events.",
+      "name": "ADDICTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "Staff member for MFSI who writes about youth running and agricultural traditions.",
+      "name": "CASSANDRA THOMPSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "Individual associated with MFSI who discusses the foundation support.",
+      "name": "KARHU",
+      "type": "PERSON",
+      "source_chunk": "chunk_1313"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "MFSI established the Okmulgee farmers' market to provide a local outlet for produce.",
+      "source": "MFSI",
+      "target": "OKMULGEE FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "The Jessie Smith Noyes Foundation supported MFSI in connecting to minority farmers and sustainable agricultural efforts.",
+      "source": "JESSIE SMITH NOYES FOUNDATION",
+      "target": "MFSI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "Cassandra Thompson is a staff member for MFSI.",
+      "source": "CASSANDRA THOMPSON",
+      "target": "MFSI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1313"
+    },
+    {
+      "description": "First Nations United joined with Muscogee youth to run along the Opothle Yahola Trail.",
+      "source": "FIRST NATIONS UNITED",
+      "target": "MFSI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1313"
+    }
+  ]
+}

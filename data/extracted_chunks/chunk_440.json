@@ -1,0 +1,186 @@
+{
+  "entities": [
+    {
+      "name": "BIODIGESTER",
+      "type": "TECHNOLOGY', 'description': 'An airtight container that uses bacteria and microorganisms to turn organic waste into biogas and energy",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "ORGANIC WASTE",
+      "type": "CONCEPT', 'description': 'Material such as animal manure and urban food waste used as input for biodigesters and composting",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "BIOGAS",
+      "type": "CHEMICAL', 'description': 'A mixture of methane and carbon dioxide produced by the breakdown of organic waste",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "METHANE",
+      "type": "CHEMICAL', 'description': 'A gas produced during anaerobic digestion used to run generators and generate electricity",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION', 'description': 'A dairy state where pilot projects for biodigesters are tested",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION', 'description': 'A dairy state where pilot projects for biodigesters are tested",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "ALLEN",
+      "type": "PERSON', 'description': 'A forerunner in urban farming and founder of Growing Power who tests innovative waste-to-energy and greenhouse methods",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION', 'description': 'An organization in Milwaukee leading urban farming, educational initiatives, and workshops' } }, { 'name': 'HIGH SOLID ANAEROBIC DIGESTION', 'type': 'TECHNOLOGY', 'description': 'A process using biological microorganisms to transform organic waste into acetic acid and then methane gas",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "ACETIC ACID",
+      "type": "CHEMICAL', 'description': 'An intermediate product formed during the anaerobic digestion of organic waste",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY', 'description': 'Organic material used for fertilizing and as a heat source for growing greenhouse food through cold winters",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "MILWAUKEE",
+      "type": "LOCATION', 'description': 'The city where Growing Power operates and implements urban farming models",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "WISCONSIN",
+      "type": "LOCATION', 'description': 'A state with cold winters where greenhouse food production using compost heat is demonstrated",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "URBAN FARMING",
+      "type": "CONCEPT', 'description': 'Agricultural production and food growing activities carried out in urban areas' } } ], 'relationships': [ { 'source': 'BIODIGESTER', 'target': 'ORGANIC WASTE', 'weight': 1.0, 'description': 'Biodigesters use bacteria to turn organic waste into biogas' }, { 'source': 'BIODIGESTER', 'target': 'BIOGAS', 'weight': 1.0, 'description': 'Biodigesters produce a mixture of methane and carbon dioxide known as biogas' }, { 'source': 'HIGH SOLID ANAEROBIC DIGESTION', 'target': 'ORGANIC WASTE', 'weight': 1.0, 'description': 'High solid anaerobic digestion transforms food waste into acetic acid and methane' }, { 'source': 'HIGH SOLID ANAEROBIC DIGESTION', 'target': 'ACETIC ACID', 'weight': 1.0, 'description': 'The digestion process turns organic waste into acetic acid as an intermediate step' }, { 'source': 'HIGH SOLID ANAEROBIC DIGESTION', 'target': 'METHANE', 'weight': 1.0, 'description': 'The digestion process ultimately produces methane gas used for energy' }, { 'source': 'ALLEN', 'target': 'GROWING POWER', 'weight': 1.0, 'description': 'Allen leads Growing Power and its various educational initiatives and urban farming projects' }, { 'source': 'GROWING POWER', 'target': 'MILWAUKEE', 'weight': 1.0, 'description': 'Growing Power operates and conducts its urban farming activities in Milwaukee' }, { 'source': 'COMPOST', 'target': 'WISCONSIN', 'weight': 1.0, 'description': 'Compost is used as a heat source to grow greenhouse food through cold winters in Wisconsin' } ] } '}' } ] } `} \u001b[0m```[{",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "ANIMAL MANURE",
+      "type": "CHEMICAL DATASET / ORGANIC MATTERALLY DEFINED AS ORGANIC WASTE RESOURCE USED IN BIODIGESTERS.",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "FOOD WASTE",
+      "type": "ORGANIC WASTE",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "HIGH SOLID ANAEROBIC DIGESTION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "BIOLOGICAL MICROORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "VERMICOMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "AQUACULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "MYCOLOGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_440"
+    },
+    {
+      "name": "CHEESEMAKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_440"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BIODIGESTER",
+      "target": "ANIMAL MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "BIODIGESTER",
+      "target": "FOOD WASTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "BIODIGESTER",
+      "target": "CARBON DIOXIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "HIGH SOLID ANAEROBIC DIGESTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "HIGH SOLID ANAEROBIC DIGESTION",
+      "target": "ACETIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "ALLEN",
+      "target": "VERMICOMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "ALLEN",
+      "target": "AQUACULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "ALLEN",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "ALLEN",
+      "target": "MYCOLOGY",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    },
+    {
+      "source": "ALLEN",
+      "target": "CHEESEMAKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_440"
+    }
+  ]
+}

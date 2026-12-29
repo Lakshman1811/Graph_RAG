@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "An individual who manages and operates a farm as a business venture",
+      "name": "AGRIPRENEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "Farming operations conducted on a full-time basis, tying business, home, and lifestyle together",
+      "name": "FULL-TIME FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "Farming operations combined with an off-farm job or seasonal labor for financial safety",
+      "name": "PART-TIME FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "A cereal grain crop mentioned as part of basic day-to-day farming knowledge",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "Farm animals raised for utility or profit, requiring specific husbandry skills",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "Financial debt taken out to support farm business and operations",
+      "name": "MORTGAGE AND LOAN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1812"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An agripreneur engages in full-time farming, combining business management with lifestyle",
+      "source": "AGRIPRENEUR",
+      "target": "FULL-TIME FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "An agripreneur may choose part-time farming to reduce financial risk and maintain a steady paycheck",
+      "source": "AGRIPRENEUR",
+      "target": "PART-TIME FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "Full-time farming often involves taking out a mortgage and a big loan to finance operations and land",
+      "source": "FULL-TIME FARMING",
+      "target": "MORTGAGE AND LOAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1812"
+    },
+    {
+      "description": "Basic farming knowledge includes tasks related to raising livestock and planting corn",
+      "source": "LIVESTOCK",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1812"
+    }
+  ]
+}

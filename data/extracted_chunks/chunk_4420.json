@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Fast-growing tree crop mentioned as a profitable choice",
+      "name": "PAWLONIA",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Fast-growing plant variety used as a profitable tree crop alternative",
+      "name": "BAMBOO",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Trees grown for seasonal sales, providing income outside the traditional growing season",
+      "name": "CHRISTMAS TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Alternative crop mentioned as an option for farmers",
+      "name": "FAVA BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Alternative livestock mentioned alongside fava beans",
+      "name": "SHRIMP",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Alternative livestock mentioned as an enterprise option",
+      "name": "LIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Alternative crop mentioned for diversification",
+      "name": "SWEET SORGHUM",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Livestock enterprise analyzed for costs and labor, raised for sausage",
+      "name": "SOW AND SIXTEEN PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Input cost factor analyzed in the enterprise cost analysis for livestock",
+      "name": "FEED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4420"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Pawlonia is recommended as a quick-growing variety of tree crops",
+      "source": "PAWLONIA",
+      "target": "CHRISTMAS TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Bamboo is recommended as a quick-growing variety of tree crops",
+      "source": "BAMBOO",
+      "target": "CHRISTMAS TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4420"
+    },
+    {
+      "description": "Feed costs directly impact the profitability and budgeting of the sow and sixteen pigs enterprise",
+      "source": "SOW AND SIXTEEN PIGS",
+      "target": "FEED COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4420"
+    }
+  ]
+}

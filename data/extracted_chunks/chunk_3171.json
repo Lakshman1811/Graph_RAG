@@ -1,0 +1,61 @@
+{
+  "entities": [
+    {
+      "description": "A vegetable crop sold by weight, packed in standard containers or pyramid crates, and graded by spear diameter.",
+      "name": "ASPARAGUS",
+      "type": "CROP",
+      "source_chunk": "chunk_3171"
+    },
+    {
+      "description": "United States Department of Agriculture, responsible for defining standard size grades for crops like asparagus.",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3171"
+    },
+    {
+      "description": "A vegetable crop sold by weight, bulk-packed in bushel hampers and cartons, and categorized by sieve sizes.",
+      "name": "BEANS, SNAP",
+      "type": "CROP",
+      "source_chunk": "chunk_3171"
+    },
+    {
+      "description": "A vegetable crop sold by weight, either bunched with tops or topped with short or removed leaves.",
+      "name": "BEETS",
+      "type": "CROP",
+      "source_chunk": "chunk_3171"
+    },
+    {
+      "description": "A vegetable crop usually sold in cartons holding 14 to 18 individual heads or bunches of uniform size.",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_3171"
+    },
+    {
+      "description": "A vegetable crop packaged in 25-pound bulk-pack cartons or in flats holding consumer-ready cups.",
+      "name": "BRUSSELS SPROUTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3171"
+    },
+    {
+      "description": "A vegetable crop sold by weight in bulk, 50-pound sacks, or cartons, with head size classifications.",
+      "name": "CABBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_3171"
+    },
+    {
+      "description": "A root crop sold bunched with tops or topped, subject to specific weight and count standards per bunch.",
+      "name": "CARROTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3171"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "USDA defines the official size grades for asparagus spears.",
+      "source": "USDA",
+      "target": "ASPARAGUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3171"
+    }
+  ]
+}

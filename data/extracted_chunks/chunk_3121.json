@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Exotic produce grown for higher market value",
+      "name": "SPECIALTY MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Fruit item used as an example for consumer purchasing behavior",
+      "name": "WATERMELON",
+      "type": "CROP",
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Direct-to-consumer retail location for agricultural products",
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Commercial entities that purchase agricultural produce in bulk",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Retail stores that purchase and sell agricultural produce",
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Individual or entity responsible for overseeing market rules and guidelines",
+      "name": "MARKET MANAGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Producers of agricultural goods selling at markets",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3121"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers sell specialty melons at markets to command higher prices.",
+      "source": "FARMERS",
+      "target": "SPECIALTY MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Farmers sell produce directly to consumers at farmers markets.",
+      "source": "FARMERS",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Market managers enforce pricing rules and guidelines at farmers markets.",
+      "source": "MARKET MANAGER",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Farmers set wholesale prices when selling to restaurants and grocery stores.",
+      "source": "FARMERS",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3121"
+    },
+    {
+      "description": "Farmers set wholesale prices when selling to grocery stores and restaurants.",
+      "source": "FARMERS",
+      "target": "GROCERY STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3121"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "name": "JOEL SALATIN",
+      "type": "PERSONALITY/FARMER",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION/FARM",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "name": "EGG-MOBILE",
+      "type": "TECHNOLOGY/FARM EQUIPMENT",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "name": "BROILER SHELTERS",
+      "type": "TECHNOLOGY/FARM EQUIPMENT",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "name": "LOCAL FOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "name": "COMMERCIAL KITCHEN",
+      "type": "TECHNOLOGY', 'CONCEPT",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "description": "A centralized marketing and sales point proposed by Salatin to handle transactions for local farmers.",
+      "name": "FOOD CLUSTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "description": "Shelters used for raising broiler chickens in pasture-based farming operations.",
+      "name": "BROILER SHELTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_630"
+    },
+    {
+      "description": "Layers or laying hens managed in pairs of Eggmobiles by contract farmers.",
+      "name": "LAYER HENS",
+      "type": "CROP",
+      "source_chunk": "chunk_630"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_630"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_630"
+    },
+    {
+      "source": "JOEL SALATIN",
+      "target": "LOCAL FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_630"
+    },
+    {
+      "description": "Joel Salatin proposes food clusters as a future model for the local food system to support small farmers.",
+      "source": "JOEL SALATIN",
+      "target": "FOOD CLUSTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_630"
+    },
+    {
+      "description": "Contract farmers utilize Eggmobiles and broiler shelters as part of Polyface's off-farm growing models.",
+      "source": "POLYFACE",
+      "target": "EGG-MOBILE",
+      "weight": 1.0,
+      "source_chunk": "chunk_630"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees affected by Colony Collapse Disorder and pesticide exposure",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Colony Collapse Disorder affecting bee hives globally",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Entomologist who led studies on pesticide presence in hives",
+      "name": "MARYANN FRAZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Institution where entomological studies on bees and pesticides were conducted",
+      "name": "PENN STATE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Class of systemic chemicals found in hives and associated with toxicity to bees",
+      "name": "NEONICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Persistent insecticide banned over twenty-five years ago but still found in hives",
+      "name": "DDT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Agricultural chemical company that released a study on neonicotinoid persistence",
+      "name": "BAYER CROPSCIENCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "United States Environmental Protection Agency responsible for pesticide regulation",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Industry leader and beekeeper advocating for better protection for bees",
+      "name": "HACKENBERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Industry leader involved in asking the EPA to ban harmful products",
+      "name": "BRANDI",
+      "type": "PERSON",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Organization representing honey bee interests that asked the EPA to ban certain products",
+      "name": "NATIONAL HONEY BEE ADVISORY BOARD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Country where neonicotinoids are used but zero reports of CCD losses have been noted",
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Country that prohibited neonicotinoids without seeing a restoration of healthy bee populations",
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Major crop treated with neonicotinoids and other agricultural chemicals",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Crop frequently treated with agricultural chemicals",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Crop often treated with agricultural chemicals",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Research institution that conducted a 2009 study on pesticides in bee hives",
+      "name": "FRENCH NATIONAL INSTITUTE FOR AGRICULTURAL RESEARCH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2429"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Maryann Frazier led studies at Penn State examining pesticides in hives affected by CCD.",
+      "source": "MARYANN FRAZIER",
+      "target": "PENN STATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Studies led by Maryann Frazier discovered various pesticides including neonicotinoids and DDT in bee hives.",
+      "source": "MARYANN FRAZIER",
+      "target": "NEONICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Bayer CropScience released a study finding that neonicotinoids persist in trees at levels high enough to kill bees.",
+      "source": "BAYER CROPSCIENCE",
+      "target": "NEONICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "The National Honey Bee Advisory Board, prompted by industry leaders like Hackenberg and Brandi, asked the EPA to ban neonicotinoids.",
+      "source": "NATIONAL HONEY BEE ADVISORY BOARD",
+      "target": "EPA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "Hackenberg noted the widespread use of neonicotinoids on crops like corn, soybeans, and cotton.",
+      "source": "HACKENBERG",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2429"
+    },
+    {
+      "description": "The French National Institute for Agricultural Research conducted a 2009 study on pesticide presence in hives.",
+      "source": "FRENCH NATIONAL INSTITUTE FOR AGRICULTURAL RESEARCH",
+      "target": "NEONICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2429"
+    }
+  ]
+}

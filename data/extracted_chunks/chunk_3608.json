@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "description": "Honeybee colonies managed in apiaries",
+      "name": "COLONY",
+      "type": "CROP",
+      "source_chunk": "chunk_3608"
+    },
+    {
+      "description": "Honey flow period when bees gather nectar",
+      "name": "HONEY FLOW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3608"
+    },
+    {
+      "description": "A disorder causing dramatic reduction in hive population",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3608"
+    },
+    {
+      "description": "Bacterial disease affecting bee brood caused by Paenibacillus larvae",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3608"
+    },
+    {
+      "description": "Parasitic mite affecting honeybees",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3608"
+    },
+    {
+      "description": "Syndrome associated with varroa mites",
+      "name": "PARASITIC MITE SYNDROME",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3608"
+    },
+    {
+      "description": "Cause of death due to lack of food",
+      "name": "STARVATION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3608"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites are the probable cause of parasitic mite syndrome and associated symptoms in bee colonies.",
+      "source": "VARROA MITES",
+      "target": "PARASITIC MITE SYNDROME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3608"
+    }
+  ]
+}

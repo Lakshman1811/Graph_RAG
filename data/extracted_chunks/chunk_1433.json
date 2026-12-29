@@ -1,0 +1,149 @@
+{
+  "entities": [
+    {
+      "description": "An organization focused on gleaning and hunger relief, spun off in 1993",
+      "name": "WASHINGTON AREA GLEANING NETWORK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "An international nonprofit focused on stopping hunger, spun off into an independent program in 1998",
+      "name": "STOP HUNGER NOW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "An event held in 2002 bringing together church leaders and hunger workers",
+      "name": "NATIONAL UNITED METHODIST HUNGER SUMMIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "A program launched in 1983 by SoSA that donates seed potatoes to needy families",
+      "name": "SEED POTATO PROGRAM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Organization that runs the Seed Potato Program and donates food",
+      "name": "SOSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "An artist who founded Forage Oakland in 2008 to build a fruit-bartering system",
+      "name": "ASIYA WADUD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "A fruit-bartering system established in Oakland by Asiya Wadud in 2008",
+      "name": "FORAGE OAKLAND",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "An antipoverty nonprofit in Seattle that runs the Community Fruit Tree Harvest program",
+      "name": "SOLID GROUND",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "A sophisticated, finely tuned fruit-gleaning program run by Solid Ground in Seattle",
+      "name": "COMMUNITY FRUIT TREE HARVEST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Founder of ForageSF in San Francisco in 2008",
+      "name": "ISO RABINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "An organization founded by Iso Rabins in 2008 to focus on wild foods",
+      "name": "FORAGESF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Potato variety distributed through the Seed Potato Program",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Cherry fruit mentioned in the context of urban foraging",
+      "name": "CHERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Peach fruit mentioned in the context of urban foraging",
+      "name": "PEACH",
+      "type": "CROP",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Plum fruit mentioned in the context of urban foraging",
+      "name": "PLUM",
+      "type": "CROP",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Wild leeks foraged locally",
+      "name": "WILD LEEK",
+      "type": "CROP",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Stinging nettles foraged locally",
+      "name": "STINGING NETTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Fiddlehead ferns foraged locally",
+      "name": "FIDDLEHEAD FERN",
+      "type": "CROP",
+      "source_chunk": "chunk_1433"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "SoSA operates the Seed Potato Program to donate seed potatoes to needy families",
+      "source": "SOSA",
+      "target": "SEED POTATO PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "The Seed Potato Program distributes potatoes to help families grow their own crops",
+      "source": "SEED POTATO PROGRAM",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Asiya Wadud founded Forage Oakland in 2008",
+      "source": "ASIYA WADUD",
+      "target": "FORAGE OAKLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Solid Ground runs the Community Fruit Tree Harvest fruit-gleaning program",
+      "source": "SOLID GROUND",
+      "target": "COMMUNITY FRUIT TREE HARVEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_1433"
+    },
+    {
+      "description": "Iso Rabins founded ForageSF in 2008",
+      "source": "ISO RABINS",
+      "target": "FORAGESF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1433"
+    }
+  ]
+}

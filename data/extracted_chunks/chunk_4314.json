@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised on a farm, referenced as an example of farm chores and weather vulnerability",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4314"
+    },
+    {
+      "description": "Crops grown on a farm that can be affected by unpredictable weather",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4314"
+    },
+    {
+      "description": "Goats fed as part of farm chores to instill work ethic in children",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4314"
+    },
+    {
+      "description": "Farming that sustains itself through a continuous cycle without wearing out land or farmers",
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4314"
+    },
+    {
+      "description": "The practice and mindset of combining entrepreneurship with agriculture, guided by profitability and sustainability",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4314"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sustainable farming requires profitability as its most important principle for farm survival",
+      "source": "SUSTAINABLE FARMING",
+      "target": "AGRIPRENEURSHIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4314"
+    }
+  ]
+}

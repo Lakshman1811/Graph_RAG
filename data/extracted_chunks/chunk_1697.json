@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Natural predator whose elimination caused ecosystem imbalance.",
+      "name": "WOLVES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1697"
+    },
+    {
+      "description": "Herbivore population that exploded following the elimination of predators.",
+      "name": "DEER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1697"
+    },
+    {
+      "description": "Environmentalist and author whose work demonstrated the impact of predator elimination on ecosystems.",
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1697"
+    },
+    {
+      "description": "Market segment that developed around trading mortgage-backed securities, leading to financial instability.",
+      "name": "MORTGAGE SECURITIES MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1697"
+    },
+    {
+      "description": "Concept describing the systemic health and reliability of financial and social systems.",
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1697"
+    },
+    {
+      "description": "Researcher whose work on the economic viability of farm communities informed sustainability thinking.",
+      "name": "WALTER GOLDSCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1697"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The killing of wolves by humans led to an uncontrolled population explosion in deer.",
+      "source": "WOLVES",
+      "target": "DEER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1697"
+    },
+    {
+      "description": "Aldo Leopold recognized and documented the ecological impacts of eliminating wolves and its effect on deer populations.",
+      "source": "ALDO LEOPOLD",
+      "target": "WOLVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1697"
+    },
+    {
+      "description": "Walter Goldschmidt's work on farm communities informed thinking on social sustainability and functional integrity.",
+      "source": "WALTER GOLDSCHMIDT",
+      "target": "FUNCTIONAL INTEGRITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1697"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "ORGANIZATION”, ",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "An organization that held a congress in 1954 featuring pasture management discussions.",
+      "name": "EUROPEAN GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "Institutions that provide courses in botany, animal husbandry, and agriculture.",
+      "name": "SCHOOLS OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "An agricultural practice focused on the grazing of pastures by livestock.",
+      "name": "PASTURE MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "The process of harvesting grass for livestock feed used during winter months.",
+      "name": "HAY-MAKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "The process of making silage for animal feed.",
+      "name": "ENSILAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "Scientific discipline taught in agricultural schools.",
+      "name": "BOTANY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "Scientific discipline concerning the care and breeding of farm animals.",
+      "name": "ANIMAL HUSBANDRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "A scientific grazing approach requiring practical skill and understanding.",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4952"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Schools of Agriculture provide courses in Botany.",
+      "source": "SCHOOLS OF AGRICULTURE",
+      "target": "BOTANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "Schools of Agriculture provide courses in Animal Husbandry.",
+      "source": "SCHOOLS OF AGRICULTURE",
+      "target": "ANIMAL HUSBANDRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4952"
+    },
+    {
+      "description": "European Grassland Congress held a meeting in 1954 discussing pasture management.",
+      "source": "EUROPEAN GRASSLAND CONGRESS",
+      "target": "PASTURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4952"
+    }
+  ]
+}

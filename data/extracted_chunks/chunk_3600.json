@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "The reproductive female bee responsible for laying eggs in the hive",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "A device or structure used to restrict the queen bee from certain parts of the hive",
+      "name": "QUEEN EXCLUDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "A honey box or chamber placed on top of the brood chamber",
+      "name": "HONEY SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Shallow honey storage boxes used initially in the supering process",
+      "name": "SHALLOW SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Deeper honey storage boxes used after shallow supers",
+      "name": "DEEP HONEY SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "The structure housing a honey bee colony",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Stray comb built by bees in irregular spaces",
+      "name": "BURR COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Comb built by bees to brace gaps between frames or hive parts",
+      "name": "BRACE COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "A tool used by beekeepers for scraping and maintaining hive equipment",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Natural wax produced by bees, collected during hive maintenance",
+      "name": "BEESWAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Social flying insects kept for honey production and pollination",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3600"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shallow supers are used to encourage bees to store nectar instead of eggs, acting as a natural queen excluder",
+      "source": "SHALLOW SUPER",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Beekeepers use a hive tool to scrape burr comb and brace comb clean from hive frames",
+      "source": "HIVE TOOL",
+      "target": "BURR COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Scraped burr comb and wax from the hive can be collected and rendered into beeswax",
+      "source": "BURR COMB",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3600"
+    },
+    {
+      "description": "Honey bees form clusters inside the hive to conserve energy and survive winter conditions",
+      "source": "HONEY BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3600"
+    }
+  ]
+}

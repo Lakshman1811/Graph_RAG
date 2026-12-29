@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "SOIL EROSION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "name": "JAPAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "name": "RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "name": "TOKYO FORESTRY BOARD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "name": "CHECK DAMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "name": "FOREST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3287"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JAPAN",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "source": "SOIL EROSION",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "source": "TOKYO FORESTRY BOARD",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "source": "CHECK DAMS",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3287"
+    },
+    {
+      "source": "FOREST",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3287"
+    }
+  ]
+}

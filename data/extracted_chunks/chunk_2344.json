@@ -1,0 +1,164 @@
+{
+  "entities": [
+    {
+      "description": "Placer County is an area east of Sacramento that serves as John Miller's winter territory for beekeeping.",
+      "name": "PLACER COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Sacramento is a major geographic reference point used to locate Placer County.",
+      "name": "SACRAMENTO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A commercial beekeeper who utilizes Placer County as winter territory and claims extensive land in North Dakota.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Beekeepers who share winter territory begrudgingly with John Miller in Placer County.",
+      "name": "RUSSIAN BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Beekeepers operating in Placer County who are far enough and small enough not to threaten John Miller.",
+      "name": "BOB AND JOAN SEIFERT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A friend of John Miller who shares wintering grounds in Placer County due to familial history.",
+      "name": "LARRY KRAUSE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A state known for offering somewhat easier bee land acquisition compared to California.",
+      "name": "DAKOTAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A state with prime bee territory largely locked up by a group of dominant beekeepers.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A state where John Miller claims a large expanse of territory for his summer digs.",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A commercial beekeeper operating nearly fourteen thousand hives out of Jamestown.",
+      "name": "ZAC BROWNING",
+      "type": "PERSON",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A location from which Zac Browning operates his bee business.",
+      "name": "JAMESTOWN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A location where Zac Browning grew up.",
+      "name": "BLACKFOOT, IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "John Miller's manager who is married to Zac Browning's sister.",
+      "name": "RYAN ELISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A state where the law forbids commercial beekeepers from setting up apiaries within two miles of another outfit's bee yard.",
+      "name": "WYOMING",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Larry Krause's assistant who manages a small number of hives.",
+      "name": "JIM NIEZWAAG",
+      "type": "PERSON",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "A state with a law similar to Wyoming restricting apiary placement distance.",
+      "name": "SOUTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Insects managed by beekeepers for honey production and pollination.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2344"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller uses Placer County as his winter territory.",
+      "source": "JOHN MILLER",
+      "target": "PLACER COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Placer County is located east of Sacramento.",
+      "source": "PLACER COUNTY",
+      "target": "SACRAMENTO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "John Miller shares his wintering grounds willingly with his friend Larry Krause.",
+      "source": "JOHN MILLER",
+      "target": "LARRY KRAUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "John Miller operates summer digs in North Dakota.",
+      "source": "JOHN MILLER",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Zac Browning operates out of Jamestown, maintaining a cooperative distance from John Miller's operations.",
+      "source": "ZAC BROWNING",
+      "target": "JAMESTOWN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Ryan Elison is married to the sister of Zac Browning.",
+      "source": "RYAN ELISON",
+      "target": "ZAC BROWNING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Jim Niezwaag works as an assistant to Larry Krause and utilizes Krause's yards.",
+      "source": "JIM NIEZWAAG",
+      "target": "LARRY KRAUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    },
+    {
+      "description": "Wyoming has state laws forbidding commercial beekeepers from setting up apiaries too close to existing bee yards.",
+      "source": "WYOMING",
+      "target": "JIM NIEZWAAG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2344"
+    }
+  ]
+}

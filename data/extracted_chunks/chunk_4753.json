@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "ANIMAL/CROPPERANIMAL",
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "Research facility in New Zealand where grazing studies on monozygotic twins were conducted",
+      "name": "RUAKURA ANIMAL RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "Country where the Ruakura Animal Research Station is located",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "An inherited trait in cows determining the duration of feeding",
+      "name": "GRAZING TIME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "Behavioral characteristic measuring the frequency of chewing during harvesting",
+      "name": "JAW MOVEMENTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "Researcher whose work on rhythm variation is referenced in the study",
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4753"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Studies on monozygotic twin cows were conducted at the Ruakura Animal Research Station",
+      "source": "RUAKURA ANIMAL RESEARCH STATION",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "The Ruakura Animal Research Station is situated in New Zealand",
+      "source": "RUAKURA ANIMAL RESEARCH STATION",
+      "target": "NEW ZEALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "Grazing time is identified as a hereditary characteristic intrinsic to the cow",
+      "source": "COW",
+      "target": "GRAZING TIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "Jaw movements per minute and per day are measured for cows during grazing",
+      "source": "COW",
+      "target": "JAW MOVEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4753"
+    },
+    {
+      "description": "Johnstone-Wallace performed prior work regarding the rhythm variations of jaw movements",
+      "source": "JOHNSTONE-WALLACE",
+      "target": "JAW MOVEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4753"
+    }
+  ]
+}

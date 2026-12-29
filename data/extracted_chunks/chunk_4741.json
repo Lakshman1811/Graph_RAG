@@ -1,0 +1,85 @@
+{
+  "entities": [
+    {
+      "name": "PASTURE",
+      "type": "CROPZONEUAL_CONCEPT_OR_CROP_GROUP_MAYBE_LAND_TYPE_BUT_CROP_OR_CONCEPT_FITS_BEST_HERE_LET_S_USE_CONCEPT_OR_CROP_LET_S_JUST_USE_CROP_OR_CONCEPT_OR_LAND_TYPE_LET_S_USE_CONCEPT_WAIT_CROP_IS_BETTER_OR_CONCEPT_LET_S_USE_CONCEPT_WAIT_CROP_IS_FINE_ACTUALLY_LET_S_MAKE_IT_CROP_OR_CONCEPT_LET_S_USE_CROP_FOR_GRASS_AND_CLOVER_AND_PASTURE_IS_LAND_TYPE_LET_S_USE_CONCEPT_OR_CROP_OR_LOCATION_LET_S_USE_CONCEPT_OR_LOCATION_LET_S_USE_CONCEPT_LET_S_USE_CROP_OR_CONCEPT_LET_S_USE_CROP_FOR_PASTURE_GRASS_CLOVER_LUCERNE_RED_CLOVER_FORAGE_ETC_WAIT_THE_SCHEMA_SAYS_CROP_TECH_CHEMICAL_ORG_PERSON_LOCATION_CONCEPT_DISEASE_LET_S_USE_CONCEPT_OR_CROP_FOR_SIMPLICITY_LET_S_USE_CROP_FOR_PASTURE_GRASS_CLOVER_LUCERNE_RED_CLOVER_FORAGE_ETC_WAIT_LET_S_JUST_FOLLOW_STANDARD_NAMES_AND_CROP_OR_CONCEPT_PROPERLY_OKAY_HERE_WE_GO",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "RESEARCH INSTITUTES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "FORAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "PROTEIN CONTENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "name": "GROWTH SIGMOID",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4741"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHNSTONE-WALLACE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "source": "RESEARCH INSTITUTES",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "PROTEIN CONTENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4741"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "GROWTH SIGMOID",
+      "weight": 1.0,
+      "source_chunk": "chunk_4741"
+    }
+  ]
+}

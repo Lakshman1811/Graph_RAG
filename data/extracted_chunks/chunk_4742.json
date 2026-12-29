@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Legume crop providing daily growth and protein, used as forage",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "General pasture grasses and herbage utilized for grazing",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "Grazing management practice based on controlled rotations for maximum yield",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "Continuous and unregulated grazing system determined by chance and animal behavior",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "Cellular components in plants responsible for photosynthesis and re-growth",
+      "name": "CHLOROPHYLL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "The sigmoid curve representing the stages of plant re-growth",
+      "name": "SIGMOID CURVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "Livestock animals such as cows that graze on pastures",
+      "name": "COWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4742"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Clover provides daily growth and protein content important for animal feed",
+      "source": "CLOVER",
+      "target": "SIGMOID CURVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "Rational grazing helps determine the optimal time for defoliating clover and grass to maximize yield",
+      "source": "RATIONAL GRAZING",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "Grass re-growth relies on chlorophyll workshops to accelerate recovery and reduce the slow initial period",
+      "source": "GRASS",
+      "target": "CHLOROPHYLL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4742"
+    },
+    {
+      "description": "Cows graze on grass and clover pastures, sometimes leading to over-grazing of preferred areas",
+      "source": "COWS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4742"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "VAN NESS",
+      "type": "PERSON\", \"description\": \"Land manager or partner analyzing soil tests and concerned about historical contamination at Lynchburg Grows",
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "name": "DDT",
+      "type": "CHEMICAL\", \"description\": \"Persistent chemical pesticide once widely used and now known to remain in soil for decades and act as a carcinogen",
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION\", \"description\": \"Urban farming organization whose new owners sought soil remediation and cleanup assistance",
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "name": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "type": "ORGANIZATION\", \"description\": \"Agency that conducted a full site assessment and managed the voluntary brownfields remediation program",
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION\", \"description\": \"Federal agency that funded the voluntary brownfields remediation program\"}, {\"name\": \"ARSENIC\", \"type\": \"CHEMICAL\", \"description\": \"Residue found in soil from historical rose pesticides\"}, {\"name\": \"LEAD\", \"type\": \"CHEMICAL\", \"description\": \"Contaminant found in a narrow strip along a greenhouse drip wall\"}, {\"name\": \"WILL ALLEN\", \"type\": \"PERSON\", \"description\": \"Emerging leader in urban farming and founder of Growing Power\"}, {\"name\": \"GROWING POWER\", \"type\": \"ORGANIZATION\", \"description\": \"Milwaukee-based urban farming organization founded by Will Allen",
+      "source_chunk": "chunk_4029"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VAN NESS",
+      "target": "DDT\", \"description\": \"Van Ness and his partners were especially concerned about the possible persistence of DDT in the soil",
+      "weight": 1.0,
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "source": "LYNCHBURG GROWS",
+      "target": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY\", \"description\": \"Lynchburg Grows sought assistance from the DEQ and entered their voluntary brownfields remediation program",
+      "weight": 1.0,
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY\", \"description\": \"The federal program funded by the EPA supported the cleanup and site assessment managed by the DEQ",
+      "weight": 1.0,
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "source": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "target": "LYNCHBURG GROWS\", \"description\": \"The DEQ conducted a full site assessment of the Lynchburg Grows property",
+      "weight": 1.0,
+      "source_chunk": "chunk_4029"
+    },
+    {
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER\", \"description\": \"Will Allen is the founder of Growing Power\", \"weight\": 1.0",
+      "source_chunk": "chunk_4029"
+    }
+  ]
+}

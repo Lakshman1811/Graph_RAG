@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "National regulations and guidelines for the production and labeling of organic honey.",
+      "name": "NATIONAL ORGANIC HONEY STANDARDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "Farming systems and methods that adhere to organic principles and avoid synthetic inputs.",
+      "name": "ORGANIC AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "Legal and financial consequences applied for deceptive practices related to organic labels.",
+      "name": "PENALTIES FOR FRAUDULENTLY LABELING ORGANIC PRODUCTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "A food source and energy reserve essential for bee colonies to survive through winter.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "A geographic location mentioned in the text regarding specific honey requirements for bees.",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "The compartment or storage boxes within a beehive used by bees to store honey.",
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "The section of the beehive where the queen lays eggs and brood is raised.",
+      "name": "BROOD NEST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "A smaller honeybee colony established during the year.",
+      "name": "NUCLEUS COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3813"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Vermont is referenced as the location where bees typically need 60 to 100 pounds of honey per colony for winter.",
+      "source": "VERMONT",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "Supers are used by beekeepers to harvest and store honey within the hive.",
+      "source": "SUPER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3813"
+    },
+    {
+      "description": "Capped honey stored directly above the brood nest is critical for the colony's winter survival.",
+      "source": "HONEY",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3813"
+    }
+  ]
+}

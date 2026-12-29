@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION ZONE/MARKET CHANNEL TARGET TYPE IN TEXT CONTEXT RELATING TO FOOD SERVICE RETAIL/WHOLESALE PRICING AND FRESH PRODUCE PURCHASING BY CHEFS FOR CULINARY USE IN VARIOUS DISHES AND SPECIALTIES.",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "SPECIALTY RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "FRESH PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "AQUACULTURE BUSINESS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "name": "MARKET POOLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4594"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SPECIALTY RESTAURANTS",
+      "target": "FRESH PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "source": "AQUACULTURE BUSINESS",
+      "target": "TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "source": "AQUACULTURE BUSINESS",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4594"
+    },
+    {
+      "source": "CATFISH",
+      "target": "GROCERY STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4594"
+    }
+  ]
+}

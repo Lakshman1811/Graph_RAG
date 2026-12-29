@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "BLACK BEAR",
+      "type": "ANIMAL / PEST CATEGORY (WILDLIFE THREAT TO BEEKEEPING). Ursus americanus represents a major threat to apiaries, capable of causing severe structural damage, destroying hives, and consuming bees and honey.",
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP / LIVESTOCK CATEGORY. Managed insects kept by beekeepers in apiaries for honey production and pollination.",
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "name": "APIARY",
+      "type": "LOCATION / FACILITY. A designated location where beehives are kept and maintained by beekeepers.",
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "name": "SKUNK",
+      "type": "ANIMAL / PEST CATEGORY. Another predator that can pose threats to beehives and requires preventative measures like tack strips and mouse guards.",
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "name": "RACCOON",
+      "type": "ANIMAL / PEST CATEGORY. A pest that can be attracted to messy bee yards and interfere with beehives.",
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "name": "BEAR DETERRENT",
+      "type": "TECHNOLOGY / MANAGEMENT PRACTICE. Protective barriers or fences erected around bee yards to prevent black bear incursions and damage.",
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "name": "STATE BEE INSPECTOR",
+      "type": "ORGANIZATION / ROLE. Official authority responsible for bee yard registration and managing compensation programs for beekeepers experiencing bear damage.",
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "name": "MOUSE GUARD",
+      "type": "TECHNOLOGY. A physical barrier placed on beehives to keep mice out.",
+      "source_chunk": "chunk_3742"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BLACK BEAR",
+      "target": "APIARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "source": "BLACK BEAR",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "source": "BEAR DETERRENT",
+      "target": "BLACK BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "source": "STATE BEE INSPECTOR",
+      "target": "APIARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3742"
+    },
+    {
+      "source": "SKUNK",
+      "target": "APIARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3742"
+    }
+  ]
+}

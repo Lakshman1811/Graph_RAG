@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Female sheep, often used as examples for flush grazing and nutritional requirements.",
+      "name": "EWES",
+      "type": "CROP",
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "A legume known for high protein content and relative feed value.",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "A legume used as pasture to flush ewes and increase ovulation.",
+      "name": "LESPEDEZA",
+      "type": "CROP",
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "A high-protein legume used for livestock feed and pasture.",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "Livestock animals that benefit from weight gain and higher levels of nutrition for multiple births.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "Livestock animals that benefit from high-quality forage during pregnancy and lactation.",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "Local resource providing advice on crops and livestock suited for specific areas.",
+      "name": "UNIVERSITY EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1831"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ewes can be placed on lespedeza pasture to flush and increase ovulation.",
+      "source": "EWES",
+      "target": "LESPEDEZA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "Ewes can be placed on alfalfa pasture to flush and increase ovulation.",
+      "source": "EWES",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "University extension offices provide advice on crops and livestock.",
+      "source": "UNIVERSITY EXTENSION OFFICE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1831"
+    },
+    {
+      "description": "University extension offices provide advice on crops and livestock.",
+      "source": "UNIVERSITY EXTENSION OFFICE",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1831"
+    }
+  ]
+}

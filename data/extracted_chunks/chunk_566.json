@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "name": "ROBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "name": "HERITAGE FOODS",
+      "type": "CROP",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "name": "FOOD SECURITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "name": "COMMUNITY RESILIENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "name": "BIODIVERSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Vegetable mentioned as an example of seasonal abundance from the garden",
+      "name": "ZUCCHINI",
+      "type": "CROP",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Vegetable used as a pricing example from a local distributor",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Educational program involving student labor and agricultural production",
+      "name": "STUDENT EDUCATION AND WORK PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Facility used for food processing by the college program, located fourteen miles away",
+      "name": "COMMERCIAL KITCHEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Traditional foods suited to local climate, soils, and culture supporting biodiversity",
+      "name": "PLACE-BASED HERITAGE FOODS",
+      "type": "CROP",
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Traditional seeds and breeds supported to enhance community adaptability and survival",
+      "name": "HERITAGE SEEDS AND BREEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_566"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WARREN WILSON COLLEGE",
+      "target": "ROBERTSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    },
+    {
+      "source": "HERITAGE FOODS",
+      "target": "FOOD SECURITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    },
+    {
+      "source": "FOOD SECURITY",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    },
+    {
+      "source": "BIODIVERSITY",
+      "target": "HERITAGE FOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Warren Wilson College utilizes a student education and work program that incorporates on-site food processing and agriculture",
+      "source": "WARREN WILSON COLLEGE",
+      "target": "STUDENT EDUCATION AND WORK PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Warren Wilson College program has access to a commercial kitchen for processing food",
+      "source": "WARREN WILSON COLLEGE",
+      "target": "COMMERCIAL KITCHEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Support for biodiversity is linked to place-based heritage foods for achieving food security",
+      "source": "BIODIVERSITY",
+      "target": "PLACE-BASED HERITAGE FOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    },
+    {
+      "description": "Supporting heritage seeds and breeds is a practice that contributes to community resilience and adaptability",
+      "source": "HERITAGE SEEDS AND BREEDS",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_566"
+    }
+  ]
+}

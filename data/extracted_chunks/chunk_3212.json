@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL / CONCEPTURE / SOIL COMPONENTERAISE (or similar), using 'CONCEPT' or 'CHEMICAL' per instructions. Let us use 'CONCEPT' or 'ORGANIC MATTER' but normalized to HUMUS as per text.",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Organic matter in soil that supplies fertility and nourishes bacteria and plants.",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Fungal associations with plant roots that help transfer nutrients and nitrogen complexes.",
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Chemical element essential for plant growth, derived from proteins and mineralized in soil.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Soil microorganisms that break down complex bodies into simpler forms.",
+      "name": "SOIL BACTERIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "A specific crop that reacts to humus but lacks the mycorrhizal association.",
+      "name": "TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Organization that linked human health issues with nutrition and impoverished soil.",
+      "name": "LOCAL MEDICAL AND PANEL COMMITTEES OF CHESHIRE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Health center that provided results supporting the connection between health, nutrition, and soil.",
+      "name": "PECKHAM HEALTH CENTRE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Researcher whose work demonstrated the health of an Eastern people derived from fertile soil.",
+      "name": "SIR ROBERT MCCARRISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "An Eastern people noted for their ideal health, with food derived from soil of high natural fertility.",
+      "name": "HUNZAS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Book published in June 1940 by Oxford University Press setting forth the case for soil fertility.",
+      "name": "AN AGRICULTURAL TESTAMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Publisher of 'An Agricultural Testament'.",
+      "name": "OXFORD UNIVERSITY PRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3212"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Humus abundantly supplies countries where plants breed and supports mycorrhizal associations.",
+      "source": "HUMUS",
+      "target": "MYCORRHIZAL ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Mycorrhizal association provides a path for nitrogen complexes to reach plant sap.",
+      "source": "MYCORRHIZAL ASSOCIATION",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Humus nourishes countless millions of bacteria in the soil.",
+      "source": "HUMUS",
+      "target": "SOIL BACTERIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Soil bacteria reduce complex bodies into simpler forms like nitrogen salts.",
+      "source": "SOIL BACTERIA",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Tomato reacts to humus despite lacking the mycorrhizal association.",
+      "source": "HUMUS",
+      "target": "TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Local Medical and Panel Committees of Cheshire linked human health with impoverished soil.",
+      "source": "LOCAL MEDICAL AND PANEL COMMITTEES OF CHESHIRE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Sir Robert McCarrison studied the Hunzas and their relationship with soil fertility and health.",
+      "source": "SIR ROBERT MCCARRISON",
+      "target": "HUNZAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    },
+    {
+      "description": "Oxford University Press published the book An Agricultural Testament.",
+      "source": "OXFORD UNIVERSITY PRESS",
+      "target": "AN AGRICULTURAL TESTAMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3212"
+    }
+  ]
+}

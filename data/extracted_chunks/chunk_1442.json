@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "An organization involved in urban land trusts and community projects.",
+      "name": "L.A. NEIGHBORHOOD LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "An organization managing community land trusts such as City Farm.",
+      "name": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "An academic institution studying health and environmental remediation in community gardens.",
+      "name": "BOSTON UNIVERSITY SCHOOL OF PUBLIC HEALTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "An academic institution associated with research on urban agriculture organizations.",
+      "name": "HARVARD UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "An agricultural organization and urban farming project associated with Will Allen.",
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "An agricultural educator and leader associated with Growing Power.",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "A farm project and workshop location in Virginia.",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "An organic fertilizer and soil amendment technique used to remedy soil contamination.",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1442"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Will Allen gave presentations and conducted a workshop at Lynchburg Grows.",
+      "source": "WILL ALLEN",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "Will Allen is heavily associated with and provides information about the organization Growing Power.",
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1442"
+    },
+    {
+      "description": "Boston University School of Public Health researched how low-cost compost can remedy soil contamination in community gardens.",
+      "source": "BOSTON UNIVERSITY SCHOOL OF PUBLIC HEALTH",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_1442"
+    }
+  ]
+}

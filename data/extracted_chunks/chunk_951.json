@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "An organization dedicated to the enhancement and management of grasslands.",
+      "name": "ASSOCIATION FOR GRASSLAND IMPROVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "Country in Western Europe with various regional agricultural practices and rainfall conditions.",
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "An advanced, individualized method of rational grazing restricting animal movement.",
+      "name": "TETHER GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "Country where specific tube-and-axle tethering systems are observed.",
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "Agricultural region known for practicing the tether system of grazing temporary pastures.",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "A department in France characterized by high rainfall.",
+      "name": "SEINE-MARITIME",
+      "type": "LOCATION",
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "A legume crop mentioned in the context of grazing management and livestock feeding.",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_951"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The President represents the Association for Grassland Improvement and discusses grassland management issues in France.",
+      "source": "ASSOCIATION FOR GRASSLAND IMPROVEMENT",
+      "target": "FRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "Tether grazing is utilized as a specialized system of rational grazing in agricultural practices.",
+      "source": "TETHER GRAZING",
+      "target": "ENGLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "Farmers in Pays de Caux utilize the tether system of grazing for temporary pastures.",
+      "source": "PAYS DE CAUX",
+      "target": "TETHER GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "Pays de Caux is located within the Seine-Maritime department.",
+      "source": "PAYS DE CAUX",
+      "target": "SEINE-MARITIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_951"
+    },
+    {
+      "description": "Red clover growth stages affect the management decisions of herdsmen conducting tether grazing.",
+      "source": "TETHER GRAZING",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_951"
+    }
+  ]
+}

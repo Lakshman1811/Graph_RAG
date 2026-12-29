@@ -1,0 +1,148 @@
+{
+  "entities": [
+    {
+      "description": "Farmers practicing Community Supported Agriculture",
+      "name": "CSA FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Digital network used for communication and ordering",
+      "name": "INTERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Direct-to-consumer sales venue for fresh produce",
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Food establishments that buy from local growers",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "National organization dedicated to promoting sustainable cuisine",
+      "name": "THE CHEFS' COLLABORATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Celebrity chef supporting local agriculture and local produce",
+      "name": "ALICE WATERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Celebrity chef supporting local agriculture",
+      "name": "DEBORAH MADISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Celebrity chef supporting local agriculture",
+      "name": "CHARLIE TROTTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Celebrity chef supporting local agriculture",
+      "name": "THOMAS KELLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Celebrity chef supporting local agriculture",
+      "name": "MARK MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Specialty salad greens used in trendy restaurants",
+      "name": "MESCLUN",
+      "type": "CROP",
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Specialty tomatoes valued by gourmet chefs",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3014"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "CSA farmers use the Internet to send emails to customers for product ordering",
+      "source": "CSA FARMERS",
+      "target": "INTERNET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Restaurants serve as a major business channel for local growers and farmers",
+      "source": "RESTAURANTS",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "The Chefs' Collaborative is a national organization dedicated to promoting sustainable cuisine with local food",
+      "source": "THE CHEFS' COLLABORATIVE",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Alice Waters is a celebrity chef who supports local agriculture and local produce popularity",
+      "source": "ALICE WATERS",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Deborah Madison is a celebrity chef who supports local agriculture and local produce popularity",
+      "source": "DEBORAH MADISON",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Charlie Trotter is a celebrity chef who supports local agriculture and local produce popularity",
+      "source": "CHARLIE TROTTER",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Thomas Keller is a celebrity chef who supports local agriculture and local produce popularity",
+      "source": "THOMAS KELLER",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "Mark Miller is a celebrity chef who supports local agriculture and local produce popularity",
+      "source": "MARK MILLER",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "High-priced and trendy restaurants frequently use specialty produce like mesclun",
+      "source": "RESTAURANTS",
+      "target": "MESCLUN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    },
+    {
+      "description": "High-priced and trendy restaurants frequently use specialty produce like heirloom tomatoes",
+      "source": "RESTAURANTS",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3014"
+    }
+  ]
+}

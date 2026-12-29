@@ -1,0 +1,61 @@
+{
+  "entities": [
+    {
+      "description": "A neighborhood in Boston where residents created community gardens in response to urban renewal and development pressures",
+      "name": "SOUTH END/LOWER ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1139"
+    },
+    {
+      "description": "An individual who provides historical context about the community gardens and SELROSLT",
+      "name": "BETSY JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1139"
+    },
+    {
+      "name": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1139"
+    },
+    {
+      "name": "CITY OF BOSTON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1139"
+    },
+    {
+      "name": "SELROSLT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1139"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Betsy Johnson provides commentary and historical insights regarding the South End/Lower Roxbury neighborhood and its community gardens",
+      "source": "BETSY JOHNSON",
+      "target": "SOUTH END/LOWER ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1139"
+    },
+    {
+      "description": "The City of Boston transferred ownership of eight gardens to the newly formed South End/Lower Roxbury Open Space Land Trust",
+      "source": "CITY OF BOSTON",
+      "target": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_1139"
+    },
+    {
+      "description": "SELROSLT is the acronym and operating entity representing the South End/Lower Roxbury Open Space Land Trust, which holds deeds and leases for community gardens",
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1139"
+    },
+    {
+      "description": "Betsy Johnson expresses concerns regarding SELROSLT efforts to protect the community gardens over the long term",
+      "source": "BETSY JOHNSON",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1139"
+    }
+  ]
+}

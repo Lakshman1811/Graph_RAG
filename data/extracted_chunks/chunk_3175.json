@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "description": "A vegetable often packed in cartons or lugs of 20 pounds with specific U.S. grade standards.",
+      "name": "RHUBARB",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A root vegetable packed in 25- or 50-pound sacks or cartons, topped and waxed.",
+      "name": "RUTABAGA",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A leafy green vegetable packaged loose in bulk, consumer-ready packages, or bunched.",
+      "name": "SPINACH",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A category of crops including varieties like Table Queen, Butternut, and Hubbard, packed in bulk bins or crates.",
+      "name": "WINTER SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A category of crops including Zucchini, Chayote, and Yellow Crookneck, packed in various containers.",
+      "name": "SUMMER SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A root vegetable packed in containers holding 40 or 50 pounds, subject to U.S. grade standards.",
+      "name": "SWEET POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A crop type including cherry, plum, and mature green varieties with specific packaging methods.",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A variety of tomatoes sold in flats holding twelve 1-pint boxes or baskets.",
+      "name": "CHERRY TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "A variety of tomatoes usually packed in quart boxes or baskets, eight to a carton.",
+      "name": "PLUM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "Tomatoes harvested at a mature green stage and sold in bulk.",
+      "name": "MATURE GREEN TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3175"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cherry tomatoes are a specific variety of tomatoes that are sold in flats holding twelve 1-pint boxes or baskets.",
+      "source": "TOMATOES",
+      "target": "CHERRY TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "Plum tomatoes are a specific variety of tomatoes packed in quart boxes or baskets.",
+      "source": "TOMATOES",
+      "target": "PLUM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3175"
+    },
+    {
+      "description": "Mature green tomatoes are a specific maturity stage of tomatoes sold in bulk.",
+      "source": "TOMATOES",
+      "target": "MATURE GREEN TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3175"
+    }
+  ]
+}

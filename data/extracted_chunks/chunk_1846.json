@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "name": "CLYDE E. LEIGHTY",
+      "type": "PERSON\", \"description\": \"Author of 'Soils and Men' in the 1938 USDA Yearbook of Agriculture",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION\", \"description\": \"Publisher of the 1938 USDA Yearbook of Agriculture",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "NORFOLK ROTATION",
+      "type": "CONCEPT\", \"description\": \"A popular eighteenth- and nineteenth-century crop rotation consisting of root crop, barley, legume, and wheat",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "BARLEY",
+      "type": "CROP\", \"description\": \"A cereal grain crop utilized in various multi-year crop rotations",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP\", \"description\": \"A cereal crop used in long-term rotations like the Norfolk rotation",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "LEGUME",
+      "type": "CROP\", \"description\": \"Nitrogen-fixing plants used in rotations to support livestock grazing and hay",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "SHEEP",
+      "type": "LIVESTOCK\", \"description\": \"Animals integrated into crop rotations through the use of legumes for grazing or hay",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK\", \"description\": \"Animals utilized in farm rotations where legumes are grown\" }, { \"name\": \"CORN\", \"type\": \"CROP\", \"description\": \"A common grain crop used in 3-year and 5-year rotations, known for high biomass roots and fast growth",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "RYE",
+      "type": "CROP\", \"description\": \"A grain crop used in 3-year rotations and as a cover crop for weed suppression and nitrogen uptake",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP\", \"description\": \"A legume crop commonly featured in 3-year rotations\" }, { \"name\": \"NICOLAS LAMPKIN\", \"type\": \"PERSON\", \"description\": \"Author of 'Organic Farming' whose rotation design concepts are referenced for agricultural planning",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "CABBAGE",
+      "type": "CROP\", \"description\": \"A shallow-rooted vegetable plant used to illustrate alternating root depths in rotations",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP\", \"description\": \"A legume crop with a high biomass of roots used in crop rotations\" }, { \"name\": \"ORCHARD GRASS\", \"type\": \"CROP\", \"description\": \"A plant featuring a high biomass of roots used to diversify root system structures in rotations",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "SOYBEANS",
+      "type": "CROP\", \"description\": \"Nitrogen-fixing crops and low biomass root systems utilized in crop rotations",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "SUN HEMP",
+      "type": "CROP\", \"description\": \"An extremely fast-growing crop recommended for rotation with slow-growing plants",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "BUCKWHEAT",
+      "type": "CROP\", \"description\": \"A fast-growing crop used in rotation strategies\" }, { \"name\": \"RADISHES\", \"type\": \"CROP\", \"description\": \"Fast-growing root crops utilized to alternate with slow-growing species",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "WINTER WHEAT",
+      "type": "CROP\", \"description\": \"A slow-growing crop susceptible to weed pressure\" }, { \"name\": \"WINTER RYE\", \": \"CROP\", \"description\": \"A weed-suppressing cover crop with an alleopathic effect to suppress weed germination and growth",
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "name": "HAIRY VETCH",
+      "type": "CROP\", \"description\": \"A cover crop sown with rye in standing corn to provide ground cover until spring plowing",
+      "source_chunk": "chunk_1846"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CLYDE E. LEIGHTY",
+      "target": "U.S. DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "source": "LEGUME",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "source": "LEGUME",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "source": "NICOLAS LAMPKIN",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "source": "WINTER RYE",
+      "target": "WINTER WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1846"
+    },
+    {
+      "source": "RYE",
+      "target": "HAIRY VETCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1846"
+    }
+  ]
+}

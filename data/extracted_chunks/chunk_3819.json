@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Sweet food product made by bees, offered in various types such as liquid, crystallized, creamed, comb, chunk, flavored, seasonal, or varietal",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Products derived from bees other than honey, such as wax, candles, soap, salves, and balms",
+      "name": "BEE PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Information on packaging that indicates flower source, origin, or backstory to add value to honey",
+      "name": "ADDITIONAL LABELING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Selling products directly to end-users at retail prices through outlets or farm stands",
+      "name": "RETAIL MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Small- to medium-scale producer of honey and bee products",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Structure used to sell farm products directly to consumers, often visible from the road",
+      "name": "FARM STAND",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3819"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers produce honey in various types and forms",
+      "source": "BEEKEEPER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Beekeepers also expand their offerings to include other bee products",
+      "source": "BEEKEEPER",
+      "target": "BEE PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Additional labeling can be applied to jars of honey to add value",
+      "source": "ADDITIONAL LABELING",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Beekeepers utilize the retail market to sell products directly to consumers",
+      "source": "BEEKEEPER",
+      "target": "RETAIL MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3819"
+    },
+    {
+      "description": "Farm stands serve as a direct retail sales method for agricultural and bee products",
+      "source": "FARM STAND",
+      "target": "RETAIL MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3819"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey and sting for defense, central to beekeeping and the narrative",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "L.L. Langstroth, a historical figure and beekeeper known for his preferences regarding bee sting cures",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "A traditional remedy mentioned for alleviating bee sting pain",
+      "name": "TOBACCO JUICE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "A plant whose ripe berry was used as a remedy for bee stings",
+      "name": "COMMON CORAL HONEYSUCKLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "A plant whose milky nectar was used as a traditional remedy",
+      "name": "WHITE POPPY",
+      "type": "CROP",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Leaves used historically to treat bee stings",
+      "name": "PLANTAIN LEAVES",
+      "type": "CROP",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "A historical remedy consisting of spirits of hartshorn used for stings",
+      "name": "SPIRITS OF HARTSHORN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Simple remedy preferred by Langstroth for bee stings",
+      "name": "COLD WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Protective gear worn by beekeepers",
+      "name": "BEE SUIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Protective netting worn over the face to prevent stings",
+      "name": "VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "An individual passionate about bees and beekeeping, mentor-like figure in the text",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Ancient Roman writer who provided advice and warnings regarding human interactions with bees",
+      "name": "COLUMELLA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Vegetable whose consumption was warned against by Columella in relation to bees",
+      "name": "LEEKS",
+      "type": "CROP",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Vegetable whose consumption was warned against by Columella",
+      "name": "ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Vegetable whose consumption was warned against by Columella",
+      "name": "GARLIC",
+      "type": "CROP",
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Beverage suggested by Columella to counteract breath smells",
+      "name": "BEER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2406"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Langstroth preferred cold water as a remedy for bee stings",
+      "source": "LANGSTROTH",
+      "target": "COLD WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Miller takes people to visit hives and observes their reactions to bees",
+      "source": "MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Columella wrote historical guidelines on what human behaviors and odors offend bees",
+      "source": "COLUMELLA",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Columella suggested drinking beer to neutralize breath odors that offend bees",
+      "source": "COLUMELLA",
+      "target": "BEER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2406"
+    },
+    {
+      "description": "Eating leeks, onions, and garlic was warned against by Columella because they cause offensive breath to bees",
+      "source": "COLUMELLA",
+      "target": "LEEKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2406"
+    }
+  ]
+}

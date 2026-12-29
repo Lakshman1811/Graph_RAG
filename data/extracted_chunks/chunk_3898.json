@@ -1,0 +1,116 @@
+{
+  "entities": [
+    {
+      "description": "An organization that implements gardening activities, after-school clubs, and school garden programs",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Programs utilizing existing school structures to provide garden club activities for students",
+      "name": "AFTER-SCHOOL CLUBS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Programs involving parents to explore needs, answer questions, and hear suggestions regarding gardening",
+      "name": "ACTIVE PARENT PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Programs developed by Growing Gardens including summer garden camps and school gardens",
+      "name": "SCHOOL-BASED PROGRAMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "A home gardening program offering spaces for parents at schools conducting after-school programs",
+      "name": "HOME GARDENING PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "A program where children want to have a garden at home and connect with after-school garden clubs",
+      "name": "YOUTH GROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "A person associated with Growing Gardens and quoted regarding the garden clubs and school demands",
+      "name": "LIPHOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "A location where demand for Growing Gardens' services from parents and teachers exploded",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Edible produce harvested and prepared by children in the garden clubs",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3898"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growing Gardens piggybacks onto existing school structures by implementing after-school clubs",
+      "source": "GROWING GARDENS",
+      "target": "AFTER-SCHOOL CLUBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Growing Gardens utilizes the active parent program to meet with parents and explore their needs",
+      "source": "GROWING GARDENS",
+      "target": "ACTIVE PARENT PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Success with after-school clubs led Growing Gardens to develop other school-based programs",
+      "source": "GROWING GARDENS",
+      "target": "SCHOOL-BASED PROGRAMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Growing Gardens reserved spaces in its home gardening program for parents at schools with after-school programs",
+      "source": "GROWING GARDENS",
+      "target": "HOME GARDENING PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Youth Grow connects with Growing Gardens through after-school garden clubs and home gardens",
+      "source": "YOUTH GROW",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Lippoldt is quoted discussing the children's love for the garden clubs and school demands in Portland",
+      "source": "LIPHOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Parents and teachers at Portland schools demanded services from Growing Gardens",
+      "source": "PORTLAND",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    },
+    {
+      "description": "Children in the garden clubs harvest and prepare vegetables",
+      "source": "AFTER-SCHOOL CLUBS",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3898"
+    }
+  ]
+}

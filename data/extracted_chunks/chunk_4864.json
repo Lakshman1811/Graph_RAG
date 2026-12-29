@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "A grazing management method that involves moving livestock between pastures to increase yields.",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "A specific intensive grazing system that was studied for increasing pasture yields.",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "Research trials referenced regarding the yield increase percentage of rotational grazing.",
+      "name": "BELTSVILLE TRIALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "Researchers whose experiments in 1952 demonstrated that rotational grazing doubled pasture yields.",
+      "name": "GRUNDAGE AND PETERSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "A rotational grazing method advocating for daily moves of animals across multiple paddocks.",
+      "name": "SCHUPPLI ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "A Swiss advocate of rotational grazing who developed a system with daily moves and multiple paddocks in 1936.",
+      "name": "SCHUPPLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "Livestock used in the rotational grazing system to consume pasture and produce milk.",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4864"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hohenheim system of rotational grazing was found to increase pasture yields by a maximum of 10 percent.",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "The Beltsville trials evaluated the yield increase from rotational grazing and estimated it at only 10 percent.",
+      "source": "BELTSVILLE TRIALS",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "Grundage and Petersen conducted experiments showing that rotational grazing led to double the yield compared to continuous grazing.",
+      "source": "GRUNDAGE AND PETERSEN",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "Schuppli developed the Schuppli rotation, an advocacy system involving daily moves and multiple paddocks.",
+      "source": "SCHUPPLI",
+      "target": "SCHUPPLI ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4864"
+    },
+    {
+      "description": "The Schuppli rotation involves the daily shifting of cows across multiple paddocks.",
+      "source": "SCHUPPLI ROTATION",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4864"
+    }
+  ]
+}

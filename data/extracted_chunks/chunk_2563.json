@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Plants grown as pasture or for forage, subject to grazing and management",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Agricultural practices involving livestock grazing on pastures",
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Nitrogen-containing compounds found in plants that are crucial for feeding value",
+      "name": "PROTEINS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Intensive methods used to manage grasslands and pastures",
+      "name": "INTENSIVE GRASSLAND MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Laboratory methods used to determine the composition of feedingstuffs",
+      "name": "CHEMICAL ANALYSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Laboratory technique used to separate macromolecules in grass composition studies",
+      "name": "ELECTROPHORESIS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Laboratory technique used for separating mixtures to analyze grass composition",
+      "name": "CHROMATOGRAPHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2563"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grazing directly impacts the re-growth, yield, and composition of grass",
+      "source": "GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Proteins are a key component discussed regarding the composition of grass",
+      "source": "GRASS",
+      "target": "PROTEINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Ill-conceived systems of intensive grassland management can cause accidents related to grass composition",
+      "source": "INTENSIVE GRASSLAND MANAGEMENT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Chemical analyses are used to evaluate the composition and feedingstuffs of grass",
+      "source": "CHEMICAL ANALYSES",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Electrophoresis contributes to recent progress in understanding the chemical elements constituting grass",
+      "source": "ELECTROPHORESIS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2563"
+    },
+    {
+      "description": "Chromatography helps analyze the individual elements that constitute grass",
+      "source": "CHROMATOGRAPHY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2563"
+    }
+  ]
+}

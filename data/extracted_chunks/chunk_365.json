@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "description": "An organization that provides home gardens, mentoring, seeds, tools, and educational programs for home gardeners and youth",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "A participant in the Growing Gardens program who praises her mentor",
+      "name": "MONIQUE",
+      "type": "PERSON",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Garden programs manager at Growing Gardens who reports on survey results and savings",
+      "name": "RODNEY BENDER",
+      "type": "PERSON",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Staff member involved in the Youth Grow program discussing kids and food sources",
+      "name": "CAITLIN BLETHEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Executive or representative discussing work with Portland elementary schools",
+      "name": "DEBRA LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "A program run by Growing Gardens focused on elementary school children in after-school garden clubs and summer garden camps",
+      "name": "YOUTH GROW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "A vegetable often initially disliked by kids but eaten when picked directly from the plant",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "A city where Growing Gardens worked with elementary schools in 2009",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "A community partnership program providing resources for schools to coordinate extracurricular services",
+      "name": "SCHOOLS UNITING NEIGHBORHOODS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "name": "HOME GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "name": "SEEDS AND TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_365"
+    },
+    {
+      "name": "FRESH VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_365"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rodney Bender works as the garden programs manager for Growing Gardens",
+      "source": "RODNEY BENDER",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Monique is a participant who benefited from the Growing Gardens program and mentor",
+      "source": "MONIQUE",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Youth Grow is a program operated by Growing Gardens",
+      "source": "YOUTH GROW",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Caitlin Blethen works with the Youth Grow program to connect kids to food sources like broccoli",
+      "source": "CAITLIN BLETHEN",
+      "target": "YOUTH GROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Growing Gardens collaborated with elementary schools located in Portland",
+      "source": "GROWING GARDENS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Debra Lippoldt explains the partnership with Portland schools participating in the Schools Uniting Neighborhoods program",
+      "source": "DEBRA LIPPOLDT",
+      "target": "SCHOOLS UNITING NEIGHBORHOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "description": "Portland elementary schools participate in the Schools Uniting Neighborhoods program",
+      "source": "SCHOOLS UNITING NEIGHBORHOODS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "source": "GROWING GARDENS",
+      "target": "HOME GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    },
+    {
+      "source": "GROWING GARDENS",
+      "target": "SEEDS AND TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_365"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "RATIONED GRAZING WITH TWO GROUPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2716"
+    },
+    {
+      "name": "STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2716"
+    },
+    {
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2716"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2716"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2716"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "STAEHLER",
+      "target": "RATIONED GRAZING WITH TWO GROUPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2716"
+    },
+    {
+      "source": "RATIONED GRAZING WITH TWO GROUPS",
+      "target": "FRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2716"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "RATIONED GRAZING WITH TWO GROUPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2716"
+    },
+    {
+      "source": "RATIONED GRAZING WITH TWO GROUPS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2716"
+    }
+  ]
+}

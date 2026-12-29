@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "WIDMARK",
+      "type": "PERSON\", \"description\": \"Owner of Diablo Burger who discusses local food systems, ranch economics, and restaurant success in Flagstaff",
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "name": "DIABLO BURGER",
+      "type": "ORGANIZATION\", \"description\": \"A restaurant in Flagstaff, Arizona, focused on local food, authenticity, and supporting regional ranches",
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "name": "FLAGSTAFF",
+      "type": "LOCATION\", \"description\": \"A location in Arizona where Diablo Burger is situated and where local landscape and food systems are discussed",
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "name": "NORTHERN ARIZONA",
+      "type": "LOCATION\", \"description\": \"Region containing large ranches that Diablo Burger aims to help economically\"",
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "name": "INDUSTRIAL FOOD SYSTEM",
+      "type": "TECHNOLOGY\", \"description\": \"Large-scale food production and distribution system reliant on cheap gas, oil, and economies of scale\"",
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "name": "LOCAL FOOD SYSTEM",
+      "type": "CONCEPT\", \"description\": \"Regional food network focused on sustainability, affordability, and connection to local land and open spaces\"",
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "name": "MEAT-PROCESSING AND STORAGE FACILITIES",
+      "type": "TECHNOLOGY\", \"description\": \"Certified local processing facilities whose lack of availability poses a major challenge for scaling up regional food\"",
+      "source_chunk": "chunk_1428"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WIDMARK",
+      "target": "DIABLO BURGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "source": "DIABLO BURGER",
+      "target": "FLAGSTAFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "source": "DIABLO BURGER",
+      "target": "NORTHERN ARIZONA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1428"
+    },
+    {
+      "source": "MEAT-PROCESSING AND STORAGE FACILITIES",
+      "target": "LOCAL FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1428"
+    }
+  ]
+}

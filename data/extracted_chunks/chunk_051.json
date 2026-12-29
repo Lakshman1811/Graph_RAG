@@ -1,0 +1,151 @@
+{
+  "entities": [
+    {
+      "name": "BEE HIVE",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Honeybees kept in hives, sensitive to wind, sun, traffic, and animal proximity",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Structure built to protect hives from excessive winds",
+      "name": "WINDBREAK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Animals that have difficulty coexisting with bees due to odor and reaction to stings",
+      "name": "HORSES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Animals known to use beehives as scratching posts, often knocking them over",
+      "name": "LIVESTOCK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Predator animals that present a special problem for beehives",
+      "name": "SKUNKS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Predator animals that present a special problem for beehives",
+      "name": "BEARS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Terrain feature that allows cool or moist air to flow down and past the hive",
+      "name": "GENTLE SLOPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "WIND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "SNOW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "PEDESTRIANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "VEHICLES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "GARDEN CART",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "LAWN MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_051"
+    },
+    {
+      "name": "STEEP SLOPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_051"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A windbreak is constructed to protect bee hives from excessive winds.",
+      "source": "WINDBREAK",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Bees and horses have difficulty coexisting, and horse odor can trigger stinging incidents.",
+      "source": "BEES",
+      "target": "HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "Livestock can use beehives as scratching posts and knock them over.",
+      "source": "LIVESTOCK",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "description": "A gentle slope allows cool or moist air to flow down and past the bee hive.",
+      "source": "GENTLE SLOPE",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "source": "WIND",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "source": "SUN",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "source": "SNOW",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "source": "PEDESTRIANS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    },
+    {
+      "source": "STEEP SLOPE",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_051"
+    }
+  ]
+}

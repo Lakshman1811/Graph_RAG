@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "VALUE-ADDED CROPS",
+      "type": "CROP dakota/CONCEPT GENERAL PROCESSES & CROPS EXTENSION (value-added context category/concept mapping). Let's use CATEGORY: CROP or CONCEPT. The text explicitly mentions cornmeal, jams and jellies, and tomato juice as examples of value-added crops processed from raw commodities to extend marketing life and convenience. Let's name it VALUE-ADDED CROPS and type it as CROP or CONCEPT. Let's use CROP/CONCEPT conceptually or just CROP since it specifies crops like cornmeal and tomato juice.} CATALOGING ACCORDING TO CROP/CONCEPT IS FINE, LET'S TYPE IT AS CONCEPT OR CROP. LET'S CHOOSE CONCEPT.",
+      "source_chunk": "chunk_172"
+    },
+    {
+      "name": "CORNMEAL",
+      "type": "CROP_PRODUCT",
+      "source_chunk": "chunk_172"
+    },
+    {
+      "name": "JAMS AND JELLIES",
+      "type": "CROP_PRODUCT",
+      "source_chunk": "chunk_172"
+    },
+    {
+      "name": "TOMATO JUICE",
+      "type": "CROP_PRODUCT",
+      "source_chunk": "chunk_172"
+    },
+    {
+      "name": "FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_172"
+    },
+    {
+      "name": "CAPITAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_172"
+    },
+    {
+      "name": "RESOURCE LIST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_172"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VALUE-ADDED CROPS",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_172"
+    },
+    {
+      "source": "VALUE-ADDED CROPS",
+      "target": "JAMS AND JELLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_172"
+    },
+    {
+      "source": "VALUE-ADDED CROPS",
+      "target": "TOMATO JUICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_172"
+    },
+    {
+      "source": "FARM PLANNING",
+      "target": "CAPITAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_172"
+    },
+    {
+      "source": "RESOURCE LIST",
+      "target": "FARM PLANNING",
+      "weight": 1.0,
+      "source_chunk": "chunk_172"
+    }
+  ]
+}

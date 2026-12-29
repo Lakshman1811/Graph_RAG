@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "AFB",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "TERRAMYCIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "OXYTETRACYCLINE HYDROCHLORIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "BEE SUPPLY HOUSE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "name": "ANTIBIOTIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2928"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TERRAMYCIN",
+      "target": "OXYTETRACYCLINE HYDROCHLORIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "source": "TERRAMYCIN",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "source": "ANTIBIOTIC",
+      "target": "TERRAMYCIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "source": "AMERICAN FOULBROOD",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2928"
+    },
+    {
+      "source": "TERRAMYCIN",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2928"
+    }
+  ]
+}

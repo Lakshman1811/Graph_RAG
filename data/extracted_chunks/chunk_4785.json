@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL/LIVESTOCK",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Plant matter grazed by livestock, featuring varying fibre content, protein, and water.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Structural plant material influencing the chewing effort and rumination pleasure of cattle.",
+      "name": "FIBRE CONTENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "The proportion of moisture contained directly within the plant tissue itself.",
+      "name": "EATABLE WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Solid matter in forage excluding water content.",
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Nutrient component found in grass samples alongside dry matter percentages.",
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Mixture of different rye-grasses sown on a tilled hill pasture.",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Established pasture showing high dry matter content and preferred by cows over new swards.",
+      "name": "OLD PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Researcher who reported observations regarding cows grazing hill pastures and old pastures.",
+      "name": "W. ELLISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Researcher who explained that animals graze with discretion to balance 'eatable' water and dry matter.",
+      "name": "STAPLEDON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4785"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows graze on grass and evaluate its maturity, fibre content, and preference.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Cows estimate or react to fibre content in grass to increase rumination pleasure.",
+      "source": "COW",
+      "target": "FIBRE CONTENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "W. Ellison reported the experience and observations of cows grazing between a rye-grass mixture and an old pasture.",
+      "source": "W. ELLISON",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Cows spent more time grazing on the old pasture compared to the newly sown rye-grass mixture.",
+      "source": "COW",
+      "target": "OLD PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Cows seek a balanced ration regarding protein and eatable water from the forage.",
+      "source": "COW",
+      "target": "EATABLE WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Stapledon explains that animals graze with discretion to sense the need for a balance between eatable water and dry matter.",
+      "source": "STAPLEDON",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4785"
+    },
+    {
+      "description": "Rye-grass was sown as part of a mixture on a tilled hill pasture.",
+      "source": "RYE-GRASS",
+      "target": "OLD PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4785"
+    }
+  ]
+}

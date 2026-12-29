@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Colony Collapse Disorder, a phenomenon involving the massive die-off of honey bees",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "Insects critical for pollination and food production whose massive die-off has generated attention",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "The practice of raising bees, which is experiencing a renaissance and surge in membership",
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "Professionals who raise bees and manage colonies",
+      "name": "BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "Agricultural methods that avoid chemicals and petroleum-derived products in favor of sustainable practices",
+      "name": "ORGANIC METHODS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "A plant species mentioned in the poem at the end of the text",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "Synthetic substances and petroleum-derived products that are advised to be avoided",
+      "name": "CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3801"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "CCD represents a massive die-off and serious threat to honey bees",
+      "source": "CCD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "Beekeepers manage honey bee colonies and are impacted by CCD and pollination challenges",
+      "source": "BEEKEEPERS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "Beekeeping has experienced a renaissance driven by people wanting to help honey bees survive",
+      "source": "BEEKEEPING",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3801"
+    },
+    {
+      "description": "Organic methods are chosen to grow foods and avoid harmful chemicals",
+      "source": "ORGANIC METHODS",
+      "target": "CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3801"
+    }
+  ]
+}

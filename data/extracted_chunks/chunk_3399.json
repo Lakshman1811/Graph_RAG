@@ -1,0 +1,143 @@
+{
+  "entities": [
+    {
+      "name": "GRASSLAND",
+      "type": "CROP_LAND",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "SUBSOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "DRAINAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "COMPOST HEAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "OXYGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "CLOVERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "MR. SYKES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "MR. DELGADO",
+      "type": "PERSON",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "CHANTRY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "LITTLE ORE-HAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "MANURE HEAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "SHEET-COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3399"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUBSOILING",
+      "target": "OXYGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "source": "SUBSOILING",
+      "target": "DRAINAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "source": "OXYGEN",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "source": "MR. SYKES",
+      "target": "CHANTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "source": "MR. DELGADO",
+      "target": "LITTLE ORE-HAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "source": "MANURE HEAP",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3399"
+    },
+    {
+      "source": "SHEET-COMPOSTING",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3399"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK insect managed for honey and pollination, referred to as Apis mellifera in biological context in the text.",
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "name": "REVERSING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "name": "PROTEIN SUPPLEMENTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "name": "POWDERED POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3595"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "APIS MELLIFERA",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "source": "REVERSING",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "source": "POWDERED POLLEN",
+      "target": "PROTEIN SUPPLEMENTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3595"
+    },
+    {
+      "source": "HONEY",
+      "target": "PROTEIN SUPPLEMENTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3595"
+    }
+  ]
+}

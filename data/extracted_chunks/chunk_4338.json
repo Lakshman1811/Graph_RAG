@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "N-P-K",
+      "type": "CHEMICAL nutrient combination consisting of nitrogen, phosphorus, and potassium utilized in farming",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP commonly grown in rotation and supported by soil fertility and specific soil orders",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "SOYBEAN",
+      "type": "CROP typically part of crop rotations and grown in fertile soils such as mollisols",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP grown in fertile soils with high organic content",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "ULTISOLS",
+      "type": "SOIL ORDER southeastern weathered soils featuring subsurface clay that stores water and nutrients",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "MOLLISOLS",
+      "type": "SOIL ORDER primarily midwestern soils featuring a fertile surface layer of high organic content",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "ALFISOLS",
+      "type": "SOIL ORDER productive soils found in mideastern states requiring careful management",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "SANDY SOILS",
+      "type": "SOIL TYPE light soils consisting largely of sand particles that drain readily and have lower nutrient content",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "CLAY",
+      "type": "SOIL COMPONENT that stores water and nutrients for plants",
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT composed of dead and decaying plants and animals, providing fertility to the top layer of soil",
+      "source_chunk": "chunk_4338"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "N-P-K",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "source": "N-P-K",
+      "target": "SOYBEAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "source": "MOLLISOLS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "source": "MOLLISOLS",
+      "target": "SOYBEAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "source": "MOLLISOLS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4338"
+    },
+    {
+      "source": "ULTISOLS",
+      "target": "CLAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4338"
+    }
+  ]
+}

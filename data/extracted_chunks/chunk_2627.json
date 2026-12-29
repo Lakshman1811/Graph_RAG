@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "MAGNESIUM",
+      "type": "CHEMICALSAN ELEMENTAL NUTRIENT STUDIED IN RELATION TO GRASS TETANY AND BLOOD CONTENT IN ANIMALS",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "CALCIUM SALTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "MILK FEVER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "WEYBRIDGE VETERINARY RESEARCH LABORATORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "LEY FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "RUTH ALLCROFT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "name": "THE FARMERS WEEKLY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2627"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRASS TETANY",
+      "target": "MAGNESIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "source": "LEY FARMING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "source": "RUTH ALLCROFT",
+      "target": "WEYBRIDGE VETERINARY RESEARCH LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2627"
+    },
+    {
+      "source": "RUTH ALLCROFT",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2627"
+    }
+  ]
+}

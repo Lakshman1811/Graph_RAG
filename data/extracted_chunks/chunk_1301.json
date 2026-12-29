@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Farmer or agricultural practitioner who manages fields, rotates crops, and avoids commercial fertilizers.",
+      "name": "WILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Ancestors of Williams who passed down farming traditions and methods like crop rotation.",
+      "name": "FATHER AND GRANDFATHER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "An older farmer who failed to rotate his crops and experienced poor corn yields.",
+      "name": "OLDER FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "A cereal crop grown by Williams and discussed in relation to crop rotation and deep planting.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Animals allowed into the field by Williams to help manage residues, distinct from sheep or horses.",
+      "name": "CATTLE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Animals whose manure is avoided in active fields due to its high acidity.",
+      "name": "HORSE OR SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Manure from sheep that Williams uses exclusively for filling sinkholes underground.",
+      "name": "SHEEP MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "A brand of commercial fertilizer rejected by Williams.",
+      "name": "MIRACLE-GRO",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Any synthetic or commercial fertilizer not used by Williams based on ancestral tradition.",
+      "name": "COMMERCIAL FERTILIZER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "The practice of alternating crops to maintain land health, learned from her father and grandfather.",
+      "name": "CROP ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1301"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Williams learned traditional farming methods, including crop rotation, from her father and grandfather.",
+      "source": "WILLIAMS",
+      "target": "FATHER AND GRANDFATHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Williams practices crop rotation for her crops, a technique the older farmer failed to do, resulting in ruined land.",
+      "source": "OLDER FARMER",
+      "target": "CROP ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Williams avoids using commercial fertilizers like Miracle-Gro on her land.",
+      "source": "WILLIAMS",
+      "target": "COMMERCIAL FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Williams avoids Miracle-Gro as a commercial fertilizer alternative.",
+      "source": "WILLIAMS",
+      "target": "MIRACLE-GRO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Williams allows cattle into her fields but excludes horses and sheep because of their acidic manure.",
+      "source": "WILLIAMS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1301"
+    },
+    {
+      "description": "Sheep manure is used by Williams for filling sinkholes safely underground rather than on active crop fields due to its acidity.",
+      "source": "WILLIAMS",
+      "target": "SHEEP MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1301"
+    }
+  ]
+}

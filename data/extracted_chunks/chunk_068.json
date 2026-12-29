@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "CROP/INSECT vailable as livestock/insect concept in agriculture context",
+      "source_chunk": "chunk_068"
+    },
+    {
+      "name": "PERFUME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_068"
+    },
+    {
+      "name": "HAIR SPRAY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_068"
+    },
+    {
+      "name": "AFTER-SHAVE LOTION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_068"
+    },
+    {
+      "name": "GASOLINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_068"
+    },
+    {
+      "name": "BANANA",
+      "type": "CROP",
+      "source_chunk": "chunk_068"
+    },
+    {
+      "name": "WHITE SOCKS",
+      "type": "TECHNOLOGY or ATTIRE CONCEPT (or CONCEPT/ATTIRE -> mapped to CONCEPT or CROP/TECHNOLOGY/etc, let's use CONCEPT for clothing/attire items mentioned as best practice), let's use CONCEPT as general category for clothing/attire if no specific category fits well, or CONCEPT/ATTIRE. Let's use CONCEPT for clothing choices in beekeeping context based on schema guidelines (CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE). Let's use CONCEPT for WHITE SOCKS and DARK SOCKS and RED COLOR and PETROLEUM PRODUCTS and SHINY OBJECTS and NEUTRAL FABRICS/COLORS.",
+      "source_chunk": "chunk_068"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PERFUME",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_068"
+    },
+    {
+      "source": "HAIR SPRAY",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_068"
+    },
+    {
+      "source": "AFTER-SHAVE LOTION",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_068"
+    },
+    {
+      "source": "GASOLINE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_068"
+    },
+    {
+      "source": "BANANA",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_068"
+    }
+  ]
+}

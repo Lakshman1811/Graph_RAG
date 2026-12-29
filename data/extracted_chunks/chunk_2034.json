@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Venues where consumers buy food locally and interact directly with producers",
+      "name": "FARMERS' MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Alternative cooperative food distribution arrangements that foster repeated community encounters",
+      "name": "COOPERATIVE ARRANGEMENTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "A mindset and philosophical framework emphasizing local food systems, land stewardship, and moral character",
+      "name": "AGRARIAN MINDSET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Environmental and ecological factors including soil, water, and climate that shape agricultural practices",
+      "name": "GEOGRAPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Academic or intellectual domain concerning the moral significance and philosophy of agriculture",
+      "name": "PHILOSOPHY OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Critic and scholar mentioned as addressing the human practices that safeguard fertility and genetic diversity",
+      "name": "SHIVA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Ancient poet who authored 'Works and Days' containing warnings for neglecting farms",
+      "name": "HESIOD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Ancient poem by Hesiod full of warnings for fools who neglect their farms",
+      "name": "WORKS AND DAYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Economic systems contrasted with agrarian practices for paying too little heed to fertility and human practices",
+      "name": "INDUSTRIAL SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2034"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shiva critiques industrial systems for paying too little heed to human practices that safeguard fertility and genetic diversity",
+      "source": "SHIVA",
+      "target": "INDUSTRIAL SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Hesiod authored the poem Works and Days, which is consistent with the agrarian mentality and contains warnings for neglecting farms",
+      "source": "HESIOD",
+      "target": "WORKS AND DAYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2034"
+    },
+    {
+      "description": "Farmers' markets and cooperative arrangements serve as the localized venues where consumers build bonds and encounter food producers repeatedly",
+      "source": "FARMERS' MARKETS",
+      "target": "COOPERATIVE ARRANGEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2034"
+    }
+  ]
+}

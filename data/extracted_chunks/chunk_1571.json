@@ -1,0 +1,157 @@
+{
+  "entities": [
+    {
+      "description": "Geographical region mentioned regarding the demand and production of agricultural commodities",
+      "name": "MIDDLE EAST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Region whose agricultural consumption and export status are compared with the Middle East",
+      "name": "EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Region referenced regarding global agricultural trade and export trends",
+      "name": "SOUTHEAST ASIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Region referenced regarding agricultural exports and market integration",
+      "name": "LATIN AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "The country whose bulk food needs might be met by the industrial vision of agriculture",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Agricultural model prioritizing industrial efficiency and large-scale bulk food production",
+      "name": "INDUSTRIAL VISION OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Goal and model for maintaining a lasting and balanced agricultural and food system",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Traditional farming model often associated with environmental quality and social values",
+      "name": "FAMILY FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Author of 'The Grapes of Wrath' who used character studies to explore the moral significance of land",
+      "name": "JOHN STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Famous novel by John Steinbeck depicting the struggles of refugees from family farms during the Depression",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Period of severe economic hardship that serves as the backdrop for the novel's events",
+      "name": "GREAT DEPRESSION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Liberal activist and commentator who documented the conditions facing agricultural refugees",
+      "name": "CAREY MCWILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Fictional family in Steinbeck's novel encountering obstacles as refugees from family farms",
+      "name": "JOAD FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "State where the Joad family and other refugees encountered real-world agricultural and labor obstacles",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "State from which many agricultural refugees departed during the Depression years",
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Book by Carey McWilliams documenting agricultural labor and refugee conditions",
+      "name": "FACTORIES IN THE FIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Book by Carey McWilliams examining land issues and rural conditions",
+      "name": "ILL FARES THE LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1571"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Steinbeck authored the novel 'The Grapes of Wrath' which explores the moral significance of land and agricultural crises",
+      "source": "JOHN STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "The Joad family is the central fictional representation of refugees from family farms in 'The Grapes of Wrath'",
+      "source": "THE GRAPES OF WRATH",
+      "target": "JOAD FAMILY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Carey McWilliams documented the real-world conditions of agricultural refugees that parallel the fictional journey of the Joad family to California",
+      "source": "CAREY MCWILLIAMS",
+      "target": "JOAD FAMILY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Carey McWilliams authored 'Factories in the Field', documenting agricultural labor conditions in places like California",
+      "source": "CAREY MCWILLIAMS",
+      "target": "FACTORIES IN THE FIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "Carey McWilliams authored 'Ill Fares the Land' to examine rural conditions and land ownership issues",
+      "source": "CAREY MCWILLIAMS",
+      "target": "ILL FARES THE LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "The Joad family traveled from Oklahoma to California, facing severe obstacles during the Great Depression",
+      "source": "OKLAHOMA",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1571"
+    },
+    {
+      "description": "The events of the Great Depression directly impacted the Joad family and shaped the narrative of 'The Grapes of Wrath'",
+      "source": "GREAT DEPRESSION",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1571"
+    }
+  ]
+}

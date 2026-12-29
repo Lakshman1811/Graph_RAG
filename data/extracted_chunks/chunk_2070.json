@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances applied in farming that can cause harmful off-farm environmental effects",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2070"
+    },
+    {
+      "description": "Substances used in agriculture known to have harmful off-farm effects and environmental impact",
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2070"
+    },
+    {
+      "description": "An approach to farming characterized by industrial organization, regulations, and capability to respond to environmental concerns",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2070"
+    },
+    {
+      "description": "Costs and benefits not reflected in standard decision-making processes, often impacting the environment or future generations",
+      "name": "EXTERNALITIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2070"
+    },
+    {
+      "description": "The goal of environmental responsiveness and long-term viability associated with modern and industrial agricultural practices",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2070"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Pesticides are production technologies in agriculture that are recognized to have harmful off-farm effects on the environment",
+      "source": "PESTICIDES",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2070"
+    },
+    {
+      "description": "Fertilizers are production technologies used in agriculture that cause harmful off-farm effects",
+      "source": "FERTILIZERS",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2070"
+    },
+    {
+      "description": "Externalities represent uncounted costs and benefits that agricultural systems impose on the environment, necessitating regulatory and market reforms",
+      "source": "EXTERNALITIES",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2070"
+    },
+    {
+      "description": "The environmental responsiveness of industrial agriculture is particularly important to the overarching concept of sustainability",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2070"
+    }
+  ]
+}

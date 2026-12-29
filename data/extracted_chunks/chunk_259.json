@@ -1,0 +1,159 @@
+{
+  "entities": [
+    {
+      "description": "An online presence used to showcase farm products and services",
+      "name": "WEB PAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Sales conducted via the internet or digital catalogs",
+      "name": "ON-LINE CATALOG SALES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Agritourism activity involving recreational hunting for a fee",
+      "name": "FEE HUNTING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Agritourism activity involving recreational fishing",
+      "name": "FISHING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Lodging service provided on the farm for visitors",
+      "name": "BED-AND-BREAKFAST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "An interactive farm attraction featuring animals for visitors",
+      "name": "PETTING ZOO",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Food service establishment located on the farm",
+      "name": "RESTAURANT OR CAFÉ",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Retail shop featuring local or regional art and crafts",
+      "name": "CRAFT SHOP OR ART GALLERY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Children's play area featuring mazes made from hay bales",
+      "name": "HAY-BALE MAZES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Farm animals that may be affected by events like balloon races",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Educational or promotional event hosted on the farm for the local community",
+      "name": "FARM DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Educational event showcasing profitable farming methods to other farmers",
+      "name": "FIELD DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Educational or instructional session where participants pay to attend",
+      "name": "VALUE-ADDED WORKSHOP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Facility on the farm used for processing or food production, rentable to others",
+      "name": "FARM KITCHEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Entrepreneurs focused on value-added agricultural products",
+      "name": "AGRIPRENEURS",
+      "type": "PERSON",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Educational institutions organizing tours to the farm",
+      "name": "SCHOOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Facilities organizing visits and tours to the farm for elderly groups",
+      "name": "SENIOR CITIZENS' HOMES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Companies organizing tours and travel logistics to the farm",
+      "name": "TRAVEL AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Seasonal recreational activity involving rides on horse- or tractor-drawn wagons",
+      "name": "HAYRIDES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Seasonal evening gathering around a controlled outdoor fire",
+      "name": "BONFIRES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Special promotional day hosted in cooperation with elementary schools",
+      "name": "SCHOOL DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Agricultural crop used for seasonal decorations and contests",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_259"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agripreneurs can rent the farm kitchen to produce value-added goods",
+      "source": "FARM KITCHEN",
+      "target": "AGRIPRENEURS",
+      "weight": 1.0,
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "Schools organize tours for students to visit the farm",
+      "source": "SCHOOLS",
+      "target": "WEB PAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_259"
+    },
+    {
+      "description": "School Day events utilize pumpkins as free giveaways for children",
+      "source": "SCHOOL DAY",
+      "target": "PUMPKIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_259"
+    }
+  ]
+}

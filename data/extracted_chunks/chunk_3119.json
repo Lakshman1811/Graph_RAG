@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "CO-PACKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "PRIVATE LABEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "FARM STORES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "COST OF PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "DIRECT COST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "OVERHEAD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "ENTERPRISE BUDGETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "SUPERMARKETS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "WAL-MART",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "name": "CERTIFIED-ORGANIC PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3119"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMER",
+      "target": "CO-PACKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "FARMER",
+      "target": "PRIVATE LABEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "PRIVATE LABEL",
+      "target": "FARM STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "PRIVATE LABEL",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "FARMER",
+      "target": "COST OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "COST OF PRODUCTION",
+      "target": "DIRECT COST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "COST OF PRODUCTION",
+      "target": "OVERHEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "ENTERPRISE BUDGETS",
+      "target": "COST OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "OKLAHOMA",
+      "target": "CERTIFIED-ORGANIC PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "CERTIFIED-ORGANIC PRODUCE",
+      "target": "SUPERMARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    },
+    {
+      "source": "CERTIFIED-ORGANIC PRODUCE",
+      "target": "WAL-MART",
+      "weight": 1.0,
+      "source_chunk": "chunk_3119"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "entities": [
+    {
+      "description": "Natural wax produced by honey bees, used in foundations, candles, cosmetics, and polishes",
+      "name": "BEESWAX",
+      "type": "CROP",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Collective term for health treatments involving bee hive products",
+      "name": "APITHERAPY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Organization in the United States dedicated to advancing apitherapy",
+      "name": "AMERICAN APITHERAPY SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Location in Vermont associated with the American Apitherapy Society",
+      "name": "NORTH HARTLAND, VT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Sweet food made by bees, a product of the hive",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Person who manages and keeps bees",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Pollen collected from hives, used as bee feed or human health supplement",
+      "name": "POLLEN",
+      "type": "CROP",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Insects that produce honey, beeswax, and collect pollen",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "CAPPINGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "SCRAPINGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "BROOD COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "CANDLES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "COSMETICS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "SALVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "WOOD AND METAL POLISHES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_115"
+    },
+    {
+      "name": "HEALTH FOOD SUPPLEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_115"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The American Apitherapy Society exists to further the work and study of apitherapy",
+      "source": "AMERICAN APITHERAPY SOCIETY",
+      "target": "APITHERAPY",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "The American Apitherapy Society is located in North Hartland, VT",
+      "source": "AMERICAN APITHERAPY SOCIETY",
+      "target": "NORTH HARTLAND, VT",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Apitherapy covers health treatments involving hive products including honey",
+      "source": "APITHERAPY",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Beekeepers tend to accumulate significant quantities of beeswax from their hives",
+      "source": "BEEKEEPER",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Beekeepers often collect pollen at the hive to feed back to bees or sell",
+      "source": "BEEKEEPER",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "description": "Bees produce beeswax and pollen which are managed by beekeepers",
+      "source": "BEES",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "BEESWAX",
+      "target": "CANDLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "BEESWAX",
+      "target": "COSMETICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "BEESWAX",
+      "target": "SALVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "BEESWAX",
+      "target": "WOOD AND METAL POLISHES",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "CAPPINGS",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "SCRAPINGS",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "BROOD COMB",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "POLLEN",
+      "target": "HEALTH FOOD SUPPLEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "POLLEN",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    },
+    {
+      "source": "APITHERAPY",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_115"
+    }
+  ]
+}

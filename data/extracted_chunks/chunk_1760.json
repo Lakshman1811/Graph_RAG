@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure whose political ideas and agrarian ideals are discussed in relation to democracy and farming",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "Political thinker whose approach to politics emphasizes rural autochthony",
+      "name": "INGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "Literary work authored by the text writer concerning the agrarian tradition and efficiency",
+      "name": "THE SPIRIT OF THE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "Political system and ideology committed to liberal political ideals combined with agrarian ideals",
+      "name": "JEFFERSONIAN DEMOCRACY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "Author who researched harvest gypsies and wrote a famous novel",
+      "name": "STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "Literary work by Steinbeck that touches on themes of place and solidarities of the soil",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1760"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jefferson's political ideas are contrasted with Inge's emphasis on rural autochthony",
+      "source": "JEFFERSON",
+      "target": "INGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "The author discusses the ideal of efficiency as a great legacy of the agrarian tradition within this book",
+      "source": "THE SPIRIT OF THE SOIL",
+      "target": "JEFFERSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "Jeffersonian democracy is described as taking Jefferson's agrarian ideals seriously",
+      "source": "JEFFERSONIAN DEMOCRACY",
+      "target": "JEFFERSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1760"
+    },
+    {
+      "description": "Steinbeck researched harvest gypsies while writing this book",
+      "source": "STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1760"
+    }
+  ]
+}

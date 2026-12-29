@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "description": "The practice of selling farm products directly to consumers to improve profit margins",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "A fruit crop that thrives in acid soil",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Legume crops that prefer sweeter soils",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Legume crops that prefer sweeter soils",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Fruit crops in high demand due to superior flavor",
+      "name": "HEIRLOOM APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Irrigation method utilizing flooding techniques for crops",
+      "name": "FLOOD IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Irrigation technology using hoses to soak soil",
+      "name": "SOAKER HOSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Precise irrigation method delivering water directly to plant roots",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Irrigation technology using sprinklers",
+      "name": "SPRINKLERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Department providing permits or releases for raising animals like deer",
+      "name": "CONSERVATION DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1907"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Clover is a type of legume that prefers sweeter soils similar to alfalfa",
+      "source": "CLOVER",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1907"
+    },
+    {
+      "description": "Direct marketing is recommended to improve the profit margin of the agricultural operation",
+      "source": "DIRECT MARKETING",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1907"
+    }
+  ]
+}

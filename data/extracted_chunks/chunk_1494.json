@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "name": "AGRARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1494"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1494"
+    },
+    {
+      "name": "MERRIAM-WEBSTER'S DICTIONARY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1494"
+    },
+    {
+      "name": "WIKIPEDIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1494"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MERRIAM-WEBSTER'S DICTIONARY",
+      "target": "AGRARIANISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1494"
+    },
+    {
+      "source": "WIKIPEDIA",
+      "target": "AGRARIANISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1494"
+    },
+    {
+      "source": "AGRARIANISM",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1494"
+    }
+  ]
+}

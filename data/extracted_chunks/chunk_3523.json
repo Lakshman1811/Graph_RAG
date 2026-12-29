@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "CHEMICAL TREATMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "ORGANIC APPROACHES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "GOLDENROD",
+      "type": "CROP",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "name": "BEEKEEPING INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3523"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITES",
+      "target": "CHEMICAL TREATMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "source": "VERMONT",
+      "target": "GOLDENROD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "source": "CLOVER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "source": "ALFALFA",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3523"
+    },
+    {
+      "source": "GOLDENROD",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3523"
+    }
+  ]
+}

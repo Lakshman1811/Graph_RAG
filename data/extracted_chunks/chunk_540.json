@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "JACKSON",
+      "type": "PERSON\", \"description\": \"A speaker and organizer discussing farm tours, local food, and educational experiences for both children and adults",
+      "source_chunk": "chunk_540"
+    },
+    {
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION\", \"description\": \"An organization (ASAP) that works to expand local food systems and farmer access to school markets",
+      "source_chunk": "chunk_540"
+    },
+    {
+      "name": "CAROLINA PRODUCE",
+      "type": "ORGANIZATION\", \"description\": \"A local distributor that delivers to schools and collaborates with ASAP to supply local food\"",
+      "source_chunk": "chunk_540"
+    },
+    {
+      "name": "ABERNETHY",
+      "type": "LOCATION\", \"description\": \"A school or district location working on fresh food initiatives and serving as a pilot kitchen\"",
+      "source_chunk": "chunk_540"
+    },
+    {
+      "name": "HARVEST OF THE MONTH",
+      "type": "CONCEPT\", \"description\": \"A school program that incorporates a particular local fruit or vegetable into classroom curricula and school lunches\"",
+      "source_chunk": "chunk_540"
+    },
+    {
+      "name": "PEAR",
+      "type": "CROP\", \"description\": \"The featured Harvest of the Month fruit used for classroom sampling and school lunches\"",
+      "source_chunk": "chunk_540"
+    },
+    {
+      "name": "FRESH FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_540"
+    },
+    {
+      "name": "SCHOOL MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_540"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "CAROLINA PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_540"
+    },
+    {
+      "source": "HARVEST OF THE MONTH",
+      "target": "PEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_540"
+    },
+    {
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "JACKSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_540"
+    },
+    {
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "SCHOOL MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_540"
+    }
+  ]
+}

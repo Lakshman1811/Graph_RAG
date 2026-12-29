@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP_ANIMAL or LIVESTOCK (or simply CROP/ANIMAL contextually, standard LIVESTOCK or ANIMAL if allowed, let's use CROP-equivalent category or CONCEPT/ANIMAL, let's use LIVESTOCK or ANIMAL as conceptually fits, wait, schema suggests 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. I will use CONCEPT or LIVESTOCK - wait, let's use LIVESTOCK or CONCEPT, let's use CONCEPT for animal/livestock categories if not listed, or just standard type CATEGORY like ANIMAL/LIVESTOCK, but let's stick to CROP or CONCEPT or PERSON etc. Wait, the prompt says 'like CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. Let's use LIVESTOCK or ANIMAL directly or CONCEPT). Let's use ANIMAL for cows and cattle if needed, or CONCEPT. Let's use ANIMAL.",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Researcher who studied quantities of dry matter absorbed by cows and whose French translation was published in Annales de l'Institut de la Recherche Agronomique.",
+      "name": "FISSMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Researcher who studied the quantities of grass harvested by cattle, collaborating with Kennedy at Cornell.",
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Collaborator of Johnstone-Wallace who measured grass harvested by cattle at Cornell in 1942.",
+      "name": "KENNEDY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Institution where Johnstone-Wallace and Kennedy obtained figures on grass harvesting by cattle in 1942.",
+      "name": "CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Author or researcher referencing studies on cattle nutrition, dry matter, and feed tables.",
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Agricultural researcher mentioned alongside Morrison regarding livestock feed and dry matter quantities.",
+      "name": "ARMSBY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Agricultural researcher mentioned regarding livestock feed quantities.",
+      "name": "MORRISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Plant matter consumed by cattle, measured in fresh and dry forms under various pasture conditions.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "The portion of grass remaining after moisture is removed, heavily analyzed in cattle nutrition studies.",
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2578"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fissmer conducted a study on the quantities of dry matter absorbed by cows.",
+      "source": "FISSMER",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Johnstone-Wallace studied the quantities of grass harvested by cows and cattle.",
+      "source": "JOHNSTONE-WALLACE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Johnstone-Wallace and Kennedy collaborated on measuring grass harvested by cattle at Cornell.",
+      "source": "JOHNSTONE-WALLACE",
+      "target": "KENNEDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Johnstone-Wallace and Kennedy conducted research at Cornell in 1942.",
+      "source": "JOHNSTONE-WALLACE",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Kennedy collaborated with Johnstone-Wallace at Cornell.",
+      "source": "KENNEDY",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2578"
+    },
+    {
+      "description": "Cows consume grass and dry matter while grazing on pastures.",
+      "source": "GRASS",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2578"
+    }
+  ]
+}

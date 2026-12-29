@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "MICE",
+      "type": "ORGANISM / PESTS in text context description refers to pests that invade beehives during cold weather and damage combs and wooden parts.",
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP / INSECT",
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY / EQUIPMENT",
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "name": "WAX COMB",
+      "type": "TECHNOLOGY / EQUIPMENT",
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "name": "HARDWARE CLOTH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "name": "MOUSE GUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3747"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MICE",
+      "target": "WAX COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "source": "MICE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "source": "HARDWARE CLOTH",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3747"
+    },
+    {
+      "source": "MOUSE GUARD",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3747"
+    }
+  ]
+}

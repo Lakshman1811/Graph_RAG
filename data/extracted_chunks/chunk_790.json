@@ -1,0 +1,53 @@
+{
+  "entities": [
+    {
+      "name": "GREEN GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_790"
+    },
+    {
+      "name": "LINEHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_790"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_790"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_790"
+    },
+    {
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_790"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_790"
+    },
+    {
+      "name": "GRASS PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_790"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LINEHAN",
+      "target": "GREEN GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_790"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_790"
+    }
+  ]
+}

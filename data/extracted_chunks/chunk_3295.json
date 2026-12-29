@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "NORTH TEMPERATE ZONE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Geographical region where soils often suffer from poor soil aeration and alkali patches.",
+      "name": "NORTHERN INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Plain region in northern India featuring naturally impermeable soils and alkali conditions.",
+      "name": "TISAR PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Agricultural regions where loosely controlled perennial irrigation is causing the slow destruction of the living soil.",
+      "name": "CANAL COLONIES OF INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Agricultural practice of breaking up the subsoil to improve drainage and aeration.",
+      "name": "SUB-SOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Water management practice that can cause anaerobic changes and destroy soil structure when used excessively.",
+      "name": "IRRIGATION WATER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Chemical compound produced by soil organisms reducing sulphur compounds in poorly aerated soils.",
+      "name": "SULPHURETTED HYDROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Microscopic life forms in the soil that reduce sulphur-containing compounds under anaerobic conditions.",
+      "name": "SOIL ORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Critical factor in soil health that, when poor, leads to anaerobic states and requires improvement via drainage or sub-soiling.",
+      "name": "SOIL AERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Problematic soil condition characterized by impermeability, destruction of soil structure, and specific marking patterns.",
+      "name": "ALKALI CONDITION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3295"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Soils in the north temperate zone often suffer from poor soil aeration.",
+      "source": "NORTH TEMPERATE ZONE",
+      "target": "SOIL AERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Sub-soiling is used as a technique to improve soil conditions and aeration in various areas.",
+      "source": "SUB-SOILING",
+      "target": "SOIL AERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Tisar plains in northern India occur naturally and feature impermeable soils and alkali conditions.",
+      "source": "TISAR PLAINS",
+      "target": "NORTHERN INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "The Canal Colonies of India experience the slow destruction of living soil due to loosely controlled irrigation water.",
+      "source": "CANAL COLONIES OF INDIA",
+      "target": "IRRIGATION WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Excessive use of irrigation water destroys soil binding matter and leads to anaerobic changes.",
+      "source": "IRRIGATION WATER",
+      "target": "ALKALI CONDITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3295"
+    },
+    {
+      "description": "Soil organisms in poorly aerated soils reduce compounds containing sulphur to sulphuretted hydrogen.",
+      "source": "SOIL ORGANISMS",
+      "target": "SULPHURETTED HYDROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3295"
+    }
+  ]
+}

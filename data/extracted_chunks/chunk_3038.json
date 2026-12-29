@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "description": "City in Michigan where agricultural produce like lettuce is displayed at farmers markets",
+      "name": "GRAND RAPIDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Country known for flying in radicchio",
+      "name": "ITALY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Leafy vegetable known for its bitter taste and brilliant deep red color with white veins",
+      "name": "RADICCHIO",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Root vegetable mentioned alongside radicchio",
+      "name": "RADISHES",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Cool-season crop that can be grown from transplants and is attractive to flea beetles",
+      "name": "BABY BOK CHOY",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Pests that frequently attack baby bok choy plants",
+      "name": "FLEA BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Protective agricultural technology used to shield plants from pests like flea beetles",
+      "name": "ROW COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Salad green packed by the bunch or in loose produce bags",
+      "name": "ARUGULA",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Salad green packed by the bunch",
+      "name": "KYONA MIZUNA",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Leafy green ready in three to four weeks",
+      "name": "RED MUSTARD",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Salad green also known as corn salad, grown in rows and great to overwinter",
+      "name": "MACHE",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Salad green that can be broadcast and harvested with scissors",
+      "name": "GARDEN CRESS",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Region where mache is widely available in clamshells",
+      "name": "EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Country where high-end chefs are adopting mache",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "High-dollar crops for people who can find them",
+      "name": "CULINARY HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3038"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Baby bok choy is attractive to flea beetles, necessitating the use of row covers",
+      "source": "BABY BOK CHOY",
+      "target": "FLEA BEETLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Row covers are used to protect baby bok choy from pests like flea beetles",
+      "source": "ROW COVER",
+      "target": "BABY BOK CHOY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Mache is popular and widely available in clamshells in Europe",
+      "source": "MACHE",
+      "target": "EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Mache is catching on with high-end chefs in the United States",
+      "source": "MACHE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3038"
+    },
+    {
+      "description": "Radicchio is sometimes flown in from Italy",
+      "source": "RADICCHIO",
+      "target": "ITALY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3038"
+    }
+  ]
+}

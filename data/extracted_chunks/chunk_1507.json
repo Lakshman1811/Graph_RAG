@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "name": "ENVIRONMENTAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "name": "YALE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "name": "SCHOOL OF FORESTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1507"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ALDO LEOPOLD",
+      "target": "ENVIRONMENTAL ETHICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "source": "ALDO LEOPOLD",
+      "target": "YALE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "source": "AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1507"
+    },
+    {
+      "source": "ENVIRONMENTAL ETHICS",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1507"
+    }
+  ]
+}

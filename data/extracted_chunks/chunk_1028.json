@@ -1,0 +1,112 @@
+{
+  "entities": [
+    {
+      "name": "BEET",
+      "type": "CROPTENTACLE_PLACEHOLDER_CROP",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "ARABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "SEMI-RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "IMPROVED RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "DR. SCHÜTZHOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "DOG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "STRIP GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1028"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DR. SCHÜTZHOLD",
+      "target": "IMPROVED RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "source": "IMPROVED RATIONAL GRAZING",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "source": "DOG",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "STRIP GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1028"
+    },
+    {
+      "source": "JAMES ANDERSON",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1028"
+    }
+  ]
+}

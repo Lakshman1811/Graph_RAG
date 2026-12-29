@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Leguminous plants that fix nitrogen in the soil and are used as forage crops.",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Essential chemical element put back into the soil by legumes and crop rotation.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Agricultural practice of growing a series of different types of crops in the same area across sequential seasons.",
+      "name": "CROP ROTATION",
+      "type": "PRACTICE",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Crop type mentioned as part of short-term rotation examples.",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Crop type overseeded in spring with wheat in short-term rotation examples.",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Organic matter used as fertilizer and soil conditioner in farming practices.",
+      "name": "FARM MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Author of 'Soils and Men' from the USDA Yearbook of Agriculture.",
+      "name": "CLYDE E. LEIGHTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Crop type mentioned as an example in crop rotation sequences.",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Crop type mentioned as an example following soybeans in rotation sequences.",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4344"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Legumes are plants that fix nitrogen in the soil.",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Crop rotation puts nitrogen back in the soil primarily through forage crops like legumes.",
+      "source": "CROP ROTATION",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Crop rotation utilizes legumes as immature forage crops to build organic matter and nitrogen.",
+      "source": "CROP ROTATION",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Short-term rotation includes fall-planted wheat overseeded with red clover.",
+      "source": "CROP ROTATION",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4344"
+    },
+    {
+      "description": "Red clover is used in short-term rotation alongside wheat.",
+      "source": "WHEAT",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4344"
+    }
+  ]
+}

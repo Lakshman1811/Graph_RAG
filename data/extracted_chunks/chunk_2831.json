@@ -1,0 +1,169 @@
+{
+  "entities": [
+    {
+      "description": "Family of bees including about 3500 North American species",
+      "name": "APIDAE",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Genus of honey bees containing six species worldwide",
+      "name": "APIS",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The European or Western honey bee, the sole species in the Western Hemisphere",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Race of Apis mellifera originating from the Italian peninsula",
+      "name": "ITALIAN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Race of Apis mellifera known as Apis mellifera carnica",
+      "name": "CARNIOLAN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Race of Apis mellifera known as Apis mellifera caucasica",
+      "name": "CAUCASIAN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Race of Apis mellifera known as Apis mellifera scutellata",
+      "name": "AFRICANIZED BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Hybrid bee derived from Caucasian and Carniolan stock",
+      "name": "MIDNITE HYBRID",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Hybrid bee originating from Italian stock",
+      "name": "STARLINE HYBRID",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Cross of the Starline and Midnite hybrid lines",
+      "name": "DOUBLE HYBRID",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Hybrid bee developed by Brother Adam from British black bees and Italian bees",
+      "name": "BUCKFAST BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Native British black bees used in developing the Buckfast hybrid",
+      "name": "APIS MELLIFERA MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_2831"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Apis is a genus belonging to the Apidae family",
+      "source": "APIDAE",
+      "target": "APIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "Apis mellifera is a species within the genus Apis",
+      "source": "APIS",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Italian bee is a recognized race of the species Apis mellifera",
+      "source": "APIS MELLIFERA",
+      "target": "ITALIAN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Carniolan bee is a recognized race of the species Apis mellifera",
+      "source": "APIS MELLIFERA",
+      "target": "CARNIOLAN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Caucasian bee is a recognized race of the species Apis mellifera",
+      "source": "APIS MELLIFERA",
+      "target": "CAUCASIAN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Africanized bee is a recognized race of the species Apis mellifera",
+      "source": "APIS MELLIFERA",
+      "target": "AFRICANIZED BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Midnite hybrid is derived by crossbreeding Caucasian and Carniolan stock",
+      "source": "CAUCASIAN BEE",
+      "target": "MIDNITE HYBRID",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Midnite hybrid is derived by crossbreeding Caucasian and Carniolan stock",
+      "source": "CARNIOLAN BEE",
+      "target": "MIDNITE HYBRID",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Starline hybrid comes from Italian stock",
+      "source": "ITALIAN BEE",
+      "target": "STARLINE HYBRID",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Double Hybrid is created by crossing the Starline and Midnite lines",
+      "source": "STARLINE HYBRID",
+      "target": "DOUBLE HYBRID",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Double Hybrid is created by crossing the Starline and Midnite lines",
+      "source": "MIDNITE HYBRID",
+      "target": "DOUBLE HYBRID",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Buckfast hybrid is derived from a cross of native British black bees and Italian bees",
+      "source": "APIS MELLIFERA MELLIFERA",
+      "target": "BUCKFAST BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    },
+    {
+      "description": "The Buckfast hybrid uses Italian bees in its lineage",
+      "source": "ITALIAN BEE",
+      "target": "BUCKFAST BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2831"
+    }
+  ]
+}

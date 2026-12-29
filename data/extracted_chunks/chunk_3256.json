@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "MALNUTRITION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "CROP DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "CHINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "SOUTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "MACHINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3256"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SOIL",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "source": "SOIL",
+      "target": "MALNUTRITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "source": "AGRICULTURE",
+      "target": "EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "source": "AGRICULTURE",
+      "target": "CHINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "source": "AGRICULTURE",
+      "target": "NORTH AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "source": "MACHINE",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3256"
+    },
+    {
+      "source": "COMBINE",
+      "target": "MACHINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3256"
+    }
+  ]
+}

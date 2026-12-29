@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "The foundational crops of human diet providing calories and nutrition",
+      "name": "GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "The Southern Willamette Valley Bean and Grain Project working to build a local food system in Oregon",
+      "name": "SOUTHERN WILLAMETTE VALLEY BEAN AND GRAIN PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Geographical region in Oregon where the Bean and Grain Project operates and grass seed is dominant",
+      "name": "WILLAMETTE VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Dominant crop currently grown by acreage in the Willamette Valley",
+      "name": "GRASS SEED",
+      "type": "CROP",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Founder of the Bean and Grain Project",
+      "name": "HARRY MACCORMACK",
+      "type": "PERSON",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Project leader for the Bean and Grain Project who advocates for local food crops",
+      "name": "DAN ARMSTRONG",
+      "type": "PERSON",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Cereal grain suggested as a substitute for grass seed in the Willamette Valley",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Group of cereal grains including wheat, maize, oats, barley, rice, rye, triticale, and millet",
+      "name": "CEREAL GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Farmer-grown organization in Vermont working with the University of Vermont to raise awareness about local grain heritage",
+      "name": "NORTHERN GRAIN GROWERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Academic institution working with the Northern Grain Growers Association",
+      "name": "UNIVERSITY OF VERMONT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Consortium of heritage wheat teams across four states helping to raise awareness about local grain heritage",
+      "name": "NORTHEAST ORGANIC WHEAT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Project working to close the distance between the baker and the farmer for organic bread flour",
+      "name": "NORTH CAROLINA ORGANIC BREAD FLOUR PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4216"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Southern Willamette Valley Bean and Grain Project operates in the Willamette Valley to build a local food system",
+      "source": "SOUTHERN WILLAMETTE VALLEY BEAN AND GRAIN PROJECT",
+      "target": "WILLAMETTE VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Harry MacCormack founded the Bean and Grain Project",
+      "source": "HARRY MACCORMACK",
+      "target": "SOUTHERN WILLAMETTE VALLEY BEAN AND GRAIN PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Dan Armstrong is a project leader for the Bean and Grain Project",
+      "source": "DAN ARMSTRONG",
+      "target": "SOUTHERN WILLAMETTE VALLEY BEAN AND GRAIN PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Wheat is proposed by project members as a viable edible alternative to grass seed in the Willamette Valley",
+      "source": "WHEAT",
+      "target": "GRASS SEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "Wheat is categorized as a type of cereal grain",
+      "source": "WHEAT",
+      "target": "CEREAL GRAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4216"
+    },
+    {
+      "description": "The Northern Grain Growers Association works collaboratively with the University of Vermont",
+      "source": "NORTHERN GRAIN GROWERS ASSOCIATION",
+      "target": "UNIVERSITY OF VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4216"
+    }
+  ]
+}

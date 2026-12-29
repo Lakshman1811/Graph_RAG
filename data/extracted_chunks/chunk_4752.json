@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Professor who perfected a device for recording the movements of a cow's jaws",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "Researcher associated with studies on grazing time alongside Johnstone-Wallace",
+      "name": "KENNEDY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "Research station in England where observations on grass harvesting were made in May 1949",
+      "name": "GRASSLAND RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "Location in England where the Grassland Research Station is situated",
+      "name": "STRATFORD-ON-AVON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "Animal research station in New Zealand where a study on grazing times with monozygotic twins was conducted",
+      "name": "RUAKURA ANIMAL RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "Country where the Ruakura Animal Research Station is located",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "Researcher who provided Table 26 illustrating harvesting times",
+      "name": "TRIBE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4752"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Johnstone-Wallace perfected a device for recording jaw movements used in cow studies",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "KENNEDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "Observations were made at the Grassland Research Station located in Stratford-on-Avon",
+      "source": "GRASSLAND RESEARCH STATION",
+      "target": "STRATFORD-ON-AVON",
+      "weight": 1.0,
+      "source_chunk": "chunk_4752"
+    },
+    {
+      "description": "A study of grazing times was conducted at the Ruakura Animal Research Station in New Zealand",
+      "source": "RUAKURA ANIMAL RESEARCH STATION",
+      "target": "NEW ZEALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4752"
+    }
+  ]
+}

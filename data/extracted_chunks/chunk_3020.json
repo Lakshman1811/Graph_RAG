@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "A retail establishment that sells food and household goods, serving as a potential sales outlet for local growers.",
+      "name": "SUPERMARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Retail venue where farmers sell produce directly to consumers, often associated with expectations of lower prices.",
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Insurance policy protecting against claims of injury or property damage related to products sold.",
+      "name": "PRODUCT LIABILITY INSURANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Certification standard often required by supermarkets to ensure food safety and agricultural best practices.",
+      "name": "GOOD AGRICULTURAL PRACTICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Root vegetable commonly sold in bunches with tops attached according to grading standards.",
+      "name": "BEETS",
+      "type": "CROP",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Root vegetable used as an example of determining bunch sizes through observation.",
+      "name": "RADISHES",
+      "type": "CROP",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Allium vegetable used as an example for evaluating bunch sizes and weights.",
+      "name": "GREEN ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Leafy green vegetable observed for consistency in bunching and weight.",
+      "name": "SPINACH",
+      "type": "CROP",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Retail stores focusing on natural and organic foods, featuring large produce departments.",
+      "name": "NATURAL FOODS STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Agricultural producers operating on a limited scale, who may sell at farmers markets or to wholesale outlets.",
+      "name": "SMALL GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3020"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Supermarkets often require small growers to have product liability insurance before purchasing their produce.",
+      "source": "SUPERMARKET",
+      "target": "PRODUCT LIABILITY INSURANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Supermarkets increasingly require Good Agricultural Practices certification for produce suppliers.",
+      "source": "SUPERMARKET",
+      "target": "GOOD AGRICULTURAL PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Beets have established grading standards detailing the number of units per bunch and per case.",
+      "source": "BEETS",
+      "target": "GOOD AGRICULTURAL PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3020"
+    },
+    {
+      "description": "Small growers face questions and market impacts due to the proliferation and convenience of natural foods stores.",
+      "source": "NATURAL FOODS STORES",
+      "target": "SMALL GROWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3020"
+    }
+  ]
+}

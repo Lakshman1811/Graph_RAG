@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element analyzed in foodstuffs and organic matter",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Standard laboratory method used to determine nitrogen content in organic substances",
+      "name": "KJELDAHL METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Chemical reagent used in the Kjeldahl method to burn foodstuffs",
+      "name": "SULPHURIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Broad nutritional term representing diverse organic combinations of nitrogen",
+      "name": "PROTEIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Scientist who received the Nobel Prize for Chemistry in 1952 and invented paper chromatography",
+      "name": "SYNGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Analytical technique invented by Synge",
+      "name": "PAPER CHROMATOGRAPHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Research institution in Scotland studying digestion in animals",
+      "name": "ROWETT RESEARCH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Director of the Grassland Research Station in Palmerston North, New Zealand",
+      "name": "MELVILLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Research station located in Palmerston North, New Zealand",
+      "name": "GRASSLAND RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Country where the Grassland Research Station is located",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Plant material consumed by livestock, containing protein and non-protein nitrogen fractions",
+      "name": "HERBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_2566"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Synge is a member of the staff at the Rowett Research Institute",
+      "source": "SYNGE",
+      "target": "ROWETT RESEARCH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Synge is recognized as the inventor of paper chromatography",
+      "source": "SYNGE",
+      "target": "PAPER CHROMATOGRAPHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Melville serves as the Director of the Grassland Research Station",
+      "source": "MELVILLE",
+      "target": "GRASSLAND RESEARCH STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "The Grassland Research Station is located in Palmerston North, New Zealand",
+      "source": "GRASSLAND RESEARCH STATION",
+      "target": "NEW ZEALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "The Kjeldahl method uses sulphuric acid to burn foodstuffs and collect nitrogen",
+      "source": "KJELDAHL METHOD",
+      "target": "SULPHURIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "The Kjeldahl method is used to measure nitrogen to estimate crude protein",
+      "source": "KJELDAHL METHOD",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Crude protein is calculated using nitrogen values obtained from analysis",
+      "source": "NITROGEN",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    },
+    {
+      "description": "Melville discusses the protein fraction and nitrogen content found in herbage",
+      "source": "MELVILLE",
+      "target": "HERBAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2566"
+    }
+  ]
+}

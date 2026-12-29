@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "The main crop being cultivated and discussed in the context of diseases, drainage, and management in Bengal Dooars",
+      "name": "TEA",
+      "type": "CROP",
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Agricultural estates where successful surface drainage systems for tea were observed",
+      "name": "GANDRAPARA ESTATE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Geographical region known for its alluvium and monsoon rainfall where the Gandrapara estate is located",
+      "name": "BENGAL DOOARS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Vertical pits used to drain stagnant water below the laterite layer",
+      "name": "SWEDISH PILLAR-DRAINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Plant disease affecting roots, prevented by effective surface drainage",
+      "name": "ROOT DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Crop studied in Grenada, Trinidad, and Dominica regarding fungous diseases",
+      "name": "CACAO",
+      "type": "CROP",
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Fungous pest affecting cacao in Surinam",
+      "name": "WITCH BROOM DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Condition affecting cacao leaders on low-lying areas due to poor drainage",
+      "name": "DIE-BACK",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3316"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Swedish pillar-drains are used as a method to deal with diseases affecting tea plants by draining stagnant water",
+      "source": "SWEDISH PILLAR-DRAINS",
+      "target": "TEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Gandrapara estate successfully implemented surface drainage systems to prevent root disease in tea",
+      "source": "GANDRAPARA ESTATE",
+      "target": "ROOT DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Gandrapara estate is located in the Bengal Dooars region",
+      "source": "GANDRAPARA ESTATE",
+      "target": "BENGAL DOOARS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Witch broom disease is a fungous pest that affects cacao",
+      "source": "WITCH BROOM DISEASE",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3316"
+    },
+    {
+      "description": "Poor drainage causes die-back of the leaders on low-lying areas in cacao",
+      "source": "DIE-BACK",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3316"
+    }
+  ]
+}

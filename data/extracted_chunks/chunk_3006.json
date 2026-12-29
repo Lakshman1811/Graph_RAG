@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "OUTSTANDING IN THE FIELD",
+      "type": "ORGANIZATION”, ",
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "A California-based business that organizes farm dinners by traveling around the country.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "A farm stay located in Chimacum, Washington, adjacent to Finnriver Farm and Cidery.",
+      "name": "HUCKLEBERRY HOUSE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "A farm and cidery located in Chimacum, Washington.",
+      "name": "FINNRIVER FARM AND CIDERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "A location in Washington where Huckleberry House and Finnriver Farm and Cidery are situated.",
+      "name": "CHIMACUM, WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "A website platform used to find various farms that offer overnight accommodations.",
+      "name": "WWW.FARMSTAYUS.COM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "A marketing and production model where consumers connect directly with a farm to purchase seasonal produce.",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3006"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Outstanding In The Field is a business based in California that organizes farm dinners.",
+      "source": "OUTSTANDING IN THE FIELD",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "Huckleberry House is a farm stay situated adjacent to Finnriver Farm and Cidery.",
+      "source": "HUCKLEBERRY HOUSE",
+      "target": "FINNRIVER FARM AND CIDERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "Huckleberry House is located in Chimacum, Washington.",
+      "source": "HUCKLEBERRY HOUSE",
+      "target": "CHIMACUM, WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3006"
+    },
+    {
+      "description": "Finnriver Farm and Cidery is located in Chimacum, Washington.",
+      "source": "FINNRIVER FARM AND CIDERY",
+      "target": "CHIMACUM, WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3006"
+    }
+  ]
+}

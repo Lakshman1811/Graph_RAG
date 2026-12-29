@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "VARROA",
+      "type": "DISEASE/PEST kraaah sorry PEST or PARASITE usually classed as pest/disease, let us use PEST_DISEASE or just DISEASE as per prompt examples ('DISEASE', 'CROP', etc.). Let us use DISEASE/PEST or simply DISEASE. Wait, the prompt says 'DISEASE'. Let's use PEST or DISEASE. I will use DISEASE since varroa mites are parasitic pests causing disease in bees). Let us use PEST_DISEASE or DISEASE. Let's use 'DISEASE'. Description: 'Parasitic mites that infest honeybee hives and are the target of monitoring techniques.'",
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "name": "STICKY BOARD",
+      "type": "TECHNOLOGYI will just use TECHNOLOGY or CONCEPT. Let's use 'TECHNOLOGY'. Description: 'A trap coated with vegetable oil or Vaseline placed at the bottom of a hive to catch and evaluate varroa mite levels.'",
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "name": "SCREEN BOTTOM",
+      "type": "TECHNOLOGY', description: 'A hive component replacing the solid bottom, allowing mites to drop through to a sticky board while preventing bees from becoming entangled.'",
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "name": "VEGETABLE OIL",
+      "type": "CHEMICAL', description: 'A coating substance applied to sticky boards to ensure fallen varroa mites adhere to the surface.'",
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "name": "VASELINE",
+      "type": "CHEMICAL', description: 'A petroleum jelly product used alternatively to coat sticky boards for trapping fallen mites.'",
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "name": "WHITE CARDBOARD",
+      "type": "TECHNOLOGY', description: 'A material used as the base for creating a sticky board trap.'",
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "name": "WIRE MESH",
+      "type": "TECHNOLOGY', description: 'A protective wire screen placed over the sticky board to prevent bees from contacting the adhesive surface.'",
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "name": "MAGNIFYING GLASS",
+      "type": "TECHNOLOGY', description: 'A tool used alongside good lighting to assist in counting mites captured on the sticky board.'",
+      "source_chunk": "chunk_3663"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SCREEN BOTTOM",
+      "target": "STICKY BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "source": "VEGETABLE OIL",
+      "target": "STICKY BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "source": "VASELINE",
+      "target": "STICKY BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "source": "STICKY BOARD",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "source": "WIRE MESH",
+      "target": "STICKY BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3663"
+    },
+    {
+      "source": "MAGNIFYING GLASS",
+      "target": "STICKY BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3663"
+    }
+  ]
+}

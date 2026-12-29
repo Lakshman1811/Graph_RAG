@@ -1,0 +1,165 @@
+{
+  "entities": [
+    {
+      "description": "A farm that leases land to Polyface and accommodates a new farmer who manages cattle and establishes a dairy herd",
+      "name": "ANOTHER FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "An agricultural enterprise that leases land, uses rotational grazing, and markets products",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Beef cattle herd owned by Polyface and rotationally grazed on leased land",
+      "name": "POLYFACE BEEF COW HERD",
+      "type": "CROP",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "A new farmer managing cattle, receiving a lump-sum payment, and operating a private dairy herd",
+      "name": "NEW FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Co-founder of Polyface and agricultural commentator who discusses farming efficiency and synergistic marketing",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Mobile chicken housing units introduced by the farmer in his second year",
+      "name": "EGMOBILES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "An intern who becomes a subcontract farmer utilizing Polyface infrastructure",
+      "name": "POLYFACE INTERN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Portable housing structures used for raising broilers",
+      "name": "BROILER SHELTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Equipment used for processing poultry",
+      "name": "CHICKEN PLUCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Equipment used in the poultry processing workflow",
+      "name": "SCALDERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Refrigeration equipment used for storage by the subcontract farmer",
+      "name": "REFRIGERATORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Meat chickens grown under the subcontract farmer's own label",
+      "name": "BROILERS",
+      "type": "CROP",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Water supply equipment provided by Polyface for the lease-to-own farm model",
+      "name": "WATERING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Fencing technology powered by electricity used for livestock management",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Farm vehicle used for operations and infrastructure support",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "All-terrain vehicle utilized in farm operations",
+      "name": "FOUR-WHEELER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1351"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface leases land from another farm to graze its beef cow herd",
+      "source": "POLYFACE",
+      "target": "ANOTHER FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "The new farmer manages the Polyface beef cow herd in exchange for payment",
+      "source": "NEW FARMER",
+      "target": "POLYFACE BEEF COW HERD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Salatin explains the carbon sequestration and biomass efficiency benefits of daily cow movement",
+      "source": "SALATIN",
+      "target": "POLYFACE BEEF COW HERD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "The new farmer sells his milk to Polyface customers and pays royalties",
+      "source": "NEW FARMER",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "The farmer adds a pair of Eggmobiles to his private dairy herd setup",
+      "source": "NEW FARMER",
+      "target": "EGMOBILES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "The Polyface intern becomes a subcontract farmer utilizing shared business arrangements",
+      "source": "POLYFACE INTERN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "The subcontract farmer uses Polyface infrastructure including broiler shelters, chicken pluckers, scalders, and refrigerators",
+      "source": "POLYFACE INTERN",
+      "target": "BROILER SHELTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Polyface markets the broilers grown by the subcontract farmer under his own label",
+      "source": "POLYFACE",
+      "target": "BROILERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    },
+    {
+      "description": "Polyface provides the watering system, electric fence, tractor, and four-wheeler for the farm model",
+      "source": "POLYFACE",
+      "target": "WATERING SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1351"
+    }
+  ]
+}

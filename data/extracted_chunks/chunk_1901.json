@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "description": "Business organizations formed by growers for marketing and sales purposes",
+      "name": "COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1901"
+    },
+    {
+      "description": "An older cooperative model mentioned in the text",
+      "name": "MISSOURI FARMERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1901"
+    },
+    {
+      "description": "Agricultural products grown for market",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1901"
+    },
+    {
+      "description": "Farm animals raised for income",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1901"
+    },
+    {
+      "description": "Products that have undergone a process to increase their value",
+      "name": "VALUE-ADDED PRODUCTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1901"
+    },
+    {
+      "description": "Purchased or gathered fertilizers used in crop production",
+      "name": "PURCHASED FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1901"
+    },
+    {
+      "description": "Markets where farmers sell their produce directly to consumers",
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1901"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Missouri Farmers Association is cited as an example of an older cooperative model",
+      "source": "MISSOURI FARMERS ASSOCIATION",
+      "target": "COOPERATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1901"
+    }
+  ]
+}

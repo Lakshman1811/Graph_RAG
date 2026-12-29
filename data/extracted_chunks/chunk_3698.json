@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Parasitic mite affecting honey bee colonies",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Method using heat to control varroa mites in beehives without chemical contamination",
+      "name": "HEAT TREATMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Foundation type used to improve bee resistance to varroa and other pests",
+      "name": "SMALL-CELL FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "The Western honey bee species referenced in relation to varroa resistance",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Leading proponent of the small-cell approach and beekeeper",
+      "name": "DEE LUSBY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Late husband of Dee Lusby and commercial beekeeper",
+      "name": "ED LUSBY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Honey production operation associated with Dee and Ed Lusby",
+      "name": "ARIZONA RANGELAND HONEY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Insects bred and managed for honey production and pollination",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3698"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Heat treatments are used for varroa control in beehives",
+      "source": "HEAT TREATMENTS",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Small-cell foundation is proposed to help Apis mellifera withstand varroa and other pests",
+      "source": "SMALL-CELL FOUNDATION",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Dee Lusby is a leading proponent of the small-cell approach",
+      "source": "DEE LUSBY",
+      "target": "SMALL-CELL FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Ed Lusby was husband to Dee Lusby and commercial beekeeper",
+      "source": "ED LUSBY",
+      "target": "DEE LUSBY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Dee and Ed Lusby were associated with Arizona Rangeland Honey",
+      "source": "DEE LUSBY",
+      "target": "ARIZONA RANGELAND HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Conversion to small-cell foundation is claimed to allow bees to overwinter without varroa mite treatments",
+      "source": "SMALL-CELL FOUNDATION",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3698"
+    },
+    {
+      "description": "Larger cell size in bee foundation was intended to increase honey production by honey bees",
+      "source": "HONEY BEES",
+      "target": "SMALL-CELL FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3698"
+    }
+  ]
+}

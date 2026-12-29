@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Honey bee breed known for cold climate resilience and some resistance, though traits dilute quickly in mixed gene pools",
+      "name": "RUSSIAN BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Location of a bee lab that has distributed queens bred for varroa-sensitive hygiene since 2001",
+      "name": "BATON ROUGE LAB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Varroa-sensitive hygiene trait bred into bees to detect and remove mite-infested brood",
+      "name": "VSH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Resistant bee breed developed by University of Minnesota entomologist Marla Spivak",
+      "name": "MINNESOTA HYGIENIC BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "University of Minnesota entomologist who developed the Minnesota Hygienic bee",
+      "name": "MARLA SPIVAK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "University where Marla Spivak developed the Minnesota Hygienic bee",
+      "name": "UNIVERSITY OF MINNESOTA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Chemical used in liquid form to freeze-kill brood for selecting hygienic bee traits",
+      "name": "LIQUID NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Beekeeper who has been selecting for varroa resistance for years",
+      "name": "HEITKAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Beekeeper who hopes efforts in bee breeding and genetics will provide a boost",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "United States Department of Agriculture bee lab in Beltsville, Maryland, which oversaw a collaboration to decode the honey bee genome in 2006",
+      "name": "USDA BELTSVILLE LAB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "The complete set of genetic material of the honey bee, decoded in 2006",
+      "name": "HONEY BEE GENOME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Social-insect specialist who leads the USDA lab's genome group",
+      "name": "JAY EVANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2453"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Marla Spivak is an entomologist at the University of Minnesota who developed the Minnesota Hygienic bee.",
+      "source": "MARLA SPIVAK",
+      "target": "UNIVERSITY OF MINNESOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Marla Spivak developed the Minnesota Hygienic bee.",
+      "source": "MARLA SPIVAK",
+      "target": "MINNESOTA HYGIENIC BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Marla Spivak used liquid nitrogen to freeze-kill brood while developing resistant bees.",
+      "source": "MARLA SPIVAK",
+      "target": "LIQUID NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "The Baton Rouge lab distributes a line of queens bred specifically for varroa-sensitive hygiene.",
+      "source": "BATON ROUGE LAB",
+      "target": "VSH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "The USDA Beltsville lab oversaw a collaboration to decode the honey bee genome.",
+      "source": "USDA BELTSVILLE LAB",
+      "target": "HONEY BEE GENOME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2453"
+    },
+    {
+      "description": "Jay Evans leads the genome group at the USDA lab.",
+      "source": "JAY EVANS",
+      "target": "USDA BELTSVILLE LAB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2453"
+    }
+  ]
+}

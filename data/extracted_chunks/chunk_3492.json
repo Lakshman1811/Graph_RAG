@@ -1,0 +1,155 @@
+{
+  "entities": [
+    {
+      "name": "WHEAT",
+      "type": "CROPETICALLY GROWN WHEAT AND ORGANIC WHEAT IN THE TEXT AND ITS TASTE AND SUSTAINABILITY COMPARED WITH INORGANICALLY GROWN WHEAT.",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "A mill used for grinding wheat mentioned in the text.",
+      "name": "BAMFORD MILL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Author of 'Your Daily Bread', referenced for bread making instructions.",
+      "name": "MRS. GORDON GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Book containing the bread recipe referenced in the text.",
+      "name": "YOUR DAILY BREAD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Publisher of the book 'Your Daily Bread'.",
+      "name": "FABER AND FABER LTD.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Fertilizers derived from chemical or synthetic sources, contrasted unfavorably with organic compost.",
+      "name": "INORGANIC FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Organic matter such as muck or compost used to fertilize crops.",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Researcher quoted regarding the fertility of soil being rich in humus.",
+      "name": "SIR ALBERT HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Author quoted regarding humus as the product and source of living matter.",
+      "name": "A. THAER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Location mentioned in the sign-off of the letter.",
+      "name": "CHANTRY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Location mentioned alongside Chantry.",
+      "name": "CHUTE, ANDOVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Person listed in the index.",
+      "name": "ACHARAYA, DR. C. N.",
+      "type": "PERSON",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Geographical location listed in the index.",
+      "name": "AFGHANISTAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Geographical location listed in the index.",
+      "name": "AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Organization listed in the index.",
+      "name": "AGRICULTURAL RESEARCH COUNCIL, THE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Organization listed in the index.",
+      "name": "AGRICULTURAL RESEARCH INSTITUTE (PUSA)",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Publisher and trademark holder mentioned in the publishing notices.",
+      "name": "LEXISNEXIS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Publisher mentioned in the copyright notices.",
+      "name": "MATTHEW BENDER & COMPANY, INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3492"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mrs. Gordon Grant authored the book 'Your Daily Bread'.",
+      "source": "MRS. GORDON GRANT",
+      "target": "YOUR DAILY BREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Faber and Faber Ltd. published the book 'Your Daily Bread'.",
+      "source": "FABER AND FABER LTD.",
+      "target": "YOUR DAILY BREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Wheat is ground using the Bamford mill.",
+      "source": "WHEAT",
+      "target": "BAMFORD MILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Wheat grown with compost is described as superior in taste and sustenance compared to wheat grown with inorganic fertilizers.",
+      "source": "COMPOST",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Inorganic fertilizers are used to grow wheat, which is unfavorably compared to organically grown wheat.",
+      "source": "INORGANIC FERTILIZERS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3492"
+    },
+    {
+      "description": "Sir Albert Howard is quoted on the definition of a fertile soil rich in humus.",
+      "source": "SIR ALBERT HOWARD",
+      "target": "CHANTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3492"
+    }
+  ]
+}

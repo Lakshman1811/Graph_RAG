@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "A devastating bacterial disease that affects honeybee broods",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3766"
+    },
+    {
+      "description": "Abbreviated name for American foulbrood disease",
+      "name": "AFB",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3766"
+    },
+    {
+      "description": "The bacterium responsible for American foulbrood",
+      "name": "PAENIBACILLUS LARVAE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3766"
+    },
+    {
+      "description": "A diagnostic test used to detect the presence of AFB using powdered milk",
+      "name": "POWDERED MILK TEST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3766"
+    },
+    {
+      "description": "Alternative name for the powdered milk test used for AFB detection",
+      "name": "HOLST MILK TEST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3766"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "American foulbrood is commonly referred to by the acronym AFB in the text",
+      "source": "AMERICAN FOULBROOD",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3766"
+    },
+    {
+      "description": "Active Paenibacillus larvae spores infect the brood and cause American foulbrood",
+      "source": "PAENIBACILLUS LARVAE",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3766"
+    },
+    {
+      "description": "The powdered milk test, also known as the Holst Milk Test, is used to detect the presence of AFB",
+      "source": "POWDERED MILK TEST",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3766"
+    },
+    {
+      "description": "The Holst Milk Test is another name for the powdered milk test used to detect AFB",
+      "source": "HOLST MILK TEST",
+      "target": "POWDERED MILK TEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3766"
+    }
+  ]
+}

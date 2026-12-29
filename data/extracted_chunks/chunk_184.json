@@ -1,0 +1,232 @@
+{
+  "entities": [
+    {
+      "description": "Primary natural energy source used for photosynthesis, heat generation, water collection, and sanitization.",
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Agricultural practice of growing different types of crops sequentially to improve soil health and yields.",
+      "name": "CROP ROTATIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Synthetic or manufactured fertilizers that consume energy to produce.",
+      "name": "COMMERCIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Process by which plants and forages are produced utilizing sunlight.",
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Essential vitamin provided by the sun.",
+      "name": "VITAMIN D",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Natural resource including rain and snow providing free water for crops and livestock.",
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Process where leguminous plants add nitrogen to the soil, eliminating the need for added nitrogen.",
+      "name": "NITROGEN FIXATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Plant family known for nitrogen fixation and higher protein content.",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Organic matter from plants used as fuel for microbial activity in soil.",
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Free-living bacteria capable of fixing nitrogen from the air into the soil.",
+      "name": "AZOTOBACTERS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Animals raised on a farm, such as hogs, cows, and ewes, which provide manure and natural grazing services.",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Animal waste used in raw or compost form to enrich the soil.",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Natural resource used to generate power and cool livestock.",
+      "name": "WIND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Perennial plants used to cool livestock, provide shade, fuel, and building sources, and act as windbreaks.",
+      "name": "TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Specific legume variety used for pasture and flushing ewes.",
+      "name": "LESPEDEZA",
+      "type": "CROP",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Specific legume variety known for high protein content and relative feed value.",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Specific legume variety known for high protein content.",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "A type of livestock mentioned in the context for grazing and flushing.",
+      "name": "EWES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGYING STRUCTURES AND MULCHES AS FREE ENERGY SOURCES FOR HEAT STORAGE.",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "name": "GREEN MANURE",
+      "type": "ORGANIC MATTER USED AS FUEL FOR MICROBIAL ACTIVITY IN SOIL.",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "name": "WORMS",
+      "type": "ORGANISM THAT HELPS AERATE LAND AND PROVIDE ESSENTIAL MINERALS.",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "name": "FUNGI AND BACTERIA",
+      "type": "MICROORGANISMS THAT MIGRATED TO AND BREED IN HEALTHY SOIL TO PROVIDE ESSENTIAL MINERALS.",
+      "source_chunk": "chunk_184"
+    },
+    {
+      "name": "GRASSES",
+      "type": "CROP TYPE COMPARED TO LEGUMES FOR PROTEIN CONTENT AND FEED VALUE.",
+      "source_chunk": "chunk_184"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sunlight drives photosynthesis which produces crops and forages.",
+      "source": "SUN",
+      "target": "PHOTOSYNTHESIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Crop rotations improve yields without requiring energy-consuming commercial fertilizers.",
+      "source": "CROP ROTATIONS",
+      "target": "COMMERCIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Leguminous plants perform nitrogen fixation to eliminate adding external nitrogen.",
+      "source": "LEGUMES",
+      "target": "NITROGEN FIXATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Azotobacters are free-living bacteria that fix nitrogen into the soil.",
+      "source": "AZOTOBACTERS",
+      "target": "NITROGEN FIXATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Livestock produce manure which can be used to enrich the soil.",
+      "source": "LIVESTOCK",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Trees provide shade that can cool livestock.",
+      "source": "TREES",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Ewes can be flushed by placing them on lespedeza or alfalfa pasture.",
+      "source": "LESPEDEZA",
+      "target": "EWES",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Alfalfa is a legume pasture option used for flushing ewes.",
+      "source": "ALFALFA",
+      "target": "EWES",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "description": "Legumes such as clover, lespedeza, and alfalfa are categorized as legumes.",
+      "source": "CLOVER",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "source": "SUN",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "source": "GREEN MANURE",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "source": "WORMS",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "source": "FUNGI AND BACTERIA",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    },
+    {
+      "source": "LEGUMES",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_184"
+    }
+  ]
+}

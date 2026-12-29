@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Business organizations formed by growers for marketing and sales",
+      "name": "COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4401"
+    },
+    {
+      "description": "An older cooperative model mentioned in the text",
+      "name": "MISSOURI FARMERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4401"
+    },
+    {
+      "description": "Agricultural commodities grown for market",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4401"
+    },
+    {
+      "description": "Farm animals raised for income and value-added products",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4401"
+    },
+    {
+      "description": "Inputs required for growing crops including seeds, fertilizers, and equipment",
+      "name": "COSTS OF PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4401"
+    },
+    {
+      "description": "Venues where farmers sell their products directly to consumers",
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4401"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Missouri Farmers Association is cited as an example of an older cooperative model compared to New Generation cooperatives",
+      "source": "MISSOURI FARMERS ASSOCIATION",
+      "target": "COOPERATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4401"
+    },
+    {
+      "description": "Crops have specific costs of production that must be calculated by farmers",
+      "source": "COSTS OF PRODUCTION",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4401"
+    },
+    {
+      "description": "Livestock incur distinct production costs such as feed, medicine, and labor",
+      "source": "COSTS OF PRODUCTION",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4401"
+    }
+  ]
+}

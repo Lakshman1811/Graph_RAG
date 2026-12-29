@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "SUGAR",
+      "type": "CHEMICAL/MATERIALIZED INGREDIENT IN BEEKEEPING FEED",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL/MATERIAL",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "SUGAR SYRUP",
+      "type": "TECHNOLOGY/FEED",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT/PRODUCT",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "BEES",
+      "type": "ANIMAL/INSECT",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "HIGH-FRUCTOSE CORN SYRUP",
+      "type": "CHEMICAL/FEED",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "HMF",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "HIVES",
+      "type": "TECHNOLOGY/EQUIPMENT",
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "name": "PARASITES",
+      "type": "DISEASE/PEST",
+      "source_chunk": "chunk_3816"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUGAR",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "source": "WATER",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "source": "SUGAR SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "source": "HIGH-FRUCTOSE CORN SYRUP",
+      "target": "HMF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "source": "HIGH-FRUCTOSE CORN SYRUP",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3816"
+    },
+    {
+      "source": "PARASITES",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3816"
+    }
+  ]
+}

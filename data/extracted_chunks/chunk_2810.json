@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Author of the book Beekeeping: A Practical Guide",
+      "name": "RICHARD E. BONNEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Publisher of practical information including beekeeping literature",
+      "name": "STOREY PUBLISHING",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "A practical guide book on beekeeping",
+      "name": "BEEKEEPING: A PRACTICAL GUIDE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Organization responsible for cover photographs",
+      "name": "GRANT HEILMAN PHOTOGRAPHY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Entity providing indexing services for the book",
+      "name": "NORTHWIND EDITORIAL SERVICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Printing company that printed the book",
+      "name": "VERSA PRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Location in North Adams, MA associated with Storey Publishing",
+      "name": "210 MASS MOCA WAY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2810"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Richard E. Bonney authored the book Beekeeping: A Practical Guide",
+      "source": "RICHARD E. BONNEY",
+      "target": "BEEKEEPING: A PRACTICAL GUIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Storey Publishing published the book Beekeeping: A Practical Guide",
+      "source": "STOREY PUBLISHING",
+      "target": "BEEKEEPING: A PRACTICAL GUIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Storey Publishing is located at 210 MASS MoCA Way",
+      "source": "STOREY PUBLISHING",
+      "target": "210 MASS MOCA WAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2810"
+    },
+    {
+      "description": "Versa Press printed the book",
+      "source": "VERSA PRESS",
+      "target": "BEEKEEPING: A PRACTICAL GUIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2810"
+    }
+  ]
+}

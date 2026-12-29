@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "A person involved in beekeeping and the author of the commentary referenced in the text",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "Insects kept by beekeepers, central to the profession and known for pollination",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "Historical figure known for beekeeping guidance and instructions",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "Parasites that have ravaged the beekeeping profession and bee colonies",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "A longstanding disease that affected American bee colonies",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "Substitutes and sweeteners that contributed to changes in the beekeeping industry and demographics",
+      "name": "SUGAR AND CORN SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2501"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller expresses deep affection for bees and cares for their colonies despite business losses",
+      "source": "MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "Mites and disease have negatively impacted and ravaged the beekeeping profession",
+      "source": "MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "Langstroth provided traditional advice and instructions on how to handle bees gently",
+      "source": "LANGSTROTH",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "American foulbrood was a longtime scourge affecting bee populations before cures were found",
+      "source": "AMERICAN FOULBROOD",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2501"
+    },
+    {
+      "description": "Cheap sugar and corn syrup provided alternative ways to sweeten food, impacting the beekeeping industry",
+      "source": "SUGAR AND CORN SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2501"
+    }
+  ]
+}

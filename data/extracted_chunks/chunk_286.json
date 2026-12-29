@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "Farm machinery used for tilling, planting, harvesting, and various farm tasks",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Animals used for fieldwork and transportation as an alternative to machinery",
+      "name": "DRAFT ANIMALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Traditional religious and cultural community known for using horses and avoiding modern machinery",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Author of The Riddle of the Amish Culture who writes about Amish society and history",
+      "name": "DONALD B. KRAYBILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Animals used by the Amish for fieldwork, transportation, and embodying cultural values",
+      "name": "HORSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Geographic continent where the Amish population has grown significantly",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "name": "FARM",
+      "type": "LOCATION / CONCEPTTINGUISHABLE ENTITY TYPE NOT SPECIFIED OTHERWISE, USING CONCEPT OR LOCATION. LET'S USE CONCEPT OR ORGANIZATION DEPENDING ON CONTEXT. LET'S USE CONCEPT FOR GENERAL FARMING SYSTEMS OR ORGANIZATION WHERE APPROPRIATE, OR SIMPLY LOCATION. LET'S USE CONCEPT FOR 'FARM' AS A GENERAL ENTITY TYPE MENTIONED IN TEXT FOR FARMING OPERATIONS.' -> WAIT, SCHEMA SAYS: ORGANIZATION, PERSON, LOCATION, CONCEPT, CROP, TECHNOLOGY, CHEMICAL, DISEASE. LET'S USE CONCEPT FOR 'FARMING' OR LOCATION FOR 'FARM'. LET'S DEFINE FARM AS LOCATION OR CONCEPT. LET'S USE CONCEPT FOR 'FARM'. WAIT, NO, BETTER NOT REDUNDANTLY EXTRACT 'FARM'. LET'S EXTRACT 'DRIVING HORSES', 'MULES', 'GARDEN TRACTORS', 'SPECIALTY TRACTORS'. LET'S FOLLOW SCHEMA STRICTLY.",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Equine animals utilized by Amish families and general farmers for fieldwork alongside horses.",
+      "name": "MULES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Specialized type of tractor used for small-scale gardening and property maintenance up to about 20 horsepower.",
+      "name": "GARDEN TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Category of tractors featuring narrow bodies or high clearance for specific agricultural tasks in orchards or vegetable beds.",
+      "name": "SPECIALTY TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Equine animals kept by the typical Amish farm family specifically for driving and transportation purposes.",
+      "name": "DRIVING HORSES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_286"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tractors replaced draft animals on most modern farms.",
+      "source": "TRACTOR",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Donald B. Kraybill authored a book about the Amish culture and society.",
+      "source": "DONALD B. KRAYBILL",
+      "target": "AMISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "The Amish utilize horses extensively for fieldwork and transportation instead of modern machinery.",
+      "source": "AMISH",
+      "target": "HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "The Amish population has grown significantly within North America.",
+      "source": "AMISH",
+      "target": "NORTH AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Amish farm families utilize mules for fieldwork alongside horses.",
+      "source": "AMISH",
+      "target": "MULES",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Amish farm families maintain driving horses for transportation needs.",
+      "source": "AMISH",
+      "target": "DRIVING HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Garden tractors represent a classification of tractors ranging up to about 20 horsepower.",
+      "source": "TRACTOR",
+      "target": "GARDEN TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    },
+    {
+      "description": "Specialty tractors are a specific class of tractors equipped with narrow bodies or high clearance for orchards or vegetable beds.",
+      "source": "TRACTOR",
+      "target": "SPECIALTY TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_286"
+    }
+  ]
+}

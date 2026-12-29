@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "A neighborhood in Boston known for its community gardens and urban renewal history",
+      "name": "SOUTH END/LOWER ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "Local resident and key figure in the community garden movement",
+      "name": "BETSY JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "Municipal government that transferred garden ownership and manages zoning",
+      "name": "CITY OF BOSTON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "Trust formed to hold ownership of community gardens in the neighborhood",
+      "name": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "Abbreviation for South End/Lower Roxbury Open Space Land Trust",
+      "name": "SELROSLT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_420"
+    },
+    {
+      "name": "COMMUNITY GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "Affordable housing advocates who joined forces with community gardeners to oppose city redevelopment plans.",
+      "name": "PUBLIC HOUSING ADVOCATES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_420"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Betsy Johnson provides historical accounts and perspective on the South End/Lower Roxbury community gardens.",
+      "source": "BETSY JOHNSON",
+      "target": "SOUTH END/LOWER ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "The City of Boston transferred ownership of eight gardens to the South End/Lower Roxbury Open Space Land Trust.",
+      "source": "CITY OF BOSTON",
+      "target": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "SELROSLT is the newly formed land trust holding deeds and leases for the neighborhood gardens.",
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "SELROSLT manages and protects the community gardens located in South End/Lower Roxbury.",
+      "source": "SELROSLT",
+      "target": "SOUTH END/LOWER ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_420"
+    },
+    {
+      "description": "Public housing advocates joined forces with community gardeners to preserve both community gardens and affordable housing against city redevelopment plans.",
+      "source": "COMMUNITY GARDENS",
+      "target": "PUBLIC HOUSING ADVOCATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_420"
+    }
+  ]
+}

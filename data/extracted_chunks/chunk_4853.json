@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL', 'description': 'Fertilisers containing nitrogen used on grassland, with a preference mentioned for alkaline types.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "GRASSLAND",
+      "type": "LOCATION', 'description': 'Agricultural land covered with grass and grazed by livestock.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "MARTIN JONES",
+      "type": "PERSON', 'description': 'British researcher who studied the influence of the date and method of putting stock out to grass on pasture flora.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "RYE-GRASS",
+      "type": "CROP', 'description': 'A grass species dominant in the newly sown young ley, sensitive to defoliation during its active growth period in early spring.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP', 'description': 'A grass species present in the pasture alongside rye-grass, with an active growth period later in the spring.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP', 'description': 'A legume species present in minor amounts in the young ley, which develops strongly under certain grazing and fertilisation conditions.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CONCEPT', 'description': 'Livestock used for grazing the pastures in the study.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL', 'description': 'Fertiliser applied in high dressings to the paddocks, strengthening white clover and supporting pasture flora changes.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "PADDOCK 1",
+      "type": "LOCATION', 'description': 'Experimental paddock heavily and constantly grazed from the beginning of March.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "PADDOCK 2",
+      "type": "LOCATION', 'description': 'Experimental paddock allowed to rest through March and early April, grazed towards mid-April.",
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "name": "PADDOCK 3",
+      "type": "LOCATION', 'description': 'Experimental paddock grazed in March and then left resting until mid-May.",
+      "source_chunk": "chunk_4853"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MARTIN JONES",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "source": "MARTIN JONES",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "source": "SHEEP",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "source": "SHEEP",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "source": "PHOSPHATE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "source": "PADDOCK 1",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4853"
+    },
+    {
+      "source": "PADDOCK 2",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4853"
+    }
+  ]
+}

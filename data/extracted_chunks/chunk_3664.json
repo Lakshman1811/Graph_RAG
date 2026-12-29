@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Parasitic mite species that infests bee hives and causes damage to colonies",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3664"
+    },
+    {
+      "description": "Chemical treatment containing fluvalinate used to control mites",
+      "name": "APISTAN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3664"
+    },
+    {
+      "description": "Chemical treatment containing coumaphos used to control mites",
+      "name": "CHECKMITE+",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3664"
+    },
+    {
+      "description": "Chemical treatment containing amitraz used to control mites",
+      "name": "APIVAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3664"
+    },
+    {
+      "description": "A wax substance produced by bees where chemicals can accumulate",
+      "name": "BEESWAX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3664"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Apistan uses fluvalinate as a chemical treatment to control varroa mites",
+      "source": "APISTAN",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3664"
+    },
+    {
+      "description": "CheckMite+ uses coumaphos as a chemical treatment to control varroa mites",
+      "source": "CHECKMITE+",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3664"
+    },
+    {
+      "description": "Apivar uses amitraz as a chemical treatment to control varroa mites",
+      "source": "APIVAR",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3664"
+    },
+    {
+      "description": "Chemical treatments for varroa mites leave residues that build up in beeswax",
+      "source": "APISTAN",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3664"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "MR. FRANKENA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "name": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4955"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MR. FRANKENA",
+      "target": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4955"
+    },
+    {
+      "source": "FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4955"
+    }
+  ]
+}

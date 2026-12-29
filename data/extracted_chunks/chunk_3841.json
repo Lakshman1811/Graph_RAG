@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "NOP",
+      "type": "ORGANIZATION NOP REGULATORY BODY OR REGULATION SET ORGANIZATION OR SCHEME FOR ORGANIC STANDARDS AND RULES APPLICABLE TO AGRICULTURE AND APICULTURE SUCH AS NATIONAL ORGANIC PROGRAM",
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "name": "OFPA",
+      "type": "ORGANIC FOODS PRODUCTION ACT OR RELEVANT LEGAL LEGISLATIVE BODY ASSOCIATED WITH ORGANIC FARMING AND LEGAL OPINIONS",
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "name": "NOSB",
+      "type": "ORGANIZATION NATIONAL ORGANIC STANDARDS BOARD TASKED WITH ISSUING CLARIFICATIONS AND RECOMMENDATIONS FOR THE NOP",
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION UNITED STATES DEPARTMENT OF AGRICULTURE ASSOCIATED WITH ORGANIC LABELS AND NATIONAL STANDARDS",
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP OR LIVESTOCK CLASSIFIED AS LIVESTOCK UNDER CERTAIN REGULATIONS AND SUBJECT TO ORGANIC MANAGEMENT DEBATES",
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "name": "ORGANIC FEED",
+      "type": "CHEMICAL OR NUTRITIONAL INPUT FEED REQUIRED TO BE 100 PERCENT ORGANIC FOR CERTAIN CERTIFIED LIVESTOCK AND APICULTURE",
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP OR FINAL PRODUCT PRODUCED BY BEES AND SOLD WITH OR WITHOUT AN ORGANIC LABEL",
+      "source_chunk": "chunk_3841"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NOP",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "source": "OFPA",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "source": "NOSB",
+      "target": "NOP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3841"
+    },
+    {
+      "source": "USDA",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3841"
+    }
+  ]
+}

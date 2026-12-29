@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Raw agricultural commodities processed to increase marketing life and convenience",
+      "name": "VALUE-ADDED CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Processed corn product serving as an example of a value-added crop",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Processed fruit spreads serving as examples of value-added crops",
+      "name": "JAMS AND JELLIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Processed tomato product serving as an example of a value-added crop",
+      "name": "TOMATO JUICE",
+      "type": "CROP",
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Direct-to-consumer sales venue for agricultural products",
+      "name": "ROADSIDE STAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Market venue where local farmers sell produce directly to consumers",
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Financial resources and money needed to start or run a farming operation",
+      "name": "CAPITAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "The fundamental planning and strategy required for starting and running a farm",
+      "name": "FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4513"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cornmeal is cited as an example of a value-added crop.",
+      "source": "VALUE-ADDED CROPS",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Jams and jellies are cited as examples of value-added crops.",
+      "source": "VALUE-ADDED CROPS",
+      "target": "JAMS AND JELLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Tomato juice is cited as an example of a value-added crop.",
+      "source": "VALUE-ADDED CROPS",
+      "target": "TOMATO JUICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4513"
+    },
+    {
+      "description": "Capital is evaluated as a critical resource during farm planning.",
+      "source": "FARM PLANNING",
+      "target": "CAPITAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4513"
+    }
+  ]
+}

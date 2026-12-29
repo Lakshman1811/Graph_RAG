@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "PADDOCK 1",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "PADDOCK 2",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "PADDOCK 3",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4854"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PADDOCK 1",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "source": "PHOSPHATE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "source": "PADDOCK 2",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "source": "PADDOCK 2",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "source": "PADDOCK 3",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "source": "PADDOCK 3",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4854"
+    },
+    {
+      "source": "MARTIN JONES",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4854"
+    }
+  ]
+}

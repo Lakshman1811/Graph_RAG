@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees that make up the colony population, responsible for generating heat and maintaining the hive.",
+      "name": "HONEY BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2899"
+    },
+    {
+      "description": "Stored honey used by the bees as fuel to shiver their flight muscles and generate heat.",
+      "name": "HONEY",
+      "type": "FOOD",
+      "source_chunk": "chunk_2899"
+    },
+    {
+      "description": "The immature stage of bees including eggs, larvae, and pupae, which requires warmth during rearing.",
+      "name": "BROOD",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2899"
+    },
+    {
+      "description": "The individual heading the colony responsible for laying eggs, whose replacement can boost population growth.",
+      "name": "QUEEN BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2899"
+    },
+    {
+      "description": "The structure housing the honey bee colony, consisting of hive bodies and frames.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2899"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees consume honey stores to fuel their flight muscles and generate heat for the colony.",
+      "source": "HONEY BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2899"
+    },
+    {
+      "description": "Honey bees form a cluster to generate and conserve heat to protect the brood during cold weather.",
+      "source": "HONEY BEES",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2899"
+    },
+    {
+      "description": "A new queen bee lays more vigorously to increase the population of the colony residing in the hive.",
+      "source": "QUEEN BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2899"
+    }
+  ]
+}

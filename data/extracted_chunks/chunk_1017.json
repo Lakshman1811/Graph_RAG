@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "A practitioner practicing rational grazing and pasture management",
+      "name": "GRAZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Chemical fertilizer applied to increase grass vigour",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Method of managing pasture rotation and livestock movement",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Enclosure of pasture used in rational grazing systems",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Measurement unit based on grazing days for animals",
+      "name": "COW-DAYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Nutritional value measurement used to calculate pasture production",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Method to measure productivity and output of pastures",
+      "name": "PASTURE PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1017"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The grazier applies or withholds nitrogen depending on the vigour of pasture growth",
+      "source": "GRAZIER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "The grazier manages paddocks to optimize rational grazing and pasture yields",
+      "source": "GRAZIER",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Rational grazing utilizes multiple paddocks to improve flora and increase yields",
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Cow-days are used as a unit to calculate the production and productivity of a pasture",
+      "source": "COW-DAYS",
+      "target": "PASTURE PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1017"
+    },
+    {
+      "description": "Starch equivalent values are used to measure the production and performance of grazing pastures",
+      "source": "STARCH EQUIVALENT",
+      "target": "PASTURE PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1017"
+    }
+  ]
+}

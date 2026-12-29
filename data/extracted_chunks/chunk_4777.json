@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Dairy animals that produce milk and are the subject of grazing studies",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "A grazing management system where periods of stay can influence animal performance and milk production",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "Location in the French Alps where a farm was observed regarding herd grazing and milk production",
+      "name": "ISRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "The biological process of milk secretion influenced by feed and grazing duration",
+      "name": "LACTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "Feed supplements added to rations in stalls that affect milk production after a certain delay",
+      "name": "CONCENTRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "Part of the animal's alimentary canal acting as a regulatory factor for nutritive substances",
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "Forage consumed by cows during grazing",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4777"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing when prolonged leads to rhythmic fluctuations in milk production and lactation curves for cows",
+      "source": "RATIONAL GRAZING",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "Cows utilize grass to produce milk, though insufficient quantities can cause body reserves to be used",
+      "source": "GRASS",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4777"
+    },
+    {
+      "description": "Concentrates added to the ration of cows modify and influence milk production performance over a period of days",
+      "source": "CONCENTRATES",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4777"
+    }
+  ]
+}

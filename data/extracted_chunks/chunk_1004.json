@@ -1,0 +1,132 @@
+{
+  "entities": [
+    {
+      "description": "Fertiliser used to reduce weeds and improve pasture flora",
+      "name": "FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "A grass species found in the flora",
+      "name": "RED FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "A grass species found in the flora",
+      "name": "COMMON BENT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "A grass species found in the flora",
+      "name": "SHEEP'S FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "A tool used for cutting grass in meadows",
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Agricultural trial location known for pasture improvement studies",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Fertilisers containing phosphorus and potassium",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Soil amendment used to influence weeds and flora",
+      "name": "LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "A grass species resistant to mowing without fertilisers",
+      "name": "MAT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Method of converting degraded meadows to arable land",
+      "name": "PLOUGHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Historical agronomist who discussed hay meadows and land reconversion",
+      "name": "OLIVIER DE SERRES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Traditional fertilizer available in historical times",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Traditional fertilizer available in historical times",
+      "name": "WASHED ASHES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Management method identified as the most efficient instrument for improving flora",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1004"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Application of fertiliser reduced weeds to a very low percentage",
+      "source": "FERTILISER",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Trials at Rengen demonstrated the effects of mowers and fertilisers on pastures",
+      "source": "RENGEN",
+      "target": "MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Trials at Rengen showed the influence of phospho-potassic fertilisers",
+      "source": "RENGEN",
+      "target": "PHOSPHO-POTASSIC FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Olivier de Serres recommended farmyard manure to prevent hay meadow deterioration",
+      "source": "OLIVIER DE SERRES",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Olivier de Serres recommended washed ashes to prevent hay meadow deterioration",
+      "source": "OLIVIER DE SERRES",
+      "target": "WASHED ASHES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1004"
+    },
+    {
+      "description": "Rational grazing served as an efficient instrument of improvement for degenerate flora",
+      "source": "RATIONAL GRAZING",
+      "target": "FLORA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1004"
+    }
+  ]
+}

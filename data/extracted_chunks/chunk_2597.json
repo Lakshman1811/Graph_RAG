@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Dairy cattle raised for milk production",
+      "name": "MILCH COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "A region in the French Alps where farm observations took place",
+      "name": "ISRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "Method of managing livestock grazing on pastures",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "The first major law related to rational grazing management",
+      "name": "FIRST UNIVERSAL LAW OF RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "Supplementary feed provided to cattle in stalls",
+      "name": "CONCENTRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "The stomach compartment of ruminants containing nutritive substances",
+      "name": "RUMEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "The second major law related to rational grazing management",
+      "name": "SECOND UNIVERSAL LAW OF RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2597"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Milch cows are managed in groups under rational grazing systems",
+      "source": "RATIONAL GRAZING",
+      "target": "MILCH COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "Observations of milch cows and milk production curves were conducted on a farm in Isre",
+      "source": "ISRE",
+      "target": "MILCH COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "Concentrates are added or suppressed in the ration of cows in the stall",
+      "source": "CONCENTRATES",
+      "target": "MILCH COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2597"
+    },
+    {
+      "description": "The rumen contains a mass of nutritive substances that acts as a regulatory factor for milk production",
+      "source": "RUMEN",
+      "target": "MILCH COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2597"
+    }
+  ]
+}

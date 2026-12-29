@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "FRESH GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "System of pasture management involving controlled allocation of area for grazing",
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Author mentioned in relation to the system of grazing",
+      "name": "H. STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Region in France visited by the author and agricultural advisers",
+      "name": "NORTH-EAST OF FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Professionals accompanying the author on a tour of farms",
+      "name": "AGRICULTURAL ADVISERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Group of animals grazing the pastures",
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Technology used to restrict and move animals in the pasture system",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Milking cows comprising the first group in the grazing system",
+      "name": "MILCH COWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4897"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "H. Staehler is referenced as the source of a figure illustrating rationed grazing for 2 groups",
+      "source": "H. STAEHLER",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Agricultural advisers accompanied the author to a farm utilizing rationed grazing in the North-East of France",
+      "source": "AGRICULTURAL ADVISERS",
+      "target": "NORTH-EAST OF FRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "The herd utilizes the electric fence system which is moved twice a day in the pastures",
+      "source": "HERD",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4897"
+    },
+    {
+      "description": "Milch cows make up the first group that grazes the pastures",
+      "source": "MILCH COWS",
+      "target": "HERD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4897"
+    }
+  ]
+}

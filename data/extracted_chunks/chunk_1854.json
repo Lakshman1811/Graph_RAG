@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "name": "WATER",
+      "type": "CHEMICAL/CONCEPTic resource required for livestock and plant survival, regulating body temperature, and facilitating nutrient transfer.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ORGANIZATION/CONCEPTricultural animals such as cows, sheep, and cattle that depend heavily on water.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK animals raised on farms that require significant amounts of water and forage.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "SHEEP",
+      "type": "LIVESTOCK animals known for enduring long periods without drinking if provided with good pasture.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "PLANTS",
+      "type": "CROP/CONCEPTic organisms that require water for growth, photosynthesis, and nutrient absorption.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "TERAMYCIN",
+      "type": "CHEMICAL/TECHNOLOGY used as an antibiotic derived from soil microorganisms.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "APPLE SCAB FUNGUS",
+      "type": "DISEASE that affects plants, whose spores are released by large raindrops.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "XEROPHYTES",
+      "type": "CROP category of plants adapted to grow with limited water, such as cactus and milkweed.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "HYDROPHYTES",
+      "type": "CROP category of plants that grow in or near water.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "CACTUS",
+      "type": "XEROPHYTES containing water storage cells.",
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "name": "MILKWEED",
+      "type": "XEROPHYTES containing water storage cells.",
+      "source_chunk": "chunk_1854"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIVESTOCK",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "source": "PLANTS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "source": "APPLE SCAB FUNGUS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "source": "XEROPHYTES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1854"
+    },
+    {
+      "source": "HYDROPHYTES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1854"
+    }
+  ]
+}

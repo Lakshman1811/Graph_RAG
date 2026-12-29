@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "description": "A research institution in Scotland known for its extensive work on milk production and grassland research.",
+      "name": "HANNAH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Location in Scotland where the Hannah Institute and the grazing experiments are situated.",
+      "name": "SCOTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Researcher associated with the Hannah Institute who studied efficient methods of grazing.",
+      "name": "HOLMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Researcher working alongside Holmes on grassland and milk production studies.",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Researcher part of the Hannah Institute group studying grazing methods.",
+      "name": "FERGUSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Researcher collaborating with Holmes, Waite, and Ferguson on dairy and grazing research.",
+      "name": "CAMPBELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "A grazing management system compared in the experiment involving moving animals every few days.",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Also known as rationed grazing, a grazing system where the area allocated per day is very limited and changed daily.",
+      "name": "CLOSE FOLDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Livestock used in the Hannah Institute experiments to study milk production and grazing systems.",
+      "name": "DAIRY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "A publication by Holmes, Waite, Ferguson and Campbell comparing close folding and rotational grazing.",
+      "name": "A COMPARISON OF THE PRODUCTION OBTAINED FROM CLOSE FOLDING AND ROTATIONAL GRAZING OF DAIRY COWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_958"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hannah Institute is located in Scotland and conducted experiments there.",
+      "source": "HANNAH INSTITUTE",
+      "target": "SCOTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Holmes, Waite, Ferguson, and Campbell are researchers who worked together at the Hannah Institute.",
+      "source": "HANNAH INSTITUTE",
+      "target": "HOLMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Holmes is part of the research group that authored the 1950 paper on grazing systems.",
+      "source": "HOLMES",
+      "target": "A COMPARISON OF THE PRODUCTION OBTAINED FROM CLOSE FOLDING AND ROTATIONAL GRAZING OF DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Waite collaborated with Holmes and others on dairy cow grazing research.",
+      "source": "HOLMES",
+      "target": "WAITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Ferguson worked as part of the research group studying grazing methods.",
+      "source": "HOLMES",
+      "target": "FERGUSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Campbell collaborated in the research group studying dairy production and grassland management.",
+      "source": "HOLMES",
+      "target": "CAMPBELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Dairy cows were utilized in experiments comparing rotational grazing and close folding.",
+      "source": "HANNAH INSTITUTE",
+      "target": "DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Rotational grazing was one of the primary management systems tested on dairy cows in the experiment.",
+      "source": "ROTATIONAL GRAZING",
+      "target": "DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    },
+    {
+      "description": "Close folding was evaluated as an alternative grazing method to rotational grazing using dairy cows.",
+      "source": "CLOSE FOLDING",
+      "target": "DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_958"
+    }
+  ]
+}

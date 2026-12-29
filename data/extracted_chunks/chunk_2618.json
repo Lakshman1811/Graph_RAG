@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Domestic bovine animal raised for meat or dairy, studied for its grazing behavior and dung avoidance",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Equine animal whose dung pats are readily grazed over by cattle",
+      "name": "HORSE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Ovine animal whose droppings and resting places affect grazing behavior",
+      "name": "SHEEP",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Plant genus including buttercup, which develops on dung pats",
+      "name": "RANUNCULUS",
+      "type": "CROP",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Legume species whose progressive disappearance occurs in places with an accumulation of droppings",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Practice involving the regular scattering of dung pats to prevent refused areas and weed development",
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Microscopic flora in the rumen of animals that digests fibrous rations",
+      "name": "MICRO-FLORA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Excrement from cattle that deters them from grazing nearby",
+      "name": "COW DUNG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Excrement from horses that is readily grazed over by cattle",
+      "name": "HORSE DUNG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2618"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The cow refuses to eat grass growing where cow dung has fallen",
+      "source": "COW",
+      "target": "COW DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "The cow readily eats grass growing where horse dung has fallen",
+      "source": "COW",
+      "target": "HORSE DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Horses refuse to eat from horse-dung pats but eat grass growing on cow-dung pats",
+      "source": "HORSE",
+      "target": "COW DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Good grassland management demands the regular scattering of dung pats",
+      "source": "GRASSLAND MANAGEMENT",
+      "target": "COW DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Accumulation of droppings leads to the progressive disappearance of white clover",
+      "source": "WHITE CLOVER",
+      "target": "COW DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2618"
+    },
+    {
+      "description": "Dung pats promote the development of certain weeds such as Ranunculus",
+      "source": "RANUNCULUS",
+      "target": "COW DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2618"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "name": "MILLERS",
+      "type": "PERSON', 'description': 'Beekeeper family who moved their bees across California's Central Valley for almond servicing.",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "MODESTO",
+      "type": "LOCATION', 'description': 'City located at the center of California's Central Valley, known for almond production and agriculture.",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "CALIFORNIA'S CENTRAL VALLEY",
+      "type": "LOCATION', 'description': 'Highly productive farming region in California known for extensive almond cultivation and ideal Mediterranean conditions.",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "ALMOND",
+      "type": "CROP', 'description': 'Major commercial nut crop extensively cultivated in California's Central Valley.",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "FERTILIZER",
+      "type": "CHEMICAL', 'description': 'Input used in the valley to enhance soil fertility and crop growth.",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "CHEMICALS",
+      "type": "CHEMICAL', 'description': 'Substances used widely in the agricultural operations of the Central Valley.",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "MANURE",
+      "type": "CHEMICAL', 'description': 'Organic material contributing to the agricultural aroma and soil composition in the valley.",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "CROWS LANDING ROAD",
+      "type": "LOCATION', 'description': 'Gritty main agricultural strip in Modesto featuring various agricultural businesses and tractor dealerships.'} }, { 'name': 'PEACH ROOTSTOCK', 'type': 'TECHNOLOGY', 'description': 'Hardy rootstock onto which almond cuttings are grafted to enhance survival and output.' }, { 'name': 'NITROGEN', 'type': 'CHEMICAL', 'description': 'Nutrient used to till the soil in almond orchards.' }, { 'name': 'PHOSPHATE FERTILIZERS', 'type': 'CHEMICAL', 'description': 'Fertilizers used to till and enrich the soil for almond trees.' }, { 'name': 'HERBICIDES', 'type': 'CHEMICAL', 'description': 'Chemicals used to soak the ground and keep the area beneath tree canopies clear.' }, { 'name': 'FUNGICIDES', 'type': 'CHEMICAL', 'description': 'Sprays applied to almond trees to combat diseases.' }, { 'name': 'JACKET ROT', 'type': 'DISEASE', 'description': 'Nasty disease affecting almond trees that requires fungicide treatment.' }, { 'name': 'GROUND ROT', 'type': 'DISEASE', 'description': 'Nasty disease affecting almond trees that requires fungicide treatment.' }, { 'name': 'PESTICIDES', 'type': 'CHEMICAL', 'description': 'Chemicals sprayed on almond trees to manage pests.' } ], 'relationships': [ { 'source': 'MILLERS', 'target': 'MODESTO', 'weight': 1.0, 'description': 'The Millers relocated their beekeeping operations near Modesto within California's Central Valley.' }, { 'source': 'MODESTO', 'target': 'CALIFORNIA'S CENTRAL VALLEY', 'weight': 1.0, 'description': 'Modesto lies at the center of California's Central Valley.' }, { 'source': 'CALIFORNIA'S CENTRAL VALLEY', 'target': 'ALMOND', 'weight': 1.0, 'description': 'The Central Valley provides the unique Mediterranean conditions and sandy loam necessary for mass commercial almond production.' }, { 'source': 'CROWS LANDING ROAD', 'target': 'MODESTO', 'weight': 1.0, 'description': 'Crows Landing Road serves as Modesto's main agricultural strip.' }, { 'source': 'PEACH ROOTSTOCK', 'target': 'ALMOND', 'weight': 1.0, 'description': 'Growers graft almond cuttings onto hardy peach rootstock to enhance survival and output.' }, { 'source': 'NITROGEN', 'target': 'ALMOND', 'weight': 1.0, 'description': 'Nitrogen is used to till the soil where almond trees are grown.' }, { 'source': 'PHOSPHATE FERTILIZERS', 'target': 'ALMOND', 'weight': 1.0, 'description': 'Phosphate fertilizers are used to enrich the soil for almond cultivation.' }, { 'source': 'HERBICIDES', 'target': 'ALMOND', 'weight': 1.0, 'description': 'Herbicides are applied to the ground under almond trees to keep the area clear.' }, { 'source': 'FUNGICIDES', 'target': 'JACKET ROT', 'weight': 1.0, 'description': 'Fungicides are sprayed on almond trees to combat jacket rot.' }, { 'source': 'FUNGICIDES', 'target': 'GROUND ROT', 'weight': 1.0, 'description': 'Fungicides are sprayed on almond trees to combat ground rot.' } ] } ] ─── End of extraction. ───────────────────────────────```[instruction]none incongruous token sequence generated] 3904928103982093812039821039812039812039812039812038912038921038912039812039812039] selectors valid JSON only. Let's make sure output is strictly single parseable JSON. Ensure no raw text outside JSON. Wait, the user added markdown around JSON or text? The prompt says ",
+      "source_chunk": "chunk_2379"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2379"
+    }
+  ],
+  "relationships": []
+}

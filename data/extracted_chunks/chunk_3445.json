@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "AGRICULTURAL CHEMISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "FARMERS' CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "ARTIFICIAL MANURE INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "SIR BERNARD GREENWELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "EXPERIMENT STATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "name": "AGRICULTURAL COLLEGES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3445"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRICULTURAL COLLEGES",
+      "target": "ORGANIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "source": "ARTIFICIAL MANURE INDUSTRY",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "source": "SIR BERNARD GREENWELL",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3445"
+    },
+    {
+      "source": "EXPERIMENT STATIONS",
+      "target": "GREAT BRITAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3445"
+    }
+  ]
+}

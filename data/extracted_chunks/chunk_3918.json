@@ -1,0 +1,52 @@
+{
+  "entities": [
+    {
+      "name": "GOATS",
+      "type": "CROP_OR_LIVESTOCK_ANIMAL', 'description': 'Livestock animals raised for meat, milk, and brush clearing in urban and rural landscapes.",
+      "source_chunk": "chunk_3918"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP_OR_LIVESTOCK_ANIMAL', 'description': 'Grazing animals that feed on grass.",
+      "source_chunk": "chunk_3918"
+    },
+    {
+      "name": "KUDZU",
+      "type": "PLANT', 'description': 'An invasive plant species cleared by goats.",
+      "source_chunk": "chunk_3918"
+    },
+    {
+      "name": "CORNELL COOPERATIVE EXTENSION",
+      "type": "ORGANIZATION', 'description': 'An agricultural extension organization providing data on U.S. goat numbers.",
+      "source_chunk": "chunk_3918"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION', 'description': 'United States Department of Agriculture, providing nutritional data on goat meat, chicken, and beef.",
+      "source_chunk": "chunk_3918"
+    },
+    {
+      "name": "LAUREL",
+      "type": "PLANT', 'description': 'An ornamental plant that is especially deadly and poisonous to goats.",
+      "source_chunk": "chunk_3918"
+    },
+    {
+      "name": "MEAT-GOAT INDUSTRY",
+      "type": "CONCEPT', 'description': 'The fastest-growing livestock industry in the U.S., largely driven by ethnic consumers.",
+      "source_chunk": "chunk_3918"
+    },
+    {
+      "name": "GOAT MEAT",
+      "type": "CHEMICAL_OR_NUTRIENT', 'description': 'Meat from goats noted for being high in protein and lower in fat than chicken or beef.",
+      "source_chunk": "chunk_3918"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GOATS",
+      "target": "KUDZU",
+      "weight": 1.0,
+      "source_chunk": "chunk_3918"
+    }
+  ]
+}

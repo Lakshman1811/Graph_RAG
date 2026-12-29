@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP, FOOD & PRODUCT",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "HIVES",
+      "type": "TECHNOLOGY, EQUIPMENT",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "BEES",
+      "type": "ORGANISM, LIVESTOCK",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL, FOOD",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "BEE TEA",
+      "type": "CHEMICAL, FOOD",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "WAX",
+      "type": "PRODUCT",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "PRODUCT",
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON, ROLE",
+      "source_chunk": "chunk_3606"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "source": "HIVES",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEE TEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "source": "HIVES",
+      "target": "WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3606"
+    },
+    {
+      "source": "HIVES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3606"
+    }
+  ]
+}

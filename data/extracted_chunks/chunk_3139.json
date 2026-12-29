@@ -1,0 +1,106 @@
+{
+  "entities": [
+    {
+      "name": "STATE DEPARTMENT OF COMMERCE OR REVENUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "STATE REGISTRATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "TAX NUMBER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "HORTICULTURE INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "SALES TAXES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "STATE EMPLOYMENT TAXES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "WORKERS' COMPENSATION INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "SOLE PROPRIETORSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "LIMITED LIABILITY CORPORATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "SUBCHAPTER C CORPORATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "SUBCHAPTER S CORPORATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "GENERAL PARTNERSHIPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "LIMITED PARTNERSHIPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "name": "KANSAS STATE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3139"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "STATE REGISTRATION",
+      "target": "TAX NUMBER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "source": "TAX NUMBER",
+      "target": "HORTICULTURE INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "source": "STATE REGISTRATION",
+      "target": "STATE EMPLOYMENT TAXES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "source": "STATE REGISTRATION",
+      "target": "WORKERS' COMPENSATION INSURANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3139"
+    },
+    {
+      "source": "KANSAS STATE UNIVERSITY",
+      "target": "LEGAL STRUCTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3139"
+    }
+  ]
+}

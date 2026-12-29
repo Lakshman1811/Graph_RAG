@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "FEEDLOTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "DEBT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "CROPPING SYSTEMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "LIVESTOCK SYSTEMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "BANKERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_186"
+    },
+    {
+      "name": "INTEREST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_186"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM",
+      "target": "SUSTAINABLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    },
+    {
+      "source": "SUSTAINABLE FARMING",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    },
+    {
+      "source": "FEEDLOTS",
+      "target": "SUSTAINABLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    },
+    {
+      "source": "FARM",
+      "target": "DEBT",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    },
+    {
+      "source": "SUSTAINABLE FARMING",
+      "target": "CROPPING SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    },
+    {
+      "source": "SUSTAINABLE FARMING",
+      "target": "LIVESTOCK SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    },
+    {
+      "source": "DEBT",
+      "target": "BANKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    },
+    {
+      "source": "DEBT",
+      "target": "INTEREST",
+      "weight": 1.0,
+      "source_chunk": "chunk_186"
+    }
+  ]
+}

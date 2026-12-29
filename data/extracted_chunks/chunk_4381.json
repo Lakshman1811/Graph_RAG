@@ -1,0 +1,123 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURE STATISTICS OFFICE",
+      "type": "ORGANIZATIONidvCFORRENTNOCORRECTIONLATERORGNAMEOTHERSNOCARENSANITYCHECKORGANIZATIONLOCALAGSTATISTICSOGGICEETCISTILLFINEJUSTUSEORGANIZATIONFORSAFETYHERELETMEKNOWWHYNOTGOODJUSTUSEORGANIZATIONSTANDARDSUPPERCASEALWAYSORGNAMEJUSTCALLITAGENCYAGRSTATSANDEXTENSIONOFFICEFORSHORTORLOCALAGRICULTURESTATISTICS.LETJUSTUSE'LOCAL AGRICULTURE STATISTICS OFFICE'.TYPEORGANIZATION.DESCRIPTION'Office that helps compile population and agricultural numbers.'",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "Office that helps compile population and agricultural numbers.",
+      "name": "LOCAL AGRICULTURE STATISTICS OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "Local office providing information and assistance to farmers.",
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "State department dealing with agricultural matters.",
+      "name": "STATE DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "name": "STRAWBERRIES",
+      "type": "CROPidvCFRUITSVGGGGLETMEKNOWJUSTUSECROPESTABLISHOROTHERWISERECOMMENDCROPFORSAFETYBECAUSETHEYAREGROWINGTHEMLETMEJUSTUSECROP.DESCRIPTION'A fruit crop often grown for U-pick markets or processed into jams, jellies, or pies.'",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "A fruit crop often grown for U-pick markets or processed into jams, jellies, or pies.",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "name": "PUMPKINS",
+      "type": "CROPidvCFARMTYPEISTILLOKAYJUSTUSECROPIFYOUGROWITORSELLETC.DESCRIPTION'A crop discovered by Dwight James to be in high demand and imported into Alabama.'",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "A crop discovered by Dwight James to be in high demand and imported into Alabama.",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "name": "DWIGHT JAMES",
+      "type": "PERSONidvC.DESCRIPTION'A banker-turned-farmer from Alabama who discovered a market opportunity for pumpkins.'",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "A banker-turned-farmer from Alabama who discovered a market opportunity for pumpkins.",
+      "name": "DWIGHT JAMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "name": "ALABAMA",
+      "type": "LOCATIONidvC.DESCRIPTION'A state in the US identified as pumpkin-deficient where Dwight James farms.'",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "A state in the US identified as pumpkin-deficient where Dwight James farms.",
+      "name": "ALABAMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "name": "TENNESSEE",
+      "type": "LOCATIONidvC.DESCRIPTION'A state exporting pumpkins into Alabama.'",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "A state exporting pumpkins into Alabama.",
+      "name": "TENNESSEE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "name": "NEW MEXICO",
+      "type": "LOCATIONidvC.DESCRIPTION'A state exporting pumpkins into Alabama.'",
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "A state exporting pumpkins into Alabama.",
+      "name": "NEW MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4381"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dwight James farms in Alabama and identified a market gap for pumpkins.",
+      "source": "DWIGHT JAMES",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "Dwight James identified that Alabama was importing pumpkins from Tennessee.",
+      "source": "TENNESSEE",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "New Mexico exports pumpkins into the Alabama market.",
+      "source": "NEW MEXICO",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4381"
+    },
+    {
+      "description": "Dwight James capitalized on the pumpkin market in Alabama.",
+      "source": "DWIGHT JAMES",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4381"
+    }
+  ]
+}

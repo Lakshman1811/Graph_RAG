@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "description": "An animal commonly raised on specialized farms requiring high fencing",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "An animal requiring wood or vinyl fencing on farms",
+      "name": "HORSE",
+      "type": "CROP",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Poultry that may require chicken wire for containment",
+      "name": "CHICKEN",
+      "type": "CROP",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Machinery used for baling hay on farms",
+      "name": "HAY BALER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Machinery used for wrapping hay",
+      "name": "HAY WRAPPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Agricultural machinery used for harvesting grain",
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Specialized tool used for processing cotton",
+      "name": "COTTON GIN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Infrastructure used to contain livestock and secure perimeters",
+      "name": "BARBED WIRE FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Heavy-duty fencing required specifically for elk farms",
+      "name": "8-FOOT-TALL FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Fencing material often used for horse farms",
+      "name": "WOOD OR VINYL FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4437"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elk farming operations require 8-foot-tall fencing for containment",
+      "source": "ELK",
+      "target": "8-FOOT-TALL FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Horse farms frequently utilize wood or vinyl fencing",
+      "source": "HORSE",
+      "target": "WOOD OR VINYL FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4437"
+    },
+    {
+      "description": "Barbed wire fences are constructed around farm perimeters and interiors for livestock management",
+      "source": "BARBED WIRE FENCE",
+      "target": "ELK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4437"
+    }
+  ]
+}

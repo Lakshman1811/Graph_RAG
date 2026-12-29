@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Literary critic or writer mentioned regarding the industrial model of California agriculture",
+      "name": "MCWILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "State in the United States associated with industrialized agriculture and labor debates",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Author of The Grapes of Wrath",
+      "name": "STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Novel by Steinbeck addressing rural life, capitalism, and agricultural workers",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Major historical economic crisis affecting the U.S. economy and the setting for Steinbeck's work",
+      "name": "THE GREAT DEPRESSION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Region affected by severe dust storms and agricultural crisis during the 1930s",
+      "name": "DUST BOWL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Fictional family representing farm families impacted by economic events in the novel",
+      "name": "JOADS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Agricultural machinery discussed in Chapter 5 as part of the consolidation and industrialization of farms",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Displaced farmers and tenants farming the land using traditional methods",
+      "name": "OKIES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2083"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "McWilliams and Steinbeck both expressed disenchantment with capitalist values and analyzed rural life.",
+      "source": "MCWILLIAMS",
+      "target": "STEINBECK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "McWilliams argued that California agriculture was conducted on an industrial model.",
+      "source": "MCWILLIAMS",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "Steinbeck authored the novel The Grapes of Wrath.",
+      "source": "STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "The Grapes of Wrath portrays the struggles of the Joads during the economic events of the era.",
+      "source": "THE GRAPES OF WRATH",
+      "target": "JOADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "The Great Depression served as the preeminent economic crisis forming the backdrop for the novel.",
+      "source": "THE GREAT DEPRESSION",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2083"
+    },
+    {
+      "description": "The Okies continue to farm using traditional methods while facing the introduction of tractors and consolidated holdings.",
+      "source": "OKIES",
+      "target": "TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2083"
+    }
+  ]
+}

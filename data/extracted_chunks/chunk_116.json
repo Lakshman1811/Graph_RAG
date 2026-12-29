@@ -1,0 +1,205 @@
+{
+  "entities": [
+    {
+      "description": "A fine powdery substance produced by plants and collected by bees, touted as a human food supplement",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Chemical substances used to treat plants against pests, which may contaminate pollen",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Insects that forage for pollen and produce honey, propolis, and royal jelly",
+      "name": "BEES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "A resinous substance collected by bees from plants, used in hives and as a human health aid",
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "A secretion from glands in a worker bee's head, used as brood food and sold as a human health supplement",
+      "name": "ROYAL JELLY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "A toxic substance produced by bees, collected and used medically to treat allergies and arthritis",
+      "name": "BEE VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Commercial pharmaceutical entities that seek bee venom for medical applications",
+      "name": "DRUG COMPANIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "A joint disorder that can potentially be treated with bee venom",
+      "name": "ARTHRITIS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "VITAMINS",
+      "type": "CHEMICALS_AND_NUTRIENTS\", 1.0, \"target\": \"POLLEN\", \"description\": \"Pollen is said to contain vitamins necessary for human health",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "MINERALS",
+      "type": "CHEMICALS_AND_NUTRIENTS",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "HUMANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "BROOD COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "TOOTHPASTE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "TINCTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_116"
+    },
+    {
+      "name": "LARVA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_116"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees forage for pollen which may be contaminated with pesticides",
+      "source": "BEES",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Propolis is collected by bees from plant materials and used inside the hive",
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Royal jelly is secreted by bees and fed to larvae and developing queens",
+      "source": "BEES",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Bee venom is produced by bees and sought after for medical uses",
+      "source": "BEES",
+      "target": "BEE VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Drug companies seek bee venom for medical applications such as desensitization",
+      "source": "DRUG COMPANIES",
+      "target": "BEE VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "description": "Bee venom is demonstrated to benefit individuals suffering from certain forms of arthritis",
+      "source": "BEE VENOM",
+      "target": "ARTHRITIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "POLLEN",
+      "target": "VITAMINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "POLLEN",
+      "target": "MINERALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "PLANTS",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "PROPOLIS",
+      "target": "BROOD COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "PROPOLIS",
+      "target": "TOOTHPASTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "PROPOLIS",
+      "target": "TINCTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "ROYAL JELLY",
+      "target": "LARVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "ROYAL JELLY",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_116"
+    }
+  ]
+}

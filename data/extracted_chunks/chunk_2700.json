@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Research institution in Scotland known for extensive work on milk production and grassland research",
+      "name": "HANNAH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Location in Scotland where the Hannah Institute is based",
+      "name": "SCOTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Researcher at the Hannah Institute who studied efficient methods of grazing",
+      "name": "HOLMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Researcher working alongside Holmes at the Hannah Institute",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Researcher working alongside Holmes at the Hannah Institute",
+      "name": "FERGUSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Researcher working alongside Holmes at the Hannah Institute",
+      "name": "CAMPBELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Grazing management system involving moving animals between paddocks at intervals",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Grazing system also known as close folding where animals are restricted to a limited area changed daily",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Animal group used in experiments for milk production and grazing studies",
+      "name": "DAIRY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Pasture grass provided to cows during the experiment",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2700"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hannah Institute conducted experiments on rationed and rotational grazing in Scotland",
+      "source": "HANNAH INSTITUTE",
+      "target": "SCOTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Holmes, Waite, Ferguson, and Campbell worked as a research group at the Hannah Institute",
+      "source": "HANNAH INSTITUTE",
+      "target": "HOLMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Holmes and his colleagues studied efficient methods of grazing such as rotational grazing and rationed grazing",
+      "source": "HOLMES",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "The Hannah Institute group compared rotational grazing and close folding using dairy cows",
+      "source": "HANNAH INSTITUTE",
+      "target": "DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Dairy cows were managed using the rotational grazing system during the experiments",
+      "source": "DAIRY COWS",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2700"
+    },
+    {
+      "description": "Dairy cows were managed using the close folding or rationed grazing system during the experiments",
+      "source": "DAIRY COWS",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2700"
+    }
+  ]
+}

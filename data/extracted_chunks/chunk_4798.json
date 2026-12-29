@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "The digestive compartment in ruminants containing specialized micro-flora.",
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "A domestic bovine farm animal raised for meat or dairy.",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "Equine farm animal often rotationally grazed alongside cattle.",
+      "name": "HORSE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "Livestock animal whose grazing behaviors and dung interactions are studied alongside cattle.",
+      "name": "SHEEP",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "A genus of plants commonly known as buttercup that develops on dung pats.",
+      "name": "RANUNCULUS",
+      "type": "CROP",
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "A legume species that disappears where droppings accumulate.",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "Practice involving the regular distribution of manure across pastures.",
+      "name": "SCATTERING OF DUNG PATS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4798"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The horse readily eats grass growing on cow-dung pats.",
+      "source": "HORSE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "The cow readily eats grass that has grown where horse dung has fallen.",
+      "source": "COW",
+      "target": "HORSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "The accumulation of droppings causes the progressive disappearance of white clover.",
+      "source": "WHITE CLOVER",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "The development of weeds such as Ranunculus occurs on the dung pats.",
+      "source": "RANUNCULUS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4798"
+    },
+    {
+      "description": "Grassland management demands regular scattering of dung pats to prevent refused areas and weed growth.",
+      "source": "SCATTERING OF DUNG PATS",
+      "target": "RANUNCULUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4798"
+    }
+  ]
+}

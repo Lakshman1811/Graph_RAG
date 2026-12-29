@@ -1,0 +1,199 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated historically at the site and discovered flourishing after years of neglect",
+      "name": "ROSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Historical greenhouse complex located in Virginia",
+      "name": "GREENHOUSES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "U.S. state where the greenhouse complex and flower industry were located",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Business that distributed roses throughout the mid-Atlantic states",
+      "name": "LYNCHBURG WHOLESALE FLORIST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Owner who bought the site in the 1950s and converted the greenhouses to growing roses exclusively",
+      "name": "H. R. SCHENKEL SR.",
+      "type": "PERSON",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "The rose business that closed its doors in 1998",
+      "name": "SCHENKEL'S",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Individual on a mission to find a place for a very special garden",
+      "name": "VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Friend of Van Ness and partner in the garden project",
+      "name": "DERECK CUNNINGHAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Friend of Van Ness and partner in the garden project",
+      "name": "SCOTT LOWMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Friend of Van Ness who later left the project",
+      "name": "JOHN WORMUTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Bedford resident whose small garden was destroyed",
+      "name": "PAUL LAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Location mentioned as the residence of Paul Lam",
+      "name": "BEDFORD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Medical condition suffered by Paul Lam as a preschooler",
+      "name": "SEVERE SPEECH IMPEDIMENT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Congenital condition with which Dereck Cunningham was born",
+      "name": "SPINA BIFIDA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Agricultural tool provided to Paul Lam for his new garden",
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Organic material provided to Paul Lam for his new garden",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Planting materials provided to Paul Lam for his new garden",
+      "name": "SEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_4027"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "H. R. Schenkel Sr. bought the site and converted the greenhouses to growing roses",
+      "source": "H. R. SCHENKEL SR.",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Lynchburg Wholesale Florist distributed roses grown by H. R. Schenkel Sr.",
+      "source": "LYNCHBURG WHOLESALE FLORIST",
+      "target": "H. R. SCHENKEL SR.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Schenkel's produced and grew roses until closing in 1998",
+      "source": "SCHENKEL'S",
+      "target": "ROSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Van Ness teamed up with Dereck Cunningham, Scott Lowman, and John Wormuth for a garden project",
+      "source": "VAN NESS",
+      "target": "DERECK CUNNINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Van Ness teamed up with Scott Lowman for a garden project",
+      "source": "VAN NESS",
+      "target": "SCOTT LOWMAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Van Ness teamed up with John Wormuth for a garden project",
+      "source": "VAN NESS",
+      "target": "JOHN WORMUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Paul Lam is a resident of Bedford",
+      "source": "PAUL LAM",
+      "target": "BEDFORD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Paul Lam suffered from a severe speech impediment",
+      "source": "PAUL LAM",
+      "target": "SEVERE SPEECH IMPEDIMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Dereck Cunningham was born with spina bifida",
+      "source": "DERECK CUNNINGHAM",
+      "target": "SPINA BIFIDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Friends provided Paul Lam with a tiller, compost, and seeds",
+      "source": "DERECK CUNNINGHAM",
+      "target": "PAUL LAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Friends provided Paul Lam with a tiller for his new garden",
+      "source": "TILLER",
+      "target": "PAUL LAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Friends provided Paul Lam with compost for his new garden",
+      "source": "COMPOST",
+      "target": "PAUL LAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    },
+    {
+      "description": "Friends provided Paul Lam with seeds for his new garden",
+      "source": "SEEDS",
+      "target": "PAUL LAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4027"
+    }
+  ]
+}

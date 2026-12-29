@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "HERBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "CHEESE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "RACEHORSES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "LIMESTONE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "CHALK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "BUCKINGHAMSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "RICHINGS PARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3480"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIME",
+      "target": "RACEHORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "source": "LIMESTONE",
+      "target": "LIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "source": "CHALK",
+      "target": "LIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3480"
+    },
+    {
+      "source": "RICHINGS PARK",
+      "target": "BUCKINGHAMSHIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3480"
+    }
+  ]
+}

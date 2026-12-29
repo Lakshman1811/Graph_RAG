@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "COTTON CLOTHING",
+      "type": "CROPBASED_MATERIAL', 'Apparel commonly worn for beekeeping and apiary work.",
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "name": "GOLDEN BEE PRODUCTS",
+      "type": "ORGANIZATION', 'An organization located in Metairie, Louisiana, that manufactures and sells specialized beekeeping coveralls.",
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "name": "BEE SUIT",
+      "type": "TECHNOLOGY', 'Protective coveralls with a built-in veil and multi-layer fabric design used by beekeepers.",
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "name": "NYLON MESH",
+      "type": "TECHNOLOGY', 'The center layer in the bee suit that acts as a spacer to prevent bee stings.",
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP', 'The insect managed in apiaries that produces honey and is capable of stinging.",
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "name": "STINGER",
+      "type": "CONCEPT', 'The anatomical feature of a bee consisting of a venom sac, muscles, and barbed lancets used for defense.",
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "name": "VENOM",
+      "type": "CHEMICAL', 'The poison pumped from the venom sac through the poison canal into a victim during a sting.",
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY', 'A tool used in beekeeping that can also be used to scrape off bee stingers from the skin.",
+      "source_chunk": "chunk_3544"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GOLDEN BEE PRODUCTS",
+      "target": "BEE SUIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "source": "BEE SUIT",
+      "target": "NYLON MESH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "source": "BEE SUIT",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "source": "STINGER",
+      "target": "VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3544"
+    },
+    {
+      "source": "HIVE TOOL",
+      "target": "STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3544"
+    }
+  ]
+}

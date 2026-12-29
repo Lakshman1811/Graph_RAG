@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element and component of agricultural fertilizers",
+      "name": "SELENIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Chemical fertilizer linked to ecological dead zones",
+      "name": "NITROGEN FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Animal disease causing public health threats",
+      "name": "MAD COW",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Avian viral disease threatening agriculture",
+      "name": "BIRD FLU",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Agricultural crop utilized for food and diverted to ethanol production",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Renewable fuel produced from crops like corn",
+      "name": "ETHANOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Food production system focused on industrial transformation and diverse consumer demands",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Agricultural approach centered on local, organic, and fair-trade practices",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1548"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Selenium concentrations and nitrogen fertilizers cause ecological dead zones",
+      "source": "NITROGEN FERTILIZERS",
+      "target": "SELENIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Corn growers reap windfall profits for crops diverted to ethanol production",
+      "source": "CORN",
+      "target": "ETHANOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1548"
+    },
+    {
+      "description": "Industrial agriculture and sustainable agriculture are viewed as competing forces in the food system",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1548"
+    }
+  ]
+}

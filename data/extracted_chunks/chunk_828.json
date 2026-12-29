@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "LIVESTOCK GROWTH CROP ANIMAL ETC OR SIMPLY ANIMAL/LIVESTOCK - LET'S USE LIVESTOCK OR ANIMAL OR CONCEPT OR CROP/LIVESTOCK. WAIT, TYPE CAN BE LIVESTOCK OR ANIMAL. LET'S USE LIVESTOCK OR ANIMAL. LET'S USE LIVESTOCK OR CROP OR ANIMAL. LET'S USE ANIMAL OR LIVESTOCK OR CROP? TEXT SAYS 'Cows are union members'. LET'S USE ANIMAL OR LIVESTOCK. LET'S USE LIVESTOCK OR ANIMAL. LET'S USE ANIMAL OR CROP OR CONCEPT OR LIVESTOCK? LET'S USE LIVESTOCK.",
+      "source_chunk": "chunk_828"
+    },
+    {
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_828"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_828"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_828"
+    },
+    {
+      "name": "FLIES AND INSECTS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_828"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_828"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_828"
+    }
+  ]
+}

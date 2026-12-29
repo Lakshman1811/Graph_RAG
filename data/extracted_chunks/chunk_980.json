@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_980"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_980"
+    },
+    {
+      "name": "SOILAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_980"
+    },
+    {
+      "name": "CONCENTRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_980"
+    },
+    {
+      "name": "PROFESSOR BOUTFLOUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_980"
+    },
+    {
+      "name": "ROYAL AGRICULTURAL COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_980"
+    },
+    {
+      "name": "CIRENCESTER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_980"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_980"
+    },
+    {
+      "source": "COW",
+      "target": "SOILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_980"
+    },
+    {
+      "source": "COW",
+      "target": "CONCENTRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_980"
+    },
+    {
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "ROYAL AGRICULTURAL COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_980"
+    },
+    {
+      "source": "ROYAL AGRICULTURAL COLLEGE",
+      "target": "CIRENCESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_980"
+    }
+  ]
+}

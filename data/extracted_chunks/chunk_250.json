@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "BOOTH FEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "FOOD FESTIVALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "GOURMET FOOD FAIRS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "JAM",
+      "type": "CROP",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "U-PICK FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "TRANSPORTATION COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "LODGING COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "MEAL COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "PRODUCTION COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "PARKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    },
+    {
+      "name": "COUNTY REGULATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_250"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOOD FESTIVALS",
+      "target": "BOOTH FEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_250"
+    },
+    {
+      "source": "GOURMET FOOD FAIRS",
+      "target": "BOOTH FEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_250"
+    },
+    {
+      "source": "U-PICK FARMS",
+      "target": "EXTENSION OFFICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_250"
+    },
+    {
+      "source": "U-PICK FARMS",
+      "target": "INSURANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_250"
+    },
+    {
+      "source": "U-PICK FARMS",
+      "target": "PARKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_250"
+    },
+    {
+      "source": "U-PICK FARMS",
+      "target": "COUNTY REGULATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_250"
+    }
+  ]
+}

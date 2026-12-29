@@ -1,0 +1,124 @@
+{
+  "entities": [
+    {
+      "name": "STOREY BOOKS",
+      "type": "ORGANIZATION Sisters, publishers of useful materials and farming resources mentioned in the text.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP Livestock species used in multiple-species grazing systems.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP Livestock species known for eating common weeds and improving pasture management.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "GOATS",
+      "type": "CROP Livestock species utilized alongside cattle and sheep for multi-species grazing.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "EMU",
+      "type": "CROP Exotic animal raised by some farmers as a pseudo-diversification attempt.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "ELK",
+      "type": "CROP Exotic animal also introduced on farms under the guise of diversification.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP Monoculture crop commonly grown on modern industrial farms.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "SOYBEANS",
+      "type": "CROP Another common monoculture crop grown on modern farms.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "HOGS",
+      "type": "CROP Livestock often raised in single-species monoculture systems.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "TECHNOLOGY Agricultural practice from diversified family farms used to improve soil and farm health.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "MULTIPLE-SPECIES GRAZING",
+      "type": "TECHNOLOGY Grazing practice combining animals like cattle, sheep, and goats to control weeds and reduce labor costs.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT Management tool based heavily on diversification rather than monoculture.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "MONOCULTURE",
+      "type": "CONCEPT Farming system relying on a single crop or animal, leaving the farm vulnerable to market and labor shocks.",
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "name": "DIVERSIFICATION",
+      "type": "CONCEPT Core management strategy for sustainable small farms involving multiple crops and livestock.",
+      "source_chunk": "chunk_1952"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MULTIPLE-SPECIES GRAZING",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "source": "MULTIPLE-SPECIES GRAZING",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "source": "MULTIPLE-SPECIES GRAZING",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "source": "SHEEP",
+      "target": "MULTIPLE-SPECIES GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "source": "MONOCULTURE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "source": "MONOCULTURE",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "source": "MONOCULTURE",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    },
+    {
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "DIVERSIFICATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1952"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "entities": [
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "description": "Livestock including sheep and cattle fed with hay on pastures and fields",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "NEW MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "ALASKA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "COWPEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "MISSOURI EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "name": "BALANCED FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1949"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hay is fed to livestock such as sheep and cattle to recycle nutrients back into the soil as manure.",
+      "source": "HAY",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "description": "Livestock produce manure which acts as an organic fertilizer to recycle nutrients back to the soil.",
+      "source": "LIVESTOCK",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "description": "Cover crops are utilized as a farming practice to conserve soil and improve fertility.",
+      "source": "COVER CROPS",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "description": "Rye and hairy vetch are examples of cover crops used in the north-central sections of the United States.",
+      "source": "RYE",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "description": "Hairy vetch is used as a cover crop in the north-central regions.",
+      "source": "HAIRY VETCH",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "description": "Cowpeas are mentioned as a cover crop choice suitable for the South.",
+      "source": "COWPEAS",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1949"
+    },
+    {
+      "description": "The Missouri Extension Service ran a historical program called Balanced Farming focused on farm resource management.",
+      "source": "MISSOURI EXTENSION SERVICE",
+      "target": "BALANCED FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1949"
+    }
+  ]
+}

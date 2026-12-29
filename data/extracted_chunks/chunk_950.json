@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, GRASSLAND, OR VEGETATION IN THE CONTEXT OF GRAZING SYSTEMS AND LIVESTOCK FEED",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "GRAZIER",
+      "type": "PERSON OR FARMER MANAGING LIVESTOCK GRAZING",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY OR MANAGEMENT SYSTEM INVOLVING MOVING LIVESTOCK BETWEEN DIFFERENT PADDOCKS",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "BLOAT",
+      "type": "DISEASE OR MEDICAL CONDITION AFFECTING CATTLE GRAZING ON VERY YOUNG SWARDS",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE OR NUTRITIONAL CONDITION AFFECTING LIVESTOCK",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "SCHUPPLI SYSTEM",
+      "type": "TECHNOLOGY OR SPECIFIC GRAZING METHOD",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK OR ANIMAL GRAZING ON GRASSLAND",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "UNTOWARD ACCELERATION",
+      "type": "CONCEPT OR PRACTICE OF INCORRECTLY REDUCING REST PERIODS IN ROTATIONAL GRAZING",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "FARMERS' FEDERATION",
+      "type": "ORGANIZATION REPRESENTING FARMERS",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "ASSOCIATION FOR GRASSLAND IMPROVEMENT",
+      "type": "ORGANIZATION FOCUSED ON GRASSLAND MANAGEMENT AND IMPROVEMENT",
+      "source_chunk": "chunk_950"
+    },
+    {
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_950"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRAZIER",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    },
+    {
+      "source": "UNTOWARD ACCELERATION",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    },
+    {
+      "source": "UNTOWARD ACCELERATION",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    },
+    {
+      "source": "UNTOWARD ACCELERATION",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    },
+    {
+      "source": "COW",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    },
+    {
+      "source": "SCHUPPLI SYSTEM",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    },
+    {
+      "source": "ASSOCIATION FOR GRASSLAND IMPROVEMENT",
+      "target": "FRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_950"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "A deciduous fruit tree whose fruit quality is affected by water supply and root systems.",
+      "name": "PEACH",
+      "type": "CROP",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "A tropical fruit tree used for comparative study of foliage and root systems.",
+      "name": "CUSTARD APPLE",
+      "type": "CROP",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "A tropical fruit whose mycorrhizal association in the upper root system affects quality and disease resistance.",
+      "name": "GUAVA",
+      "type": "CROP",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "A tropical crop whose yield and quality are heavily influenced by organic manures and leaf-mould.",
+      "name": "BANANA",
+      "type": "CROP",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "A symbiotic association between fungi and plant roots occurring in surface roots, important for nutrition.",
+      "name": "MYCORRHIZA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Organic fertilizer used to improve yield and quality in crops like the banana.",
+      "name": "FARMYARD MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Forest-derived organic matter that confers fruit flavour and quality.",
+      "name": "LEAF-MOULD",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Research location in India where agricultural investigations were conducted.",
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Location in the West Indies where botanical observations on bananas were made.",
+      "name": "ST. VINCENT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Region featuring modern banana plantations experiencing fungous diseases due to humus exhaustion.",
+      "name": "CENTRAL AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Region where plantation results and fungous diseases in bananas are discussed.",
+      "name": "WEST INDIES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3339"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The peach is identified as a mycorrhiza former, with this relationship occurring in its surface roots.",
+      "source": "PEACH",
+      "target": "MYCORRHIZA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "The guava features a mycorrhizal association that affects its upper root system and disease resistance.",
+      "source": "GUAVA",
+      "target": "MYCORRHIZA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Bananas show amazing responses in yield and quality when manured with farmyard manure.",
+      "source": "BANANA",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Leaf-mould from the forest is used on bananas to confer fruit flavour and quality.",
+      "source": "BANANA",
+      "target": "LEAF-MOULD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Agricultural investigations and crop growing, including bananas and fruit trees, were conducted at Pusa.",
+      "source": "PUSA",
+      "target": "BANANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3339"
+    },
+    {
+      "description": "Banana suckers imported from India were tried out in the Botanical Station at St. Vincent.",
+      "source": "ST. VINCENT",
+      "target": "BANANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3339"
+    }
+  ]
+}

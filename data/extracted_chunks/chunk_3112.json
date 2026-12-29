@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Certified-organic growers who are restricted from using crates that contained conventional produce.",
+      "name": "CERTIFIED-ORGANIC GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "Essential harvest tools used on market farms for gathering and storing produce.",
+      "name": "BUCKETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "A specific person mentioned who hydrocools green beans on a farm.",
+      "name": "EWELL CULBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "A farm located in Colorado associated with Ewell Culbertson.",
+      "name": "PACHAMAMA FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "State where Pachamama Farm is located.",
+      "name": "COLORADO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "Crop that is hydrocooled by submerging the harvest crate in cold water.",
+      "name": "GREEN BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "Commercial supplier that provides the supermarket segment with items like salad bar clamshells and sign systems.",
+      "name": "HUBERT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "National distributor offering culinary equipment and supplies.",
+      "name": "US FOODS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "Educational institution that previously had a grant for grower safety.",
+      "name": "UNIVERSITY OF WISCONSIN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "Project that developed tip sheets for preventing repetitive stress injuries and improving farm efficiency.",
+      "name": "HEALTHY FARMERS, HEALTHY PROFITS PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3112"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ewell Culbertson is associated with Pachamama Farm where he hydrocools green beans.",
+      "source": "EWELL CULBERTSON",
+      "target": "PACHAMAMA FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "Pachamama Farm is located in Colorado.",
+      "source": "PACHAMAMA FARM",
+      "target": "COLORADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "Ewell Culbertson hydrocools green beans on the farm.",
+      "source": "EWELL CULBERTSON",
+      "target": "GREEN BEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3112"
+    },
+    {
+      "description": "The Healthy Farmers, Healthy Profits Project was developed by the University of Wisconsin.",
+      "source": "UNIVERSITY OF WISCONSIN",
+      "target": "HEALTHY FARMERS, HEALTHY PROFITS PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3112"
+    }
+  ]
+}

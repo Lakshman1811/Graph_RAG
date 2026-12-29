@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element used as fertilizer to increase livestock carry and stimulate grass re-growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1014"
+    },
+    {
+      "description": "Grazing management practice involving a 1-day period of stay that allows more animals to be carried",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1014"
+    },
+    {
+      "description": "Organic fertilizer produced by livestock that forms the foundation of soil fertility",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1014"
+    },
+    {
+      "description": "Alkaline nitrogenous fertilizer with ultra-rapid effect used to reduce fluctuations in grass growth",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1014"
+    },
+    {
+      "description": "Vegetation grown in pastures that benefits from rational grazing and proper management",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1014"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen dressings bring about an increase in livestock carry, which is made possible by rational grazing",
+      "source": "NITROGEN",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1014"
+    },
+    {
+      "description": "Rational grazing promotes increased production of excrement and farmyard manure through higher stocking rates",
+      "source": "RATIONAL GRAZING",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1014"
+    },
+    {
+      "description": "Nitrate of lime is an alkaline nitrogenous fertilizer used to manage grass growth and stimulate re-growth",
+      "source": "NITRATE OF LIME",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1014"
+    },
+    {
+      "description": "Nitrogen dressings are applied to stimulate grass re-growth and balance seasonal fluctuations",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1014"
+    }
+  ]
+}

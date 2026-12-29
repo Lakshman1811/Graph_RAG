@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Livestock species raised for meat and other products, requiring specific management like behavior control, feeding, and manure handling",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "Livestock species requiring skills such as breeding, flushing, tagging, docking, and shearing",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "Tools used for farm maintenance and construction tasks like woodworking, concrete working, and fencing",
+      "name": "HAND-TOOL SKILLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "The workforce available for farm operations, including the farmer and family members",
+      "name": "FARM LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "Specific type of labor provided by family members, utilized based on individual skills to benefit the farm",
+      "name": "FAMILY LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "Cattle raised for beef production, requiring an estimated 7 hours of labor per cow",
+      "name": "BEEF CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4516"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Family labor is assessed and utilized to take care of farm enterprises including crops and livestock like hogs and sheep",
+      "source": "FAMILY LABOR",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "Family labor is applied to manage livestock such as sheep, including tasks like lambing and feeding",
+      "source": "FAMILY LABOR",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "Farm labor hours are calculated to determine the capacity to raise specific livestock like beef cattle",
+      "source": "FARM LABOR",
+      "target": "BEEF CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4516"
+    },
+    {
+      "description": "Farm labor hours and availability are used to determine how many sheep can be managed",
+      "source": "FARM LABOR",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4516"
+    }
+  ]
+}

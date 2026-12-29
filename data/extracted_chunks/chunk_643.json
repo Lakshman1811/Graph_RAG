@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Founder and former director of Appalachian Sustainable Development who discusses the flexibility of smaller stores.",
+      "name": "ANTHONY FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Organization working as a distributor for small farmers, helping them supply grocery stores.",
+      "name": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Farming enterprise managed by Joel Salatin, known for livestock production.",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Farmer associated with Polyface Farm, emphasizing the challenges of scaling up livestock production.",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Representative from Chipotle discussing the strategy of starting small with meat suppliers.",
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Restaurant chain that collaborated with Polyface Farm for meat supply.",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Location of the restaurant where Polyface meat was introduced.",
+      "name": "CHARLOTTESVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_643"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anthony Flaccovento founded Appalachian Sustainable Development.",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Joel Salatin is associated with and operates Polyface Farm.",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Petrilli represents Chipotle in sourcing meat from Polyface Farm.",
+      "source": "PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Joel Salatin and Petrilli collaborated to develop a timetable for introducing Polyface meat into a Charlottesville restaurant.",
+      "source": "JOEL SALATIN",
+      "target": "PETRILLI",
+      "weight": 1.0,
+      "source_chunk": "chunk_643"
+    },
+    {
+      "description": "Polyface Farm supplied meat to Chipotle in Charlottesville.",
+      "source": "POLYFACE FARM",
+      "target": "CHARLOTTESVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_643"
+    }
+  ]
+}

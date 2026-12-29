@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Historical gardens grown during wartime that provided a significant portion of vegetables and fruit consumed by Americans in the 20th century.",
+      "name": "VICTORY GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "An organization founded by Kipp Nash in Boulder, Colorado, focused on yard farming and cultivating suburban spaces.",
+      "name": "COMMUNITY ROOTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Founder of Community Roots and practitioner of yard farming in Boulder, Colorado.",
+      "name": "KIPP NASH",
+      "type": "PERSON",
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Location in Colorado where Community Roots operates yard farming initiatives.",
+      "name": "BOULDER, COLORADO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "An urban agricultural site operated by Greg Peterson on a third of an acre in Phoenix, Arizona, featuring fruit trees, chickens, and vegetables.",
+      "name": "URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Operator of the Urban Farm in Phoenix, Arizona, known for high-density fruit tree cultivation and urban agriculture classes.",
+      "name": "GREG PETERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Location in Arizona where Greg Peterson operates the Urban Farm.",
+      "name": "PHOENIX, ARIZONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Agricultural practice of growing food on residential yards and suburban spaces.",
+      "name": "YARD FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3924"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kipp Nash created and runs the business Community Roots.",
+      "source": "KIPP NASH",
+      "target": "COMMUNITY ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Community Roots is located and operates in Boulder, Colorado.",
+      "source": "COMMUNITY ROOTS",
+      "target": "BOULDER, COLORADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Greg Peterson operates the Urban Farm.",
+      "source": "GREG PETERSON",
+      "target": "URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "The Urban Farm is located in Phoenix, Arizona.",
+      "source": "URBAN FARM",
+      "target": "PHOENIX, COLORADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3924"
+    },
+    {
+      "description": "Community Roots practices yard farming to cultivate suburban spaces in Boulder.",
+      "source": "COMMUNITY ROOTS",
+      "target": "YARD FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3924"
+    }
+  ]
+}

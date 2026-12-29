@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "FISHERY",
+      "type": "CROP ZONE / SYSTEMURAL RESOURCE",
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "name": "SUSTAINABLE YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "name": "OVERFISHING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "name": "RESOURCE SUFFICIENCY MODEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "name": "HUMAN PRACTICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "name": "SOCIAL INSTITUTIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "name": "STEWARDSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "name": "RESTRAINT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1705"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUSTAINABLE YIELD",
+      "target": "FISHERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "source": "OVERFISHING",
+      "target": "FISHERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "source": "RESOURCE SUFFICIENCY MODEL",
+      "target": "SUSTAINABLE YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1705"
+    },
+    {
+      "source": "SOCIAL INSTITUTIONS",
+      "target": "HUMAN PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1705"
+    }
+  ]
+}

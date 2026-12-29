@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Educational institutions that receive federal funding based on the number of farmers in their state",
+      "name": "UNIVERSITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "An individual who manages land, acreage, or farming activities to make a living",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "An agricultural property of any size ranging from small gardens to thousands of acres",
+      "name": "FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "High-value crops grown intensively on small plots",
+      "name": "GOURMET VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "Farm animals raised alongside vegetables in agricultural research plots",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "Government entity responsible for tax collections and enforcing the definition of a farmer for tax purposes",
+      "name": "IRS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "IRS tax guide publication containing guidelines for filing as a farmer",
+      "name": "FARMER'S TAX GUIDE 225",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4505"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Universities express outrage because federally funded program sizes are determined by the number of farmers in their state",
+      "source": "UNIVERSITIES",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "Farmers cultivate and operate farms to make a living",
+      "source": "FARMER",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "Gourmet vegetables and livestock are raised on farms and research plots to generate gross and net profits",
+      "source": "GOURMET VEGETABLES",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "The IRS strictly defines farmers to determine who qualifies for tax reductions and filing exceptions",
+      "source": "IRS",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4505"
+    },
+    {
+      "description": "The IRS provides short explanations for tax filing criteria within the Farmer's Tax Guide 225 publication",
+      "source": "IRS",
+      "target": "FARMER'S TAX GUIDE 225",
+      "weight": 1.0,
+      "source_chunk": "chunk_4505"
+    }
+  ]
+}

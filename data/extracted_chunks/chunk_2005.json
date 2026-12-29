@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Literary figure whose depictions offer resonance with agrarian ideals",
+      "name": "INGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Concept representing a new way to think about permanence, resilience, and agriculture",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Broad concept focusing on permanence and resilience in human practices, particularly agriculture",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "The practice and methods of farming examined for its moral and cultural significance",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Philosophy contrasting with agrarian philosophy, associated with modern food systems",
+      "name": "INDUSTRIAL PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Figure whose work motivates individuals to make changes in their relationship to food",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Figure whose work motivates individuals to change their relationship to food and agricultural practices",
+      "name": "VANDANA SHIVA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Modern food system that satisfies the majority of students and neighbors",
+      "name": "INDUSTRIAL FOOD SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Food produced through organic methods, often chosen for personal health reasons",
+      "name": "ORGANIC FOOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Locally sourced food that is part of the local food movement",
+      "name": "LOCAL FOOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Geographical region that serves as the implicit focus and scope of the book's agricultural policies and history",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2005"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Inge's literary depictions offer resonance with the author's agrarian ideals.",
+      "source": "INGE",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Agrarian ideals are put forward as a new way to think about sustainability.",
+      "source": "AGRARIAN IDEALS",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Agriculture and its permanence and resilience lore are used to understand sustainability.",
+      "source": "AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Industrial and agrarian philosophies are contrasted throughout the book's chapters.",
+      "source": "INDUSTRIAL PHILOSOPHY",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Michael Pollan motivates friends and neighbors to change their relationship to food and adopt agrarian mentalities.",
+      "source": "MICHAEL POLLAN",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "Vandana Shiva motivates individuals to undertake changes in their relationship to food.",
+      "source": "VANDANA SHIVA",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2005"
+    },
+    {
+      "description": "The United States serves as the implicit geographic and policy focus for the agricultural and sustainability discussions.",
+      "source": "UNITED STATES",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2005"
+    }
+  ]
+}

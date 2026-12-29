@@ -1,0 +1,117 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element and agricultural mineral mentioned in historical contexts",
+      "name": "IRON",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Agricultural practice involving the artificial watering of land",
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Country located in the Middle East",
+      "name": "IRAQ",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Country in Western Europe with historical agricultural references",
+      "name": "IRELAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Country mentioned in relation to Roman agriculture and ruined countryside",
+      "name": "ITALY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Country referenced through its Tokyo Forestry Board",
+      "name": "JAPAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "East African country",
+      "name": "KENYA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Plant family known for nitrogen fixation, often used as green manure or cover crops",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Prominent agricultural chemist who contributed to the understanding of plant nutrition and fertilizers",
+      "name": "JUSTUS VON LIEBIG",
+      "type": "PERSON",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Cereal crop used for grain and livestock feed",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Southeast Asian country referenced regarding labor force",
+      "name": "MALAYA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Substances added to soil to supply nutrients, including organic and artificial varieties",
+      "name": "MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Chemical fertilizer mentioned alongside artificial green manures and sewage",
+      "name": "SULPHATE OF AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Phosphorus-containing minerals used as soil amendments",
+      "name": "PHOSPHATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Agricultural process of biological nitrogen conversion by microorganisms",
+      "name": "NITROGEN FIXATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3497"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Manures include chemical fertilizers such as sulphate of ammonia to provide nutrients to agricultural soils",
+      "source": "MANURES",
+      "target": "SULPHATE OF AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Manures encompass various fertilizing agents including phosphates",
+      "source": "MANURES",
+      "target": "PHOSPHATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3497"
+    },
+    {
+      "description": "Composting and manure management are closely linked to biological nitrogen fixation",
+      "source": "MANURES",
+      "target": "NITROGEN FIXATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3497"
+    }
+  ]
+}

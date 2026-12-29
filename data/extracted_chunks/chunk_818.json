@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "Plant cover on pastures, subject to grazing and management.",
+      "name": "SWARD",
+      "type": "CROP",
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "Established grassland that has been in place for a long time.",
+      "name": "PERMANENT PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "Pasture that has been recently planted or sown again.",
+      "name": "RE-SEEDED PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "Geographical region mentioned for specific pasture rotation yields.",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "Researcher whose work is cited regarding grass quantity and yield.",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "Researcher who studied sward characteristics.",
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_818"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Waite's work provides data on the total amount of grass and harvestable yield in permanent pastures.",
+      "source": "WAITE",
+      "target": "PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "Normandy experiences high yields of utilisable fresh grass during periods of strong growth in old permanent pastures.",
+      "source": "NORMANDY",
+      "target": "PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_818"
+    },
+    {
+      "description": "New swards require a greater average height than old permanent pastures when grazed.",
+      "source": "SWARD",
+      "target": "PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_818"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "name": "NORMANDIE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "VOISIN PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "DRAINAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "PLOUGHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "CROP ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "PERMANENT PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "name": "TEMPORARY LEYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2737"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "VOISIN PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2737"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2737"
+    }
+  ]
+}

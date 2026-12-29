@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "name": "FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4527"
+    },
+    {
+      "name": "SUSTAINABLE FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4527"
+    },
+    {
+      "name": "CROPPING SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4527"
+    },
+    {
+      "name": "LIVESTOCK SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4527"
+    },
+    {
+      "name": "DEBT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4527"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUSTAINABLE FARM",
+      "target": "CROPPING SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4527"
+    },
+    {
+      "source": "SUSTAINABLE FARM",
+      "target": "LIVESTOCK SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4527"
+    }
+  ]
+}

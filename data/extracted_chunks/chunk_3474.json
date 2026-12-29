@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALSANCTUARYNUTRITIONDATAINHUMANEXCRETAANDTOWNREFUSEANDPOTASHANDPHOSPHORICOXIDE",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "PHOSPHORIC OXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "HUMAN EXCRETA",
+      "type": "ORGANIC MATTER",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "TOWN REFUSE",
+      "type": "ORGANIC MATTER",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "TEMPERATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "FLY MAGGOTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "HARMFUL PATHOGENS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "FICKSBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "AMOEBIC DYSENTERY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "name": "FLIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3474"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HUMAN EXCRETA",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "source": "TOWN REFUSE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "source": "COMPOSTING",
+      "target": "TEMPERATURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "source": "TEMPERATURE",
+      "target": "FLY MAGGOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "source": "TEMPERATURE",
+      "target": "HARMFUL PATHOGENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "source": "FICKSBURG",
+      "target": "COMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "source": "TEMPERATURE",
+      "target": "AMOEBIC DYSENTERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    },
+    {
+      "source": "TEMPERATURE",
+      "target": "FLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3474"
+    }
+  ]
+}

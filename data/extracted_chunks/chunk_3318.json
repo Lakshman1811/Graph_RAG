@@ -1,0 +1,138 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated for its beans, subject to diseases and requiring proper soil management and humus.",
+      "name": "CACAO",
+      "type": "CROP",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Scientist who examined surface roots of cacao from Kondesalle.",
+      "name": "DR. RAYNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Estate located in Ceylon where cacao roots were sampled.",
+      "name": "KONDESALLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Country in South Asia formerly known as Ceylon.",
+      "name": "CEYLON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Organic fertilizer used to manure cacao fields.",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Type of fungal infection found in the roots of cacao plants.",
+      "name": "MYCORRHIZAL INFECTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Decomposed organic matter used as a soil amendment to supply humus.",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Region featuring cacao production and agricultural departments.",
+      "name": "GRENADA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Region noted along with Grenada for cacao production.",
+      "name": "TRINIDAD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Region in Africa producing much of the world's cacao using original forest humus.",
+      "name": "WEST AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Major exporter of cacao facing a significant crisis.",
+      "name": "GOLD COAST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Viral disease affecting cacao crops in the Gold Coast.",
+      "name": "SWOLLEN-SHOOT VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Insect pests affecting cacao production.",
+      "name": "CAPSID BUGS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Research station established in 1938 to investigate cacao pests and diseases.",
+      "name": "TAFO CACOA RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Research institute created from the reorganization of the Tafo Station.",
+      "name": "WEST AFRICAN CACOA RESEARCH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3318"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dr. Rayner examined the surface roots of cacao from Kondesalle in Ceylon.",
+      "source": "DR. RAYNER",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Cacao fields in Kondesalle were manured with farmyard manure.",
+      "source": "FARMYARD MANURE",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Cacao samples from Kondesalle exhibited sporadic mycorrhizal infection.",
+      "source": "MYCORRHIZAL INFECTION",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Swollen-shoot virus disease affects cacao crops in the Gold Coast.",
+      "source": "SWOLLEN-SHOOT VIRUS",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "Capsid bugs are pests that affect cacao production.",
+      "source": "CAPSID BUGS",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3318"
+    },
+    {
+      "description": "The Tafo Cacao Research Station investigates pests and diseases affecting cacao.",
+      "source": "TAFO CACOA RESEARCH STATION",
+      "target": "CAPSID BUGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3318"
+    }
+  ]
+}

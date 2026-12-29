@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_956"
+    },
+    {
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_956"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_956"
+    },
+    {
+      "name": "FIXED FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_956"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_956"
+    },
+    {
+      "name": "TETHERING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_956"
+    },
+    {
+      "name": "ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_956"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HOHENHEIM SYSTEM",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_956"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_956"
+    },
+    {
+      "source": "FIXED FENCES",
+      "target": "ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_956"
+    },
+    {
+      "source": "TETHERING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_956"
+    }
+  ]
+}

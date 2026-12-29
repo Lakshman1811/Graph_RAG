@@ -1,0 +1,162 @@
+{
+  "chunk_id": "chunk_3712",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "ANIMAL",
+      "description": "Hosts affected by varroa mites, attracted to honey mixtures, and tasked with chewing up and removing emulsion-soaked cotton cord.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "VARROA",
+      "type": "PEST_DISEASE",
+      "description": "Mites that parasitize bees and can be dislodged, coated, or killed using mineral oil and acaricides.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "FGMO",
+      "type": "CHEMICAL",
+      "description": "Food-grade mineral oil used as a carrier for acaricides, fogged or applied via soaked cotton cords to target mites.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "SCREENED BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "description": "Hive component combined with FGMO use to capitalize on its potential benefits in dislodging mites.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "MINERAL OIL",
+      "type": "CHEMICAL",
+      "description": "Substance that can coat mites, clog breathing tubes, and serve as a carrier for acaricides with fire risks when fogged.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "ACARICIDES",
+      "type": "CHEMICAL",
+      "description": "Potent substances toxic to mites, for which FGMO serves as a carrier.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "THYMOL",
+      "type": "CHEMICAL",
+      "description": "Potent acaricide proven toxic to mites and safe for people, used in emulsion recipes.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "FOOD-GRADE MINERAL OIL",
+      "type": "CHEMICAL",
+      "description": "Ingredient used in the FGMO emulsion recipe.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "BEESWAX",
+      "type": "CHEMICAL",
+      "description": "Ingredient mixed with mineral oil in the emulsion formulation.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "description": "Ingredient mixed into the emulsion formulation that attracts bees.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "ETHYL ALCOHOL",
+      "type": "CHEMICAL",
+      "description": "Solvent used to dissolve thymol in the emulsion preparation.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "COTTON CORD",
+      "type": "PRODUCT",
+      "description": "Material soaked in the emulsion and laid on top of the brood nest for safe application.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "INSECT FOGGER",
+      "type": "TECHNOLOGY",
+      "description": "Device used to apply heated FGMO, posing a threat of fire.",
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "LOCATION",
+      "description": "The location inside the beehive where the emulsion-soaked cotton cord is placed",
+      "source_chunk": "chunk_3712"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA",
+      "target": "BEES",
+      "description": "Varroa act as parasites on bees as their hosts.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "FGMO",
+      "target": "SCREENED BOTTOM BOARD",
+      "description": "Use of FGMO should be combined with a screened bottom board to maximize benefits in managing mites.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "FGMO",
+      "target": "VARROA",
+      "description": "FGMO can coat mites, clog breathing tubes, and suffocate them or act as a carrier for acaricides.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "THYMOL",
+      "target": "VARROA",
+      "description": "Thymol proves toxic to mites.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "FGMO",
+      "target": "THYMOL",
+      "description": "FGMO is used as an effective carrier for thymol.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "HONEY",
+      "target": "BEES",
+      "description": "The addition of honey in the mineral oil mixture attracts bees to the emulsion.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "BEES",
+      "target": "COTTON CORD",
+      "description": "Bees promptly engage in chewing up and removing the emulsion-soaked cotton cord.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "INSECT FOGGER",
+      "target": "FGMO",
+      "description": "An insect fogger is used to apply heated FGMO, posing fire risks.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "ETHYL ALCOHOL",
+      "target": "THYMOL",
+      "description": "Ethyl alcohol is used to dissolve thymol during preparation.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    },
+    {
+      "source": "COTTON CORD",
+      "target": "BROOD NEST",
+      "description": "The emulsion-soaked cotton cord is laid on top of the brood nest",
+      "weight": 1.0,
+      "source_chunk": "chunk_3712"
+    }
+  ]
+}

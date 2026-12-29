@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural condition often associated with grasses and grazing livestock, linked to magnesium deficiency.",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "A specific agricultural and research institution located in Scotland.",
+      "name": "HANNAH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "An agricultural research institute located in Germany.",
+      "name": "HOHENHEIM INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "An intensive grazing management system originating from Germany.",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "A medical condition related to low blood magnesium levels, synonymous with grass tetany.",
+      "name": "HYPOMAGNESEMIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "A research station located in Berkshire, known for pasture and grazing improvement studies.",
+      "name": "JEALOTT'S HILL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "A university in the United States associated with agricultural studies.",
+      "name": "UNIVERSITY OF KENTUCKY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "A forage crop used in agriculture, specifically mentioned alongside grazing and leys.",
+      "name": "MARROW-STEM KALE",
+      "type": "CROP",
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "A farming practice involving temporary pastures.",
+      "name": "LEY FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2801"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hohenheim System was developed or associated with the Hohenheim Institute in Germany.",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "Jealott's Hill is associated with the improvement of grazing methods.",
+      "source": "JEALOTT'S HILL",
+      "target": "GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2801"
+    },
+    {
+      "description": "Grass tetany is closely related to or synonymous with hypomagnesemia in livestock management.",
+      "source": "GRASS TETANY",
+      "target": "HYPOMAGNESEMIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2801"
+    }
+  ]
+}

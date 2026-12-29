@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "name": "CATTLE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "name": "RATIONAL GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4825"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PERIOD OF STAY",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "source": "PADDOCK",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "source": "CATTLE",
+      "target": "PERIOD OF OCCUPATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4825"
+    },
+    {
+      "source": "FARMER",
+      "target": "RATIONAL GRAZING SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4825"
+    }
+  ]
+}

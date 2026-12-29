@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Farming equipment used for tilling, planting, harvesting, and other tasks on farms",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4432"
+    },
+    {
+      "description": "Animals such as horses or mules used historically and currently for fieldwork and transportation",
+      "name": "DRAFT ANIMALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4432"
+    },
+    {
+      "description": "A traditional cultural and religious group known for using horses and avoiding industrial machinery",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4432"
+    },
+    {
+      "description": "Author who wrote 'The Riddle of the Amish Culture'",
+      "name": "DONALD B. KRAYBILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4432"
+    },
+    {
+      "description": "Author of the book focusing on Amish culture and history",
+      "name": "THE RIDDLE OF THE AMISH CULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4432"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tractors replaced draft animals on most modern farms as the usual indispensable tool",
+      "source": "TRACTOR",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4432"
+    },
+    {
+      "description": "Donald B. Kraybill authored the book detailing Amish society and culture",
+      "source": "DONALD B. KRAYBILL",
+      "target": "THE RIDDLE OF THE AMISH CULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4432"
+    },
+    {
+      "description": "Donald B. Kraybill provides insights and analysis regarding Amish society, values, and history",
+      "source": "DONALD B. KRAYBILL",
+      "target": "AMISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4432"
+    },
+    {
+      "description": "The Amish utilize horses and mules for fieldwork and transportation instead of modern tractors and cars",
+      "source": "AMISH",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4432"
+    }
+  ]
+}

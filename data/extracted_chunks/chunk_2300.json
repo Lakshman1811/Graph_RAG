@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Author of 'The Violence of the Green Revolution' focusing on agricultural and environmental critiques.",
+      "name": "V. SHIVA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2300"
+    },
+    {
+      "description": "Author of 'Agriculture' and pioneer of biodynamic farming principles.",
+      "name": "R. STEINER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2300"
+    },
+    {
+      "description": "Author known for agricultural literature like 'The Grapes of Wrath' and 'The Harvest Gypsies'.",
+      "name": "J. STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2300"
+    },
+    {
+      "description": "Concept related to intensive agricultural modernization and technological change.",
+      "name": "GREEN REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2300"
+    },
+    {
+      "description": "Agricultural system emphasizing organic and spiritual-ecological methods based on Steiner's lectures.",
+      "name": "BIO-DYNAMIC AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2300"
+    },
+    {
+      "description": "Organization associated with publishing or promoting bio-dynamic agriculture.",
+      "name": "BIO-DYNAMIC AGRICULTURAL ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2300"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "V. Shiva authored the book analyzing the consequences of the Green Revolution.",
+      "source": "V. SHIVA",
+      "target": "GREEN REVOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2300"
+    },
+    {
+      "description": "R. Steiner authored foundational works on agriculture associated with bio-dynamic methods.",
+      "source": "R. STEINER",
+      "target": "BIO-DYNAMIC AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2300"
+    },
+    {
+      "description": "The Bio-Dynamic Agricultural Association publishes or is connected to R. Steiner's agricultural works.",
+      "source": "BIO-DYNAMIC AGRICULTURAL ASSOCIATION",
+      "target": "R. STEINER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2300"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "An individual working on messaging and strategies to support new and young farmers, associated with ASAP.",
+      "name": "CHARLIE JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1389"
+    },
+    {
+      "description": "An organization focused on food systems, local agriculture, and supporting farmers.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1389"
+    },
+    {
+      "description": "An individual working alongside Jackson in understanding and improving the local food system.",
+      "name": "PETER MARKS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1389"
+    },
+    {
+      "description": "Natural philosopher and writer referenced regarding the interconnectedness of food systems.",
+      "name": "JOHN MUIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1389"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Charlie Jackson is associated with ASAP and helps lead its initiatives.",
+      "source": "CHARLIE JACKSON",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1389"
+    },
+    {
+      "description": "Peter Marks works with Charlie Jackson and ASAP in understanding food systems.",
+      "source": "PETER MARKS",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1389"
+    },
+    {
+      "description": "Charlie Jackson paraphrases John Muir when discussing the interconnected nature of the food system.",
+      "source": "CHARLIE JACKSON",
+      "target": "JOHN MUIR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1389"
+    }
+  ]
+}

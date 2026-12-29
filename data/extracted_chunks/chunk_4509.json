@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised on a farm, referenced in the context of farm challenges and responsibilities",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4509"
+    },
+    {
+      "description": "Crops grown on a farm, subject to weather conditions and sustainability practices",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4509"
+    },
+    {
+      "description": "Goats mentioned as an example of farm chores and responsibilities for children",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4509"
+    },
+    {
+      "description": "A farming approach that sustains itself, replenishes resources, and focuses on profitability",
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4509"
+    },
+    {
+      "description": "The practice of combining entrepreneurship with agriculture, guided by sustainability and profitability",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4509"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sustainable farming involves replenishing crops and livestock as part of its continuous cycle",
+      "source": "SUSTAINABLE FARMING",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4509"
+    },
+    {
+      "description": "Sustainable farming replenishes livestock to ensure the continuity of the farm",
+      "source": "SUSTAINABLE FARMING",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4509"
+    },
+    {
+      "description": "Agripreneurship incorporates sustainable farming as a core practice and guiding principle",
+      "source": "AGRIPRENEURSHIP",
+      "target": "SUSTAINABLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4509"
+    }
+  ]
+}

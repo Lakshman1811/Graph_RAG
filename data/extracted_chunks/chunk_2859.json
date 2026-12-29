@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey and require specific hive locations and sunlight conditions",
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Structure used to house honeybees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Natural habitat choice for honeybees",
+      "name": "HOLLOW TREE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Essential tool used by beekeepers for calming bees",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Essential tool used by beekeepers to inspect hives",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Threat to remote or visible beehives",
+      "name": "VANDALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Barrier used to protect hives from excessive wind",
+      "name": "WINDBREAK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2859"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees naturally prefer to make their homes in hollow trees in the wild",
+      "source": "BEES",
+      "target": "HOLLOW TREE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Hives are structures designed to house bees",
+      "source": "HIVE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "A smoker is an essential piece of equipment used when working with a hive",
+      "source": "SMOKER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "A hive tool is an essential piece of equipment used when working with a hive",
+      "source": "HIVE TOOL",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "Hives are prime targets for vandalism if they are kept in remote or visible locations",
+      "source": "VANDALISM",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2859"
+    },
+    {
+      "description": "A windbreak is constructed to protect hives from excessive winds",
+      "source": "WINDBREAK",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2859"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "An organization that operates neighborhood gardens, community-supported agriculture, and greenhouses in Lynchburg",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "A representative or leader associated with Lynchburg Grows who discusses the community garden and CSA projects",
+      "name": "VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "Vacant lots acquired by Lynchburg Grows to be transformed into community gardens",
+      "name": "NEIGHBORHOOD GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "A community-supported agriculture program run by Lynchburg Grows providing weekly food baskets to shareholders",
+      "name": "CSA PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "Glass-enclosed structures used by Lynchburg Grows to produce vegetables, herbs, and flowers",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "An automatic irrigation system installed in the greenhouses that paid for itself within one month",
+      "name": "DRIP TAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "A misting system used to keep the greenhouses cool during hot summer days",
+      "name": "SWAMP COOLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1219"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Van Ness points to the five vacant lots and the neighborhood gardens project developed by Lynchburg Grows",
+      "source": "VAN NESS",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "Lynchburg Grows bought vacant lots in its first year with the intention of turning them into neighborhood gardens",
+      "source": "LYNCHBURG GROWS",
+      "target": "NEIGHBORHOOD GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "Lynchburg Grows operates a CSA program to provide food and financial stability",
+      "source": "LYNCHBURG GROWS",
+      "target": "CSA PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "Lynchburg Grows produces all its vegetables, herbs, and flowers inside its historic glass-enclosed greenhouses",
+      "source": "LYNCHBURG GROWS",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "Drip tape was installed inside the greenhouses for automatic irrigation",
+      "source": "GREENHOUSES",
+      "target": "DRIP TAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1219"
+    },
+    {
+      "description": "A swamp cooler misting system was fixed inside the greenhouses to maintain cool temperatures",
+      "source": "GREENHOUSES",
+      "target": "SWAMP COOLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1219"
+    }
+  ]
+}

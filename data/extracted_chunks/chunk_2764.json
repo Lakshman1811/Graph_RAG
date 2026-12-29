@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "A management practice and grazing system evaluated in the observations.",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2764"
+    },
+    {
+      "description": "Livestock used for grazing and calculating animal units and stocking rates.",
+      "name": "LIVESTOCK UNIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2764"
+    },
+    {
+      "description": "Forage grass available for consumption in the pastures.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2764"
+    },
+    {
+      "description": "A forage crop used for tether-grazing young animals.",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2764"
+    },
+    {
+      "description": "Meat and milk production metrics measured through live-weight gains.",
+      "name": "MEAT AND MILK PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2764"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing determines the stocking density, grazing intensity, and harvestable grass quantities available for livestock units.",
+      "source": "RATIONAL GRAZING",
+      "target": "LIVESTOCK UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2764"
+    },
+    {
+      "description": "Rational grazing practices yield harvestable grass to supply the daily ration for livestock units.",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2764"
+    },
+    {
+      "description": "Young animals transition to tether-grazing on red clover after the main grazing period.",
+      "source": "LIVESTOCK UNIT",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2764"
+    },
+    {
+      "description": "Livestock grazing under the described conditions produce measurable live-weight gains and overall production.",
+      "source": "LIVESTOCK UNIT",
+      "target": "MEAT AND MILK PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2764"
+    }
+  ]
+}

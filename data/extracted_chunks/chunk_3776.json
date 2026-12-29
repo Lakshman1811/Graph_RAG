@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Honeybee queen whose replacement in an infected colony helps eliminate symptoms",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Old honeycomb within the hive that can accumulate viral organisms",
+      "name": "OLD COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Parasitic mites known to spread certain viruses while feeding on bees",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Experimental treatment using emulsified essential oils of lemongrass and spearmint mixed with sugar syrup to help bees survive viruses",
+      "name": "ESSENTIAL OIL TREATMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Essential oil used in treatments against bee viruses",
+      "name": "LEMONGRASS OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Essential oil used in treatments against bee viruses",
+      "name": "SPEARMINT OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Syrup used as a mixing base for essential oil treatments",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Phenomenon characterized by the rapid and sudden loss of adult bee colonies",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Common parasite that typically invades dead hives after a noticeable interval",
+      "name": "WAX MOTHS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Small beetle parasite that feeds off the carcasses of collapsed hives",
+      "name": "SMALL HIVE BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3776"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites spread certain viruses while feeding on bees, necessitating population control",
+      "source": "VARROA MITES",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Essential oil treatments utilize lemongrass oil to help bees survive against viruses",
+      "source": "ESSENTIAL OIL TREATMENTS",
+      "target": "LEMONGRASS OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Essential oil treatments utilize spearmint oil as part of the mixture",
+      "source": "ESSENTIAL OIL TREATMENTS",
+      "target": "SPEARMINT OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3776"
+    },
+    {
+      "description": "Essential oil treatments are mixed with sugar syrup for drenching infected colonies",
+      "source": "ESSENTIAL OIL TREATMENTS",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3776"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGYTRACTOR AND ELECTRIC MOTOR PROVIDE POWER FOR FORAGE HANDLING EQUIPMENT.",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "ELECTRIC MOTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "FORAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "HERBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "VETCHES",
+      "type": "CROP",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_924"
+    },
+    {
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_924"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TRACTOR",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_924"
+    },
+    {
+      "source": "ELECTRIC MOTOR",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_924"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_924"
+    },
+    {
+      "source": "COW",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_924"
+    },
+    {
+      "source": "COW",
+      "target": "VETCHES",
+      "weight": 1.0,
+      "source_chunk": "chunk_924"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_924"
+    },
+    {
+      "source": "REST PERIOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_924"
+    }
+  ]
+}

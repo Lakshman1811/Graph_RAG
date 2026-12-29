@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Photographer who captured the image associated with the text",
+      "name": "ALICE ECKLES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Sweet food made by bees from the nectar of flowers",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Sweet substance sometimes fed to bees instead of leaving honey",
+      "name": "SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Sweet syrup fed to bees, often containing genetically modified material and pesticides",
+      "name": "CORN SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Type of insecticide that contaminates corn syrup",
+      "name": "NEONICOTINOID PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Insects that produce honey",
+      "name": "HONEY BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Low-impact tool to aid in removing bees from honey supers",
+      "name": "ESCAPE BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Equipment used for blowing bees off the frames of honey",
+      "name": "BLOWER SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Method of removing bees from honey supers using a soft-bristled brush",
+      "name": "MANUAL SHAKING AND BRUSHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3806"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees turn substances like nectar and corn syrup into honey",
+      "source": "HONEY BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Bees are sometimes fed corn syrup instead of honey",
+      "source": "CORN SYRUP",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "Corn syrup is contaminated with small amounts of systemic neonicotinoid pesticides",
+      "source": "NEONICOTINOID PESTICIDES",
+      "target": "CORN SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3806"
+    },
+    {
+      "description": "An escape board is used to aid in removing bees from honey supers",
+      "source": "ESCAPE BOARD",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3806"
+    }
+  ]
+}

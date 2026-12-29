@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Literary and historical figure mentioned regarding California agriculture critiques",
+      "name": "MCWILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Author of The Grapes of Wrath, exploring rural life and industrial capitalism",
+      "name": "STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Major agricultural state in the United States serving as a setting for labor debates",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Fictional family representing rural struggles in Steinbeck's novel",
+      "name": "JOADS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Novel by Steinbeck probing the internal contradictions of rural life in industrialized society",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Region affected by severe dust storms and economic hardship during the twentieth century",
+      "name": "DUST BOWL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Large agricultural equipment replacing traditional farming methods",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Tenant farmers attempting to farm the land using traditional methods",
+      "name": "OKIES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Local boy forced by economic circumstances to drive tractors and demolish land",
+      "name": "AL DAVIS'S BOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1575"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Steinbeck authored the novel The Grapes of Wrath",
+      "source": "STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "McWilliams and Steinbeck both engaged with critiques of capitalist values and agricultural conditions",
+      "source": "MCWILLIAMS",
+      "target": "STEINBECK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "The Joads are the central family featured in The Grapes of Wrath",
+      "source": "THE GRAPES OF WRATH",
+      "target": "JOADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Tractors represent the industrial agricultural technology transforming farming in California",
+      "source": "TRACTOR",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1575"
+    },
+    {
+      "description": "Okies use traditional farming methods as tenants on the land",
+      "source": "OKIES",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1575"
+    }
+  ]
+}

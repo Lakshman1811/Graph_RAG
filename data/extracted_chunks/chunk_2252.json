@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "The general well-being and life quality of animals in agricultural production systems",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "Animals raised for agricultural purposes such as meat, eggs, and dairy",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "The rate at which animals die within a specific production system or environment",
+      "name": "MORTALITY RATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "State of California in the United States",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "Egg production facilities characterized by high-density industrial confinement",
+      "name": "INDUSTRIAL EGG PRODUCTION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "Academic and practical field dealing with ethical issues in agriculture",
+      "name": "AGRICULTURAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "The overarching concept of meeting present needs without compromising future generations, discussed as a social movement and policy goal",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2252"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mortality rate is evaluated by scientists as a potential indicator of animal welfare in livestock production",
+      "source": "MORTALITY RATE",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "California voters passed a ballot initiative banning certain livestock production systems affecting the egg industry",
+      "source": "CALIFORNIA",
+      "target": "INDUSTRIAL EGG PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2252"
+    },
+    {
+      "description": "Agricultural ethics provides values and frameworks to guide decision making regarding livestock and animal welfare",
+      "source": "AGRICULTURAL ETHICS",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2252"
+    }
+  ]
+}

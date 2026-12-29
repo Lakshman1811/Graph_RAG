@@ -1,0 +1,160 @@
+{
+  "entities": [
+    {
+      "description": "The valley located in Finistère Département, Brittany, known for its refined system of grassland management",
+      "name": "VALLEY OF ELORN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "A region in France where the valley of Elorn is situated",
+      "name": "FINISTÈRE DÉPARTEMENT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "A region in France containing the Elorn valley and Finistère",
+      "name": "BRITTANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "A river supplying water for irrigation in the Elorn valley, charged with urban and industrial waste",
+      "name": "RIVER ELORN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "A town dominating part of the valley, contributing rich sewage to the River Elorn",
+      "name": "LANDIVISIAU",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Waste products from tanneries used to charge irrigation water in the valley",
+      "name": "TANNERY WASTE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Rich sewage from the town of Landivisiau used to fertilize or irrigate grassland",
+      "name": "SEWAGE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Grassland vegetation grown in the valley and fed to stalled animals",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Livestock fed with mown grass in the stall",
+      "name": "ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Dairy cows fed with herbage from the valley to produce milk and butter",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "A refined grassland management system involving frequent mowing and stall-feeding",
+      "name": "MOWN ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "The practice of cutting grass to be carried in and fed to animals in the stall",
+      "name": "SOILAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Dairy product produced from milk yielded by cows fed on the valley's herbage",
+      "name": "BUTTER",
+      "type": "CROP",
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Researcher whose work demonstrated diminished total output of grass related to rest periods",
+      "name": "ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2537"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The River Elorn flows through and is located in the Valley of Elorn",
+      "source": "RIVER ELORN",
+      "target": "VALLEY OF ELORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Landivisiau is a town that dominates part of the Valley of Elorn",
+      "source": "LANDIVISIAU",
+      "target": "VALLEY OF ELORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Landivisiau contributes rich sewage to the River Elorn",
+      "source": "LANDIVISIAU",
+      "target": "RIVER ELORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "The River Elorn is charged with waste from tanneries",
+      "source": "TANNERY WASTE",
+      "target": "RIVER ELORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Grass in the valley is irrigated regularly with water from the River Elorn",
+      "source": "RIVER ELORN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Grass is mown and utilized in a system known as mown rotation",
+      "source": "GRASS",
+      "target": "MOWN ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Mown grass is fed to animals in the stall via soilage",
+      "source": "GRASS",
+      "target": "ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Cows are fed with herbage in the stall to produce milk and butter",
+      "source": "GRASS",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Cows fed on valley herbage contribute to maximum production and butter creation",
+      "source": "COWS",
+      "target": "BUTTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    },
+    {
+      "description": "Zürn's work demonstrates principles related to the total output of grass and productivity curves",
+      "source": "ZÜRN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2537"
+    }
+  ]
+}

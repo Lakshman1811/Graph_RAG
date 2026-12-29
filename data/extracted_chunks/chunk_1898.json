@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "An informal community-based system for trading or bartering agricultural goods",
+      "name": "FOOD CIRCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Agricultural producers who grow and supply food produce",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Alternative agriculture venture focusing on the commercial production of catfish",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Retail establishments that purchase and sell food products to consumers",
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Regulatory body providing guidelines for food safety and sales arrangements",
+      "name": "HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Establishments that purchase wholesale or local products to sell to consumers",
+      "name": "STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Food service establishments that can serve as alternative markets for agricultural products",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1898"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers spend significant time on organizational matters when participating in food circles",
+      "source": "FARMER",
+      "target": "FOOD CIRCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Farmers investigate raising catfish as an alternative agriculture venture",
+      "source": "FARMER",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "Grocery stores serve as potential outlets for selling agricultural products like catfish",
+      "source": "GROCERY STORES",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1898"
+    },
+    {
+      "description": "The Health Department specifies the regulations and arrangement methods for selling fish to stores",
+      "source": "HEALTH DEPARTMENT",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1898"
+    }
+  ]
+}

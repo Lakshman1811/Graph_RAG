@@ -1,0 +1,25 @@
+{
+  "entities": [
+    {
+      "name": "JOSHUA",
+      "type": "PERSON\", \"description\": \"An individual mentioned who cuts excess comb from frames and renders wax.",
+      "source_chunk": "chunk_3686"
+    },
+    {
+      "name": "MITES",
+      "type": "DISEASE\", \"description\": \"Parasites that develop within the drone brood and are removed by cutting comb.",
+      "source_chunk": "chunk_3686"
+    },
+    {
+      "name": "VARROA",
+      "type": "DISEASE\", \"description\": \"A type of mite caught within the drone brood trap.",
+      "source_chunk": "chunk_3686"
+    },
+    {
+      "name": "DRONE BROOD",
+      "type": "CONCEPT\", \"description\": \"Brood containing developing drones and mites, used as a trap to remove pests.\"     },     {       \"name\": \"QUEEN REARING\",       \"type\": \"CONCEPT\",       \"description\": \"The practice of breeding queen bees, where a high population of drones is desirable.\"     },     {       \"name\": \"QUEEN\",       \"type\": \"CONCEPT\",       \"description\": \"The female bee that mates with drones to sustain the colony.\"     },     {       \"name\": \"DRONES\",       \"type\": \"CROP\",       \"description\": \"Male bees that do not forage or defend the nest, but are essential for mating and hive health.\"     },     {       \"name\": \"HONEY\",       \"type\": \"CONCEPT\",       \"description\": \"A food product stored by the colony, the availability of which dictates seasonal survival.\"     },     {       \"name\": \"NORTHEAST\",       \"type\": \"LOCATION\",       \"description\": \"A geographic region characterized by harsh winters that affect bee survival.\"     }   ],   \"relationships\": [     {       \"source\": \"JOSHUA\",       \"target\": \"DRONE BROOD\",       \"description\": \"Joshua cuts the excess comb from the drone brood to remove mites and render wax.\",       \"weight\": 1.0     },     {       \"source\": \"MITES\",       \"target\": \"DRONE BROOD\",       \"description\": \"Mites develop within the drone brood before being removed by beekeeping practices.\",       \"weight\": 1.0     },     {       \"source\": \"VARROA\",       \"target\": \"DRONE BROOD\",       \"description\": \"Varroa mites are caught and trapped within the drone brood.\",       \"weight\": 1.0     },     {       \"source\": \"DRONES\",       \"target\": \"QUEEN\",       \"description\": \"Drones perform the task of mating with the queen.\",       \"weight\": 1.0     },     {       \"source\": \"QUEEN REARING\",       \"target\": \"DRONES\",       \"description\": \"Queen rearing involves flooding an area with drones for mating purposes rather than reducing their numbers.\",       \"weight\": 1.0     }   ] }'}'",
+      "source_chunk": "chunk_3686"
+    }
+  ],
+  "relationships": []
+}

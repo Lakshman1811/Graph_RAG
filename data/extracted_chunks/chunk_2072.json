@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Region in the United States historically characterized by plantations and agriculture",
+      "name": "AMERICAN SOUTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2072"
+    },
+    {
+      "description": "Geographic region in the United States featuring large haciendas, ranches, and fruit orchards",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2072"
+    },
+    {
+      "description": "Historical US president associated with beliefs in family-owned and operated farms",
+      "name": "ROOSEVELT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2072"
+    },
+    {
+      "description": "Former US Secretary of Education who argued for the importance of virtue and celebrated folktales",
+      "name": "WILLIAM BENNETT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2072"
+    },
+    {
+      "description": "Historical agricultural production unit that employed many hired laborers",
+      "name": "HACIENDA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2072"
+    },
+    {
+      "description": "Agricultural production unit common at the turn of the twentieth century favored for fostering moral character",
+      "name": "FAMILY-OWNED FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2072"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Roosevelt and others believed that family-owned and -operated farms reinforced virtuous moral character in regions like the American South and the American West",
+      "source": "ROOSEVELT",
+      "target": "FAMILY-OWNED FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2072"
+    },
+    {
+      "description": "California featured larger haciendas interlaced with smaller ranches and farms",
+      "source": "CALIFORNIA",
+      "target": "HACIENDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2072"
+    }
+  ]
+}

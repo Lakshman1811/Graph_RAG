@@ -1,0 +1,280 @@
+{
+  "entities": [
+    {
+      "description": "Leguminous crop alternated with corn in strip cropping and benefited by corn windbreaks",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Cereal crop used in strip cropping alongside soybeans",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Perennial grass planted in double rows to form windbreaks",
+      "name": "WHEAT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Agricultural practice using barriers of plants or structures to reduce wind speed",
+      "name": "WINDBREAKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Country where windbreak placement typically requires protecting north and west sides",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Researcher who recommends planting annual windbreaks closer together or in serpentine patterns",
+      "name": "LAURIE HODGES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Researcher who recommends specific windbreak planting patterns for areas without predominant wind directions",
+      "name": "JAMES R. BRANDLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Crops like small grains used as lures to keep pests away from cash crops",
+      "name": "SMALL GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Pests that can be diverted from cash crops using small grain lures",
+      "name": "INSECTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Technologies used to get crops growing early or lengthen their growing period",
+      "name": "SEASON EXTENDERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Structures used to extend the growing season by controlling environment and temperature",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Season extension structures used to cover crops",
+      "name": "CLOCHES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Season extension structures for protecting crops",
+      "name": "TUNNELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Floating materials used to cover and protect crops for season extension",
+      "name": "FLOATING ROW COVERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Author of the 'Bountiful Solar Greenhouse'",
+      "name": "SHANE SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Author of 'Bountiful Solar Greenhouse' detailing food production history",
+      "name": "BOUNTIFUL SOLAR GREENHOUSE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Roman emperor who received a medical prescription to eat fresh cucumbers in winter",
+      "name": "TIBERIUS CAESAR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Vegetable prescribed to Emperor Tiberius Caesar to be eaten daily",
+      "name": "CUCUMBER",
+      "type": "CROP",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Organic matter used historically for its heat-producing qualities in early greenhouses",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Community greenhouse founded by Shane Smith in Wyoming",
+      "name": "CHEYENNE COMMUNITY GREENHOUSE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Location in the United States noted for being a cold place with high average wind speed",
+      "name": "WYOMING",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Location of the Cheyenne Community Greenhouse",
+      "name": "CHEYENNE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Author and creator of the year-round solar greenhouse Solviva",
+      "name": "ANNA EDEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Year-round solar greenhouse located in Martha's Vineyard created by Anna Edey",
+      "name": "SOLVIVA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Island off Cape Cod, Massachusetts, where Solviva is located",
+      "name": "MARTHA'S VINEYARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "State where Martha's Vineyard is situated",
+      "name": "MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Cape located near Martha's Vineyard",
+      "name": "CAPE COD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1864"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn is used as a windbreak to provide a beneficial microclimate for soybeans and increase their yield",
+      "source": "CORN",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Laurie Hodges and James R. Brandle recommend specific planting patterns for annual windbreaks",
+      "source": "LAURIE HODGES",
+      "target": "WINDBREAKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "James R. Brandle recommends planting configurations alongside Laurie Hodges for windbreaks",
+      "source": "JAMES R. BRANDLE",
+      "target": "WINDBREAKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Small grains are used as lures to keep insects away from other cash crops",
+      "source": "SMALL GRAINS",
+      "target": "INSECTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Greenhouses are categorized as a type of season extender",
+      "source": "GREENHOUSES",
+      "target": "SEASON EXTENDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Cloches are listed as a season extender technology",
+      "source": "CLOCHES",
+      "target": "SEASON EXTENDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Tunnels are used as season extenders for crops",
+      "source": "TUNNELS",
+      "target": "SEASON EXTENDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Floating row covers are employed as season extenders",
+      "source": "FLOATING ROW COVERS",
+      "target": "SEASON EXTENDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Shane Smith authored the Bountiful Solar Greenhouse book",
+      "source": "SHANE SMITH",
+      "target": "BOUNTIFUL SOLAR GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Tiberius Caesar was prescribed to eat a cucumber each day in winter",
+      "source": "TIBERIUS CAESAR",
+      "target": "CUCUMBER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Shane Smith founded the Cheyenne Community Greenhouse",
+      "source": "SHANE SMITH",
+      "target": "CHEYENNE COMMUNITY GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "The Cheyenne Community Greenhouse is located in Cheyenne, Wyoming",
+      "source": "CHEYENNE COMMUNITY GREENHOUSE",
+      "target": "CHEYENNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Cheyenne is located in the state of Wyoming",
+      "source": "CHEYENNE",
+      "target": "WYOMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Anna Edey created the solar greenhouse Solviva",
+      "source": "ANNA EDEY",
+      "target": "SOLVIVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Solviva is located in Martha's Vineyard",
+      "source": "SOLVIVA",
+      "target": "MARTHA'S VINEYARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    },
+    {
+      "description": "Martha's Vineyard is an island off Cape Cod, Massachusetts",
+      "source": "MARTHA'S VINEYARD",
+      "target": "MASSACHUSETTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1864"
+    }
+  ]
+}

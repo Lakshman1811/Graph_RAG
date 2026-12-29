@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Parasitic mites that attack honey bees, weakening their immune systems and vectoring diseases",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3674"
+    },
+    {
+      "description": "Honey bees exhibiting genetic traits to sense and remove reproducing mites from larvae",
+      "name": "VARROA-SENSITIVE HYGIENE HIKES",
+      "type": "CROP",
+      "source_chunk": "chunk_3674"
+    },
+    {
+      "description": "Genetic traits that allow colonies to tolerate or resist varroa mite infestations",
+      "name": "MITE-RESISTANT TRAITS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3674"
+    },
+    {
+      "description": "Small colonies used by beekeepers to establish new hives and breed for desirable traits",
+      "name": "NUCLEUS COLONIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3674"
+    },
+    {
+      "description": "Pathogens, viruses, and fungi that infect honey bees, often acting as the actual cause of death when weakened by varroa",
+      "name": "DISEASE ORGANISMS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3674"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hives governed by queens with varroa-sensitive hygiene genes can interfere with the varroa reproduction cycle",
+      "source": "VARROA-SENSITIVE HYGIENE HIKES",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3674"
+    },
+    {
+      "description": "Varroa mites weaken bees and make them susceptible to various viruses and fungi within the hive",
+      "source": "VARROA",
+      "target": "DISEASE ORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3674"
+    },
+    {
+      "description": "Beekeepers develop mite-resistant traits in their hives through the regular establishment of nucleus colonies",
+      "source": "NUCLEUS COLONIES",
+      "target": "MITE-RESISTANT TRAITS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3674"
+    }
+  ]
+}

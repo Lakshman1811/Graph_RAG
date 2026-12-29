@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Insects that invade bee hives and empty equipment, consuming comb and causing damage.",
+      "name": "WAX MOTHS",
+      "type": "PEST",
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "Insects that produce honey and defend or maintain hives.",
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "A chemical used as moth crystals to protect unused bee equipment from wax moths.",
+      "name": "PARADICHLOROBENZINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "Another form of moth protection that can harm bees if residual amounts remain in the comb.",
+      "name": "NAPHTHALENE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "Pests that find bee hives as winter shelters and cause damage by building nests.",
+      "name": "MICE",
+      "type": "PEST",
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "A resinous mixture that bees collect from tree buds and use to embalm objects they cannot move, such as a dead mouse.",
+      "name": "PROPOLIS",
+      "type": "SUBSTANCE",
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "A protective device used over the hive entrance to prevent mice from entering.",
+      "name": "METAL GUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2944"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Paradichlorobenzine is used to protect unused equipment from wax moths.",
+      "source": "PARADICHLOROBENZINE",
+      "target": "WAX MOTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "Residual naphthalene in the comb can harm bees.",
+      "source": "NAPHTHALENE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "Paradichlorobenzine has no effect on bees if the comb is properly aired.",
+      "source": "PARADICHLOROBENZINE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "Bees may embalm a dead mouse with propolis if they cannot move it out of the hive.",
+      "source": "PROPOLIS",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2944"
+    },
+    {
+      "description": "A metal guard is used to keep mice out of the beehive.",
+      "source": "METAL GUARD",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2944"
+    }
+  ]
+}

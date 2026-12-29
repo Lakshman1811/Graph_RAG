@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Philosopher who developed the ideas of focal things and focal practices",
+      "name": "ALBERT BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Book by Albert Borgmann studying why life in modern society has become disjointed",
+      "name": "TECHNOLOGY AND THE CHARACTER OF CONTEMPORARY LIFE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Book by Albert Borgmann that introduces the culture of the table",
+      "name": "REAL AMERICAN ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Concept developed by Albert Borgmann representing objects and activities that give meaning to life",
+      "name": "FOCAL THINGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Concept developed by Albert Borgmann representing resolute dedication to focal things",
+      "name": "FOCAL PRACTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Agricultural practice understood as a focal practice in the text",
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Concept introduced by Albert Borgmann that complements farming and completes sustainability",
+      "name": "CULTURE OF THE TABLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Social movements associated with eating locally and organically grown food",
+      "name": "LOCAL FOOD MOVEMENTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1595"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Albert Borgmann authored the book Technology and the Character of Contemporary Life",
+      "source": "ALBERT BORGMANN",
+      "target": "TECHNOLOGY AND THE CHARACTER OF CONTEMPORARY LIFE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Albert Borgmann authored the book Real American Ethics",
+      "source": "ALBERT BORGMANN",
+      "target": "REAL AMERICAN ETHICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Albert Borgmann developed the foundational ideas of focal things and focal practices",
+      "source": "ALBERT BORGMANN",
+      "target": "FOCAL PRACTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Focal practices are resolute and singular dedications to focal things",
+      "source": "FOCAL PRACTICE",
+      "target": "FOCAL THINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Farming is understood as a focal practice that articulates the philosophical meaning of agrarian ideals",
+      "source": "FARMING",
+      "target": "FOCAL PRACTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "The culture of the table complements farming and completes sustainability as a set of practices",
+      "source": "CULTURE OF THE TABLE",
+      "target": "FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1595"
+    },
+    {
+      "description": "Popular social movements associated with eating locally can be integrated with agrarian ideals through focal practices",
+      "source": "LOCAL FOOD MOVEMENTS",
+      "target": "FOCAL PRACTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1595"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "AN AGRICULTURAL TESTAMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "SOIL",
+      "type": "CROP",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "PLANT",
+      "type": "CROP",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "ANIMAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "MAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "VEGETABLE AND ANIMAL PESTS AND DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "NEWS-LETTER ON COMPOST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "name": "CHESHIRE LOCAL MEDICAL AND PANEL COMMITTEES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3213"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SOIL",
+      "target": "PLANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "source": "PLANT",
+      "target": "ANIMAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "source": "ANIMAL",
+      "target": "MAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "source": "SOIL",
+      "target": "MAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "source": "SOIL",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3213"
+    },
+    {
+      "source": "CHESHIRE LOCAL MEDICAL AND PANEL COMMITTEES",
+      "target": "NEWS-LETTER ON COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3213"
+    }
+  ]
+}

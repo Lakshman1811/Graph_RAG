@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Economist whose adaptation of Adam Smith creates a burden of proof for those who think agriculture is different",
+      "name": "SACHS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Classical economist whose division of labor and specialization principles are applied to industrial economies",
+      "name": "ADAM SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Philosophy supporting the application of productive technology and specialization in farming",
+      "name": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "The agricultural system focusing on high yields, synthetic inputs, and processing that conceals hidden costs",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Technologies praised by Sachs for increasing farmers' yields in India",
+      "name": "GREEN REVOLUTION TECHNOLOGIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Country where green revolution technologies increased farmers' yields",
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Critic of green revolution technologies who argues they neglect traditional methods of returning nutrients to the soil",
+      "name": "VANDANA SHIVA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Author who notes that efficiencies in the industrial food system conceal enormous fossil fuel energy use",
+      "name": "BILL MCKIBBEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Author of 'The Omnivore's Dilemma' who discusses industrial food and animal production",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Book by Michael Pollan discussing the food system and animal production",
+      "name": "THE OMNIVORE'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Chemical inputs used in industrial farming driven by energy costs",
+      "name": "ARTIFICIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Chemical inputs used alongside synthetic fertilizers in the industrial food system",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Non-renewable energy sources heavily relied upon for machinery, transport, and agricultural inputs",
+      "name": "FOSSIL FUELS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1520"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sachs adapts the economic theories of Adam Smith to create a burden of proof regarding agricultural exceptionalism",
+      "source": "SACHS",
+      "target": "ADAM SMITH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Sachs praises green revolution technologies for increasing crop yields in India",
+      "source": "SACHS",
+      "target": "GREEN REVOLUTION TECHNOLOGIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Green revolution technologies were applied and increased farmer yields in India",
+      "source": "GREEN REVOLUTION TECHNOLOGIES",
+      "target": "INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Vandana Shiva criticizes the calculations and impacts associated with green revolution technologies",
+      "source": "VANDANA SHIVA",
+      "target": "GREEN REVOLUTION TECHNOLOGIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Bill McKibben analyzes the energy themes and fossil fuel usage within industrial agriculture",
+      "source": "BILL MCKIBBEN",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Michael Pollan wrote 'The Omnivore's Dilemma' which addresses animal production and industrial agriculture",
+      "source": "MICHAEL POLLAN",
+      "target": "THE OMNIVORE'S DILEMMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1520"
+    },
+    {
+      "description": "Industrial agriculture relies heavily on fossil fuels for machinery, transport, and synthetic fertilizers",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "FOSSIL FUELS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1520"
+    }
+  ]
+}

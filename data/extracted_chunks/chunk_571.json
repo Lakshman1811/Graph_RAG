@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "description": "A family-based agricultural co-op and community farm working to restore American Indian farming traditions",
+      "name": "NORTH LEUPP FAMILY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_571"
+    },
+    {
+      "description": "Manager of the North Leupp Family Farm in 2009 and a landscape architect",
+      "name": "STACEY JENSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_571"
+    },
+    {
+      "description": "River where flood plains provide fertile and loamy soil for the farm",
+      "name": "LITTLE COLORADO RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_571"
+    },
+    {
+      "description": "Aquifer that feeds the well used by the farm for irrigation",
+      "name": "COCONINO AQUIFER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_571"
+    },
+    {
+      "description": "Irrigation system utilizing surface drip-lines down each row fed by drainage pipes",
+      "name": "SURFACE DRIP-LINE IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_571"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICALS/TECHNOLOGYALLY RESTRICTED PRACTICES DUE TO CHEMICAL NATURE OR CONCEPTUAL AGROCHEMICALS, CLASSIFIED HERE AS CHEMICAL OR CONCEPT', 'description': 'Prohibited substance at the North Leupp Family Farm to ensure sustainable and safe farming practices.'",
+      "source_chunk": "chunk_571"
+    },
+    {
+      "name": "INVASIVE SPECIES",
+      "type": "CONCEPT/DISEASE/ORGANISM', 'description': 'Unwanted non-native species that the farm prevents by banning wild, exotic seeds and pesticides.'",
+      "source_chunk": "chunk_571"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Stacey Jensen serves as the manager of the North Leupp Family Farm",
+      "source": "STACEY JENSEN",
+      "target": "NORTH LEUPP FAMILY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_571"
+    },
+    {
+      "description": "The North Leupp Family Farm is situated in the flood plains of the Little Colorado River",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "LITTLE COLORADO RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_571"
+    },
+    {
+      "description": "The North Leupp Family Farm irrigates from a well fed by the Coconino Aquifer",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "COCONINO AQUIFER",
+      "weight": 1.0,
+      "source_chunk": "chunk_571"
+    },
+    {
+      "description": "The North Leupp Family Farm employs surface drip-line irrigation to water entire fields",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "SURFACE DRIP-LINE IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_571"
+    },
+    {
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_571"
+    },
+    {
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "INVASIVE SPECIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_571"
+    }
+  ]
+}

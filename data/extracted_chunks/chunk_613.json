@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "A renewable fuel used to run the family car, farm truck, and SOL Patrol van",
+      "name": "BIODIESEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "A system outfitted on the SOL Patrol van allowing it to run on biodiesel and waste grease",
+      "name": "GREASECAR SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Vehicle used by the farm, outfitted with a Greasecar system",
+      "name": "SOL PATROL VAN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Co-founder of Seeds of Solidarity",
+      "name": "HABIB",
+      "type": "PERSON",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Co-founder of Seeds of Solidarity",
+      "name": "RICKY BARUC",
+      "type": "PERSON",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Agricultural organization and farm that benefits from the festival and markets produce",
+      "name": "SEEDS OF SOLIDARITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Agricultural product extensively grown and sold by the farm to turn a profit",
+      "name": "GARLIC",
+      "type": "CROP",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Annual festival that serves as an important venue for Seeds of Solidarity and regional farmers",
+      "name": "NORTH QUABBIN GARLIC AND ARTS FESTIVAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Renewable energy source used to power the music stage at the festival",
+      "name": "SOLAR-ELECTRIC PANELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_613"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The SOL Patrol van is outfitted with a Greasecar system",
+      "source": "SOL PATROL VAN",
+      "target": "GREASECAR SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Habib and Ricky Baruc are associated with Seeds of Solidarity",
+      "source": "HABIB",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Ricky Baruc and Habib are co-founders and associated in farm management",
+      "source": "RICKY BARUC",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Seeds of Solidarity grows and sells garlic to turn a profit",
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "GARLIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Seeds of Solidarity uses the North Quabbin Garlic and Arts Festival as an important venue to sell produce and generate income",
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "NORTH QUABBIN GARLIC AND ARTS FESTIVAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Ricky Baruc conceived the festival alongside a neighbor",
+      "source": "RICKY BARUC",
+      "target": "NORTH QUABBIN GARLIC AND ARTS FESTIVAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_613"
+    },
+    {
+      "description": "Solar-electric panels are used to power the music stage at the North Quabbin Garlic and Arts Festival",
+      "source": "SOLAR-ELECTRIC PANELS",
+      "target": "NORTH QUABBIN GARLIC AND ARTS FESTIVAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_613"
+    }
+  ]
+}

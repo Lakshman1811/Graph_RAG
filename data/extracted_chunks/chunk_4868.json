@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "GEITH",
+      "type": "PERSON\", \"description\": \"An agricultural researcher and author who studied pasture management, crop rotations, and grazing seasons in historical studies from 1936 and 1943.",
+      "source_chunk": "chunk_4868"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP\", \"description\": \"The pasture forage grown during the grazing season, whose growth vigour, yield, and nutritive substances vary across different seasonal periods.",
+      "source_chunk": "chunk_4868"
+    },
+    {
+      "name": "FERTILIZER",
+      "type": "CHEMICAL\", \"description\": \"Substances applied to the soil to provide nutrients, though heavy application cannot prevent the diminution of grass yield in the third period.",
+      "source_chunk": "chunk_4868"
+    },
+    {
+      "name": "GRAZING SEASON",
+      "type": "CONCEPT\", \"description\": \"The operational period divided by Geith into three distinct parts based on re-growth rates, weather conditions, and grass yield.\" \u001b[0m",
+      "source_chunk": "chunk_4868"
+    },
+    {
+      "name": "STOCKING RATE",
+      "type": "TECHNOLOGY\", \"description\": \"The management practice of varying livestock carry or the number of animals per area to compensate for fluctuating grass production.\" \u001b[0m",
+      "source_chunk": "chunk_4868"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GEITH",
+      "target": "GRAZING SEASON",
+      "weight": 1.0,
+      "source_chunk": "chunk_4868"
+    },
+    {
+      "source": "GEITH",
+      "target": "STOCKING RATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4868"
+    },
+    {
+      "source": "FERTILIZER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4868"
+    }
+  ]
+}

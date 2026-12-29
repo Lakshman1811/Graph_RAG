@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Temporary pastures located on arable land, associated with complex grazing management",
+      "name": "TEMPORARY PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Systems of rationed grazing utilizing a single wire to control livestock movement",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Animals such as cows and livestock raised for milk and meat production",
+      "name": "STOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "High-yielding dairy cattle that require significant amounts of water daily",
+      "name": "COWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Water consumed by livestock, critical in hot weather",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Traditional method of grazing livestock continuously without a field-accessible watering point",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "A region in France where cows on second-cut clover are watered by bucket",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "A forage crop used for tethering and feeding cows",
+      "name": "SECOND-CUT CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Gate equipment used on Voisin pastures",
+      "name": "GUILLOTINE GATE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "A specific pasture management system associated with Guillotine gates and rational grazing",
+      "name": "VOISIN PASTURES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Equipment used for drying forage in Rengen",
+      "name": "SWEDISH TENSION WIRE RACK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Location associated with forage drying racks",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Area where animals are kept between grazing periods to find water and shade",
+      "name": "REST PARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_990"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing is applied to temporary pastures on arable land",
+      "source": "RATIONAL GRAZING",
+      "target": "TEMPORARY PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Cows consume significant amounts of water per day, especially in hot weather",
+      "source": "COWS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Stock is subjected to continuous grazing methods in certain farms",
+      "source": "STOCK",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Cows are tethered on second-cut clover in the Pays de Caux region",
+      "source": "COWS",
+      "target": "SECOND-CUT CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Cows in the Pays de Caux are fed on second-cut clover",
+      "source": "SECOND-CUT CLOVER",
+      "target": "PAYS DE CAUX",
+      "weight": 1.0,
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Guillotine gates are used as equipment on Voisin pastures",
+      "source": "GUILLOTINE GATE",
+      "target": "VOISIN PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_990"
+    },
+    {
+      "description": "Swedish tension wire racks are utilized in Rengen for drying forage",
+      "source": "SWEDISH TENSION WIRE RACK",
+      "target": "RENGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_990"
+    }
+  ]
+}

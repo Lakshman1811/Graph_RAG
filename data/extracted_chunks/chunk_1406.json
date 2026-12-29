@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "A cooperative of small-scale beef producers focused on producing meat sustainably, humanely, and profitably across the western United States.",
+      "name": "COUNTRY NATURAL BEEF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1406"
+    },
+    {
+      "description": "Ranchers who founded Country Natural Beef in the 1980s to raise beef cattle naturally and humanely while maintaining land stewardship.",
+      "name": "DOC AND CONNIE HATFIELD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1406"
+    },
+    {
+      "description": "Geographical region encompassing the ranches that are part of the Country Natural Beef cooperative.",
+      "name": "WESTERN UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1406"
+    },
+    {
+      "description": "Initiative by Country Natural Beef focusing on animal welfare, including handling, feeding, and slaughtering practices.",
+      "name": "RAISE WELL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1406"
+    },
+    {
+      "description": "Initiative by Country Natural Beef advocating environmental responsibility, land and water stewardship, and sound grazing principles.",
+      "name": "GRAZE WELL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1406"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Doc and Connie Hatfield formed Country Natural Beef along with other ranching families in 1986.",
+      "source": "DOC AND CONNIE HATFIELD",
+      "target": "COUNTRY NATURAL BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1406"
+    },
+    {
+      "description": "Country Natural Beef encompasses ranches and operates across the western United States.",
+      "source": "COUNTRY NATURAL BEEF",
+      "target": "WESTERN UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1406"
+    },
+    {
+      "description": "Country Natural Beef ranches pledge to follow the Raise Well initiative for animal welfare.",
+      "source": "COUNTRY NATURAL BEEF",
+      "target": "RAISE WELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1406"
+    },
+    {
+      "description": "Country Natural Beef ranches pledge to follow the Graze Well initiative for environmental responsibility.",
+      "source": "COUNTRY NATURAL BEEF",
+      "target": "GRAZE WELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1406"
+    }
+  ]
+}

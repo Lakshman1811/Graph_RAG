@@ -1,0 +1,33 @@
+{
+  "entities": [
+    {
+      "name": "RATIONED GRAZING WITH TWO GROUPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_974"
+    },
+    {
+      "name": "STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_974"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_974"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "STAEHLER",
+      "target": "RATIONED GRAZING WITH TWO GROUPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_974"
+    },
+    {
+      "source": "RATIONED GRAZING WITH TWO GROUPS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_974"
+    }
+  ]
+}

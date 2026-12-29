@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Produce items like apples, tomatoes, or peppers cleaned with a dry cloth",
+      "name": "APPLES, TOMATOES, OR PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Root crops that can be cleaned by brushing or peeling the top layer",
+      "name": "ONIONS AND GARLIC",
+      "type": "CROP",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Chemical used easily to clean and disinfect white plastic utility sinks or Rubbermaid tubs",
+      "name": "BLEACH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Safe, clean water required for washing produce for food safety reasons",
+      "name": "POTABLE WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Specialized cleaning equipment used to tumble root crops to get them clean",
+      "name": "BARREL WASHER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Root crops such as carrots and beets that are tumbled in barrel washers",
+      "name": "ROOT CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Equipment with spray wands or brushes available for many types of fruits and vegetables",
+      "name": "CONVEYORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Containers used to line harvest containers to make washing salad greens and other delicate produce easier",
+      "name": "MESH BAGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Delicate produce including salad greens washed using mesh bags and salad spinners",
+      "name": "SALAD GREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3114"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bleach is used to easily clean and disinfect white plastic utility sinks or Rubbermaid tubs used for washing produce",
+      "source": "BLEACH",
+      "target": "POTABLE WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Barrel washers tumble root crops, such as carrots and beets, to get them clean",
+      "source": "BARREL WASHER",
+      "target": "ROOT CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3114"
+    },
+    {
+      "description": "Mesh bags are used to line harvest containers to make washing salad greens and other delicate produce easier",
+      "source": "MESH BAGS",
+      "target": "SALAD GREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3114"
+    }
+  ]
+}

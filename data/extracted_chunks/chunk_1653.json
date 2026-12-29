@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "The concept of sustainability in relation to agriculture and public policy",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1653"
+    },
+    {
+      "description": "Policies directed toward agriculture, encompassing philosophical rationale and symbolic contributions",
+      "name": "AGRICULTURAL POLICY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1653"
+    },
+    {
+      "description": "The practice and culture of farming and its material functions",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1653"
+    },
+    {
+      "description": "Ideals associated with agrarian life and the rural idyll shaping political struggle and public life",
+      "name": "AGRARIAN VALUES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1653"
+    },
+    {
+      "description": "The legislative body where farm bills and political forces interact",
+      "name": "CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1653"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agricultural policy provides the philosophical rationale and symbolic contributions aimed at achieving sustainability",
+      "source": "AGRICULTURAL POLICY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1653"
+    },
+    {
+      "description": "Agriculture is the core subject of agricultural policies and plays a central role in cultural heritage and sustainability",
+      "source": "AGRICULTURE",
+      "target": "AGRICULTURAL POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1653"
+    },
+    {
+      "description": "Agrarian values and ideals influence the political realm and shape the aims of agricultural policies",
+      "source": "AGRARIAN VALUES",
+      "target": "AGRICULTURAL POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1653"
+    },
+    {
+      "description": "Traditional farm groups and political forces interact with farm bills that come before Congress",
+      "source": "CONGRESS",
+      "target": "AGRICULTURAL POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1653"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "An individual who needed a new garden, inspiring his friends to start a larger agricultural project",
+      "name": "LAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "A stained glass artist and friend of Lam who helped find a new garden and was born with spina bifida",
+      "name": "DERECK CUNNINGHAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "An environmental lawyer with roots in land conservation who structured the deal to purchase the Schenkel property",
+      "name": "VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "The property with abandoned greenhouses and roses that was acquired to become an urban farm",
+      "name": "SCHENKEL PROPERTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "The agricultural project created by the four friends on the Schenkel property to help disadvantaged people",
+      "name": "URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "The city that completed an initial assessment of the Schenkel site and found contamination",
+      "name": "LYNCHBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "A chemical contaminant found on the Schenkel site during the preliminary assessment",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "A toxic metal found as a contaminant on the Schenkel site",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "Barrels of hazardous waste found on the neighboring manufacturing site",
+      "name": "PAINT SOLVENT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "A chemical once considered a miracle drug for delousing and killing mosquitoes, mentioned in the context of historical pesticide and chemical use",
+      "name": "DDT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4028"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dereck Cunningham helped provide Lam with a larger garden containing a tiller, compost, and seeds.",
+      "source": "DERECK CUNNINGHAM",
+      "target": "LAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "Van Ness and his partners toured and acquired the Schenkel property to turn it into an urban farm.",
+      "source": "VAN NESS",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "The Schenkel property was transformed by the partners into an urban farm.",
+      "source": "SCHENKEL PROPERTY",
+      "target": "URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "The city of Lynchburg assessed the Schenkel site and found contamination such as pesticides and lead.",
+      "source": "LYNCHBURG",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "Pesticides were identified as a contaminant on the Schenkel site by the city's assessment.",
+      "source": "PESTICIDES",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4028"
+    },
+    {
+      "description": "Lead was identified as a contaminant present on the Schenkel site.",
+      "source": "LEAD",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4028"
+    }
+  ]
+}

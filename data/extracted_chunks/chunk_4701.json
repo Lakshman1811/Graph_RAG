@@ -1,0 +1,106 @@
+{
+  "entities": [
+    {
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "PASTURE PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "FINISTÈRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "CÔTES DU NORD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "BRITTANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "WEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "name": "POTATO LEAFHOPPER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4701"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "source": "GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "source": "WHITE CLOVER",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "source": "COW",
+      "target": "PASTURE PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4701"
+    },
+    {
+      "source": "POTATO LEAFHOPPER",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4701"
+    }
+  ]
+}

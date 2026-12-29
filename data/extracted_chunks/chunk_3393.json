@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "ROOTS",
+      "type": "PLANT PART",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "MINERALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "PHOSPHATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "APATITE",
+      "type": "MINERAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "PRIMARY ROCKS",
+      "type": "GEOLOGICAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "SEDIMENTARY ROCKS",
+      "type": "GEOLOGICAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "SUBSOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "SOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "BASIC SLAG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "name": "CALCIUM PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3393"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PRIMARY ROCKS",
+      "target": "PHOSPHATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "source": "APATITE",
+      "target": "PHOSPHATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "source": "PRIMARY ROCKS",
+      "target": "SEDIMENTARY ROCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "source": "ROOTS",
+      "target": "SUBSOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3393"
+    },
+    {
+      "source": "BASIC SLAG",
+      "target": "CALCIUM PHOSPHATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3393"
+    }
+  ]
+}

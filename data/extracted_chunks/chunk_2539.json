@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Grassland vegetation affected by weather and grazing practices",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Method of managing grassland through structured periods of grazing and rest",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Large-scale rotation practice moving herds between plains and mountains",
+      "name": "TRANSHUMANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Region in southern France practicing large-scale rotation",
+      "name": "SOUTHERN FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Visitor who observed pasture re-establishment efforts",
+      "name": "LADY EVE BALFOUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Research institution in Texas working on pasture re-establishment",
+      "name": "TEXAS RESEARCH FOUNDATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Location in Texas where the research foundation is based",
+      "name": "DALLAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Agricultural scientists working at the Texas Research Foundation",
+      "name": "TEXAS AGRONOMISTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2539"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing is applied to spare grass and help it withstand unfavourable conditions",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Transhumance is described as a form of rotation on a grand scale practiced in southern France",
+      "source": "SOUTHERN FRANCE",
+      "target": "TRANSHUMANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Lady Eve Balfour visited the Texas Research Foundation to observe pasture restoration",
+      "source": "LADY EVE BALFOUR",
+      "target": "TEXAS RESEARCH FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "The Texas Research Foundation is located near Dallas in Texas",
+      "source": "TEXAS RESEARCH FOUNDATION",
+      "target": "DALLAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2539"
+    },
+    {
+      "description": "Texas agronomists at the foundation explained the critical role of grass in restoring soils",
+      "source": "TEXAS AGRONOMISTS",
+      "target": "TEXAS RESEARCH FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2539"
+    }
+  ]
+}

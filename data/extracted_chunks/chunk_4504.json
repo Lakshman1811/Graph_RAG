@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Government organization that has no official definition of farm sizes and has changed the definition of a farm nine times",
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4504"
+    },
+    {
+      "description": "Commission that defines a small farm as any farm grossing $250,000 per year or less",
+      "name": "NATIONAL SMALL FARM COMMISSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4504"
+    },
+    {
+      "description": "Country where 94 percent of farms are considered small farms according to the National Small Farm Commission",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4504"
+    },
+    {
+      "description": "An economically viable, environmentally sound, and socially acceptable system of agriculture",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4504"
+    },
+    {
+      "description": "Any farm that comprises 179 acres or less, or grosses $50,000 or less per year",
+      "name": "SMALL FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4504"
+    },
+    {
+      "description": "Any size farm in which family members supply the majority of needed farm labor",
+      "name": "FAMILY FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4504"
+    },
+    {
+      "description": "Bureau that proposed changing the sales figure for defining a farmer to $10,000 in 1996",
+      "name": "U.S. BUREAU OF THE CENSUS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4504"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The National Small Farm Commission provides a definition for a small farm in the United States",
+      "source": "NATIONAL SMALL FARM COMMISSION",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4504"
+    },
+    {
+      "description": "The U.S. Department of Agriculture has changed the definition of what constitutes a farm multiple times",
+      "source": "U.S. DEPARTMENT OF AGRICULTURE",
+      "target": "SMALL FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4504"
+    }
+  ]
+}

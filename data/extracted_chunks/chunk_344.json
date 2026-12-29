@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Plants used as green manure or cover crops, fixing nitrogen",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Chemical element associated with legumes and soil fertility",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Animals raised on the farm, including hogs",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Organic fertilizer derived from animal waste",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Machinery and equipment used in agricultural operations",
+      "name": "MACHINERY AND EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Strategies used for selling farm products, including direct and retail sales",
+      "name": "MARKETING STRATEGIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Labor resources and family labor on the farm",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Earthworms such as Lumbricus terrestris beneficial for soil",
+      "name": "NIGHT CRAWLERS",
+      "type": "CROP",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_344"
+    },
+    {
+      "name": "MYCORRHIZA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_344"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Legumes contribute and are associated with nitrogen in the soil",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_344"
+    },
+    {
+      "description": "Livestock production often utilizes manure as a resource or byproduct",
+      "source": "LIVESTOCK",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_344"
+    }
+  ]
+}

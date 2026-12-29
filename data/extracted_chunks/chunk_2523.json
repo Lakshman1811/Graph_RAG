@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "An animal that grazes on grass, its performance and demands are studied simultaneously with pasture plants",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Herbage or pasture plants consumed by grazing animals, requiring reserves for re-growth",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Specialists studying plant life, called to bridge the gap with animal experts",
+      "name": "BOTANISTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Experts in animal sciences, who need to collaborate with botanists",
+      "name": "ANIMAL EXPERTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "A rational management system providing maximum productivity for grass and optimum performance for cows",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "The biological process by which green aerial parts create elements necessary for new plant cells",
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "A graminaceous plant example used to illustrate grazing without destruction",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2523"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows graze on grass as part of the combined study of animal and plant demands",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Botanists and animal experts must meet and collaborate to bridge the gap between their sciences regarding grass and cows",
+      "source": "BOTANISTS",
+      "target": "ANIMAL EXPERTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Rational grazing satisfies the demands of both grass and cow to achieve maximum productivity and performance",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Rational grazing allows the cow to give optimum performance while maintaining grass productivity",
+      "source": "RATIONAL GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Photosynthesis enables the green aerial part of plants to create elements for new plant cells and re-growth",
+      "source": "PHOTOSYNTHESIS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2523"
+    },
+    {
+      "description": "Wheat is cited as an example of a graminaceous plant that can be grazed without being destroyed",
+      "source": "WHEAT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2523"
+    }
+  ]
+}

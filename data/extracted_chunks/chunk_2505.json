@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "An advocacy organization founded to fund better research and educate the public about bees and bee habitats.",
+      "name": "PROJECT APIS MELLIFERA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "A beekeeper who sits on the board of Project Apis mellifera and expresses concerns about the state of beekeeping.",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Insects that are crucial for pollination, facing various modern threats like mites, disease, and adverse weather.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "John's father who experienced past agricultural struggles and holds a philosophical view on ongoing farming problems.",
+      "name": "NEIL",
+      "type": "PERSON",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "A beekeeper struggling with bee losses, weather conditions, and seasonal challenges.",
+      "name": "JOHN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Chemical substances that caused struggles for beekeepers in the 1960s.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Agricultural equipment that created struggles for beekeepers in the 1960s.",
+      "name": "MECHANIZED MOWERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Pests that current beekeepers struggle with alongside diseases.",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "A pest predicted in the midwest that threatens vegetation, flowers, and larvae.",
+      "name": "GRASSHOPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_2505"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller sits on the board of the advocacy organization Project Apis mellifera.",
+      "source": "MILLER",
+      "target": "PROJECT APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Project Apis mellifera was started to advocate for bees and educate people about bee habitats.",
+      "source": "PROJECT APIS MELLIFERA",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Neil is the father of John, sharing experiences with beekeeping and agricultural challenges.",
+      "source": "NEIL",
+      "target": "JOHN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Neil experienced struggles with pesticides and mechanized mowers in the 1960s.",
+      "source": "NEIL",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Neil experienced struggles with mechanized mowers in the 1960s.",
+      "source": "NEIL",
+      "target": "MECHANIZED MOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "John and his family currently struggle with mites and disease affecting their bees.",
+      "source": "JOHN",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2505"
+    },
+    {
+      "description": "Grasshoppers threaten the region by eating flowers, larvae, and vegetation, which can impact ecosystems where bees forage.",
+      "source": "GRASSHOPPERS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2505"
+    }
+  ]
+}

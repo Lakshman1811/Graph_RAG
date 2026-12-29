@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "A cereal grain and primary crop grown by Curtis Bennett.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "A food product processed from corn.",
+      "name": "CORNMEAL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "An individual farmer who started an organic farming operation in Mexico, Missouri.",
+      "name": "CURTIS BENNETT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Location in Missouri where Curtis Bennett operates his farm.",
+      "name": "MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Market sector focusing on organic agricultural products.",
+      "name": "ORGANIC MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Specific types of soybeans grown for the tofu market.",
+      "name": "TOFU SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Organic fertilizer used as a foliar spray on corn and soybeans.",
+      "name": "ORGANIC FISH EMULSION FOLIAR FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Nutrient required for corn growth, supplied via crop rotation and cover crops.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "A cover crop planted to provide nitrogen for the following year's crops.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "A cover crop used as a green-manure crop and for weed control.",
+      "name": "ANNUAL RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "An organization in Iowa of which Curtis Bennett is a member and board director.",
+      "name": "HEARTLAND ORGANIC MARKETING COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1883"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Curtis Bennett grows organic corn and tofu soybeans in Mexico, Missouri.",
+      "source": "CURTIS BENNETT",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Curtis Bennett produces and manages tofu soybeans on his farm.",
+      "source": "CURTIS BENNETT",
+      "target": "TOFU SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Corn can be processed into cornmeal to add value.",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Curtis Bennett operates his farm in Mexico, Missouri.",
+      "source": "CURTIS BENNETT",
+      "target": "MEXICO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Curtis Bennett utilizes the organic fish emulsion foliar fertilizer for his corn crops.",
+      "source": "CURTIS BENNETT",
+      "target": "ORGANIC FISH EMULSION FOLIAR FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Planting corn following soybeans eliminates the need to buy nitrogen for the corn.",
+      "source": "TOFU SOYBEANS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Hairy vetch is sown to provide nitrogen for the following year.",
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    },
+    {
+      "description": "Curtis Bennett is a member of the Heartland Organic Marketing Cooperative.",
+      "source": "CURTIS BENNETT",
+      "target": "HEARTLAND ORGANIC MARKETING COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1883"
+    }
+  ]
+}

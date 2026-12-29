@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "A community organization that helps new farmers by offering valuable mentoring and assured markets",
+      "name": "ASD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1399"
+    },
+    {
+      "description": "Traditional crop grown previously by many farmers in the network",
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_1399"
+    },
+    {
+      "description": "Producers of beef integrated into the network",
+      "name": "BEEF PRODUCERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1399"
+    },
+    {
+      "description": "Individual mentioned in the text discussing farmer income variability",
+      "name": "FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_1399"
+    },
+    {
+      "description": "Nonprofit community development organization founded in 1985 in southeastern Ohio",
+      "name": "APPALACHIAN CENTER FOR ECONOMIC NETWORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1399"
+    },
+    {
+      "description": "Region where ACEnet operates and fosters small businesses",
+      "name": "SOUTHEASTERN OHIO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1399"
+    },
+    {
+      "description": "Coauthor of the section on food entrepreneurship",
+      "name": "MEGAN BUCKNUM",
+      "type": "PERSON",
+      "source_chunk": "chunk_1399"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASD boasts a network including former tobacco growers who transitioned to organic farming",
+      "source": "ASD",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1399"
+    },
+    {
+      "description": "Appalachian Center for Economic Networks is located in southeastern Ohio",
+      "source": "APPALACHIAN CENTER FOR ECONOMIC NETWORKS",
+      "target": "SOUTHEASTERN OHIO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1399"
+    }
+  ]
+}

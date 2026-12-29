@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "The person responsible for cultivating crops and raising animals, who often focuses on increasing production.",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3265"
+    },
+    {
+      "description": "The natural environment and ecological systems that provide surpluses and govern growth limits.",
+      "name": "NATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3265"
+    },
+    {
+      "description": "The practice of cultivating land and raising livestock, considered more fundamental than industrial economics.",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3265"
+    },
+    {
+      "description": "Professionals in the agricultural sector who currently hold out the ideal of quantity as the highest aim.",
+      "name": "AGRICULTURAL EXPERT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3265"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The farmer aims to produce more by selecting fewer plants or animals and making them produce more intensively.",
+      "source": "FARMER",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3265"
+    },
+    {
+      "description": "Agricultural experts guide the ideals in farming, sometimes leading farmers to focus excessively on quantity.",
+      "source": "AGRICULTURAL EXPERT",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3265"
+    },
+    {
+      "description": "Farming practices must conform to the laws and surpluses provided by nature to avoid over-stimulation and exploitation.",
+      "source": "FARMING",
+      "target": "NATURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3265"
+    }
+  ]
+}

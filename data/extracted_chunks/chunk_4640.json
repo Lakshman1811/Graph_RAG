@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Machinery used for agricultural operations in the example",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4640"
+    },
+    {
+      "description": "Fuel used to power agricultural machinery and equipment",
+      "name": "FUEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4640"
+    },
+    {
+      "description": "Lubricants used for machinery maintenance",
+      "name": "LUBE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4640"
+    },
+    {
+      "description": "Operating costs that vary with the level of usage, such as fuel and repairs",
+      "name": "VARIABLE COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4640"
+    },
+    {
+      "description": "Costs that do not change with the level of use, such as depreciation, insurance, housing, and interest",
+      "name": "FIXED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4640"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fuel consumption contributes directly to the calculation of hourly variable costs for the tractor",
+      "source": "FUEL",
+      "target": "VARIABLE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4640"
+    },
+    {
+      "description": "Lube costs are calculated as a percentage of hourly fuel costs and contribute to variable costs",
+      "source": "LUBE",
+      "target": "VARIABLE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4640"
+    },
+    {
+      "description": "Depreciation, insurance, housing, and interest make up the total yearly fixed costs",
+      "source": "TRACTOR",
+      "target": "FIXED COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4640"
+    }
+  ]
+}

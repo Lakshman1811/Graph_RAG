@@ -1,0 +1,160 @@
+{
+  "entities": [
+    {
+      "description": "Community land trust managing multiple gardens in Boston and Roxbury",
+      "name": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Longtime community gardener advocating for community-devised garden standards",
+      "name": "CAROL BONNAR",
+      "type": "PERSON",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Historical railway line that ran through Boston and Roxbury",
+      "name": "ORANGE LINE TRAIN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Toxic heavy metal found in railroad ties used in community gardens",
+      "name": "ARSENIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Major city in Massachusetts associated with urban renewal and community gardens",
+      "name": "BOSTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Neighborhood in Boston where the land trust operates gardens",
+      "name": "ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Edible crops with roots growing underground, advised against planting near contaminated railroad ties",
+      "name": "ROOT VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Project in Boston that addressed soil contamination in a community garden",
+      "name": "JAMAICA PLAIN PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Organization involved in cleaning toxic soil from community gardens",
+      "name": "BOSTON NATURAL AREAS NETWORK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Academic institution involved in soil testing and health research",
+      "name": "BOSTON UNIVERSITY SCHOOL OF PUBLIC HEALTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Specific community garden where soil samples were taken and contamination was found",
+      "name": "WORCESTER STREET GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Chemical substance used to preserve railroad ties that leaches into surrounding soil",
+      "name": "CREOSOTE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Associate professor of environmental health at Boston University School of Public Health investigating toxins",
+      "name": "WENDY HEIGER-BERNAYS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Toxic chemicals found leaching from railroad ties into soil, causing cancer and harming immune and reproductive systems",
+      "name": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3956"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "South End/Lower Roxbury land trust oversees and manages multiple gardens in the region",
+      "source": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "target": "ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Carol Bonnar recommends that community gardens establish their own standards regarding plots and soil management",
+      "source": "CAROL BONNAR",
+      "target": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "The Orange Line train historically ran through Boston and Roxbury",
+      "source": "ORANGE LINE TRAIN",
+      "target": "BOSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Railroad ties from the Orange Line project introduced arsenic and other toxins into community gardens",
+      "source": "ARSENIC",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Carol Bonnar was advised not to plant root vegetables near contaminated railroad ties",
+      "source": "CAROL BONNAR",
+      "target": "ROOT VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Boston Natural Areas Network collaborated with Boston University School of Public Health and the state on the Jamaica Plain project",
+      "source": "BOSTON NATURAL AREAS NETWORK",
+      "target": "JAMAICA PLAIN PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Boston University School of Public Health took soil samples at the Worcester Street Garden",
+      "source": "BOSTON UNIVERSITY SCHOOL OF PUBLIC HEALTH",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Creosote was used to preserve railroad ties and later found to leach into surrounding soil",
+      "source": "CREOSOTE",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Wendy Heiger-Bernays investigated the presence and effects of creosote and associated toxins in garden soils",
+      "source": "WENDY HEIGER-BERNAYS",
+      "target": "CREOSOTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    },
+    {
+      "description": "Wendy Heiger-Bernays and her colleagues discovered that polycyclic aromatic hydrocarbons were leaching from railroad ties",
+      "source": "WENDY HEIGER-BERNAYS",
+      "target": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3956"
+    }
+  ]
+}

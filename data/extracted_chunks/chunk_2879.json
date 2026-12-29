@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "An insect colony housed in a hive, crucial for honey production and pollination",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "A structure used to house and manage a colony of bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "A quantity of bees and a queen purchased for starting a new colony",
+      "name": "PACKAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "A small colony of bees on frames, an alternative to a package",
+      "name": "NUC",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "Nutritional feed for bees made from table sugar and water",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "The female leader of the bee colony, usually confined in a small cage during package transport",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2879"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees are housed and managed within a hive",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "A package contains bees, including workers, drones, and a queen",
+      "source": "PACKAGE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "Sugar syrup is used as food for feeding the bees",
+      "source": "SUGAR SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2879"
+    },
+    {
+      "description": "The queen is a key component included inside a bee package",
+      "source": "PACKAGE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2879"
+    }
+  ]
+}

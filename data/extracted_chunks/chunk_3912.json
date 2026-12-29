@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised for milk and as pets, specifically miniature dairy goats",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "Owner and advocate who campaigned for the legalization of miniature goats in the city",
+      "name": "GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "Specific miniature goats owned by Grant",
+      "name": "SNOWFLAKE AND BROWNIE",
+      "type": "CROP",
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "Neighbor and city councilor who supported Grant's cause",
+      "name": "RICHARD CONLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "City department checked regarding the health impacts of keeping goats",
+      "name": "HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "City agency checked regarding regulations on keeping miniature goats",
+      "name": "SEATTLE ANIMAL CONTROL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "The city that passed an ordinance to legalize miniature goats",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "Invasive plant species cleared by goats hired by city departments",
+      "name": "BLACKBERRY BRAMBLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3912"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grant raises and owns miniature goats",
+      "source": "GRANT",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "Snowflake and Brownie are specific miniature goats belonging to Grant",
+      "source": "GRANT",
+      "target": "SNOWFLAKE AND BROWNIE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "Richard Conlin supported Grant in her campaign to legalize miniature goats in Seattle",
+      "source": "RICHARD CONLIN",
+      "target": "GRANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "Seattle passed an ordinance legalizing miniature goats",
+      "source": "SEATTLE",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3912"
+    },
+    {
+      "description": "City departments in Seattle have hired goats to clear blackberry brambles",
+      "source": "SEATTLE",
+      "target": "BLACKBERRY BRAMBLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3912"
+    }
+  ]
+}

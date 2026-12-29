@@ -1,0 +1,132 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees placed into a hive package or nucleus hive",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "Structure used to house honeybees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "Removable parts inside the hive where bees build comb",
+      "name": "FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "Device used to provide sugar syrup feed to bees",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "Liquid food solution provided to bees via a feeder",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "A starter colony of bees provided in a small temporary or permanent container",
+      "name": "NUCLEUS HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "name": "OUTER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "name": "HIVE BODY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "name": "BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    },
+    {
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_075"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees are housed and managed within the hive",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "Frames are placed inside the hive for the bees",
+      "source": "FRAMES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "The feeder is placed on the hive to provide nutrition",
+      "source": "FEEDER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "Syrup is contained and dispensed by the feeder to feed the bees",
+      "source": "SYRUP",
+      "target": "FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "description": "A nucleus hive is an alternative method of starting a bee colony in a hive",
+      "source": "NUCLEUS HIVE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "source": "INNER COVER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "source": "OUTER COVER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "source": "HIVE BODY",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "source": "BOTTOM BOARD",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    },
+    {
+      "source": "SMOKE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_075"
+    }
+  ]
+}

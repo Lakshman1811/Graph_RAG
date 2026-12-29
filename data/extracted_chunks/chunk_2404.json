@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey, live in hives, and are difficult to legally track and own.",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Person interviewed regarding the difficulties of catching bee thieves.",
+      "name": "TIGHE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Beekeeper who discusses the legal status and free-flying nature of honey bees.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Queen-breeder who participated in a 1961 Cornell University study on drone drifting.",
+      "name": "DAVID MIKSA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Institution that conducted a study on drones in 1961 involving David Miksa.",
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Formerly Florida's biggest beekeeper, known for having massive apiaries that lured bees from neighbors.",
+      "name": "HORACE BELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Location where Horace Bell operated his large apiaries.",
+      "name": "FLORIDA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2404"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "David Miksa participated in a study conducted by Cornell University in 1961.",
+      "source": "DAVID MIKSA",
+      "target": "CORNELL UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Horace Bell was formerly Florida's biggest beekeeper, operating large apiaries in the region.",
+      "source": "HORACE BELL",
+      "target": "FLORIDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2404"
+    },
+    {
+      "description": "Horace Bell managed large apiaries that attracted bees from nearby beekeepers through overpowering pheromonal lure.",
+      "source": "HORACE BELL",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2404"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Plant matter consumed by grazing animals, central to pasture management",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Domesticated bovine livestock mentioned in the Norman proverb",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Author of the 'Complete Course in Agriculture' and proponent of early rotational grazing concepts",
+      "name": "JEAN-FRANCOIS ROZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Major multi-volume agricultural text published starting in 1785",
+      "name": "COMPLETE COURSE IN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Agricultural practice of moving animals sequentially through divided pasture sections",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Scottish agriculturalist and inventor of the Scottish plough",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Plough invented by James Anderson",
+      "name": "SCOTTISH PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Equine animals whose rearing benefits from pasture division",
+      "name": "HORSES",
+      "type": "CROP",
+      "source_chunk": "chunk_2677"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jean-Francois Rozier authored the agricultural treatise Complete Course in Agriculture",
+      "source": "JEAN-FRANCOIS ROZIER",
+      "target": "COMPLETE COURSE IN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Complete Course in Agriculture describes and advocates for rotational grazing",
+      "source": "COMPLETE COURSE IN AGRICULTURE",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "James Anderson invented the Scottish plough",
+      "source": "JAMES ANDERSON",
+      "target": "SCOTTISH PLOUGH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Rotational grazing is used to manage grass growth and animal consumption",
+      "source": "ROTATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2677"
+    },
+    {
+      "description": "Horses are among the livestock whose rearing requires the division of pastures",
+      "source": "HORSES",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2677"
+    }
+  ]
+}

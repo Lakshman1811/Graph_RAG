@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "Enclosed structures used for growing and protecting plants from extreme weather conditions",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3059"
+    },
+    {
+      "description": "Structures designed to protect plants and help them harden off after starting in a small greenhouse",
+      "name": "COLD FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3059"
+    },
+    {
+      "description": "Greenhouse design featuring a peaked or gothic-arch roof suitable for shedding wet snow",
+      "name": "PEAKED OR GOTHIC-ARCH GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3059"
+    },
+    {
+      "description": "Greenhouse design featuring a rounded hoop style that may be less effective at shedding wet snow",
+      "name": "QUONSET OR HOOP STYLE GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3059"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A cold frame serves as a more affordable alternative used after starting plants in a small greenhouse",
+      "source": "GREENHOUSE",
+      "target": "COLD FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3059"
+    },
+    {
+      "description": "Peaked or gothic-arch greenhouses are compared to Quonset or hoop style greenhouses regarding their ability to handle snow loads",
+      "source": "PEAKED OR GOTHIC-ARCH GREENHOUSE",
+      "target": "QUONSET OR HOOP STYLE GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3059"
+    }
+  ]
+}

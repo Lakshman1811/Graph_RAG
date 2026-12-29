@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances used to control agricultural pests",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Beneficial insects that are sensitive to toxicity from agricultural chemicals and pesticides",
+      "name": "BEES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Honey-producing insects impacted by pollution, diseases, and agricultural practices",
+      "name": "HONEY BEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Pathogens that affect the health and immunity of bee colonies",
+      "name": "DISEASES AND VIRUSES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Environmental contamination affecting air, ground, and water quality",
+      "name": "POLLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Organisms whose genetic material has been altered using genetic engineering technology",
+      "name": "GENETICALLY MODIFIED ORGANISMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "The foundational carrier of genetic code for all life on Earth",
+      "name": "DNA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Country where the release of GMOs into the environment and food chain occurred without prior widespread public debate",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3758"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Pesticides can be toxic to bees and require careful application to minimize harm",
+      "source": "PESTICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Pollution weakens the immunity of bees, making them more vulnerable to diseases and viruses",
+      "source": "POLLUTION",
+      "target": "DISEASES AND VIRUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "The release of genetically modified organisms represents a new form of agriculture-related pollution affecting honey bees",
+      "source": "GENETICALLY MODIFIED ORGANISMS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3758"
+    },
+    {
+      "description": "Genetically modified organisms involve altering the fundamental DNA of life",
+      "source": "GENETICALLY MODIFIED ORGANISMS",
+      "target": "DNA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3758"
+    }
+  ]
+}

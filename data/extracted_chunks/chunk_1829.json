@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "The United States Department of Agriculture, issuer of the climate zones map for growing plants",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Climate zones established based on minimum weather temperatures to determine plant hardiness",
+      "name": "CLIMATE ZONES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Local climates that enable the growth of plants not normally suited for the broader area",
+      "name": "MICROCLIMATES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Structures used to create artificial microclimates for plant farming",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Farming practices involving growing plants indoors",
+      "name": "INDOOR PLANT FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Agricultural machinery and high-quality hand tools used for crop and livestock enterprises",
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Natural power source that can be utilized to reduce machinery and labor needs",
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Agricultural practice of using plants to nourish the soil and improve yields without commercial fertilizers",
+      "name": "CROP ROTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Purchased chemical fertilizers that consume energy and can be reduced through sustainable practices",
+      "name": "COMMERCIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1829"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "USDA has issued a map of climate zones for growing plants",
+      "source": "USDA",
+      "target": "CLIMATE ZONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Greenhouses can be used to create artificial microclimates",
+      "source": "GREENHOUSES",
+      "target": "MICROCLIMATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1829"
+    },
+    {
+      "description": "Crop rotations utilize plants to nourish the soil and reduce the need for commercial fertilizers",
+      "source": "CROP ROTATIONS",
+      "target": "COMMERCIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1829"
+    }
+  ]
+}

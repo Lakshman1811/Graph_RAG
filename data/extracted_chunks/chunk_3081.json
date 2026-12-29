@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Containers used to start seeds, requiring less starting mix and helping prevent the spread of damping-off",
+      "name": "CHANNEL TRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "A fungal disease affecting seedlings that can be slowed by channel trays",
+      "name": "DAMPING-OFF",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Containers used for growing seedlings after they are picked out from channel trays",
+      "name": "CELL TRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Equipment used by larger-scale growers to plant one seed per cell in plug trays using suction",
+      "name": "VACUUM SEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Standard-sized tray measuring about 10.5 by 21 inches used to hold inserts",
+      "name": "1020 TRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Containers in which plants are grown that fit into a 1020 tray and can be broken apart into smaller packs",
+      "name": "INSERTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Propagation or plug trays with various numbers of cells per flat that cannot be broken apart",
+      "name": "PLUG TRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3081"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Channel trays help slow the spread of damping-off among seedlings",
+      "source": "CHANNEL TRAY",
+      "target": "DAMPING-OFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Seedlings from channel trays are transplanted into cell trays",
+      "source": "CHANNEL TRAY",
+      "target": "CELL TRAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Vacuum seeders are used to plant seeds directly into plug trays",
+      "source": "VACUUM SEEDER",
+      "target": "PLUG TRAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3081"
+    },
+    {
+      "description": "Inserts are designed to fit into standard 1020 trays",
+      "source": "INSERTS",
+      "target": "1020 TRAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3081"
+    }
+  ]
+}

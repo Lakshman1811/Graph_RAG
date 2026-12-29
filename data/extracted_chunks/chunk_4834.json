@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Cows divided into groups for milking management",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Grazing management practice involving swards near the farm",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Plant growth covering pastures, subject to seasonal fluctuations",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Chemical nutrient applied to reinforce grass growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Dry foodstuff used as an external nutritive resource",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Dry foodstuff used as an external nutritive resource",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Dry foodstuff used as an external nutritive resource",
+      "name": "CAKE",
+      "type": "CROP",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Method of compensation using resources within the pasture",
+      "name": "INTERNAL METHODS OF COMPENSATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Method of compensation calling upon nutritive resources outside the pasture",
+      "name": "EXTERNAL METHODS OF COMPENSATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4834"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen application is used as an internal method to reinforce grass growth",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "Internal methods of compensation are applied directly to the pasture and grass management",
+      "source": "INTERNAL METHODS OF COMPENSATION",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "External methods utilize hay as a dry foodstuff resource",
+      "source": "EXTERNAL METHODS OF COMPENSATION",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "External methods utilize oats as a dry foodstuff resource",
+      "source": "EXTERNAL METHODS OF COMPENSATION",
+      "target": "OATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4834"
+    },
+    {
+      "description": "External methods utilize cake as a dry foodstuff resource",
+      "source": "EXTERNAL METHODS OF COMPENSATION",
+      "target": "CAKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4834"
+    }
+  ]
+}

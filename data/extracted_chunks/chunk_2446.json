@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "HEITKAM",
+      "type": "PERSON\", \"description\": \"A beekeeper who manages hives, produces and sells queen bees, and oversees twenty employees",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON\", \"description\": \"A customer who buys thousands of queen cells annually from Heitkam to mate with his own drones",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "ESMERALDA",
+      "type": "PERSON\", \"description\": \"A worker or associate involved in the painstaking work of managing queen cells",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "GEORGINA",
+      "type": "PERSON\", \"description\": \"A worker or associate involved in the painstaking work of managing queen cells",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "QUEEN BEES",
+      "type": "CROP\", \"description\": \"Agricultural livestock produced, raised, and sold by Heitkam for beekeeping operations",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "CELL BUILDER",
+      "type": "TECHNOLOGY\", \"description\": \"A specialized hive environment or equipment used to raise new queen cells for eleven and a half days",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "NUC YARDS",
+      "type": "LOCATION\", \"description\": \"Selected locations with favorable topography near drone congregation areas used for housing nucs and mating queens",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "ITALIANS",
+      "type": "CONCEPT\", \"description\": \"A specific breed or strain of honeybees housed in nuc yards",
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "name": "CARNIOLANS",
+      "type": "CONCEPT\", \"description\": \"A specific breed or strain of honeybees housed in nuc yards",
+      "source_chunk": "chunk_2446"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILLER",
+      "target": "HEITKAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "source": "HEITKAM",
+      "target": "QUEEN BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "source": "HEITKAM",
+      "target": "NUC YARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "source": "QUEEN BEES",
+      "target": "NUC YARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "source": "ESMERALDA",
+      "target": "CELL BUILDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2446"
+    },
+    {
+      "source": "GEORGINA",
+      "target": "CELL BUILDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2446"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Local government bodies and departments that serve as resources and allies for community and agricultural projects.",
+      "name": "LOCAL GOVERNMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "Organizations that may have resources and funding to assist agricultural and community projects.",
+      "name": "LOCAL ECONOMIC DEVELOPMENT ORGANIZATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "An urban agriculture and community garden project that highlights the benefits of early collaboration.",
+      "name": "TROY GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "An organization in Portland that hosted a garden program and later pursued a USDA grant for a new community garden.",
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "A city in Oregon where Janus Youth operated and organized community food access meetings.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "A federal grant program utilized to fund community food projects and new garden initiatives.",
+      "name": "USDA COMMUNITY FOOD PROJECTS GRANT PROGRAM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "Supervising staffperson at Janus Youth who organized a community meeting to respond to a USDA grant request.",
+      "name": "TERA WICK",
+      "type": "PERSON",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "A public housing community in Portland where the idea for a new garden was developed.",
+      "name": "ST. JOHNS WOODS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "name": "CHAMBER OF COMMERCE",
+      "type": "ORGANIZATIONNOWLEDGE_ENTITY_TYPE_ORGANIZATION_AND_COMMUNITY_GROUP_FOR_BUSINESS_AND_LOCAL_ECONOMIC_DEVELOPMENT_SUPPORT",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "name": "ECONOMIC DEVELOPMENT COMMISSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_403"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_403"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Janus Youth experienced a property sale situation in Portland leading to the pursuit of new opportunities.",
+      "source": "JANUS YOUTH",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "Tera Wick served as supervising staffperson for Janus Youth and organized community responses.",
+      "source": "TERA WICK",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "Tera Wick utilized the USDA Community Food Projects grant program to develop a new project idea.",
+      "source": "TERA WICK",
+      "target": "USDA COMMUNITY FOOD PROJECTS GRANT PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_403"
+    },
+    {
+      "description": "Janus Youth and community members conceptualized a new garden located in the St. Johns Woods public housing community.",
+      "source": "JANUS YOUTH",
+      "target": "ST. JOHNS WOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_403"
+    },
+    {
+      "source": "TERA WICK",
+      "target": "ST. JOHNS WOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_403"
+    },
+    {
+      "source": "USDA",
+      "target": "USDA COMMUNITY FOOD PROJECTS GRANT PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_403"
+    }
+  ]
+}

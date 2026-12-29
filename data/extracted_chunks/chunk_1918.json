@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP, OPEN-POLLINATED CORN, HYBRID CORN, INDIAN CORNS, CHEROKEE BLUE, MINIATURE CORN, CORNSTALKS",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "SOYBEANS",
+      "type": "CROP, TOFU, CHOCOLATE-COVERED SOYBEANS",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "SUNFLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "VEGETABLES AND MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP, MEDICINAL HERBS, GINSENG, ECHINACEA, LEMONGRASS",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "MUSHROOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "GOURDS AND PUMPKINS",
+      "type": "CROP, BUTTERNUT SQUASH, LUFFA, DIPPER GOURDS",
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "name": "INDUSTRIAL CROPS",
+      "type": "CROP, CRAMBE, MEADOWFOAM, GUAYULE, JOJOBA",
+      "source_chunk": "chunk_1918"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CORN",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1918"
+    },
+    {
+      "source": "INDUSTRIAL CROPS",
+      "target": "LUBRICANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1918"
+    }
+  ]
+}

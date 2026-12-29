@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Farmers and young leaders developing sustainable farming systems and community networks",
+      "name": "AGERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Farmer discussing local food systems, sustainable farming, and food safety",
+      "name": "JAMIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Farmer advocating for a diverse marketing strategy and business plan",
+      "name": "AMY AGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Farm in western North Carolina utilizing a diversified three-legged stool business plan",
+      "name": "HICKORY NUT GAP FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Meat choice compared with grain-fed beef, noted for its healthier nutritional content",
+      "name": "GRASS-FED BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Alternative to grass-fed beef with different nutritional content",
+      "name": "GRAIN-FED BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Nutrient found in higher quantities in grass-fed beef, known to combat various health issues",
+      "name": "CONJUGATED LINOLEIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Essential fatty acids found in higher levels in pastured beef",
+      "name": "OMEGA-3 ESSENTIAL FATTY ACIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Nutrient present in grass-fed beef associated with reduced heart disease risk",
+      "name": "VITAMIN E",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Nutrient found in significant amounts in grass-fed beef",
+      "name": "BETA-CAROTENE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4185"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Amy Ager is associated with Hickory Nut Gap Farm in western North Carolina",
+      "source": "AMY AGER",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Grass-fed beef has a healthier nutritional content and higher levels of conjugated linoleic acid compared to grain-fed beef",
+      "source": "GRASS-FED BEEF",
+      "target": "CONJUGATED LINOLEIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Studies compare the nutritional content and health benefits of grass-fed beef versus grain-fed beef",
+      "source": "GRASS-FED BEEF",
+      "target": "GRAIN-FED BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4185"
+    },
+    {
+      "description": "Grass-fed beef contains significantly more omega-3 essential fatty acids than grain-fed beef",
+      "source": "GRASS-FED BEEF",
+      "target": "OMEGA-3 ESSENTIAL FATTY ACIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4185"
+    }
+  ]
+}

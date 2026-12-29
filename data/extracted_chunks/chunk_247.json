@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "FARMERS' MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "ROADSIDE STANDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE (CSA)",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "CUSTOMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "ON-FARM SHOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "ADVERTISING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_247"
+    },
+    {
+      "name": "INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_247"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COMMUNITY-SUPPORTED AGRICULTURE (CSA)",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    },
+    {
+      "source": "FARMER",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    },
+    {
+      "source": "CUSTOMER",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    },
+    {
+      "source": "FARMER",
+      "target": "ROADSIDE STANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    },
+    {
+      "source": "CUSTOMER",
+      "target": "ROADSIDE STANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    },
+    {
+      "source": "FARMER",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE (CSA)",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    },
+    {
+      "source": "CUSTOMER",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE (CSA)",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    },
+    {
+      "source": "ROADSIDE STANDS",
+      "target": "ON-FARM SHOP",
+      "weight": 1.0,
+      "source_chunk": "chunk_247"
+    }
+  ]
+}

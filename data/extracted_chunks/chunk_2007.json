@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "The United States and other nations shaped by European farming practices and agrarian cultural themes",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "Countries sharing similar agricultural backgrounds and displacement of indigenous cultures, including Canada, Australia, and parts of Latin America",
+      "name": "CANADA, AUSTRALIA, AND LATIN AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "The World Commission on Environment and Development, chaired by Gro Brundtland",
+      "name": "WCED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "Chair of the WCED who offered the idea of sustainable development",
+      "name": "GRO BRUNDTLAND",
+      "type": "PERSON",
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "The publication by the WCED that introduced the concept of sustainable development",
+      "name": "OUR COMMON FUTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "The guiding concept for economic growth and meeting the needs of the present without compromising future generations",
+      "name": "SUSTAINABLE DEVELOPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "Multinational organization involved in development agencies and national development projects",
+      "name": "UNITED NATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "Multinational organization involved in international agreements and development projects",
+      "name": "WORLD BANK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2007"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gro Brundtland chaired the WCED",
+      "source": "GRO BRUNDTLAND",
+      "target": "WCED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "The WCED published the report Our Common Future",
+      "source": "WCED",
+      "target": "OUR COMMON FUTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "Our Common Future offered the idea of sustainable development",
+      "source": "OUR COMMON FUTURE",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "The United Nations acts as a multinational organization conducting industrial and technological expansion projects",
+      "source": "UNITED NATIONS",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2007"
+    },
+    {
+      "description": "The World Bank acts as a multinational organization involved in development agencies and global agreements",
+      "source": "WORLD BANK",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2007"
+    }
+  ]
+}

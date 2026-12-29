@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "The National Pesticide Information Center, a cooperative agreement providing information and reporting portals for ecological pesticide incidents.",
+      "name": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "Oregon State University, involved in the cooperative agreement forming the NPIC.",
+      "name": "OREGON STATE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "The United States Environmental Protection Agency, a government organization receiving incident reports and cooperating in the NPIC.",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "Insects impacted by pesticide incidents, specifically mentioned in the context of foraging and hive health.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "The American Association for Laboratory Accreditation, providing links to testing facilities for chemical contamination.",
+      "name": "AMERICAN ASSOCIATION FOR LABORATORY ACCREDITATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "Maryann Frazier at Penn State University who accepts samples for pesticide testing.",
+      "name": "MARYANN FRAZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "Penn State University, housing a lab that accepts samples for pesticide testing.",
+      "name": "PENN STATE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "A grant-funded cost-sharing program covering half the fee for pesticide testing.",
+      "name": "PROJECT APIS M. GRANT-FUNDED COST-SHARING PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "Hive components such as wax, pollen, or honey that can be tested for chemical contamination.",
+      "name": "HIVE COMPONENTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3756"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Oregon State University is part of the cooperative agreement that constitutes the National Pesticide Information Center.",
+      "source": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "target": "OREGON STATE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "The EPA is part of the cooperative agreement that constitutes the National Pesticide Information Center.",
+      "source": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "target": "EPA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "The National Pesticide Information Center provides a Web-based portal to gather information on ecological pesticide incidents affecting bees.",
+      "source": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "The National Pesticide Information Center provides a link on its website to the American Association for Laboratory Accreditation.",
+      "source": "NATIONAL PESTICIDE INFORMATION CENTER",
+      "target": "AMERICAN ASSOCIATION FOR LABORATORY ACCREDITATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "Maryann Frazier works at Penn State University and accepts samples for pesticide testing.",
+      "source": "MARYANN FRAZIER",
+      "target": "PENN STATE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "Maryann Frazier's lab at Penn State University tests samples including hive components for pesticide-related chemical residues.",
+      "source": "PENN STATE UNIVERSITY",
+      "target": "HIVE COMPONENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3756"
+    },
+    {
+      "description": "The Project Apis m. grant-funded cost-sharing program covers half the fee for testing hive samples.",
+      "source": "PROJECT APIS M. GRANT-FUNDED COST-SHARING PROGRAM",
+      "target": "PENN STATE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3756"
+    }
+  ]
+}

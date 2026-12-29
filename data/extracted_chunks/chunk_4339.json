@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "description": "A primary soil type composed of large, irregular particles with high drainage capability and lower nutrient content.",
+      "name": "SANDY SOILS",
+      "type": "CROP",
+      "source_chunk": "chunk_4339"
+    },
+    {
+      "description": "A soil type containing high percentages of flat particles that pack tightly, causing poor drainage and aeration.",
+      "name": "CLAY SOILS",
+      "type": "CROP",
+      "source_chunk": "chunk_4339"
+    },
+    {
+      "description": "An ideal soil mixture combining sand, silt, and clay particles with balanced aeration, drainage, and water retention.",
+      "name": "LOAM SOILS",
+      "type": "CROP",
+      "source_chunk": "chunk_4339"
+    },
+    {
+      "description": "Natural material added to sandy soils to improve their condition and nutrient retention.",
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4339"
+    },
+    {
+      "description": "Farm machinery used for working the ground and plowing soil.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4339"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Organic matter can significantly improve the condition and management requirements of sandy soils.",
+      "source": "ORGANIC MATTER",
+      "target": "SANDY SOILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4339"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "DRIP TAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "name": "HEADER HOSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "name": "FILTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "name": "PRESSURE REGULATOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "name": "TWIST-LOCK CONNECTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "name": "BLACK POLY MAIN LINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "name": "EARTH STAPLE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "name": "HOLE PUNCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3103"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DRIP TAPE",
+      "target": "HEADER HOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "source": "TWIST-LOCK CONNECTOR",
+      "target": "DRIP TAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "source": "TWIST-LOCK CONNECTOR",
+      "target": "HEADER HOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "source": "BLACK POLY MAIN LINE",
+      "target": "DRIP TAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "source": "EARTH STAPLE",
+      "target": "DRIP TAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3103"
+    },
+    {
+      "source": "HOLE PUNCH",
+      "target": "BLACK POLY MAIN LINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3103"
+    }
+  ]
+}

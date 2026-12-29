@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "description": "Biological pests that breed in compost pits and can spread diseases",
+      "name": "FLIES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Larvae of flies found in compost material that can either aid aeration or become a nuisance",
+      "name": "MAGGOTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Structure used for producing organic compost",
+      "name": "COMPOST PIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Location where experiments regarding fly maggot control were conducted",
+      "name": "FICKSBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Chemical substance used as a cheap by-product to destroy maggots in compost pits",
+      "name": "CRUDE NAPHTHALENE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Chemical by-product used as an emulsion to spray over compost material to kill maggots",
+      "name": "INTERSTILL RESIDUE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Industrial works that produced crude naphthalene and interstill residue",
+      "name": "ISCOR STEEL WORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3475"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Flies breed inside compost pits, indicating improper processing if found in excessive numbers",
+      "source": "FLIES",
+      "target": "COMPOST PIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Maggots are the larval stage of flies present in compost material",
+      "source": "MAGGOTS",
+      "target": "FLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Maggots are found within compost material inside compost pits during the composting process",
+      "source": "MAGGOTS",
+      "target": "COMPOST PIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Experiments involving turning compost to kill maggots were conducted at Ficksburg",
+      "source": "FICKSBURG",
+      "target": "MAGGOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Crude naphthalene is a chemical by-product produced by the Iscor Steel Works used to destroy maggots",
+      "source": "ISCOR STEEL WORKS",
+      "target": "CRUDE NAPHTHALENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Interstill residue is a chemical by-product produced by the Iscor Steel Works used to destroy maggots",
+      "source": "ISCOR STEEL WORKS",
+      "target": "INTERSTILL RESIDUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Crude naphthalene was used to destroy maggots during excessively wet periods in compost pits",
+      "source": "CRUDE NAPHTHALENE",
+      "target": "MAGGOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    },
+    {
+      "description": "Interstill residue was used to destroy maggots during excessively wet periods in compost pits",
+      "source": "INTERSTILL RESIDUE",
+      "target": "MAGGOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3475"
+    }
+  ]
+}

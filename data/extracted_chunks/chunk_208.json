@@ -1,0 +1,314 @@
+{
+  "entities": [
+    {
+      "description": "Biological tissue and organism representing the early stage of development",
+      "name": "EMBRYO",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Young bovine livestock",
+      "name": "NEWBORN CALF",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Mature bovine livestock raised on farms",
+      "name": "ADULT COW",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Essential chemical compound and fluid required for all livestock and plant life",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Agricultural land used to grow crops or raise livestock",
+      "name": "FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Plant material used as feed for livestock",
+      "name": "FORAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Domesticated ruminant livestock",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Vegetation grown for animal grazing or crop yield",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Biological process by which plants convert sunlight into energy, requiring water",
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Microorganisms in the soil, some beneficial and some pathogenic, dependent on water",
+      "name": "MICROORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Antibiotic substance produced by or derived from microorganisms",
+      "name": "TERAMYCIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Fungal plant disease whose spores are spread by raindrops",
+      "name": "APPLE SCAB FUNGUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Plants adapted to grow with very limited water availability",
+      "name": "XEROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Succulent plants containing water storage cells, such as cactus and milkweed",
+      "name": "SUCCULENTS",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Geographic region in the United States noted for grass production due to low natural rainfall tolerance",
+      "name": "WESTERN REGIONS OF THE UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Geographic area in Texas where sheep and cattle graze year-round on arid-tolerant grasses",
+      "name": "SOUTHWESTERN TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Livestock including cattle and sheep grazed in southwestern Texas",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Plants that grow in or near water, contrasted with xerophytes",
+      "name": "HYDROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "CACTUS",
+      "type": "CROP, PLANT, SUCCULENT, XEROPHYTES, VEGETATION, FLORA, SUCCULENTS, SUCCULENT PLANTS, DESERT PLANTS, CACTACEAE",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "MILKWEED",
+      "type": "CROP, PLANT, SUCCULENT, XEROPHYTES, VEGETATION, FLORA, SUCCULENTS, SUCCULENT PLANTS, ASCLEPIAS",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "GAMA GRASSES",
+      "type": "CROP, PLANT, GRASS, XEROPHYTES, VEGETATION, FLORA, TRIPSAKUM",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "CURLY MESQUITE",
+      "type": "CROP, PLANT, GRASS, XEROPHYTES, VEGETATION, FLORA, HILARIA BELANGERI",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "SALTBUSH",
+      "type": "CROP, PLANT, SHRUB, XEROPHYTES, VEGETATION, FLORA, ATRIPLEX",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "SHRUB OAK",
+      "type": "CROP, PLANT, SHRUB, XEROPHYTES, VEGETATION, FLORA, QUERCUS",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "WATER LILIES",
+      "type": "CROP, PLANT, HYDROPHYTE, VEGETATION, FLORA, NYMPHAEACEAE",
+      "source_chunk": "chunk_208"
+    },
+    {
+      "name": "MESOPHYTES",
+      "type": "CROP, PLANT, VEGETATION, FLORA",
+      "source_chunk": "chunk_208"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An embryo is composed of 90 percent water.",
+      "source": "EMBRYO",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "A newborn calf is 75 to 80 percent water.",
+      "source": "NEWBORN CALF",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "An adult cow is 50 to 60 percent water and requires significant daily water intake.",
+      "source": "ADULT COW",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Adequate forage reduces the need for free-standing water for livestock such as sheep.",
+      "source": "FORAGE",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Sheep can thrive without freestanding water if they have good pasture and forage.",
+      "source": "SHEEP",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "The nutrient value of crops is affected by the amount of moisture available from water.",
+      "source": "CROPS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Water is necessary for photosynthesis to allow plants to extract energy from the sun.",
+      "source": "WATER",
+      "target": "PHOTOSYNTHESIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Soil microorganisms, including beneficial and harmful ones, require water to exist.",
+      "source": "WATER",
+      "target": "MICROORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Teramycin is a beneficial microorganism product used as antibiotics.",
+      "source": "MICROORGANISMS",
+      "target": "TERAMYCIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Apple scab fungus spores are loosened by large raindrops of water.",
+      "source": "APPLE SCAB FUNGUS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Xerophytes are plants adapted to grow with limited water.",
+      "source": "XEROPHYTES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Succulents are a type of xerophyte plant that contains water storage cells.",
+      "source": "SUCCULENTS",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Western regions of the United States support grass production due to grasses tolerating low natural rainfall.",
+      "source": "WESTERN REGIONS OF THE UNITED STATES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Sheep and cattle are grazed year-round on grasses in southwestern Texas.",
+      "source": "SOUTHWESTERN TEXAS",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Cattle are grazed year-round on grasses in southwestern Texas.",
+      "source": "SOUTHWESTERN TEXAS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "description": "Hydrophytes are plants that grow in or near water, contrasting with xerophytes.",
+      "source": "HYDROPHYTES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "CACTUS",
+      "target": "SUCCULENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "MILKWEED",
+      "target": "SUCCULENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "GAMA GRASSES",
+      "target": "WESTERN REGIONS OF THE UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "CURLY MESQUITE",
+      "target": "WESTERN REGIONS OF THE UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "SALTBUSH",
+      "target": "WESTERN REGIONS OF THE UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "SHRUB OAK",
+      "target": "WESTERN REGIONS OF THE UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "WATER LILIES",
+      "target": "HYDROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    },
+    {
+      "source": "MESOPHYTES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_208"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Equipment used in beekeeping to provide liquid feed to bees",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "Sweet liquid solution used to feed honeybees",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "A structure housing a colony of honeybees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "A group of honeybees living together in a hive",
+      "name": "COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "Dry table sugar used as an emergency food source for bees",
+      "name": "DRY TABLE SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "Sugar candy or fondant used for emergency feeding of bees",
+      "name": "SUGAR CANDY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "Chemical additive used to invert sugar in syrup preparation",
+      "name": "TARTARIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3592"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Feeders are placed inside or on hives to administer feed",
+      "source": "FEEDER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "Sugar syrup is dispensed using feeders to nourish bee colonies",
+      "source": "SUGAR SYRUP",
+      "target": "FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "Bee colonies inside hives consume sugar syrup for nutrition and energy",
+      "source": "SUGAR SYRUP",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3592"
+    },
+    {
+      "description": "Tartaric acid is mixed with sugar and water to invert the sugar for feeding",
+      "source": "TARTARIC ACID",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3592"
+    }
+  ]
+}

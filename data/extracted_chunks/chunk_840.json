@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "HOHENHEIM INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_840"
+    },
+    {
+      "name": "MEHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_840"
+    },
+    {
+      "name": "GRABISCH",
+      "type": "PERSON",
+      "source_chunk": "chunk_840"
+    },
+    {
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_840"
+    },
+    {
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_840"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_840"
+    },
+    {
+      "name": "FRESH GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_840"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_840"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MEHNER",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_840"
+    },
+    {
+      "source": "GRABISCH",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_840"
+    },
+    {
+      "source": "MEHNER",
+      "target": "FRESH GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_840"
+    },
+    {
+      "source": "JOHNSTONE-WALLACE",
+      "target": "FRESH GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_840"
+    },
+    {
+      "source": "COW",
+      "target": "FRESH GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_840"
+    },
+    {
+      "source": "BULLOCK",
+      "target": "FRESH GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_840"
+    }
+  ]
+}

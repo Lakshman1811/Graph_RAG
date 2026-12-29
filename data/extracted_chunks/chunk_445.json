@@ -1,0 +1,135 @@
+{
+  "entities": [
+    {
+      "description": "Toxic heavy metal found in contaminated soils that poses health risks to plants and humans",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Organic matter used to fill raised beds, neutralize pH, and bind heavy metals",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Gardening technique using frames filled with clean soil or compost to avoid contaminated ground",
+      "name": "RAISED BEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Organization mentioned in the text that provides guidelines for gardeners",
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Location in California featuring urban agriculture and social justice movements",
+      "name": "WEST OAKLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Community-based group in West Oakland working on local food systems and social justice",
+      "name": "PEOPLE'S GROCERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Once legendary building in West Oakland with a microfarm and greenhouse in its parking lot",
+      "name": "CALIFORNIA HOTEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Executive Director of People's Grocery",
+      "name": "NIKKI HENDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Institute run by People's Grocery focusing on leadership development and community health",
+      "name": "GROWING JUSTICE INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "name": "VERMICULTURE COMPOSTING",
+      "type": "TECHNOLOGYING/PRACTICE",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_445"
+    },
+    {
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_445"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Compost contains organic elements that bind with heavy metals like lead to make them less bio-available",
+      "source": "COMPOST",
+      "target": "LEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Raised beds limit plants' exposure to lead-contaminated soil",
+      "source": "RAISED BEDS",
+      "target": "LEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "People's Grocery operates in West Oakland, California",
+      "source": "PEOPLE'S GROCERY",
+      "target": "WEST OAKLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "People's Grocery operates a microfarm and greenhouse in the parking lot behind the California Hotel",
+      "source": "PEOPLE'S GROCERY",
+      "target": "CALIFORNIA HOTEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "Nikki Henderson serves as the executive director of People's Grocery",
+      "source": "NIKKI HENDERSON",
+      "target": "PEOPLE'S GROCERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "description": "The Growing Justice Institute is an initiative run by People's Grocery",
+      "source": "PEOPLE'S GROCERY",
+      "target": "GROWING JUSTICE INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "source": "PEOPLE'S GROCERY",
+      "target": "GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "source": "PEOPLE'S GROCERY",
+      "target": "VERMICULTURE COMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    },
+    {
+      "source": "PEOPLE'S GROCERY",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_445"
+    }
+  ]
+}

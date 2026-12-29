@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Vegetation used for pasture and forage in agricultural grazing management.",
+      "name": "HERBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Researcher whose study illustrates the influence of fertilisers on grass growth and annual yield.",
+      "name": "ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Chemical component applied as part of phospho-potassic fertiliser to promote grass growth.",
+      "name": "PHOSPHORIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Chemical compound applied as part of phospho-potassic fertiliser.",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Essential nutrient used in fertilisers to increase grass growth vigour and total yield.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Specific nitrogenous fertiliser employed in the study, also known as Kalkammonsalpeter.",
+      "name": "NITRATE OF LIME AND AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Fertiliser combination consisting of phosphoric acid and potash.",
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2544"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Zürn conducted a study illustrating the influence of fertilisers on grass growth and herbage yield.",
+      "source": "ZÜRN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Phosphoric acid and potash are combined to form phospho-potassic fertilisers used on pastures.",
+      "source": "PHOSPHORIC ACID",
+      "target": "PHOSPHO-POTASSIC FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Potash is a key component of the phospho-potassic fertiliser applied to pastures.",
+      "source": "POTASH",
+      "target": "PHOSPHO-POTASSIC FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Nitrate of lime and ammonia serves as the nitrogenous fertiliser applied alongside phospho-potassic fertilisers.",
+      "source": "NITRATE OF LIME AND AMMONIA",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2544"
+    },
+    {
+      "description": "Phospho-potassic fertiliser increased the yield and vigour of grass growth.",
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2544"
+    }
+  ]
+}

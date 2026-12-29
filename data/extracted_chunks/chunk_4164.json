@@ -1,0 +1,125 @@
+{
+  "entities": [
+    {
+      "description": "A sustainable farm and agricultural business that manages cattle, chickens, and marketing",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Co-owner and prominent farmer at Polyface",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Bovine livestock raised by Polyface for beef",
+      "name": "POLYFACE BEEF COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Private dairy herd established by the new farmer",
+      "name": "DAIRY HERD",
+      "type": "CROP",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Mobile chicken coop used in pasture-based poultry farming",
+      "name": "EGGYMOBILE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Portable shelter used for raising broiler chickens",
+      "name": "BROILER SHELTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Equipment used for processing poultry at Polyface",
+      "name": "CHICKEN PLUCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Equipment used for processing poultry",
+      "name": "SCALDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Refrigeration equipment utilized in poultry processing",
+      "name": "REFRIGERATOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Watering system paid for by Polyface for farm operations",
+      "name": "WATERING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Electric fencing used to contain livestock",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Farm vehicle used for operations",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "All-terrain vehicle used for farm work",
+      "name": "FOUR-WHEELER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Agricultural concept related to organic matter and carbon capture in soil",
+      "name": "BIOMASS AND CARBON SEQUESTRATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4164"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface leases land from a farm to graze its beef cow herd",
+      "source": "POLYFACE",
+      "target": "POLYFACE BEEF COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Salatin describes how daily movement of cows increases the efficiency of biomass and carbon sequestration",
+      "source": "SALATIN",
+      "target": "BIOMASS AND CARBON SEQUESTRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Polyface markets the broilers grown by the subcontract farmer",
+      "source": "POLYFACE",
+      "target": "BROILER SHELTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Polyface pays for the infrastructure including watering systems, electric fences, tractors, and four-wheelers",
+      "source": "POLYFACE",
+      "target": "WATERING SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4164"
+    },
+    {
+      "description": "Polyface provides infrastructure like electric fences for the farming operations",
+      "source": "POLYFACE",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4164"
+    }
+  ]
+}

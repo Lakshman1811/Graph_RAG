@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON\", \"description\": \"Author and essayist whose 2008 writings and interventions critiqued traditional farm bills and advocated for viewing agricultural policy as a 'food bill",
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "name": "CONGRESS",
+      "type": "ORGANIZATION\", \"description\": \"Legislative body responsible for passing farm bills at regular intervals",
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "name": "MAINESTREAM AGRICULTURE",
+      "type": "ORGANIZATION\", \"description\": \"Traditional farming organizations and conglomerate of agricultural interests resistant to policy changes and sustainability agendas",
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "name": "CONSUMERS",
+      "type": "CONCEPT\", \"description\": \"Public groups and food buyers whose interests often run counter to traditional special interests of farm groups",
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT\", \"description\": \"Guiding principle and framework for agricultural policy that considers common identity, purpose, and environmental responsibility",
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "name": "AGRICULTURAL POLICY",
+      "type": "CONCEPT\", \"description\": \"Government policy regarding farming, food bills, and the economic sector of agriculture",
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "name": "FARM BILL",
+      "type": "CONCEPT\", \"description\": \"Legislative package concerning farm policy that comes before Congress at periodic intervals",
+      "source_chunk": "chunk_1654"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MICHAEL POLLAN",
+      "target": "FARM BILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "source": "MICHAEL POLLAN",
+      "target": "MAINESTREAM AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "source": "CONSUMERS",
+      "target": "AGRICULTURAL POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "source": "SUSTAINABILITY",
+      "target": "AGRICULTURAL POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1654"
+    },
+    {
+      "source": "CONGRESS",
+      "target": "FARM BILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1654"
+    }
+  ]
+}

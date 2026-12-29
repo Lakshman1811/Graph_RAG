@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "An animal raised for milk production, possessing varying capacities for grass harvesting.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "The green plant material consumed by grazing animals, subject to quality and growth variations.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "An intact male bovine raised for meat production, whose weight gain is affected by grass harvesting capacity.",
+      "name": "BULLOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "A researcher whose experimental cows provided data on grass harvesting limitations.",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "An enclosure used for livestock grazing and pasture management.",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "Management practice involving the rotation of animals across pastures for grazing.",
+      "name": "GRAZING ROTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "Environmental and weather factors affecting pasture management and grass re-growth.",
+      "name": "CLIMATIC CONDITIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4772"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A cow with good hereditary grazing qualities can harvest significantly more grass than one with unfavourable qualities.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "A bullock with the hereditary capacity for harvesting more grass shows greater increases in weight.",
+      "source": "BULLOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "Unfavourable climatic conditions and grass re-growth limitations led to lower average daily weight gains in experimental groups.",
+      "source": "CLIMATIC CONDITIONS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4772"
+    },
+    {
+      "description": "Paddocks were over-scraped to avoid making grazing rotations too rapid.",
+      "source": "GRAZING ROTATIONS",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4772"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "entities": [
+    {
+      "description": "Region in England where potato diseases like blight and eelworm were observed",
+      "name": "SOUTH LINCOLNSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Fungal or oomycete disease affecting potatoes, prevalent in damp weather",
+      "name": "BLIGHT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Pest affecting potatoes observed alongside blight",
+      "name": "EELWORM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Chemical used in dustings to keep potato blight at bay",
+      "name": "COPPER SALTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Popular potato variety susceptible to blight",
+      "name": "KING EDWARD",
+      "type": "CROP",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Potato variety with a superficial root system and better resistance or behavior regarding blight",
+      "name": "MAJESTIC",
+      "type": "CROP",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Organic matter in the soil that was initially rich when land was first ploughed",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Chemical fertilizer used to maintain yield as soil humus wore out",
+      "name": "SUPERPHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Equipment used for spraying crops",
+      "name": "SPRAYING MACHINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Chemical spray used against potato blight",
+      "name": "POISON SPRAY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Synthetic fertilizers whose use increased over time",
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Organic matter used to bring farms back to a fertile condition",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Organic fertilizer used to maintain soil health and prevent blight",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Person who successfully grew potatoes continuously for forty-five years using farmyard manure at Heversham",
+      "name": "MR. JOHN TARVES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Location in South Westmorland where Mr. John Tarves grew potatoes successfully",
+      "name": "HEVERSHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "General category of cultivated plants referenced throughout the text",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3350"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Blight is a common potato disease observed in South Lincolnshire",
+      "source": "SOUTH LINCOLNSHIRE",
+      "target": "BLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Eelworm is another common potato disease observed in South Lincolnshire",
+      "source": "SOUTH LINCOLNSHIRE",
+      "target": "EELWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Copper salts were used in repeated dustings to control blight",
+      "source": "COPPER SALTS",
+      "target": "BLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "King Edward potato variety showed much more prevalence of blight compared to Majestic",
+      "source": "KING EDWARD",
+      "target": "BLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Superphosphate dressings were applied to keep up the yield as humus became worn out",
+      "source": "SUPERPHOSPHATE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Poison spray and spraying machines were used in response to the appearance of potato blight",
+      "source": "POISON SPRAY",
+      "target": "BLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Mr. John Tarves used farmyard manure at Heversham to successfully grow potatoes without consequence from blight",
+      "source": "MR. JOHN TARVES",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Mr. John Tarves cultivated potatoes at Heversham",
+      "source": "MR. JOHN TARVES",
+      "target": "HEVERSHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    },
+    {
+      "description": "Compost is suggested as a method to restore soil to a fertile condition comparable to earlier years",
+      "source": "COMPOST",
+      "target": "SOUTH LINCOLNSHIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3350"
+    }
+  ]
+}

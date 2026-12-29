@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "City in Wisconsin where Growing Power operates several farms and facilities",
+      "name": "MILWAUKEE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Nonprofit organization founded by Will Allen that includes working farms, retail stores, and training centers focused on sustainable food systems",
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Founder and CEO of Growing Power, former basketball player and corporate marketer, and commercial farmer",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "State in the United States where Will Allen grew up on a farm",
+      "name": "MARYLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Suburb of Milwaukee where Will Allen commercially farmed family land",
+      "name": "OAK CREEK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Local organization that partnered with Will Allen on a youth garden training project in 1995",
+      "name": "YMCA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3967"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Will Allen is the founder and CEO of Growing Power",
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Growing Power includes working farms located within and outside the Milwaukee city limits",
+      "source": "GROWING POWER",
+      "target": "MILWAUKEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Will Allen grew up on a farm in Maryland before moving to other pursuits and farming in Oak Creek and Milwaukee",
+      "source": "WILL ALLEN",
+      "target": "MARYLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Will Allen commercially farmed family land located in Oak Creek",
+      "source": "WILL ALLEN",
+      "target": "OAK CREEK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3967"
+    },
+    {
+      "description": "Will Allen agreed to help the local YMCA with a youth garden training project at the site in Milwaukee",
+      "source": "WILL ALLEN",
+      "target": "YMCA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3967"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL (LIVESTOCK/ANIMAL CATEGORY USED INTERCHANGEABLY, BUT BETTER AS ANIMAL/LIVESTOCK ENTITY, LET'S USE LIVESTOCK OR ANIMAL; wait schema says generic types can be CONCEPT, CROP, ORGANIZATION, etc. Let's use LIVESTOCK or CROP? The prompt suggests CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use CONCEPT or CROP for pasture related. Let's use LIVESTOCK if allowed, but schema says CROP. Let's use CROP or CONCEPT. Let's use CROP for grass, ANIMAL isn't there, let's use CONCEPT for animal/cow or ORGANIZATION? Let's use CONCEPT.)",
+      "source_chunk": "chunk_4763"
+    },
+    {
+      "name": "GILBERT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4763"
+    },
+    {
+      "name": "ECOLE NATIONALE VETERINAIRE D'ALFORT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4763"
+    },
+    {
+      "name": "ACADEMIE D'AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4763"
+    },
+    {
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4763"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4763"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GILBERT",
+      "target": "ECOLE NATIONALE VETERINAIRE D'ALFORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4763"
+    },
+    {
+      "source": "GILBERT",
+      "target": "ACADEMIE D'AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4763"
+    }
+  ]
+}

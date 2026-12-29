@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Destructive parasitic mites that affect honey bee colonies and have changed beekeeping practices.",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "Managed insect colonies used for honey production, pollination, and breeding.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "A small version of a full-sized hive used to start new colonies and raise queens.",
+      "name": "NUCLEUS COLONY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "An aggressive honey bee subspecies whose genetic traits beekeepers often try to avoid importing.",
+      "name": "AFRICANIZED HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "A management approach that avoids using chemical treatments against varroa mites to develop resistant strains.",
+      "name": "TREATMENT-FREE BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "The biological cycle of bee brood that is interrupted by splitting hives and raising new queens, impacting mites.",
+      "name": "BROOD CYCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3634"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites parasitize honey bees and are a major threat influencing modern breeding and management strategies.",
+      "source": "VARROA MITE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "Nucleus colonies are created from existing honey bee hives to propagate survivable traits and reduce mite populations.",
+      "source": "NUCLEUS COLONY",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "Treatment-free beekeeping utilizes nucleus colony methods and avoids mite treatments to breed varroa-resistant bees.",
+      "source": "TREATMENT-FREE BEEKEEPING",
+      "target": "NUCLEUS COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3634"
+    },
+    {
+      "description": "Creating nucleus colonies interrupts the brood cycle of honey bees, which in turn disrupts the reproductive cycle of varroa mites.",
+      "source": "NUCLEUS COLONY",
+      "target": "BROOD CYCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3634"
+    }
+  ]
+}

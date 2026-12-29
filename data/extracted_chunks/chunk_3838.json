@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "description": "A condition affecting infants caused by the bacterium Clostridium botulinum",
+      "name": "INFANT BOTULISM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "A natural sweet food produced by honey bees, frequently discussed in relation to botulism spores",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "The bacterium whose spores are associated with infant botulism",
+      "name": "C. BOTULINUM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "Centers for Disease Control and Prevention, a public health organization recommending warning labels on honey",
+      "name": "CDC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "American Academy of Pediatrics, an organization supporting precautionary warning statements on honey",
+      "name": "AMERICAN ACADEMY OF PEDIATRICS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "A public health organization supporting warning statements regarding honey and infants",
+      "name": "HEALTH CANADA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "An organization that agrees with the scientific link between honey and infant botulism",
+      "name": "NATIONAL HONEY BOARD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3838"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey is identified as a risk factor and has a correlation with infant botulism, though direct causation is debated.",
+      "source": "HONEY",
+      "target": "INFANT BOTULISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "C. botulinum spores are found in some honey samples and are linked to cases of infant botulism.",
+      "source": "C. BOTULINUM",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "C. botulinum is the causative agent of infant botulism.",
+      "source": "C. BOTULINUM",
+      "target": "INFANT BOTULISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "The CDC supports warning statements regarding honey and infant botulism.",
+      "source": "CDC",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "The American Academy of Pediatrics supports precautionary warning measures for honey.",
+      "source": "AMERICAN ACADEMY OF PEDIATRICS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "Health Canada agrees there is a scientific link warranting a warning statement on honey.",
+      "source": "HEALTH CANADA",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3838"
+    },
+    {
+      "description": "The National Honey Board acknowledges the scientific link between honey and infant botulism.",
+      "source": "NATIONAL HONEY BOARD",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3838"
+    }
+  ]
+}

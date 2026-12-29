@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "An insect known for stinging in defense and sipping nectar from flowers",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "The home or colony of bees which can be perceived as a threat if approached too closely",
+      "name": "HIVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "Chemical substances such as perfume, deodorant, or hair dressing that emit odors attracting or offending bees",
+      "name": "FRAGRANCE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "Medical professionals who diagnose bee sting allergies and advise patients",
+      "name": "PHYSICIAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "A condition or immune response mistakenly diagnosed or experienced following insect stings",
+      "name": "ALLERGY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "Physical injury or defense mechanism performed by bees using a stinger",
+      "name": "BEE STING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2817"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees defend their home by stinging potential threats that walk too close",
+      "source": "BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "Fragrances emit odors that can either attract or offend sensitive bee noses",
+      "source": "FRAGRANCE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "Physicians evaluate patients and inform them about potential allergies to insect stings",
+      "source": "PHYSICIAN",
+      "target": "ALLERGY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2817"
+    },
+    {
+      "description": "Bee stings can sometimes lead people to believe they suffer from an allergy",
+      "source": "BEE STING",
+      "target": "ALLERGY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2817"
+    }
+  ]
+}

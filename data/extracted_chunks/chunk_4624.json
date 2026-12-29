@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Free-range poultry raised for agricultural production and consumer food safety",
+      "name": "FREE-RANGE POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Pasture hogs raised for sustainable agricultural production and meat",
+      "name": "PASTURE HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Any equipment or tool including hand tools, hoes, tillers, and tractors used to save time and reduce labor",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Hand tool used in farming as a piece of machinery",
+      "name": "HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Hand tool used in farming",
+      "name": "WHEELHOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Equipment used for tilling and farming tasks",
+      "name": "TWO-WHEEL TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Powered vehicle used in agricultural operations",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Agricultural magazine covering small farming topics",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4624"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Machinery includes tools such as hoes, wheelhoes, two-wheel tillers, and tractors",
+      "source": "MACHINERY",
+      "target": "HOE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Machinery includes tools such as wheelhoes",
+      "source": "MACHINERY",
+      "target": "WHEELHOE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Machinery includes equipment such as two-wheel tillers",
+      "source": "MACHINERY",
+      "target": "TWO-WHEEL TILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4624"
+    },
+    {
+      "description": "Machinery includes equipment such as tractors",
+      "source": "MACHINERY",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4624"
+    }
+  ]
+}

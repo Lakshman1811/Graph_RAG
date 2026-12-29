@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "GREEN LEAF",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "SUN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "name": "GARDENERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3450"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMERS",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "source": "GARDENERS",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "source": "SUN",
+      "target": "GREEN LEAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "source": "GREEN LEAF",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "source": "SOIL",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "source": "SOIL",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "source": "FARMING",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    },
+    {
+      "source": "GARDENING",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3450"
+    }
+  ]
+}

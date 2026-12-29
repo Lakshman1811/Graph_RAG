@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Roots sold outright to refineries in Britain",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Chemical fertilizer applied to sugar beet crops",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Agricultural land used for grazing livestock, yielding lower statistical yields than arable crops generally",
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Crops grown on cultivated land, often showing higher statistical yields than pastures under poor management",
+      "name": "ARABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Researcher or author cited regarding pasture production statistics",
+      "name": "KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Crops grown on arable land producing cereal yields",
+      "name": "CEREAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "System of grazing management that triples pasture yield and exceeds arable crop production",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Energy or nutritional measurement equivalent produced by grasslands and arable crops",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Poor practice of grazing animals continuously, shearing grass twenty times a year and lowering yields",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Forage crop used in analogies regarding cutting frequency and yield comparisons",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Arable grain crop used for comparative analysis with forage crops like lucerne",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Geographical region referenced for refinery sales of sugar beet roots",
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2768"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sugar beet crops have probably received nitrogen applications exceeding 56 lb per acre",
+      "source": "SUGAR BEET",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Gross cash production of pasture under rational grazing is superior to that of sugar beet",
+      "source": "RATIONAL GRAZING",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Klapp discusses statistics showing that German pastures produce only 80-90 percent of cereal crops",
+      "source": "KLAPP",
+      "target": "CEREAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Rational management applied to pastures triples their yield, exceeding any arable crop",
+      "source": "RATIONAL GRAZING",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Continuous grazing reduces forage yields similarly to cutting lucerne ten times annually",
+      "source": "CONTINUOUS GRAZING",
+      "target": "LUCERNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2768"
+    },
+    {
+      "description": "Wheat is used as a comparative baseline against lucerne and pasture production yields",
+      "source": "WHEAT",
+      "target": "LUCERNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2768"
+    }
+  ]
+}

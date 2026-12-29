@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Plant forage consumed by livestock",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Feed supplement given to livestock",
+      "name": "CONCENTRATED FEEDINGSTUFFS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "A protein-rich feed supplement for livestock",
+      "name": "OIL-CAKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Cereal feed component for livestock",
+      "name": "GRAIN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Dairy animal producing milk",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Dairy animal used for breeding",
+      "name": "BULL",
+      "type": "CROP",
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Geographical location known for stock-rearing observations",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_845"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows consume grass as a primary part of their nutrition",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Champion cows produce record yields thanks to the consumption of concentrated feedingstuffs",
+      "source": "COW",
+      "target": "CONCENTRATED FEEDINGSTUFFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Cows utilize oil-cake as part of their concentrated feedingstuffs",
+      "source": "COW",
+      "target": "OIL-CAKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_845"
+    },
+    {
+      "description": "Cows utilize grain as part of their concentrated feedingstuffs",
+      "source": "COW",
+      "target": "GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_845"
+    }
+  ]
+}

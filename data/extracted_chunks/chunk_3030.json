@@ -1,0 +1,201 @@
+{
+  "entities": [
+    {
+      "description": "A crop mentioned as a poor candidate for microgreens due to light and delicate seedlings.",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A crop that is a good choice for microgreens due to its thick, weighty seedlings and pleasant flavor.",
+      "name": "KOHLRABI",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A big producer of microgreens located in Ohio.",
+      "name": "THE CHEF'S GARDEN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A state in the United States where The Chef's Garden is located.",
+      "name": "OHIO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A publication that featured an article about The Chef's Garden.",
+      "name": "NEW YORK TIMES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "An ingredient mentioned as good for microgreens mixes.",
+      "name": "LEMONGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "An ingredient mentioned as good for microgreens mixes.",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "An ingredient mentioned as good for microgreens mixes.",
+      "name": "BASIL",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "An ingredient mentioned as good for microgreens mixes.",
+      "name": "FENNEL",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "An ingredient mentioned as good for microgreens mixes.",
+      "name": "POPCORN",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Young vegetable greens harvested just after the cotyledon leaves have developed.",
+      "name": "MICROGREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A soilless growing medium used for planting microgreens.",
+      "name": "PEAT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A soilless growing medium used for planting microgreens.",
+      "name": "VERMICULITE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A fungal disease that affects seedlings, increased by thick seeding or excess moisture.",
+      "name": "DAMPING-OFF",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "An automated watering system used by big operations for disease control.",
+      "name": "EBB-AND-FLOW WATERING SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A farm that had 180 trays ready for harvest on the day called.",
+      "name": "WOODLAND GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A person associated with Woodland Gardens who discussed the labor intensity of harvesting microgreens.",
+      "name": "TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "An agricultural expert who solved the harvest labor problem by selling microgreens by the flat uncut.",
+      "name": "ELIOT COLEMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A farm in Maine owned or operated by Eliot Coleman.",
+      "name": "FOUR SEASON FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A state in the United States where Four Season Farm is located.",
+      "name": "MAINE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "A book authored by Eliot Coleman recommending wooden flats for soil blocks.",
+      "name": "THE NEW ORGANIC GROWER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Open-pollinated vegetable varieties that have been around for decades or longer.",
+      "name": "HEIRLOOM VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3030"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Chef's Garden is a big producer of microgreens located in Ohio.",
+      "source": "THE CHEF'S GARDEN",
+      "target": "OHIO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "The New York Times published an article about The Chef's Garden.",
+      "source": "NEW YORK TIMES",
+      "target": "THE CHEF'S GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Peat and vermiculite are used as soilless growing media for microgreens.",
+      "source": "PEAT",
+      "target": "MICROGREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Peat and vermiculite are used as soilless growing media for microgreens.",
+      "source": "VERMICULITE",
+      "target": "MICROGREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Seeding too thickly increases the possibility of damping-off.",
+      "source": "DAMPING-OFF",
+      "target": "MICROGREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Tucker is associated with Woodland Gardens and discussed labor costs.",
+      "source": "TUCKER",
+      "target": "WOODLAND GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Eliot Coleman operates Four Season Farm in Maine.",
+      "source": "ELIOT COLEMAN",
+      "target": "FOUR SEASON FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Four Season Farm is located in Maine.",
+      "source": "FOUR SEASON FARM",
+      "target": "MAINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    },
+    {
+      "description": "Eliot Coleman authored the book The New Organic Grower.",
+      "source": "ELIOT COLEMAN",
+      "target": "THE NEW ORGANIC GROWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3030"
+    }
+  ]
+}

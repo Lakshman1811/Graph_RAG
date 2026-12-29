@@ -1,0 +1,153 @@
+{
+  "chunk_id": "chunk_823",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "GEERING",
+      "type": "PERSON",
+      "description": "Swiss researcher who conducted cutting experiments on herbage at intervals of 1, 2, and 8 weeks.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "WOODMAN",
+      "type": "PERSON",
+      "description": "Researcher whose monumental work provided results on the feeding value of pasture grass.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "YOUNG GRASS",
+      "type": "CROP",
+      "description": "Grass cut every week, characterized by high crude protein, low crude fibre, and specific mineral content.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "CRUDE PROTEIN",
+      "type": "CHEMICAL",
+      "description": "Nitrogenous compounds, protein and other substances found in high concentrations in young grass.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "description": "Mineral relatively rich in young grass.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "description": "Mineral relatively rich in young grass.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "CALCIUM",
+      "type": "CHEMICAL",
+      "description": "Mineral relatively poor in young grass.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "ALBRECHT",
+      "type": "PERSON",
+      "description": "Scientist from the University of Missouri who studied the relationship between soil nature and the composition of living matter.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "UNIVERSITY OF MISSOURI",
+      "type": "ORGANIZATION",
+      "description": "University where Albrecht conducted his studies.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "description": "Element whose organic combinations make up what is commonly called protein in foodstuffs.",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "CONCEPT",
+      "description": "Methods of managing grasslands and grazing practices examined in the text",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "CRUDE FIBRE",
+      "type": "CHEMICAL",
+      "description": "Non-digestible organic portion found in grass",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "description": "Used in calculating the nutritive ratio in relation to digestible crude protein",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "U.S.A.",
+      "type": "LOCATION",
+      "description": "Country where Albrecht and the University of Missouri are located",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "description": "Country mentioned alongside U.S.A. and New Zealand regarding scientific opinions on grass proteins",
+      "source_chunk": "chunk_823"
+    },
+    {
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "description": "Country mentioned regarding scientific opinions on grass proteins",
+      "source_chunk": "chunk_823"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GEERING",
+      "target": "YOUNG GRASS",
+      "description": "Geering cut herbage at fixed intervals to analyze the composition of young grass.",
+      "weight": 1.0,
+      "source_chunk": "chunk_823"
+    },
+    {
+      "source": "WOODMAN",
+      "target": "YOUNG GRASS",
+      "description": "Woodman provided research data on the feeding value and dry matter of pasture grass cut at different intervals.",
+      "weight": 1.0,
+      "source_chunk": "chunk_823"
+    },
+    {
+      "source": "ALBRECHT",
+      "target": "UNIVERSITY OF MISSOURI",
+      "description": "Albrecht is a scientist from this university.",
+      "weight": 1.0,
+      "source_chunk": "chunk_823"
+    },
+    {
+      "source": "ALBRECHT",
+      "target": "CRUDE PROTEIN",
+      "description": "Albrecht commented on the nature of protein as an ensemble of diverse organic combinations of nitrogen.",
+      "weight": 1.0,
+      "source_chunk": "chunk_823"
+    },
+    {
+      "source": "GEERING",
+      "target": "GRassLAND MANAGEMENT",
+      "description": "Geering's cutting of herbage at different intervals provides points related to grassland management methods",
+      "weight": 1.0,
+      "source_chunk": "chunk_823"
+    },
+    {
+      "source": "WOODMAN",
+      "target": "GRASSLAND MANAGEMENT",
+      "description": "Woodman's monumental work provides data relevant to examining methods of grassland management",
+      "weight": 1.0,
+      "source_chunk": "chunk_823"
+    },
+    {
+      "source": "ALBRECHT",
+      "target": "U.S.A.",
+      "description": "Albrecht is a scientist from the University of Missouri in the U.S.A.",
+      "weight": 1.0,
+      "source_chunk": "chunk_823"
+    }
+  ]
+}

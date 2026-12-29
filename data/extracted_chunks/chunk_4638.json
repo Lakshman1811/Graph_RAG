@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Farm machinery used for various agricultural tasks",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Historical tractor model mentioned as an example",
+      "name": "1948 8N FORD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Tractor attachment used for cutting grass or crops",
+      "name": "SICKLEBAR MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "State in the United States used as an example for custom rates",
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Tillage operation with specified custom rates",
+      "name": "MOLDBOARD PLOWING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Tillage practice involving disking the soil",
+      "name": "DISKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Agricultural practice of weeding and soil aeration",
+      "name": "CULTIVATING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Farming operation using a rotary hoe tool",
+      "name": "ROTARY HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Crop planting activity with associated custom rates",
+      "name": "CORN PLANTING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Harvesting activity for corn ears",
+      "name": "PICKING CORN IN THE EAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Specific crop mentioned regarding harvest windows",
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4638"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The 1948 8N Ford was equipped with a 7-foot sicklebar mower",
+      "source": "1948 8N FORD",
+      "target": "SICKLEBAR MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Missouri provides custom rates for moldboard plowing",
+      "source": "MISSOURI",
+      "target": "MOLDBOARD PLOWING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Missouri provides custom rates for disking operations",
+      "source": "MISSOURI",
+      "target": "DISKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Missouri provides custom rates for cultivating",
+      "source": "MISSOURI",
+      "target": "CULTIVATING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Missouri provides custom rates for rotary hoe operations",
+      "source": "MISSOURI",
+      "target": "ROTARY HOE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Missouri provides custom rates for corn planting",
+      "source": "MISSOURI",
+      "target": "CORN PLANTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Missouri provides custom rates for picking corn in the ear",
+      "source": "MISSOURI",
+      "target": "PICKING CORN IN THE EAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    },
+    {
+      "description": "Sweet corn is a crop that may have small windows of opportunity for harvests by co-ops",
+      "source": "SWEET CORN",
+      "target": "PICKING CORN IN THE EAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4638"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "CROP/ANIMAL HUSBANDRY INSECT ('BEES' refers to honey bees raised and managed in beekeeping context, providing a crucial pollination and honey production role.)",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "GRANULATED SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "HIGH-FRUCTOSE CORN SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "POLLEN SUBSTITUTE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "POLLEN SUPPLEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "SOY FLOUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "BREWERS YEAST",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "DRY SKIM MILK",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "POWDERED CASEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "name": "PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2853"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRANULATED SUGAR",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "HIGH-FRUCTOSE CORN SYRUP",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "SUGAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "POLLEN",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "POLLEN SUBSTITUTE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "POLLEN SUPPLEMENT",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "SOY FLOUR",
+      "target": "POLLEN SUBSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "BREWERS YEAST",
+      "target": "POLLEN SUBSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "DRY SKIM MILK",
+      "target": "POLLEN SUBSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "POWDERED CASEIN",
+      "target": "POLLEN SUBSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "POLLEN",
+      "target": "POLLEN SUPPLEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "POLLEN SUBSTITUTE",
+      "target": "POLLEN SUPPLEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    },
+    {
+      "source": "PHEROMONES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2853"
+    }
+  ]
+}

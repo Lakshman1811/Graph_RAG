@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Farm machinery used for tilling, planting, harvesting, and other heavy agricultural tasks.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "Animals such as horses or mules used for draft work on farms.",
+      "name": "DRAFT ANIMALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "A cultural and religious group known for traditional farming practices without modern industrial machinery.",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "Author of 'The Riddle of the Amish Culture', discussing the history and culture of the Amish.",
+      "name": "DONALD B. KRAYBILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "Animals utilized by the Amish for fieldwork, transportation, and representing cultural values.",
+      "name": "HORSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "Mules used alongside horses for fieldwork on typical Amish farms.",
+      "name": "MULES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1932"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tractors replaced draft animals on most modern farms.",
+      "source": "TRACTOR",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "Donald B. Kraybill authored the book 'The Riddle of the Amish Culture' which details Amish society.",
+      "source": "DONALD B. KRAYBILL",
+      "target": "AMISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "The typical Amish farm family utilizes horses for fieldwork and transportation.",
+      "source": "AMISH",
+      "target": "HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1932"
+    },
+    {
+      "description": "Amish families use six to eight horses or mules for fieldwork.",
+      "source": "AMISH",
+      "target": "MULES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1932"
+    }
+  ]
+}

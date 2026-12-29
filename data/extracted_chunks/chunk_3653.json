@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/ANIMAL PARADIGM (INSECT/LIVESTOCK insect category or CROP equivalent in context of apiculture production or livestock management, typically generalized as CROP or ANIMAL CONCEPT in broader datasets, let's use CROP/ORGANISM or CONCEPT or LIVING ENTITY - wait, 'CROP' or 'ORGANISM' or 'LIVESTOCK' is fine, let's use CROP or LIVING THING according to prompt guidelines. Actually, let's use CROP for primary agriculture organism or CONCEPT if needed, but 'CROP' is suggested in categories). Let's use 'CROP' or 'ORGANISM'. Let's use CROP since honey production is agricultural crop equivalent, or CONCEPT. Let's stick to CROP or ORGANISM type category allowed by prompt: 'CROP', 'ORGANISM', etc. The prompt mentions CROP.",
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "name": "KIRK WEBSTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "name": "DR. SPIVAK",
+      "type": "PERSON",
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "name": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "name": "RUDOLF STEINER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "name": "APICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "name": "GENETIC BREEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3653"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA DESTRUCTOR",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "source": "KIRK WEBSTER",
+      "target": "GENETIC BREEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "source": "DR. SPIVAK",
+      "target": "GENETIC BREEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "source": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "target": "GENETIC BREEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3653"
+    },
+    {
+      "source": "RUDOLF STEINER",
+      "target": "APICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3653"
+    }
+  ]
+}

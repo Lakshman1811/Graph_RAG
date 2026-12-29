@@ -1,0 +1,91 @@
+{
+  "chunk_id": "chunk_907",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "COW",
+      "type": "ANIMAL",
+      "description": "Livestock animals raised for milk production and grazing on pastures",
+      "source_chunk": "chunk_907"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "ANIMAL",
+      "description": "Young male cattle with nutritional requirements distinct from dairy cows",
+      "source_chunk": "chunk_907"
+    },
+    {
+      "name": "GERMAN PIONEERS",
+      "type": "PERSON",
+      "description": "Historical agricultural pioneers who formulated early principles of dividing herds into groups",
+      "source_chunk": "chunk_907"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "description": "Pasture herbage consumed by livestock, varying in quality and tenderness",
+      "source_chunk": "chunk_907"
+    },
+    {
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "description": "Eighteenth-century Scottish farmer who advocated for dividing cattle into groups",
+      "source_chunk": "chunk_907"
+    },
+    {
+      "name": "CALF",
+      "type": "ANIMAL",
+      "description": "Young cattle included in the third group for grazing poorer-quality herbage.",
+      "source_chunk": "chunk_907"
+    },
+    {
+      "name": "THIRD LAW",
+      "type": "CONCEPT",
+      "description": "Agricultural principle stating that animals with greatest nutritive requirements should harvest a greater quantity of grass.",
+      "source_chunk": "chunk_907"
+    },
+    {
+      "name": "SCLOTTISH FARMERS",
+      "type": "PERSON",
+      "description": "Eighteenth-century agriculturalists advocating for the division of cattle into groups.",
+      "source_chunk": "chunk_907"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GERMAN PIONEERS",
+      "target": "COW",
+      "description": "German pioneers established the principle of dividing herds of cows into groups for better grazing management",
+      "weight": 1.0,
+      "source_chunk": "chunk_907"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "description": "Cows graze and harvest quantities of grass in a paddock according to their nutritional group",
+      "weight": 1.0,
+      "source_chunk": "chunk_907"
+    },
+    {
+      "source": "JAMES ANDERSON",
+      "target": "COW",
+      "description": "James Anderson advocated for dividing cattle, including dairy cows and fatting beasts, into separate groups",
+      "weight": 1.0,
+      "source_chunk": "chunk_907"
+    },
+    {
+      "source": "JAMES ANDERSON",
+      "target": "CATTLE",
+      "description": "James Anderson advocated for the division of cattle into two groups during the eighteenth century.",
+      "weight": 1.0,
+      "source_chunk": "chunk_907"
+    },
+    {
+      "source": "THIRD LAW",
+      "target": "ANIMAL",
+      "description": "The Third Law dictates that animals with the greatest nutritive requirements receive priority in grass harvesting.",
+      "weight": 1.0,
+      "source_chunk": "chunk_907"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "entities": [
+    {
+      "description": "Insects that communicate via a dance language to exploit resources and ensure colony success.",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "The symbolic communication method used by bees to share information about the location and quality of food sources.",
+      "name": "DANCE LANGUAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "The person who manages and keeps bees for honey and pollination.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "A community of bees living together in a hive.",
+      "name": "COLONY",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Chemicals that act as hazards to foraging bees.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Harmful substances gathered by bees from flowers.",
+      "name": "TOXIC NECTAR OR POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Threats to bees while foraging.",
+      "name": "PREDATORS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "The process by which bees transfer pollen, enhancing diets and lifestyles.",
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "The physical structure used to house a colony of bees.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "name": "DECIDUOUS FOREST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "name": "STINGING BEHAVIOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "name": "ELEVATED LOCATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "name": "SOUTHERLY EXPOSURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "name": "SUNLIGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_049"
+    },
+    {
+      "name": "HOLLOW TREE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_049"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees use the dance language to exploit neighborhood resources and ensure colony success.",
+      "source": "BEES",
+      "target": "DANCE LANGUAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "The success of the bee colony and its dance language is of high importance to the beekeeper.",
+      "source": "BEEKEEPER",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Pesticides, toxic nectar or pollen, and predators act as hazards that negatively impact foragers and colony communication.",
+      "source": "PESTICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Toxic nectar or pollen acts as a hazard that affects bee foraging behavior.",
+      "source": "TOXIC NECTAR OR POLLEN",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Predators present hazards to foragers returning to the colony.",
+      "source": "PREDATORS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Colonies maintain population levels and enhance the pollination process, which supports human diet and life-style.",
+      "source": "COLONY",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "description": "Beekeepers must consider the location and placement of the hive for their bees.",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "source": "COLONY",
+      "target": "DECIDUOUS FOREST",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "source": "STINGING BEHAVIOR",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "source": "BEES",
+      "target": "ELEVATED LOCATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "source": "BEES",
+      "target": "SOUTHERLY EXPOSURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "source": "BEES",
+      "target": "SUNLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    },
+    {
+      "source": "BEES",
+      "target": "HOLLOW TREE",
+      "weight": 1.0,
+      "source_chunk": "chunk_049"
+    }
+  ]
+}

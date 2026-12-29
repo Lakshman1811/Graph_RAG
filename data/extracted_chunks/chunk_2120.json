@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "description": "Philosopher known for the concept of 'the ghost in the machine' regarding the mind-body problem.",
+      "name": "GILBERT RYLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2120"
+    },
+    {
+      "description": "Philosopher and educator whose views on space and modern physics are discussed.",
+      "name": "JOHN DEWEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2120"
+    },
+    {
+      "description": "Philosopher whose ideas on self-interested behavior influenced human subjectivity.",
+      "name": "THOMAS HOBBES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2120"
+    },
+    {
+      "description": "Concepts related to sustainability, agrarian philosophy, and the importance of specific places.",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2120"
+    },
+    {
+      "description": "The philosophical recognition that human experience is fundamentally tied to having a physical body.",
+      "name": "EMBODIMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2120"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Dewey regarded Descartes' notion of space as an abstraction, analyzing its validity within modern physics.",
+      "source": "JOHN DEWEY",
+      "target": "MODERN PHYSICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2120"
+    },
+    {
+      "description": "Agrarian ideals and sustainability concepts are linked to the reconceptualization of embodied experience and embeddedness.",
+      "source": "EMBODIMENT",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2120"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "entities": [
+    {
+      "description": "Parasitic mites that infest bee colonies and require specific treatments",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Insects that are the primary subjects of hive management, honey production, and pest vulnerability",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Insects found living in the hive that are generally characterized as nonproblems",
+      "name": "EARWIGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Arachnids sometimes found under the rim of the outer cover of the hive that do little harm",
+      "name": "SPIDERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Insects often found living on the inner cover, some species of which can be pests or nonproblems",
+      "name": "ANTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Wasps often found in and about the hive in the late season interested in stealing honey or brood",
+      "name": "YELLOW JACKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Animals sometimes found nosing around a hive that apparently do no real damage",
+      "name": "OPOSSUMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Birds such as kingbirds or martins reported to be preying on flying bees",
+      "name": "BIRDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Major vertebrate pests of bee colonies in North America",
+      "name": "BEARS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Vertebrate pests of bee colonies in North America",
+      "name": "SKUNKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Rodent pests of bee colonies",
+      "name": "MICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Insect pests of bee colonies",
+      "name": "WAX MOTHS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_133"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa causes infestations in honey bees requiring careful medication management",
+      "source": "VARROA",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Earwigs inhabit the hive environment alongside honey bees without causing significant harm",
+      "source": "EARWIGS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Spiders inhabit the hive environment alongside honey bees without causing significant harm",
+      "source": "SPIDERS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Ants inhabit or visit the hive and are generally considered nonproblems or minor pests depending on the species",
+      "source": "ANTS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Yellow jackets visit bee hives to steal honey or brood, sometimes posing a serious problem",
+      "source": "YELLOW JACKETS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Opossums interact with hives as potential pests but do no real damage",
+      "source": "OPOSSUMS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Birds occasionally prey on flying bees in the vicinity of beeyards",
+      "source": "BIRDS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Bears act as pests and predators of honey bees in North America",
+      "source": "BEARS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Skunks act as pests of honey bees in North America",
+      "source": "SKUNKS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Mice act as pests of honey bees in North America",
+      "source": "MICE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    },
+    {
+      "description": "Wax moths act as pests of honey bees in North America",
+      "source": "WAX MOTHS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_133"
+    }
+  ]
+}

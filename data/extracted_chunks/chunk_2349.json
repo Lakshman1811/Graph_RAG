@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON\", \"description\": \"A beekeeper whose career and business were severely impacted by the introduction of the varroa mite.",
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "name": "BEE",
+      "type": "CROP\", \"description\": \"Insects raised and kept by beekeepers for honey production and pollination.",
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY\", \"description\": \"An invention that revolutionized American beekeeping by making it possible to earn a living from it.",
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "name": "MIGRATORY BEEKEEPING",
+      "type": "TECHNOLOGY\", \"description\": \"A practice that allowed beekeepers to run beehives as a modern business by moving them to different locations.",
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE\", \"description\": \"A diminutive, tick-like pest that wreaked havoc on honey bee colonies starting in the late 1980s.",
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL\", \"description\": \"Chemical substances bought and used inside hives by John Miller to kill varroa mites.",
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "name": "NORTH DAKOTA DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION\", \"description\": \"A state agency that sent an official letter to John Miller regarding a varroa mite found in his bee yard.",
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "name": "PLACER COUNTY",
+      "type": "LOCATION\", \"description\": \"John Miller's home base, which sent him an official letter during the winter.\"}",
+      "source_chunk": "chunk_2349"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHN MILLER",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "source": "LANGSTROTH HIVE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "source": "JOHN MILLER",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "source": "JOHN MILLER",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "source": "NORTH DAKOTA DEPARTMENT OF AGRICULTURE",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    },
+    {
+      "source": "PLACER COUNTY",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2349"
+    }
+  ]
+}

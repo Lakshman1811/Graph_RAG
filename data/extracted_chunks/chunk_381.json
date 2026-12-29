@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "Livestock permitted under the new ordinance, classified as small animals.",
+      "name": "MINIATURE GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Animals similar to miniature goats in terms of the new licensing requirement.",
+      "name": "DOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Animals similar to miniature goats in terms of the new licensing requirement.",
+      "name": "CATS",
+      "type": "CROP",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Animals similar to miniature goats in terms of the new licensing requirement.",
+      "name": "POTBELLIED PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Invasive plants cleared by city-hired goats.",
+      "name": "BLACKBERRY BRAMBLES",
+      "type": "CROP",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "City councilman quoted regarding the sustainability and goat ordinance.",
+      "name": "COUNCILMAN CONLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Newspaper that reported on the goat ordinance.",
+      "name": "SEATTLE POST-INTELLIGENCER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "City in Oregon that never made goats illegal.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "City that never made goats illegal.",
+      "name": "EVERETT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Individual who provides strategies for legalizing urban goats.",
+      "name": "GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Large grazing animals that were targeted by original city livestock bans.",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_381"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "City departments have hired miniature goats to clear blackberry brambles.",
+      "source": "MINIATURE GOATS",
+      "target": "BLACKBERRY BRAMBLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Councilman Conlin spoke to the Seattle Post-Intelligencer about the goat ordinance.",
+      "source": "COUNCILMAN CONLIN",
+      "target": "SEATTLE POST-INTELLIGENCER",
+      "weight": 1.0,
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Grant suggests three strategies for legalizing urban goats in cities like Portland and Everett.",
+      "source": "GRANT",
+      "target": "MINIATURE GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_381"
+    },
+    {
+      "description": "Original city livestock ban laws were directed at cows and other large grazing animals rather than goats.",
+      "source": "COWS",
+      "target": "MINIATURE GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_381"
+    }
+  ]
+}

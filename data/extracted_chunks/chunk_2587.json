@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Plant matter harvested for animal consumption, measured in dry and fresh states.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Farm animals utilized in the study for milk production and grass harvesting.",
+      "name": "HEIFERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Bovine livestock evaluated for milk yield, feeding capacity, and hereditary characteristics.",
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Liquid dairy produce obtained from milking cows, linked to feeding efficiency and high yielders.",
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Geographical region associated with critical livestock observations and grazing research.",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Male bovine livestock bred for producing offspring with specific traits like high grazing qualities.",
+      "name": "BULLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Supplementary feeds including oil-cake and grain used for champion cows.",
+      "name": "CONCENTRATED FEEDINGSTUFFS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Protein-rich supplement used in feeding high-yielding dairy cows.",
+      "name": "OIL-CAKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Cereal feed component utilized efficiently by certain champion cows.",
+      "name": "GRAIN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2587"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Heifers and cows harvest and consume fresh and dry grass daily.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Higher consumption of grass and feed leads to milk production and high yields.",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Champion cows consume concentrated feedingstuffs such as oil-cake and grain to produce record yields.",
+      "source": "COW",
+      "target": "CONCENTRATED FEEDINGSTUFFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "Bulls are selected to procreate cows with optimal grazing and milking qualities.",
+      "source": "BULLS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2587"
+    },
+    {
+      "description": "New Zealand observations provided foundational insights into twin heifer grass harvesting quantities.",
+      "source": "NEW ZEALAND",
+      "target": "HEIFERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2587"
+    }
+  ]
+}

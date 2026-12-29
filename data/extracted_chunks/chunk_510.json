@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "A space for meetings and small business development that incubates a variety of new businesses",
+      "name": "CENTRO AGRICOLA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "A business incubated in Centro Agricola that produces coral aquaculture, saltwater fish tanks, and tropical corals and fish",
+      "name": "MARINE REEF HABITAT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Business owner of Marine Reef Habitat who raises and sells tropical corals and fish",
+      "name": "GERARD RAMOS",
+      "type": "PERSON",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Location where Gerard Ramos grew up and where he free-dyes and aims to restore coral reefs",
+      "name": "PUERTO RICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Marine region where Ramos hopes to repopulate coral reefs",
+      "name": "CARIBBEAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Invasive species that a certain coral species was discovered to survive against and overtake",
+      "name": "INVASIVE ALGAE",
+      "type": "CROP",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Organization that runs an incubator model and training courses for farmers",
+      "name": "NUESTRAS RAICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "City where Nuestras Raíces operates and where farmland access is challenging",
+      "name": "HOLYOKE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Representative or individual associated with Nuestras Raíces discussing land and transportation challenges",
+      "name": "TITO SANTANA",
+      "type": "PERSON",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Location in western Massachusetts where farmers eligible for a plot receive farming space",
+      "name": "LA FINCA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Region where Nuestras Raíces offers its training course for prospective farmers",
+      "name": "WESTERN MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_510"
+    },
+    {
+      "name": "CORAL AQUACULTURE PRODUCER",
+      "type": "ORGANIZATION.BUSINESS_TYPE.AGRICULTURE",
+      "source_chunk": "chunk_510"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gerard Ramos owns and operates Marine Reef Habitat.",
+      "source": "GERARD RAMOS",
+      "target": "MARINE REEF HABITAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Marine Reef Habitat is one of the businesses incubated at Centro Agricola.",
+      "source": "CENTRO AGRICOLA",
+      "target": "MARINE REEF HABITAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Gerard Ramos grew up in Puerto Rico and works on coral reef restoration there.",
+      "source": "GERARD RAMOS",
+      "target": "PUERTO RICO",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Gerard Ramos aims to repopulate the Caribbean reefs with resilient coral.",
+      "source": "GERARD RAMOS",
+      "target": "CARIBBEAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Gerard Ramos discovered certain coral species that can survive and overtake invasive algae.",
+      "source": "GERARD RAMOS",
+      "target": "INVASIVE ALGAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Tito Santana discusses the challenges faced by Nuestras Raíces regarding land access and transportation.",
+      "source": "TITO SANTANA",
+      "target": "NUESTRAS RAICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Nuestras Raíces faces land access challenges because most available land is located at a distance from Holyoke.",
+      "source": "NUESTRAS RAICES",
+      "target": "HOLYOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Farmers who receive a high score on their business plan are eligible for a plot at La Finca managed by Nuestras Raíces.",
+      "source": "NUESTRAS RAICES",
+      "target": "LA FINCA",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "description": "Nuestras Raíces offers a training course for prospective farmers in western Massachusetts.",
+      "source": "NUESTRAS RAICES",
+      "target": "WESTERN MASSACHUSETTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    },
+    {
+      "source": "CENTRO AGRICOLA",
+      "target": "CORAL AQUACULTURE PRODUCER",
+      "weight": 1.0,
+      "source_chunk": "chunk_510"
+    }
+  ]
+}

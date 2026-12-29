@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Livestock species involving boars and sows requiring behavioral management, feeding, and shelter.",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4321"
+    },
+    {
+      "description": "Livestock species involving rams and ewes requiring shearing, tagging, docking, and other handling skills.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4321"
+    },
+    {
+      "description": "Bovine livestock species raised on the farm, calculated by hours of labor required per head.",
+      "name": "BEEF CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4321"
+    },
+    {
+      "description": "Human workforce available on the farm, including the farmer and family members contributing to agricultural tasks.",
+      "name": "FARM LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4321"
+    },
+    {
+      "description": "An innovative agricultural entrepreneur who strategically evaluates labor hours and income generation.",
+      "name": "AGRIPRENEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4321"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farm labor assessment includes calculating the necessary hours to care for sheep enterprises.",
+      "source": "FARM LABOR",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4321"
+    },
+    {
+      "description": "Farm labor assessment includes calculating the necessary hours to care for beef cattle enterprises.",
+      "source": "FARM LABOR",
+      "target": "BEEF CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4321"
+    },
+    {
+      "description": "Agripreneurs evaluate labor hours to optimize income and farm management.",
+      "source": "AGRIPRENEUR",
+      "target": "FARM LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4321"
+    }
+  ]
+}

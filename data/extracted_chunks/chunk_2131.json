@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Mark Sagoff, philosopher who discusses the intrinsic value of wilderness areas and endangered animals",
+      "name": "SAGOFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Richard Sylvan, philosopher known for the 'last person' argument regarding intrinsic value in nature",
+      "name": "SYLVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Immanuel Kant, influential philosopher whose critiques and ideas on value judgments and human beings are discussed",
+      "name": "KANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Georg Wilhelm Friedrich Hegel, nineteenth-century philosopher who critiqued Kant's claims and discussed community consensus and historical evolution",
+      "name": "HEGEL",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "T. H. Green, nineteenth-century British idealist philosopher who developed ethical systems reflecting community consensus and spirit",
+      "name": "T. H. GREEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "F. H. Bradley, nineteenth-century British idealist philosopher who contributed to ethical systems involving community spirit",
+      "name": "F. H. BRADLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Ralph Waldo Emerson, thinker associated with transcendentalism",
+      "name": "EMERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Henry David Thoreau, thinker associated with transcendentalism",
+      "name": "THOREAU",
+      "type": "PERSON",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Philosophical concept concerning the inherent worth of natural objects, wilderness, and endangered species",
+      "name": "INTRINSIC VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Philosophical framework involving transcendental thought as seen in Emerson and Thoreau",
+      "name": "TRANSCENDENTALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2131"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sagoff shares a perspective on the intrinsic value of wilderness areas and endangered animals that aligns with Sylvan's last person argument.",
+      "source": "SAGOFF",
+      "target": "SYLVAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Hegel took issue with Kant's claim regarding duties to autonomous beings and rational certainty.",
+      "source": "HEGEL",
+      "target": "KANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "T. H. Green and F. H. Bradley were later Hegelians who developed ethical systems based on community spirit and consensus.",
+      "source": "T. H. GREEN",
+      "target": "HEGEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "F. H. Bradley developed ethical systems influenced by Hegelian thought alongside T. H. Green.",
+      "source": "F. H. BRADLEY",
+      "target": "HEGEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Emerson and Thoreau are associated with transcendentalism and share similar implications regarding collective or spiritual consciousness.",
+      "source": "EMERSON",
+      "target": "TRANSCENDENTALISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2131"
+    },
+    {
+      "description": "Thoreau is linked to transcendentalism and its perspective on collective spiritual consciousness.",
+      "source": "THOREAU",
+      "target": "TRANSCENDENTALISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2131"
+    }
+  ]
+}

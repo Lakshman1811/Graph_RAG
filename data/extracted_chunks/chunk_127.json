@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "A miticide used to treat mites in bee colonies",
+      "name": "MITICUR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "description": "Pests that infest bee colonies and are targeted by treatments",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "description": "Honey bees maintained in hives",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "description": "A treatment used for bees during warm weather",
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "description": "Parasitic mites affecting the respiratory system of bees",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "name": "HONEY SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "name": "ALCOHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "name": "RUBBING ALCOHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_127"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_127"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miticur is applied to control and kill mites in bee colonies",
+      "source": "MITICUR",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "description": "Miticur is applied to bee colonies after honey supers are removed",
+      "source": "MITICUR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "description": "Menthol is used to treat bees during the summer months",
+      "source": "MENTHOL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "description": "Tracheal mites are a type of mite affecting bees and prompting movement restrictions",
+      "source": "TRACHEAL MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "source": "MITICUR",
+      "target": "HONEY SUPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "source": "MENTHOL",
+      "target": "HONEY SUPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "source": "ALCOHOL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "source": "RUBBING ALCOHOL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    },
+    {
+      "source": "BEES",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_127"
+    }
+  ]
+}

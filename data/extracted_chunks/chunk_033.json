@@ -1,0 +1,223 @@
+{
+  "entities": [
+    {
+      "name": "WORKER BEE",
+      "type": "CROP_ORGANISM or ANIMAL (mapped to CONCEPT/ORGANISM contextually in agriculture/apiculture as CROP or ANIMAL equivalent - using CONCEPT/ANIMAL category or standard CROP for general agricultural entities contextually, but specifically ANIMAL/ORGANISM. Let's use ORGANISM or CONCEPT as per schema guidelines - let's use CROP/ANIMAL generalized as CONCEPT or specific type allowed: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's classify as CONCEPT or CROP contextually since apiculture is livestock/agriculture.) Let's use CONCEPT for bee roles or CROP/ANIMAL if fits. Wait, schema allows: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use CONCEPT for 'WORKER BEE' or standard categories like ANIMAL generalized under CONCEPT if not listed, but let's stick strictly to allowed types: CONCEPT or ORGANISM? Wait, schema says: 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. I will use CONCEPT for WORKER BEE or map it to CONCEPT type.",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "FIELD BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "HIVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "HYPOPHARYNGEAL AND MANDIBULAR GLANDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "BROOD FOOD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "WAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "ORIENTATION FLIGHTS",
+      "type": "CONCEPT- BEHAVIORAL PATTERN IN BEES TO LEARN LOCATION AND STRENGTHEN WING MUSCLES",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "CLEANING BROOD CELLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "ATTENDING QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "FEEDING BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "CAPPING CELLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "PACKING POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "SECRETING WAX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "GENERAL CLEANING OF HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "RECEIVING AND PROCESSING NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "GUARDING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "FORAGING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_033"
+    },
+    {
+      "name": "LARVAE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_033"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WORKER BEE",
+      "target": "FIELD BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "HYPOPHARYNGEAL AND MANDIBULAR GLANDS",
+      "target": "BROOD FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "CLEANING BROOD CELLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "ATTENDING QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "FEEDING BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "CAPPING CELLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "PACKING POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "SECRETING WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "GENERAL CLEANING OF HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "RECEIVING AND PROCESSING NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "GUARDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "FORAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_033"
+    }
+  ]
+}

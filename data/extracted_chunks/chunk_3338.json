@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "PEACH",
+      "type": "CROP, PUSA RESEARCH STATION, PEACH TREE ROOT SYSTEMS, FRUIT-FLY ATTACKS, IRRIGATION, SOIL TYPE, CROP QUALITY",
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "name": "FRUIT-FLY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "name": "SOUTH-WEST MONSOON",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "name": "SOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3338"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PEACH",
+      "target": "FRUIT-FLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "source": "PUSA",
+      "target": "PEACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "source": "IRRIGATION",
+      "target": "PEACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "source": "SOUTH-WEST MONSOON",
+      "target": "PEACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3338"
+    },
+    {
+      "source": "SOIL",
+      "target": "PEACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3338"
+    }
+  ]
+}

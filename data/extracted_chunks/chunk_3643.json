@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Insects responsible for gathering nectar and pollen, and performing hive duties.",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "Mature bees that leave the hive to gather resources.",
+      "name": "FIELD BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "Immature bees that remain behind in the hive to perform essential developing activities.",
+      "name": "YOUNG BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "A smaller colony created from an existing full-sized colony.",
+      "name": "NUCLEUS COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "A division of an existing colony to form a new one, similar in procedure to a nuc.",
+      "name": "SPLIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "The initial full-sized colony from which splits or nuclei are made.",
+      "name": "MOTHER COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "A location where bee colonies are kept and managed.",
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "The primary sweet food produced by bees from the nectar of flowers.",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3643"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Field bees leave the split or nucleus colony to gather nectar and pollen.",
+      "source": "FIELD BEES",
+      "target": "NUCLEUS COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "Young bees are left behind in the split to carry on essential hive activities.",
+      "source": "YOUNG BEES",
+      "target": "SPLIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3643"
+    },
+    {
+      "description": "A nucleus colony is made through a procedure similar to making a split from a mother colony.",
+      "source": "NUCLEUS COLONY",
+      "target": "MOTHER COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3643"
+    }
+  ]
+}

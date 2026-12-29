@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Essential oil extracted from thyme, found to be deadly to varroa mites",
+      "name": "THYMOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Essential oil used in mixtures for mite management",
+      "name": "EUCALYPTUS OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Parasitic mite affecting honey bee colonies",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Parasitic mite affecting honey bees",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Thymol-based acaricide manufactured in Italy and used to control varroa mites",
+      "name": "API LIFE VAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Compound included in Api Life Var alongside thymol and eucalyptus oil",
+      "name": "L-MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Compound included in Api Life Var mixture",
+      "name": "CAMPHOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Honey bee habitat and management structure",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Nutritional supplement made from grease and sugar used to prevent starvation during winter",
+      "name": "GREASE PATTIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3709"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thymol is extremely deadly to varroa mites",
+      "source": "THYMOL",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Api Life Var is a thymol-based acaricide containing thymol as its primary active ingredient",
+      "source": "API LIFE VAR",
+      "target": "THYMOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Api Life Var is utilized within hives to reduce varroa levels",
+      "source": "API LIFE VAR",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Grease patties help hives survive over the winter",
+      "source": "GREASE PATTIES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3709"
+    },
+    {
+      "description": "Eucalyptus oil is used alongside thyme and other mixtures for mite management",
+      "source": "EUCALYPTUS OIL",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3709"
+    }
+  ]
+}

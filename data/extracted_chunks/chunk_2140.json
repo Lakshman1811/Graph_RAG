@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "DIETARY PRACTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "KOSHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "CHRISTIAN COMMUNION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "ORGANIC FOOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "name": "GENETICALLY MODIFIED FOOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2140"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOOD",
+      "target": "COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "source": "DIETARY PRACTICE",
+      "target": "COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "source": "KOSHER",
+      "target": "DIETARY PRACTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "source": "CHRISTIAN COMMUNION",
+      "target": "DIETARY PRACTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "source": "U.S. DEPARTMENT OF AGRICULTURE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "source": "ORGANIC FOOD",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2140"
+    },
+    {
+      "source": "GENETICALLY MODIFIED FOOD",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2140"
+    }
+  ]
+}

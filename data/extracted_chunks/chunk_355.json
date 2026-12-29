@@ -1,0 +1,142 @@
+{
+  "entities": [
+    {
+      "description": "National Gardening Association, an organization conducting surveys on gardener motivations",
+      "name": "NGA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Vegetables grown by individuals for better quality, taste, and nutrition",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Honey raised by individuals",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Berries picked by individuals",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Eggs gathered by individuals",
+      "name": "EGGS",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Modern tools, systems, and digital or physical innovations that society increasingly depends on",
+      "name": "TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Historical era associated with victory gardens during wartime",
+      "name": "WORLD WAR II VICTORY GARDEN ERA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "The practice of growing food at home or in communities as a hobby or activity",
+      "name": "FOOD GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Chickens raised as part of home gardening and animal keeping activities",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Goats raised as part of home gardening and animal keeping activities",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Bees kept for honey and pollination in home settings",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "name": "CHILDREN",
+      "type": "PERSON_GROUP",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "name": "BASKETBALL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "name": "BICYCLING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "name": "JOGGING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "name": "SOCCER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_355"
+    },
+    {
+      "name": "PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_355"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "NGA conducted a survey indicating gardener motivations for growing vegetables",
+      "source": "NGA",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Food gardening encompasses growing vegetables, raising honey, picking berries, and gathering eggs",
+      "source": "FOOD GARDENING",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Food gardening involves raising chickens, goats, and bees as part of home agricultural activities",
+      "source": "FOOD GARDENING",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_355"
+    },
+    {
+      "description": "Food gardening is contrasted with the necessity it represented during the World War II victory garden era",
+      "source": "FOOD GARDENING",
+      "target": "WORLD WAR II VICTORY GARDEN ERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_355"
+    },
+    {
+      "source": "FOOD GARDENING",
+      "target": "CHILDREN",
+      "weight": 1.0,
+      "source_chunk": "chunk_355"
+    },
+    {
+      "source": "FOOD GARDENING",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_355"
+    }
+  ]
+}

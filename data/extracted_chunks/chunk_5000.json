@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "Renowned mycologist known for collecting wild mushrooms and studying cultivation techniques",
+      "name": "PAUL STAMETS",
+      "type": "PERSON",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "State in the United States where virgin rainforests are located and wild mushrooms are collected",
+      "name": "WASHINGTON STATE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Genus of deadly poisonous mushrooms used in historical assassinations",
+      "name": "AMANITAS",
+      "type": "CROP",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Roman emperor killed by enemies who poisoned him with deadly Amanitas",
+      "name": "CLAUDIUS II",
+      "type": "PERSON",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Pope killed by enemies who poisoned him with deadly Amanitas",
+      "name": "POPE CLEMENT VII",
+      "type": "PERSON",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Spiritual leader who died according to legend from eating an underground mushroom",
+      "name": "BUDDHA",
+      "type": "PERSON",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Underground growing fungi often associated with pigs",
+      "name": "TRUFFLES",
+      "type": "CROP",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Ancient archaeological site in a cave featuring a 5000 years B.C. image depicting mushrooms and a bee-masked dancing shaman",
+      "name": "TASSILI CAVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Mountain range in Europe where hikers discovered a well-preserved man from over 5,300 years ago",
+      "name": "ITALIAN ALPS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Well-preserved man discovered in the Italian Alps equipped with various fungi and tools, living over 5,300 years ago",
+      "name": "ICEMAN OETZI",
+      "type": "PERSON",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Scientific name Piptoporus betulinus, a string of dried birch polypores carried by the Iceman, used as medicine and for starting fires",
+      "name": "BIRCH POLYPORES",
+      "type": "CROP",
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Scientific name Fomes fomentarius, a tinder fungus carried by the Iceman for starting fires",
+      "name": "TINDER FUNGUS",
+      "type": "CROP",
+      "source_chunk": "chunk_5000"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Paul Stamets was in the virgin rainforest of Washington State in route to collect new strains of wild mushrooms",
+      "source": "PAUL STAMETS",
+      "target": "WASHINGTON STATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Claudius II was killed by enemies who poisoned him with deadly Amanitas",
+      "source": "CLAUDIUS II",
+      "target": "AMANITAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Pope Clement VII was killed by enemies who poisoned him with deadly Amanitas",
+      "source": "POPE CLEMENT VII",
+      "target": "AMANITAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "Buddha died from a mushroom given by a peasant",
+      "source": "BUDDHA",
+      "target": "BUDDHA",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "The Tassili cave contains an ancient image depicting mushrooms and a shaman dating back 5000 years B.C.",
+      "source": "TASSILI CAVE",
+      "target": "TASSILI CAVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "The Iceman Oetzi was discovered in the Italian Alps",
+      "source": "ICEMAN OETZI",
+      "target": "ITALIAN ALPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "The Iceman Oetzi was equipped with a string of dried Birch Polypores",
+      "source": "ICEMAN OETZI",
+      "target": "BIRCH POLYPORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    },
+    {
+      "description": "The Iceman Oetzi carried a tinder fungus known as Fomes fomentarius",
+      "source": "ICEMAN OETZI",
+      "target": "TINDER FUNGUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_5000"
+    }
+  ]
+}

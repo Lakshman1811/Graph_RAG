@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Farming approach focused on fewer, larger, and more specialized operations",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Traditional family-style farming focused on diversity rather than specialization",
+      "name": "AGRARIAN VIEW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Economist and director of the Earth Institute at Columbia University supporting agricultural specialization",
+      "name": "JEFFREY SACHS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Academic institute directed by Jeffrey Sachs",
+      "name": "EARTH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "University where the Earth Institute is located",
+      "name": "COLUMBIA UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Historical economist who noted that specialization leads to general improvement in well-being",
+      "name": "ADAM SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Tools and methods that improve efficiency and reduce the cost of agricultural production",
+      "name": "TECHNOLOGIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1518"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jeffrey Sachs serves as the director of the Earth Institute",
+      "source": "JEFFREY SACHS",
+      "target": "EARTH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "The Earth Institute is located at Columbia University",
+      "source": "EARTH INSTITUTE",
+      "target": "COLUMBIA UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Jeffrey Sachs supports industrial agriculture and the case for specialization",
+      "source": "JEFFREY SACHS",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Jeffrey Sachs cites Adam Smith to support the argument for specialization",
+      "source": "JEFFREY SACHS",
+      "target": "ADAM SMITH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1518"
+    },
+    {
+      "description": "Technologies improve efficiency and reduce production costs in industrial agriculture",
+      "source": "TECHNOLOGIES",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1518"
+    }
+  ]
+}

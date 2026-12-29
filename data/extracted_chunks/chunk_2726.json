@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "PADDOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2726"
+    },
+    {
+      "name": "ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2726"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2726"
+    },
+    {
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2726"
+    },
+    {
+      "name": "GRASS YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2726"
+    },
+    {
+      "name": "ANIMAL OUTPUT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2726"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PERIOD OF STAY",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2726"
+    },
+    {
+      "source": "REST PERIOD",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2726"
+    },
+    {
+      "source": "PERIOD OF STAY",
+      "target": "ANIMAL OUTPUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2726"
+    }
+  ]
+}

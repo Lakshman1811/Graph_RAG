@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "name": "FOULBROOD",
+      "type": "DISEASECOLONY HEALTH ISSUE AFFECTING HONEYBEES AND REQUIRING CAREFUL HIVE INSPECTIONS AND DISEASE MANAGEMENT STRATEGIES.",
+      "source_chunk": "chunk_3771"
+    },
+    {
+      "name": "ASCOSPHAERA APIS",
+      "type": "FUNGUS",
+      "source_chunk": "chunk_3771"
+    },
+    {
+      "name": "CHALKBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3771"
+    },
+    {
+      "name": "HONEYBEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3771"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ASCOSPHAERA APIS",
+      "target": "CHALKBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3771"
+    },
+    {
+      "source": "CHALKBROOD",
+      "target": "HONEYBEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3771"
+    }
+  ]
+}

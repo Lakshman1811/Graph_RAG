@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A crop grown in rotation, known for its 6-foot-deep root system",
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "Legume crops with 2-foot-deep root systems used in rotation",
+      "name": "PEAS AND BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "An annual cover crop with a dense root biomass planted in the fall",
+      "name": "ANNUAL RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "Soil organisms preserved and fed by winter cover and root biomass",
+      "name": "EARTHWORM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "Livestock species used in a balanced rotation to convert roughage and maintain fertility",
+      "name": "CATTLE, SHEEP, AND GOATS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "A specific hair sheep flock maintained for pasture lambing and avoiding wool shearing labor",
+      "name": "KATAHDIN HAIR SHEEP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "Livestock utilized to consume early and surplus corn, eliminating corn marketing labor",
+      "name": "PIGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1955"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sweet corn features a root system that reaches 6 feet deep to bring different soil nutrients into the system",
+      "source": "SWEET CORN",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "Different root biomasses from cover and rotation crops furnish earthworms and soil organisms with material to live on",
+      "source": "ANNUAL RYEGRASS",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "Cattle, sheep, and goats convert low-grade roughage into salable meat and contribute to soil fertility with manure",
+      "source": "CATTLE, SHEEP, AND GOATS",
+      "target": "CATTLE, SHEEP, AND GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1955"
+    },
+    {
+      "description": "Pigs utilize early corn and surplus corn, eliminating the labor of marketing the corn",
+      "source": "PIGS",
+      "target": "SWEET CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1955"
+    }
+  ]
+}

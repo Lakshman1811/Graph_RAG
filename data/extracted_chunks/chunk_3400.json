@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "Organic fertilizer consisting of animal excrement and organic waste used in agriculture",
+      "name": "FARMYARD MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3400"
+    },
+    {
+      "description": "Biological mass of microbial and fungous life used to enrich soil",
+      "name": "COMPOST",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3400"
+    },
+    {
+      "description": "Process where nutrients are washed out of manure by rain and lost",
+      "name": "LEACHING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3400"
+    },
+    {
+      "description": "Essential nutrient lost to the air due to anaerobic flora in manure heaps",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3400"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmyard manure undergoes leaching when rain washes out valuable elements",
+      "source": "FARMYARD MANURE",
+      "target": "LEACHING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3400"
+    },
+    {
+      "description": "Farmyard manure suffers a considerable loss of nitrogen to the air due to anaerobic flora",
+      "source": "FARMYARD MANURE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3400"
+    }
+  ]
+}

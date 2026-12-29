@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "BERRY",
+      "type": "PERSON, AUTHOR, PHILOSOPHER",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "BORGMANN",
+      "type": "PERSON, PHILOSOPHER",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON, AUTHOR",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT, HISTORICAL ERA",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "CAPITALISM",
+      "type": "CONCEPT, ECONOMIC SYSTEM",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT, INDUSTRY",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "THE CULTURE OF THE TABLE",
+      "type": "CONCEPT, CULTURAL PRACTICE",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "FARMERS MARKETS",
+      "type": "ORGANIZATION, LOCATION",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2112"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BORGMANN",
+      "target": "THE CULTURE OF THE TABLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "source": "MICHAEL POLLAN",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "source": "THE CULTURE OF THE TABLE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "source": "THE CULTURE OF THE TABLE",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2112"
+    },
+    {
+      "source": "INDUSTRIAL REVOLUTION",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2112"
+    }
+  ]
+}

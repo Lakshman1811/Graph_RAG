@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "The foundation of agricultural health and national well-being mentioned in the text",
+      "name": "FERTILE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3215"
+    },
+    {
+      "description": "The system of health in the future proposed to be based on fresh produce from fertile land",
+      "name": "PUBLIC HEALTH SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3215"
+    },
+    {
+      "description": "The overarching subject of agricultural research and fertility discussed in the text",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3215"
+    },
+    {
+      "description": "The supreme farmer and manager of the natural kingdom whose operations are reviewed",
+      "name": "NATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3215"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fertile soil produces fresh food that forms the basis of the public health system of the future",
+      "source": "FERTILE SOIL",
+      "target": "PUBLIC HEALTH SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3215"
+    },
+    {
+      "description": "Nature manages agricultural operations as the supreme farmer",
+      "source": "NATURE",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3215"
+    }
+  ]
+}

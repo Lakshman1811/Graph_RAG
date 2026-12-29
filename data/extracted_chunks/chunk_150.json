@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "description": "Bacterial disease affecting honey bee broods",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Bacterial disease affecting honey bee broods",
+      "name": "EUROPEAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Antibiotic used to treat honey bee diseases such as nosema",
+      "name": "FUMAGILLIN/FUMIDIL B",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Standard beehive design developed by Lorenzo L. Langstroth",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Chemical treatment used for controlling mites in honey bees",
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Chemical treatment used to combat tracheal mites",
+      "name": "MITICUR/AMITRAZ",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Parasitic pests that affect honey bee colonies",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Parasitic mites affecting the breathing tubes of honey bees",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Destructive parasitic mites affecting honey bee colonies",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Chemicals used to control insect populations which can impact bees",
+      "name": "INSECTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Pioneer of modern beekeeping and inventor of the standard hive",
+      "name": "LORENZO L. LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_150"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miticur/amitraz is used as a treatment against tracheal mites in bees",
+      "source": "MITICUR/AMITRAZ",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Lorenzo L. Langstroth is associated with the invention of the Langstroth hive",
+      "source": "LORENZO L. LANGSTROTH",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_150"
+    },
+    {
+      "description": "Menthol is utilized in the management of tracheal mites",
+      "source": "MENTHOL",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_150"
+    }
+  ]
+}

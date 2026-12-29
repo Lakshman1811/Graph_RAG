@@ -1,0 +1,85 @@
+{
+  "chunk_id": "chunk_3701",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "ANIMAL",
+      "description": "Honey bees raised on various comb sizes, studied for their response to varroa mite infestation.",
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "PEST_DISEASE",
+      "description": "Parasitic mite that infests honey bee colonies and is the subject of small-cell comb controversy.",
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "name": "SMALL-CELL COMB",
+      "type": "TECHNOLOGY",
+      "description": "Bee comb with smaller cell sizes hypothesized to inhibit mite reproduction and reduce varroa populations.",
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "name": "STANDARD COMB",
+      "type": "TECHNOLOGY",
+      "description": "Conventional larger-sized bee comb used as a baseline for comparison in beekeeping studies.",
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "name": "MICHAEL BUSH",
+      "type": "PERSON",
+      "description": "Beekeeper who observed a decrease in development time in worker bees raised on small-cell comb.",
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "name": "CHEMICAL MITICIDE",
+      "type": "CHEMICAL",
+      "description": "Treatment used to kill mites in bee colonies, sometimes used during monitoring.",
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "name": "PATHOGEN",
+      "type": "PEST_DISEASE",
+      "description": "Harmful microorganisms found less frequently in fresh new comb.",
+      "source_chunk": "chunk_3701"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITE",
+      "target": "BEE",
+      "description": "Varroa mites infest bee colonies, causing stress, disease, and potential death of the bees.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "source": "SMALL-CELL COMB",
+      "target": "VARROA MITE",
+      "description": "Small-cell comb is theorized to inhibit varroa mite reproduction and reduce mite levels.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "source": "MICHAEL BUSH",
+      "target": "SMALL-CELL COMB",
+      "description": "Michael Bush reported observing a decrease in development time in bees raised on small-cell comb.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "source": "SMALL-CELL COMB",
+      "target": "BEE",
+      "description": "Bees are raised on small-cell comb to test its effects on varroa mite tolerance and colony health.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3701"
+    },
+    {
+      "source": "CHEMICAL MITICIDE",
+      "target": "VARROA MITE",
+      "description": "Chemical miticides are used to treat and kill varroa mites in hives during monitoring procedures.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3701"
+    }
+  ]
+}

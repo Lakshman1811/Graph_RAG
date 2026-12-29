@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "The goal of markets to direct investment toward enterprises satisfying consumer demand",
+      "name": "EFFICIENCY GOAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "The neoclassical model goal of providing economic incentives for producers to supply commodities",
+      "name": "PRODUCTIVITY GOAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Agricultural output of food and fiber commodities for an industrialized society",
+      "name": "AGRICULTURAL PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Producers of food and fiber goods within the agricultural system",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Producers who raise livestock and crops",
+      "name": "RANCHERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "The economic system coordinating exchanges between buyers and sellers",
+      "name": "MARKET SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Farmers who produce solely for their own consumption rather than exchange",
+      "name": "SUBSISTENCE FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "System where market structures assure food production, releasing people from farming",
+      "name": "DIVISION OF LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Government actions such as subsidies and incentives focused on the social goal of productivity",
+      "name": "GOVERNMENT ACTIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2171"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Markets direct investment toward the mixture of enterprises to fulfill the efficiency goal",
+      "source": "MARKET SYSTEM",
+      "target": "EFFICIENCY GOAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Agricultural productivity serves as a social goal supplying food and fiber for industrial societies",
+      "source": "AGRICULTURAL PRODUCTIVITY",
+      "target": "PRODUCTIVITY GOAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Farmers and ranchers produce food and fiber commodities within the agricultural system",
+      "source": "FARMERS",
+      "target": "AGRICULTURAL PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Ranchers also contribute to the production of food and fiber alongside farmers",
+      "source": "RANCHERS",
+      "target": "AGRICULTURAL PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2171"
+    },
+    {
+      "description": "Government actions provide subsidies and incentives ensuring farmers have economic reasons to produce",
+      "source": "GOVERNMENT ACTIONS",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2171"
+    }
+  ]
+}

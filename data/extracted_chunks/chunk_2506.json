@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "description": "Insects that pose a threat to vegetation and crops in the Midwest",
+      "name": "MIDWESTERN GRASSHOPPERS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "A beekeeper featured in the book and story",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "A crop pollinated by honey bees",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "Pollinator insects managed by beekeepers for agriculture",
+      "name": "HONEY BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "Another beekeeper who shared queen secrets and edits",
+      "name": "PAT HEITKAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "An expert providing patient explanations and liquid-nitrogen ice cream",
+      "name": "MARLA SPIVAK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "An individual noted for being very nice",
+      "name": "LARRY KRAUSE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "A road trip companion, photographer, and skilled stinger remover",
+      "name": "LINDA STANDER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "An individual who shares her home with bee tourists",
+      "name": "JAN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "Individuals who took care of the author in North Dakota",
+      "name": "HARRY AND BRENDA KRAUSE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "A US state where Harry and Brenda Krause took care of the author",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2506"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller manages honey bees and checks them in the almond orchards",
+      "source": "JOHN MILLER",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "Honey bees pollinate almond blossoms and forage in the almond trees",
+      "source": "HONEY BEES",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2506"
+    },
+    {
+      "description": "John Miller is associated with North Dakota where he and bees operate",
+      "source": "JOHN MILLER",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2506"
+    }
+  ]
+}

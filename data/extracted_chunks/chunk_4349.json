@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "A cereal grain often used as a cover crop, non-legume, or companion to legumes.",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "A leguminous cover crop known for fixing nitrogen.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "An essential chemical element and nutrient fixed by legumes and used by plants.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "An Ohio expert on legumes who studied nitrogen content in sweet clover.",
+      "name": "DR. C. J. WILLARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "A sweet clover legume studied for its nitrogen accumulation over time.",
+      "name": "SWEET CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "An essential micronutrient needed in soils for nitrogen fixation.",
+      "name": "IRON",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "An essential secondary nutrient required in soils for nitrogen fixation.",
+      "name": "SULFUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "A trace mineral required in soils for nitrogen fixation to function properly.",
+      "name": "MOLYBDENUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "Microorganisms that reproduce rapidly and increase activity when a green-manure crop is plowed under.",
+      "name": "SOIL BACTERIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "Specialized inoculants used for specific legume crops to aid nitrogen fixation.",
+      "name": "RHIZOBIAL INOCULANT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4349"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rye is planted with hairy vetch as a combination to capture soil nitrogen and grow organic matter.",
+      "source": "RYE",
+      "target": "HAIRY VETCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "Dr. C. J. Willard noted the nitrogen content found in sweet clover during his studies.",
+      "source": "DR. C. J. WILLARD",
+      "target": "SWEET CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "Soils need iron, sulfur, and molybdenum for nitrogen fixation to function properly.",
+      "source": "IRON",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "Soils need sulfur to support nitrogen fixation.",
+      "source": "SULFUR",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "Soils need molybdenum for nitrogen fixation to function properly.",
+      "source": "MOLYBDENUM",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4349"
+    },
+    {
+      "description": "Rhizobial inoculants are used for the specific legume being grown to facilitate nitrogen fixation.",
+      "source": "RHIZOBIAL INOCULANT",
+      "target": "HAIRY VETCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4349"
+    }
+  ]
+}

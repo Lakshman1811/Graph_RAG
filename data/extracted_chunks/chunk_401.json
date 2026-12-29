@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "name": "TROY COMMUNITY FARM",
+      "type": "ORGANIZATION`, ",
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "An organization dedicated to fostering a meaningful relationship between people and the land.",
+      "name": "COMMUNITY GROUNDWORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "A location in Madison, Wisconsin, featuring a joint vision and collaborative project.",
+      "name": "TROY GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "A city in Wisconsin where Troy Gardens is located.",
+      "name": "MADISON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "A land trust that acquires and holds land for the benefit of the community and provides affordable housing.",
+      "name": "MADISON AREA COMMUNITY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "An organization that acquires and holds conservation easements on land for natural, cultural, and recreational uses, formerly known as the Urban Open Space Foundation.",
+      "name": "CENTER FOR RESILIENT CITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "A program providing a long-term, low-interest loan used to purchase the site.",
+      "name": "COMMUNITY DEVELOPMENT BLOCK GRANT PROGRAM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "An advisory council that created a list of guiding principles for the coalition in 1999.",
+      "name": "TROY GARDENS ADVISORY COUNCIL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_401"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Troy Community Farm serves as an important pathway for Community GroundWorks to accomplish its mission.",
+      "source": "COMMUNITY GROUNDWORKS",
+      "target": "TROY COMMUNITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "Troy Gardens is located in Madison, Wisconsin.",
+      "source": "TROY GARDENS",
+      "target": "MADISON",
+      "weight": 1.0,
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "The Madison Area Community Land Trust partnered in Troy Gardens to achieve land conservation and housing goals.",
+      "source": "MADISON AREA COMMUNITY LAND TRUST",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "The Center for Resilient Cities partnered in Troy Gardens and holds a conservation easement on the greenspace.",
+      "source": "CENTER FOR RESILIENT CITIES",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "Madison Area Community Land Trust obtained a loan from the City of Madison's Community Development Block Grant program.",
+      "source": "MADISON AREA COMMUNITY LAND TRUST",
+      "target": "COMMUNITY DEVELOPMENT BLOCK GRANT PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_401"
+    },
+    {
+      "description": "Troy Gardens Advisory Council created guiding principles for the Troy Gardens coalition.",
+      "source": "TROY GARDENS ADVISORY COUNCIL",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_401"
+    }
+  ]
+}

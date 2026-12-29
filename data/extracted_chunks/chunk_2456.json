@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "AFRICANIZED BEES",
+      "type": "CROP/INSECT",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "EUROPEAN BEES",
+      "type": "CROP/INSECT",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "GERMAN BLACK BEES",
+      "type": "CROP/INSECT",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE/PEST",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "L.L. LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "LANE MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "JAY MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "name": "ROCKVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2456"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AFRICANIZED BEES",
+      "target": "EUROPEAN BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "source": "JOHN MILLER",
+      "target": "LANE MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2456"
+    },
+    {
+      "source": "JOHN MILLER",
+      "target": "JAY MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2456"
+    }
+  ]
+}

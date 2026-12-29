@@ -1,0 +1,138 @@
+{
+  "entities": [
+    {
+      "description": "Founder or representative associated with Seattle Urban Farm Company who provides insights on business operations.",
+      "name": "COLIN MCCRATE",
+      "type": "PERSON",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "An organization specializing in garden installation and urban farming businesses.",
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "A material imported and used for building garden beds.",
+      "name": "SOIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Agricultural or business management practice used for tracking farm operations, seeding, billing, and hours.",
+      "name": "RECORD-KEEPING SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Individual mentioned alongside McCrate regarding farm management and record keeping.",
+      "name": "HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Commercial entities like restaurants and developments that provide longer-term projects for garden installation businesses.",
+      "name": "COMMERCIAL BUSINESSES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Urban agricultural installations located on building rooftops, popular among restaurants and chefs.",
+      "name": "ROOFTOP GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "name": "HOME GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "name": "ARCHITECTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "name": "BUILDERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_374"
+    },
+    {
+      "name": "DEVELOPMENTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_374"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colin McCrate is affiliated with Seattle Urban Farm Company and provides business advice based on its operations.",
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Seattle Urban Farm Company imports soil for the garden beds it constructs.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Halm emphasizes the importance of implementing a record-keeping system for farm and business success.",
+      "source": "HALM",
+      "target": "RECORD-KEEPING SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Seattle Urban Farm Company diversified its customer base by including commercial businesses to balance short-term home projects.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "COMMERCIAL BUSINESSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "description": "Commercial businesses such as restaurants generate demand for rooftop gardens installed by companies like Seattle Urban Farm Company.",
+      "source": "COMMERCIAL BUSINESSES",
+      "target": "ROOFTOP GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "HOME GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "ARCHITECTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "BUILDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    },
+    {
+      "source": "RESTAURANTS",
+      "target": "ROOFTOP GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_374"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "entities": [
+    {
+      "description": "Professional in the bee and honey business mentioned throughout the text",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Honey variety that leaves a floral taste and citrusy finish",
+      "name": "ORANGE-BLOSSOM HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Honey variety favored by Orthodox Jews and Muslims, noted for a strong farm smell",
+      "name": "BUCKWHEAT HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Light, delicate, and pure honey variety",
+      "name": "CLOVER HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "State in the US known for irrigated valleys where creamy clover honey is harvested",
+      "name": "IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "State in the US with irrigated valleys producing clover honey",
+      "name": "WYOMING",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Crop that relies heavily on economic value attached to pollination",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "State in the US where almonds and apricots bloom simultaneously",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Fruit crop whose blooms are preferred by bees over almond blossoms",
+      "name": "APRICOT",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Honey variety described as bitter, dark, and nasty",
+      "name": "ONION HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Honey variety with an unpleasant aftertaste",
+      "name": "SUNFLOWER HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Crop whose bloom gives bees a bad temper and produces honey that granulates quickly",
+      "name": "CANOLA",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Invasive weed and Miller's favorite source of honey",
+      "name": "YELLOW STAR THISTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Biological control agent released by agriculture officials to kill yellow star thistle blooms",
+      "name": "WASP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Crop whose seeds were suspected of bringing the star thistle weed to the New World",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Country of origin for the alfalfa seeds that brought the star thistle weed",
+      "name": "SPAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2486"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Clover honey is harvested from the irrigated valleys of Idaho and Wyoming",
+      "source": "CLOVER HONEY",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Clover honey is harvested from the irrigated valleys of Idaho and Wyoming",
+      "source": "CLOVER HONEY",
+      "target": "WYOMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Bees prefer apricots over almonds when they bloom at the same time in California",
+      "source": "APRICOT",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Almonds bloom at the same time as apricots in California",
+      "source": "ALMOND",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "State agriculture officials in California have released a wasp to kill the yellow star thistle bloom",
+      "source": "CALIFORNIA",
+      "target": "WASP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "A wasp is released to kill the bloom of the yellow star thistle",
+      "source": "WASP",
+      "target": "YELLOW STAR THISTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Botanists suspect that yellow star thistle hitchhiked to the New World with alfalfa seeds from Spain",
+      "source": "YELLOW STAR THISTLE",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    },
+    {
+      "description": "Alfalfa seeds originating from Spain brought the star thistle weed",
+      "source": "ALFALFA",
+      "target": "SPAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2486"
+    }
+  ]
+}

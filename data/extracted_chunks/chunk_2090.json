@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Ecologist who rechristened the prisoner's dilemma as 'the tragedy of the commons'",
+      "name": "GARRETT HARDIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Geographical region where farmers plowed lands and faced severe wind erosion and dust",
+      "name": "GREAT PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Fictional family representing the victims of property rules and agricultural policies in 'The Grapes of Wrath'",
+      "name": "JOAD FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Author who favored an egalitarian interpretation in his literary work",
+      "name": "JOHN STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Continent where North American farmers sold their agricultural products during the golden years",
+      "name": "EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Novel depicting the plight of agricultural families and the effects of property rules and production-enhancing technology",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Game theory model explaining circumstances where individual self-interest leads to suboptimal collective outcomes",
+      "name": "PRISONER'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Economic concept describing the downward spiral of falling prices and excess productive capacity in agriculture",
+      "name": "TREADMILL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2090"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Garrett Hardin rechristened the prisoner's dilemma as 'the tragedy of the commons'",
+      "source": "GARRETT HARDIN",
+      "target": "PRISONER'S DILEMMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "Great Plains farmers plowed fragile lands and exposed dry soils to wind",
+      "source": "GREAT PLAINS",
+      "target": "JOAD FAMILY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "John Steinbeck authored 'The Grapes of Wrath' and favored an egalitarian interpretation",
+      "source": "JOHN STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2090"
+    },
+    {
+      "description": "The Joad family is depicted as victims in 'The Grapes of Wrath'",
+      "source": "JOAD FAMILY",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2090"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/ANIMAL THING IN AG CONTEXT (OR ANIMAL/INSECT CATEGORY NOT IN ENUM BUT CLOSE TO CROP/ANIMAL, USING CROP AS GENERIC AGRICULTURE ENTITY OR CONCEPT/ANIMAL IF APPLICABLE, LET'S USE ANIMAL/ORGANISM CATEGORY OR CROP/ANIMAL AS GENERAL CROP/LIVESTOCK EQUIVALENT, LET'S USE ANIMAL OR INSECT OR CONCEPT/ORGANISM. WAIT, schema mentions CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. LET'S USE CONCEPT OR ANIMAL AS APPROPRIATE, OR CROP FOR LIVESTOCK/BEES IF NEEDED. LET'S USE CONCEPT OR ANIMAL.) LET'S USE CONCEPT FOR BEES SINCE NO ANIMAL TYPE IS ENUMERATED, OR CROP AS BIOLOGICAL PRODUCER. ACTUALLY, LET'S USE CONCEPT OR ORGANISM, BUT SCHEMA SAYS: 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. LET'S MAP BEES TO CONCEPT OR CROP (AG PRODUCER). LET'S USE CONCEPT FOR 'BEES', OR CROP. LET'S USE CONCEPT.",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "WHITE SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "BROWN SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "TURBINADO SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "HMF",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "DYSENTERY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "name": "MICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3815"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WHITE SUGAR",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "source": "HONEY",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "source": "WATER",
+      "target": "WHITE SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "source": "DISEASE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "source": "WHITE SUGAR",
+      "target": "DYSENTERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3815"
+    },
+    {
+      "source": "MICE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3815"
+    }
+  ]
+}

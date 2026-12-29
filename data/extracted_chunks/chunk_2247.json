@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "The country where sustainability is heavily contested and the primary context of the discussion",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "A contested concept and social movement focused on long-term ecological and agricultural viability",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "An agricultural sub-movement focusing on sustainable practices, values, and goals",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "Mainstream groups representing farm producers who have historically opposed sustainability movements",
+      "name": "PRODUCER ORGANIZATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "Professionals who develop indices, scenarios, and indicators for sustainability",
+      "name": "RESEARCHERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "Officials or regulators who make decisions based on scientifically derived sustainability measures",
+      "name": "DECISION MAKERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "Systems focused on animal production, relevant to discussions of functional integrity and ethics",
+      "name": "ANIMAL PRODUCTION SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "A welfare concept mentioned alongside indicators for sustainability",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2247"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sustainability is viewed as a highly contested concept and social movement within the United States",
+      "source": "SUSTAINABILITY",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "Mainstream producer organizations in agriculture have historically opposed the movement for sustainability",
+      "source": "PRODUCER ORGANIZATIONS",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "Researchers develop indices and scenarios based on indicators of sustainability to inform decision makers",
+      "source": "RESEARCHERS",
+      "target": "DECISION MAKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2247"
+    },
+    {
+      "description": "Animal production systems are a focal point for understanding sustainability as a norm maintaining functional integrity",
+      "source": "SUSTAINABILITY",
+      "target": "ANIMAL PRODUCTION SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2247"
+    }
+  ]
+}

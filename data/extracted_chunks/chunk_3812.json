@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "United States Congress, which passed the Organic Foods Production Act in 1990",
+      "name": "CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "Legislative act passed in 1990 that called for the creation of national organic standards",
+      "name": "ORGANIC FOODS PRODUCTION ACT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "Citizen review panel tasked with developing a national list of approved substances for organic production",
+      "name": "NATIONAL ORGANIC STANDARDS BOARD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "United States Secretary of Agriculture, advised by the NOSB",
+      "name": "US SECRETARY OF AGRICULTURE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "United States Department of Agriculture, regulatory body for organic agriculture and standards",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "National Organic Program, responsible for organic standards and regulations",
+      "name": "NOP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "Agricultural product facing controversy regarding the establishment of organic standards",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "Various independent organizations that certified organic products prior to unified federal standards",
+      "name": "CERTIFICATION AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "The practice and industry of raising honey bees and producing honey",
+      "name": "APICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3812"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Congress passed the Organic Foods Production Act in 1990",
+      "source": "CONGRESS",
+      "target": "ORGANIC FOODS PRODUCTION ACT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "The Organic Foods Production Act called for the creation of the National Organic Standards Board",
+      "source": "ORGANIC FOODS PRODUCTION ACT",
+      "target": "NATIONAL ORGANIC STANDARDS BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "The National Organic Standards Board advises the US Secretary of Agriculture",
+      "source": "NATIONAL ORGANIC STANDARDS BOARD",
+      "target": "US SECRETARY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "The USDA allows the organic logo to be used on qualifying organic products",
+      "source": "USDA",
+      "target": "ORGANIC FOODS PRODUCTION ACT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "The NOP has delayed the establishment of organic standards for honey",
+      "source": "NOP",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3812"
+    },
+    {
+      "description": "Certification agencies previously developed their own diverse standards before national regulations",
+      "source": "CERTIFICATION AGENCIES",
+      "target": "ORGANIC FOODS PRODUCTION ACT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3812"
+    }
+  ]
+}

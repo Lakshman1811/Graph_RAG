@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "A system of grazing management involving a period of stay and a number of blocks",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2705"
+    },
+    {
+      "description": "A grazing method where pasture is divided into blocks and allocated dynamically",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2705"
+    },
+    {
+      "description": "The vegetation or pasture grass managed in grazing systems",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2705"
+    },
+    {
+      "description": "A conceptual analogy used to explain the rate of pasture consumption and rest periods",
+      "name": "TART",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2705"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hohenheim system can experience untoward acceleration due to the reduction of the period of stay",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2705"
+    },
+    {
+      "description": "Rationed grazing can experience untoward acceleration due to the reduction of the number of blocks of pasture at rest",
+      "source": "RATIONED GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2705"
+    },
+    {
+      "description": "The tart analogy illustrates the increased rate of consumption and depletion seen in rationed grazing of blocks of pasture",
+      "source": "TART",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2705"
+    }
+  ]
+}

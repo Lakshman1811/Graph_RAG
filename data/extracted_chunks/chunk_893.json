@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL (LIVESTOCK/CONCEPT equivalent in schema: ANIMAL/ORGANISM or CONCEPT/LIVESTOCK - using ANIMAL/LIVESTOCK or concept standard like ANIMAL/CROP context-wise, let us use ANIMAL or LIVESTOCK or conceptually generic, but let's classify as ANIMAL or LIVESTOCK. Wait, the prompt says CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. We can use CONCEPT or ANIMAL mapped to LIVESTOCK/ANIMAL category concept, let's use CROP/LIVESTOCK concept or just ANIMAL/LIVESTOCK, or CONCEPT since livestock isn't explicitly listed, but let's use LIVESTOCK/ANIMAL or generic CONCEPT/LIVESTOCK. Let us use CONCEPT/LIVESTOCK or ANIMAL category if permitted. The prompt says 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. Let's use CONCEPT for general agricultural concepts, or ANIMAL as a standard. Let's use LIVESTOCK or CONCEPT). Let us use CONCEPT for 'COW'.) Wait, let's look at schema allowed types: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. I will use CONCEPT for COW, GRASS, etc., or CROP for grass, and CONCEPT for animal/cow management rules.",
+      "source_chunk": "chunk_893"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_893"
+    },
+    {
+      "name": "THIRD LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_893"
+    },
+    {
+      "name": "FOURTH LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_893"
+    },
+    {
+      "name": "FIRST UNIVERSAL LAW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_893"
+    },
+    {
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_893"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_893"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "THIRD LAW",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_893"
+    },
+    {
+      "source": "THIRD LAW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_893"
+    },
+    {
+      "source": "GRASS",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_893"
+    },
+    {
+      "source": "FOURTH LAW",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_893"
+    },
+    {
+      "source": "FOURTH LAW",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_893"
+    }
+  ]
+}

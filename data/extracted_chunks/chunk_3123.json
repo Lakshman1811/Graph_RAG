@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "MARKET NEWS",
+      "type": "ORGANIZATION/TECHNOLOGY WORKFLOW ANNOUNCEMENT SERVICE OF USDA PROVIDING TERMINAL MARKET PRICES FOR FRUITS AND VEGETABLES USED BY GROWERS AS A REFERENCE BACKUP IN PRICING STRATEGIES.",
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "name": "USDA",
+      "type": "GOVERNMENT ORGANIZATION RESPONSIBLE FOR MAINTAINING AGRICULTURAL MARKET REPORTS LIKE MARKET NEWS AT WWW.MARKETNEWS.USDA.GOV.",
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION/RETAIL OUTLET THAT SELLS PRODUCE TO CONSUMERS AND MARKS UP PRODUCE BY 130 TO 140 PERCENT.",
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION/RETAIL OUTLET WHERE CHEFS BUY AND SERVE PRODUCE TO FINAL CONSUMERS.",
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "name": "CHEF",
+      "type": "PERSON WHO BUYS PRODUCE, SETS PER-PLATE PRICES, AND INTERACTS WITH GROWERS TO DETERMINE FAIR GOING RATES FOR CROPS.",
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "name": "GROWER",
+      "type": "PERSON WHO PRODUCES AGRICULTURAL CROPS AND SELLS THEM TO FIRST RECEIVERS, CHEFS, OR GROCERY STORES.",
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "name": "PRODUCE",
+      "type": "CROP/CONCEPT REPRESENTING THE FRUITS AND VEGETABLES CULTIVATED BY GROWERS AND TRADED AT TERMINAL OR RETAIL MARKETS.",
+      "source_chunk": "chunk_3123"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "USDA",
+      "target": "MARKET NEWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "source": "MARKET NEWS",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "source": "GROCERY STORES",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "source": "CHEF",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "source": "GROWER",
+      "target": "CHEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3123"
+    },
+    {
+      "source": "GROWER",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3123"
+    }
+  ]
+}

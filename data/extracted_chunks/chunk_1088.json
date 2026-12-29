@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Organization that installs household gardens, trains volunteers, and provides ongoing support to home gardeners",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Method of preparing soil by digging two shovel-blades deep, used by Growing Gardens instead of raised beds in the spring",
+      "name": "DOUBLE-DIGGING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Method of soil preparation and weed suppression used in the fall by Growing Gardens",
+      "name": "SHEETMULCHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Agricultural practice used in the fall by Growing Gardens to improve soil health",
+      "name": "COVER-CROPPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Contaminant tested for in soil by Growing Gardens in Portland",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Organization that funds Growing Gardens to test garden sites",
+      "name": "PORTLAND'S WATER BUREAU",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Federal assistance program used as an income-level requirement benchmark for participation",
+      "name": "SNAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Federal assistance program, Women, Infants and Children, used as an income-level requirement benchmark for participation",
+      "name": "WIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Person quoted regarding the varying levels of expertise among home gardeners",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1088"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growing Gardens utilizes the double-digging method in the spring to create household gardens",
+      "source": "GROWING GARDENS",
+      "target": "DOUBLE-DIGGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Growing Gardens utilizes sheetmulching and cover-cropping in the fall",
+      "source": "GROWING GARDENS",
+      "target": "SHEETMULCHING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Growing Gardens utilizes sheetmulching and cover-cropping in the fall",
+      "source": "GROWING GARDENS",
+      "target": "COVER-CROPPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Portland's Water Bureau provides funding to Growing Gardens to test its garden sites for contaminants like lead",
+      "source": "PORTLAND'S WATER BUREAU",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "Growing Gardens tests soil for potential lead contamination",
+      "source": "GROWING GARDENS",
+      "target": "LEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "SNAP serves as an income-level benchmark for participation in Growing Gardens programs",
+      "source": "GROWING GARDENS",
+      "target": "SNAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1088"
+    },
+    {
+      "description": "WIC serves as an income-level benchmark for participation in Growing Gardens programs",
+      "source": "GROWING GARDENS",
+      "target": "WIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_1088"
+    }
+  ]
+}

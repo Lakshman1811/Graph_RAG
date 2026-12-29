@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "name": "KAREN JOSLIN",
+      "type": "PERSONING_PERSON_ROLE_CONTEXT_IS_GARDEN_MANAGER_AT_WARREN_WILSON_COLLEGE_INVOLVED_IN_STUDENT_EDUCATION_AND_CROP_MANAGEMENT",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Garden manager and educator at Warren Wilson College",
+      "name": "KAREN JOSLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "An educational institution maintaining a farm and garden, growing food organically without formal USDA certification",
+      "name": "WARREN WILSON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Livestock raised on the farm for income, bug control, and manure fertilizer, integrated into student education",
+      "name": "CHICKENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Draft animals raised and tended by students on the farm",
+      "name": "BELGIAN DRAFT HORSES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Natural fertilizer provided by chickens on the farm",
+      "name": "MANURE FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Organic certification by the United States Department of Agriculture, which the college chose not to pursue",
+      "name": "USDA LABEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "College dining facilities that purchase about 60 percent of the garden's produce by weight",
+      "name": "COLLEGE CAFETERIAS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Plants grown in the garden, including medicinal herbs, cucumbers, zucchini, and squash",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Vegetable commonly planted by students in the garden",
+      "name": "CUCUMBERS",
+      "type": "CROP",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Vegetable grown in the garden alongside cucumbers and squash",
+      "name": "ZUCCHINI",
+      "type": "CROP",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Vegetable grown in the garden",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Food processing technique used to preserve garden produce for winter consumption",
+      "name": "FREEZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Expensive equipment needed to produce higher quality frozen vegetables",
+      "name": "FLASH-FREEZING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Market held on campus twice a week where students sell garden produce",
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4091"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Karen Joslin acts as the garden manager and uses the garden as a teaching tool for students.",
+      "source": "KAREN JOSLIN",
+      "target": "WARREN WILSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Chickens provide manure fertilizer on the farm.",
+      "source": "CHICKENS",
+      "target": "MANURE FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Warren Wilson grows its food organically but chose not to pursue the USDA label.",
+      "source": "WARREN WILSON",
+      "target": "USDA LABEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "The garden sells approximately 60 percent of its produce to the college cafeterias.",
+      "source": "WARREN WILSON",
+      "target": "COLLEGE CAFETERIAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Freezing technology is used by the garden program to preserve crops for the winter season.",
+      "source": "FREEZING",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4091"
+    },
+    {
+      "description": "Students sell garden produce at the campus farmers' market.",
+      "source": "FARMERS' MARKET",
+      "target": "WARREN WILSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_4091"
+    }
+  ]
+}

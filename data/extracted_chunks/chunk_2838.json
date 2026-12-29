@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "DRONE",
+      "type": "CROP/ANIMAL INSECT SUBGROUP",
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CROP/ANIMAL INSECT SUBGROUP",
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "name": "HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "CROP/ANIMAL INSECT SUBGROUP",
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/ANIMAL INSECT SUBGROUP",
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "name": "VENOM GLANDS",
+      "type": "ANATOMY",
+      "source_chunk": "chunk_2838"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DRONE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "DRONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2838"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "VENOM GLANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2838"
+    }
+  ]
+}

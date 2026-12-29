@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Group investigating Colony Collapse Disorder among bee populations",
+      "name": "CCD WORKING GROUP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "A mysterious phenomenon causing widespread bee mortality",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "Entomologist involved in investigating bee deaths and surveying beekeepers",
+      "name": "VANENGELSDORP",
+      "type": "PERSON",
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "Chemicals used to treat crops that were investigated as a potential cause of bee mortality",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "Class of neuro-active insecticides often blamed by armchair apiarists for bee issues",
+      "name": "NEONICOTINOIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "Invention by Langstroth that changed beekeeping and hive management",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "Institution associated with entomologists studying bee disorders",
+      "name": "MONTANA STATE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2422"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The CCD working group investigated the causes and factors behind Colony Collapse Disorder",
+      "source": "CCD WORKING GROUP",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "vanEngelsdorp worked alongside other entomologists to investigate Colony Collapse Disorder",
+      "source": "VANENGELSDORP",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2422"
+    },
+    {
+      "description": "Researchers examined crop-applied pesticides as part of the search for causes of Colony Collapse Disorder",
+      "source": "PESTICIDES",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2422"
+    }
+  ]
+}

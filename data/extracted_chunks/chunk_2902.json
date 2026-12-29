@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "POLLEN",
+      "type": "CROPSEEDSFOOD",
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "name": "POLLEN SUBSTITUTE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "name": "WIND_BREAK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "name": "MOUSE GUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "name": "MICE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "name": "INSULATION BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2902"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "source": "POLLEN SUBSTITUTE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "source": "WIND_BREAK",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "source": "MOUSE GUARD",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2902"
+    },
+    {
+      "source": "INSULATION BOARD",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2902"
+    }
+  ]
+}

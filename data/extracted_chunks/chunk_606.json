@@ -1,0 +1,206 @@
+{
+  "entities": [
+    {
+      "description": "A 5-acre farm located in Virginia's Shenandoah Valley utilizing permaculture design",
+      "name": "RADICAL ROOTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Location in Virginia where Radical Roots farm is situated",
+      "name": "SHENANDOAH VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Co-farmer at Radical Roots",
+      "name": "DAVE O'NEILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Co-farmer at Radical Roots",
+      "name": "LEE O'NEILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Design strategies applied in rural and urban settings for sustainable systems",
+      "name": "PERMACULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Drainage ditches dug on contour to capture rainwater and allow slow percolation into soil",
+      "name": "SWALES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Mounded soil beds created below swales and planted with perennial plants",
+      "name": "BERMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Perennial plant used in permaculture plantings on berms",
+      "name": "FRUIT TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Perennial shrub planted on berms",
+      "name": "GOUMIS",
+      "type": "CROP",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Perennial plant planted on berms",
+      "name": "RHUBARB",
+      "type": "CROP",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Perennial plant planted on berms",
+      "name": "RASPBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Farming method that avoids tilling the soil and seeds crops through previous crop residues",
+      "name": "NO-TILL FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Cover crop used in no-till raised beds",
+      "name": "WINTER RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Cover crop used in no-till raised beds",
+      "name": "VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Plant grown on the edges of raised beds to protect the soil",
+      "name": "PARSLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "System planned for future installation to generate solar electric and hot-water",
+      "name": "SOLAR ELECTRIC SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Structure planned for watering during power outages",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_606"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dave and Lee O'Neill are farmers who manage Radical Roots farm",
+      "source": "DAVE O'NEILL",
+      "target": "RADICAL ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Lee O'Neill is a co-farmer who manages Radical Roots farm",
+      "source": "LEE O'NEILL",
+      "target": "RADICAL ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Radical Roots farm is located in the Shenandoah Valley",
+      "source": "RADICAL ROOTS",
+      "target": "SHENANDOAH VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Radical Roots uses permaculture design as its primary agricultural strategy",
+      "source": "RADICAL ROOTS",
+      "target": "PERMACULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Swales were installed at Radical Roots as part of their permaculture design",
+      "source": "RADICAL ROOTS",
+      "target": "SWALES",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Berms were created below the swales at Radical Roots",
+      "source": "SWALES",
+      "target": "BERMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Fruit trees are planted on the berms created below swales",
+      "source": "BERMS",
+      "target": "FRUIT TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Goumis are planted on the berms created below swales",
+      "source": "BERMS",
+      "target": "GOUMIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Rhubarb is planted on the berms created below swales",
+      "source": "BERMS",
+      "target": "RHUBARB",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Raspberries are planted on the berms created below swales",
+      "source": "BERMS",
+      "target": "RASPBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Radical Roots practices no-till farming on dedicated permanent raised beds",
+      "source": "RADICAL ROOTS",
+      "target": "NO-TILL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Winter rye is used as a cover crop in the no-till beds",
+      "source": "NO-TILL FARMING",
+      "target": "WINTER RYE",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Vetch is used as a cover crop in the no-till beds",
+      "source": "NO-TILL FARMING",
+      "target": "VETCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    },
+    {
+      "description": "Parsley is planted on the edges of raised beds to protect the soil",
+      "source": "PARSLEY",
+      "target": "NO-TILL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_606"
+    }
+  ]
+}

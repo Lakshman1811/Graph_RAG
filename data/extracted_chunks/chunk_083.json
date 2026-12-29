@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "BOARDMAN FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_083"
+    },
+    {
+      "name": "FEEDER JAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_083"
+    },
+    {
+      "name": "HIVE BODY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_083"
+    },
+    {
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_083"
+    },
+    {
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_083"
+    },
+    {
+      "name": "ENTRANCE REDUCER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_083"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BOARDMAN FEEDER",
+      "target": "SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_083"
+    },
+    {
+      "source": "FEEDER JAR",
+      "target": "HIVE BODY",
+      "weight": 1.0,
+      "source_chunk": "chunk_083"
+    },
+    {
+      "source": "ENTRANCE REDUCER",
+      "target": "BOARDMAN FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_083"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "A beekeeping business in Vermont founded in the late 1920s by Charles.",
+      "name": "CHAMPLAIN VALLEY APIARIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Founder of Champlain Valley Apiaries and beekeeper.",
+      "name": "CHARLES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Charles's family member who took over day-to-day activities of running the beekeeping company.",
+      "name": "BILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "State in the United States where Champlain Valley Apiaries operated.",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "A Native American Indian elder and author who founded the Bear Tribe.",
+      "name": "SUN BEAR",
+      "type": "PERSON",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "An organization founded by Sun Bear to teach Native wisdom.",
+      "name": "BEAR TRIBE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Teaching center of the Bear Tribe near Spokane, Washington.",
+      "name": "VISION MOUNTAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Location in Washington state associated with the Bear Tribe's learning center.",
+      "name": "SPOKANE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "State in the United States where Spokane and Vision Mountain are located.",
+      "name": "WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "An insect that visited the narrator during his vision quest and is linked to the author's prior beekeeping experience.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3508"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Charles founded Champlain Valley Apiaries in the late 1920s.",
+      "source": "CHARLES",
+      "target": "CHAMPLAIN VALLEY APIARIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Bill took over most of the day-to-day activities of running Champlain Valley Apiaries.",
+      "source": "BILL",
+      "target": "CHAMPLAIN VALLEY APIARIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Champlain Valley Apiaries kept all its bees within the state of Vermont.",
+      "source": "CHAMPLAIN VALLEY APIARIES",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Sun Bear founded the Bear Tribe.",
+      "source": "SUN BEAR",
+      "target": "BEAR TRIBE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "The Bear Tribe maintains its teaching center known as Vision Mountain near Spokane, Washington.",
+      "source": "BEAR TRIBE",
+      "target": "VISION MOUNTAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Vision Mountain is located near Spokane.",
+      "source": "VISION MOUNTAIN",
+      "target": "SPOKANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "Spokane is located in Washington.",
+      "source": "SPOKANE",
+      "target": "WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    },
+    {
+      "description": "A honey bee visited the narrator during his vision quest on the mountain where the Bear Tribe's center was located.",
+      "source": "HONEY BEE",
+      "target": "VISION MOUNTAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3508"
+    }
+  ]
+}

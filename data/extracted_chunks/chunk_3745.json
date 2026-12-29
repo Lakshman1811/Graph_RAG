@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "APIMONDIA",
+      "type": "ORGANIZATION`, ",
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "International beekeeping congress held in Australia in 2007",
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Company in Minnesota that sells galvanized steel straps for beehives",
+      "name": "MANN LAKE LTD.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Galvanized steel straps used to hold beehive components together securely",
+      "name": "METAL STRAPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Wildlife predator that can damage beehives and is deterred by various methods",
+      "name": "BEAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Electric fence utilizing sturdy posts designed to be bear resistant for permanent apiaries",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Deterrent method using boards or carpeting with protruding nails or screws",
+      "name": "BEAR BOARDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Beekeeper mentioned in the photo caption",
+      "name": "CHRIS HARP",
+      "type": "PERSON",
+      "source_chunk": "chunk_3745"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mann Lake Ltd. sells metal straps used for beekeeping hives",
+      "source": "MANN LAKE LTD.",
+      "target": "METAL STRAPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Metal straps protect beehives against bears and weather conditions",
+      "source": "METAL STRAPS",
+      "target": "BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Electric fences are used as a deterrent against bears",
+      "source": "ELECTRIC FENCE",
+      "target": "BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3745"
+    },
+    {
+      "description": "Bear boards are used as a low-cost deterrent to stop bears from approaching hives",
+      "source": "BEAR BOARDS",
+      "target": "BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3745"
+    }
+  ]
+}

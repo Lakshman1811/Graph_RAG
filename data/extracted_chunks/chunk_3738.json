@@ -1,0 +1,161 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees are the primary insect species discussed, subject to various predators, parasites, and pests like the phorid fly.",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Spiders, dragonflies, and praying mantises that occasionally capture foraging honey bees.",
+      "name": "SPIDERS AND LARGE INSECTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Bullfrogs that prey on honey bees without causing significant colony losses.",
+      "name": "BULLFROGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "A tool used by beekeepers to clear spiderwebs and manage hives.",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "A parasitic fly (Apocephalus borealis) nicknamed the 'zombie fly' that parasitizes bees and causes disorientation.",
+      "name": "PHORID FLY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "State located in the western US where phorid fly parasitization of honey bees was observed in 2009.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "State located in the US midwest where phorid fly parasitization of honey bees was observed in 2010.",
+      "name": "SOUTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "State located in the northwestern US where phorid fly parasitization of honey bees was observed in 2012.",
+      "name": "WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Crop pollination event in California involving large numbers of crowded hives.",
+      "name": "ALMOND POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Insects that live off hive debris and serve as a nuisance.",
+      "name": "ANTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Wood-destroying insects that attack wooden hive parts and present a severe problem.",
+      "name": "TERMITES AND CARPENTER ANTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Plant (Tanacetum vulgare) used to repel ants from beehives with its stems, leaves, and flowers.",
+      "name": "TANSY PLANT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "An organic barrier created using oil containers or grease coatings on hive stand legs to protect against pests.",
+      "name": "OIL BARRIER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3738"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Spiders and larger insects capture foraging honey bees.",
+      "source": "SPIDERS AND LARGE INSECTS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Bullfrogs prey upon honey bees.",
+      "source": "BULLFROGS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Beekeepers use a hive tool to take down spiderwebs around hives.",
+      "source": "HIVE TOOL",
+      "target": "SPIDERS AND LARGE INSECTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "The phorid fly parasitizes honey bees, causing disorientation and behavioral changes.",
+      "source": "PHORID FLY",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Phorid fly parasitization of honey bees was observed in California.",
+      "source": "PHORID FLY",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Phorid fly parasitization of honey bees was observed in South Dakota.",
+      "source": "PHORID FLY",
+      "target": "SOUTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Phorid fly parasitization of honey bees was observed in Washington state.",
+      "source": "PHORID FLY",
+      "target": "WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Almond pollination events in California involve crowding enormous numbers of hives, potentially selecting for more aggressive phorid flies.",
+      "source": "ALMOND POLLINATION",
+      "target": "PHORID FLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "Termites and carpenter ants attack wooden hive parts.",
+      "source": "TERMITES AND CARPENTER ANTS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "The tansy plant is used to repel ants from beehives.",
+      "source": "TANSY PLANT",
+      "target": "ANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    },
+    {
+      "description": "An oil barrier is used to protect hives and deter pests such as ants.",
+      "source": "OIL BARRIER",
+      "target": "ANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3738"
+    }
+  ]
+}

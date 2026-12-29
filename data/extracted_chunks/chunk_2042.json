@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "description": "Commercial railway companies that profited from shipping agricultural and manufactured goods",
+      "name": "RAILROADS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Major enterprises involved in the grain trade that influenced agricultural politics",
+      "name": "GRAIN COMPANIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Agricultural producers operating family-owned farms, often opposed to corporate interests",
+      "name": "FAMILY FARMERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "The political and economic dominance of corporate entities over agricultural policy",
+      "name": "CORPORATE INTERESTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "A core grain crop transported by railroads from west to east",
+      "name": "GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "The continent encompassing the United States and experiencing industrial growth",
+      "name": "NORTH AMERICAN CONTINENT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "The nation experiencing rapid economic growth and industrialization",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Author of 'Factories in the Fields' who advocated for an industrial vision of agriculture",
+      "name": "CAREY MCWILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Book published in 1939 describing facts on the ground regarding industrial agriculture",
+      "name": "FACTORIES IN THE FIELDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Epic novel of American agriculture published in 1939",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Educator and author who repeated the call to view agriculture as part of the industrial economy after World War II",
+      "name": "A. WHITNEY GRISWOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2042"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Railroads made money by shipping grain from west to east",
+      "source": "RAILROADS",
+      "target": "GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Railroads worked in concert with grain companies to dominate agricultural politics",
+      "source": "RAILROADS",
+      "target": "GRAIN COMPANIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2042"
+    },
+    {
+      "description": "Carey McWilliams wrote the book 'Factories in the Fields' advocating an industrial vision of agriculture",
+      "source": "CAREY MCWILLIAMS",
+      "target": "FACTORIES IN THE FIELDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2042"
+    }
+  ]
+}

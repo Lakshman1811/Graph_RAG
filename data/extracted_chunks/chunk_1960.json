@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "description": "Stored corn harvested as ears, used for crop preservation and winter feed.",
+      "name": "EAR CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Fodder crop stored in bales to preserve feed for winter seasons.",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Vegetable crops stored as a reserve for winter feed and seasonal extension.",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Farm animals including sheep raised for production and breeding.",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Female sheep kept back to build livestock reserves and reduce replacement costs.",
+      "name": "FEMALE SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Male sheep used for breeding purposes and rotated to prevent inbred genetic problems.",
+      "name": "RAM LAMBS",
+      "type": "CROP",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Crops planted to cover and build soils, contributing to nutrient reserves.",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Trees grown on the farm acting as a long-term resource for sales or firewood.",
+      "name": "TIMBER",
+      "type": "CROP",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Broad agricultural concept involving diversity, rotations, reserves, and operational oversight.",
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Soil enhanced through cover crops and rotations, forming the basis of farm sustainability.",
+      "name": "QUALITY SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1960"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Saving ear corn, baling hay, and storing potatoes are methods used to preserve crops for winter feed.",
+      "source": "EAR CORN",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Cover crops are used to build soils and provide a reserve of nutrients for future crops.",
+      "source": "COVER CROPS",
+      "target": "QUALITY SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1960"
+    },
+    {
+      "description": "Farm management covers various aspects including soil maintenance, crops, and livestock.",
+      "source": "FARM MANAGEMENT",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1960"
+    }
+  ]
+}

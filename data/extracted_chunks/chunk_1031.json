@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1031"
+    },
+    {
+      "name": "PASTURE MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1031"
+    },
+    {
+      "name": "AGRICULTURAL ADVISER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1031"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1031"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRICULTURAL ADVISER",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1031"
+    },
+    {
+      "source": "AGRICULTURAL ADVISER",
+      "target": "PASTURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1031"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1031"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Insects that forage for nectar, pollen, plant resins, and water.",
+      "name": "WORKER BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "Honey bees that forage for nectar, pollen, plant resins, and water.",
+      "name": "HONEY BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A thin sheet made of wax or plastic with embossed hexagonal-shaped honeycomb cells.",
+      "name": "FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A man-made contraption typically made of wood or plastic, fitted with foundation to hold and support honeycomb.",
+      "name": "FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A mechanical tool used for gripping and moving frames within a beehive.",
+      "name": "FRAME GRIP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A metal outer cover fitted with absorbent material soaked in a liquid chemical used to drive bees out of the top super.",
+      "name": "FUME BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A piece of DNA that carries information for the biosynthesis of a specific product within the cell.",
+      "name": "GENE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "Deoxyribonucleic acid, the molecular carrier of genetic information.",
+      "name": "DNA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "The genetic material of cells or organisms that has been altered or manipulated.",
+      "name": "GENETICALLY MODIFIED",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A life-form that is the product of genetic engineering and can be patented.",
+      "name": "GENETICALLY MODIFIED ORGANISM",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "Abbreviation for genetically modified.",
+      "name": "GM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "Abbreviation for genetically modified organism.",
+      "name": "GMO",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A home for bees, typically consisting of a bottom board and manufactured by humans.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3870"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Worker bees and honey bees forage for nectar, pollen, plant resins, and water.",
+      "source": "WORKER BEE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "Frames are usually fitted with foundation to encourage bees to build comb.",
+      "source": "FRAME",
+      "target": "FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "Frame grips are mechanical tools used for gripping and moving frames.",
+      "source": "FRAME GRIP",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "A gene is a piece of DNA that carries information for biosynthesis.",
+      "source": "GENE",
+      "target": "DNA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "Genetically modified refers to genetic material (DNA) that has been altered.",
+      "source": "GENETICALLY MODIFIED",
+      "target": "DNA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "GMO is the abbreviation for genetically modified organism.",
+      "source": "GMO",
+      "target": "GENETICALLY MODIFIED ORGANISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3870"
+    },
+    {
+      "description": "GM is the abbreviation for genetically modified.",
+      "source": "GM",
+      "target": "GENETICALLY MODIFIED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3870"
+    }
+  ]
+}

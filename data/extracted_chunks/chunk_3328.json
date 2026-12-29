@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "The primary agricultural crop cultivated in flooded fields and requiring large amounts of compost.",
+      "name": "RICE CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "An aquatic weed found in rice-growing regions, used as vegetable matter for composting.",
+      "name": "WATER HYACINTH",
+      "type": "CROP",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Organic materials including cow-dung and urine earth used alongside water hyacinth for composting.",
+      "name": "COW-DUNG AND URINE EARTH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "A region in India where the annual yield of rice could be increased via composting campaigns.",
+      "name": "BENGAL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "A location near Calcutta where the water hyacinth compost was demonstrated.",
+      "name": "BARRACKPORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Superintendent of the Governor's Estates, Bengal, who demonstrated the use of water hyacinth for compost.",
+      "name": "MR. E. F. WATSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Tea estates in Assam where water hyacinth composting was demonstrated.",
+      "name": "ASSAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Synthetic fertilizers that are absent in traditional rice cultivation systems.",
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Another major cereal crop studied extensively in India.",
+      "name": "WHEAT CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "A location in India where wheat research and creation of new varieties took place.",
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "An institute that issued thirty-four papers on Indian wheat research.",
+      "name": "AGRICULTURAL RESEARCH INSTITUTE, PUSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3328"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Water hyacinth is utilized as a primary source of vegetable matter to create compost for the rice crop.",
+      "source": "WATER HYACINTH",
+      "target": "RICE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Cow-dung and urine earth are used together with water hyacinth for the composting process applied to rice.",
+      "source": "COW-DUNG AND URINE EARTH",
+      "target": "WATER HYACINTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Bengal is highlighted as a region where rice yields could be vastly increased through composting water hyacinth.",
+      "source": "BENGAL",
+      "target": "RICE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Mr. E. F. Watson demonstrated the effectiveness of water hyacinth compost at Barrackpore, Bengal.",
+      "source": "MR. E. F. WATSON",
+      "target": "BARRACKPORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Mr. E. F. Watson demonstrated the use of water hyacinth as compost in Bengal.",
+      "source": "MR. E. F. WATSON",
+      "target": "WATER HYACINTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "The Agricultural Research Institute, Pusa issued a series of papers regarding work on Indian wheat.",
+      "source": "AGRICULTURAL RESEARCH INSTITUTE, PUSA",
+      "target": "WHEAT CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3328"
+    },
+    {
+      "description": "Wheat crop research and creation of new varieties were conducted at Pusa.",
+      "source": "WHEAT CROP",
+      "target": "PUSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3328"
+    }
+  ]
+}

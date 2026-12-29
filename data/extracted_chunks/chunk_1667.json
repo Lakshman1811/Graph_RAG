@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "WENDELL BERRY",
+      "type": "PERSON\", \"description\": \"Author of 'The Unsettling of America' who discusses Jefferson's views on farming and morality.",
+      "source_chunk": "chunk_1667"
+    },
+    {
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON\", \"description\": \"Founding father whose agrarian convictions linked farming with democratic liberty and moral virtue.",
+      "source_chunk": "chunk_1667"
+    },
+    {
+      "name": "VICTOR DAVIS HANSON",
+      "type": "PERSON\", \"description\": \"Scholar who discusses the economic livelihood and land security of farmers in ancient Greece.",
+      "source_chunk": "chunk_1667"
+    },
+    {
+      "name": "FARMING",
+      "type": "CONCEPT\", \"description\": \"Agricultural occupation viewed as superior for developing moral character, stability, and civic virtue.",
+      "source_chunk": "chunk_1667"
+    },
+    {
+      "name": "MANUFACTURERS",
+      "type": "ORGANIZATION\", \"description\": \"Industrialists and artificers viewed with suspicion by Jefferson due to their social mobility and abstract values.\"        },    {      ",
+      "source_chunk": "chunk_1667"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WENDELL BERRY",
+      "target": "THOMAS JEFFERSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1667"
+    },
+    {
+      "source": "THOMAS JEFFERSON",
+      "target": "FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1667"
+    },
+    {
+      "source": "THOMAS JEFFERSON",
+      "target": "MANUFACTURERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1667"
+    },
+    {
+      "source": "VICTOR DAVIS HANSON",
+      "target": "FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1667"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "description": "Author of the book and veteran farmer who launched the farm magazine Missouri Farm",
+      "name": "RON MACHER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Book authored by Ron Macher serving as a guide for planning a successful small farm business",
+      "name": "MAKING YOUR SMALL FARM PROFITABLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Author of the foreword who served the public via the U.S. Department of Agriculture",
+      "name": "HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Government department where Howard previously served",
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Initial name of the farm magazine launched by Ron Macher for Midwest farm families",
+      "name": "MISSOURI FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Later name of the farm magazine, currently the industry bellwether",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1803"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ron Macher authored the book Making Your Small Farm Profitable",
+      "source": "RON MACHER",
+      "target": "MAKING YOUR SMALL FARM PROFITABLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Howard wrote the introductory text for Making Your Small Farm Profitable",
+      "source": "HOWARD",
+      "target": "MAKING YOUR SMALL FARM PROFITABLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Howard previously served in the U.S. Department of Agriculture",
+      "source": "HOWARD",
+      "target": "U.S. DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Ron Macher launched the publication Missouri Farm",
+      "source": "RON MACHER",
+      "target": "MISSOURI FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "The magazine Missouri Farm changed its name to Small Farm Today",
+      "source": "MISSOURI FARM",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1803"
+    },
+    {
+      "description": "Ron Macher edits and publishes the magazine Small Farm Today",
+      "source": "RON MACHER",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1803"
+    }
+  ]
+}

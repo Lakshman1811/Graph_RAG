@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE / Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
+
+# Secrets & API Keys
+api_keys.txt
+*.key
+*.env
+.env
+
+# Large Datasets & Outputs
+data/raw/*.jsonl
+data/chunked_files/*.json
+data/extracted_elements.json
+
+
+# Hugging Face download cache
+data/raw/.cache/
+
+# Phase 4 per-report LLM cache (resume support)
+data/community_cache/
+
+# FAISS chunk index (rebuild with: python src/local_search.py --build-index)
+data/faiss/
+
+# evaluation run logs
+data/eval/*.log

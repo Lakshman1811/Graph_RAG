@@ -1,0 +1,171 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL taxon context equivalent - ANIMAL/LIVESTOCK category equivalent or conceptually LIVESTOCK/CROP in schema, let us use CROP or CONCEPT. Livestock is closest to CROP in agriculture domain often, but let us use CROP or LIVESTOCK or CONCEPT. Wait, let us use LIVESTOCK or CROP. The prompt says 'CROP'. Let us use LIVESTOCK as concept or CROP as general plant/animal context, actually 'LIVESTOCK' is fine, or let us categorize COW as LIVESTOCK or CROP. Let's use CROP/LIVESTOCK -> CONCEPT or LIVESTOCK as CONCEPT, or CROP as it represents the herd. Let's stick to CROP or CONCEPT. Let's use CROP for cow or CONCEPT. Let's use CONCEPT for animal/farming practices, but CROP is explicitly listed. Let's use CONCEPT for general farming terms, or CROP for grass/cow. Let's use CROP for GRASS and LIVESTOCK/CONCEPT for COW. Let's use CONCEPT for COW if not strictly crop, but in agriculture domain often grouped. Let's use CONCEPT for COW, CROP for VERY YOUNG GRASS, DISEASE for GRASS TETANY, DISEASE for BLOAT, DISEASE for TETANY, TECHNOLOGY for ELECTRIC FENCING, TECHNOLOGY for INTRAVENOUS INJECTIONS, CHEMICAL for NITROGENOUS FERTILISERS, CHEMICAL for NITROGEN, CHEMICAL for MAGNESIUM SALT, ORGANIZATION or LOCATION for LINCOLNSHIRE, PERSON for MR. X, PERSON for MRS. X, PERSON for SCHUPPLI.",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Ruminant animal whose health and grazing habits are discussed in relation to rationed grazing and grass tetany.",
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Very young grass that when grazed exclusively can prevent rumination and increase the chances of bloat and tetany.",
+      "name": "VERY YOUNG GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "A grazing management system where the cow always and exclusively eats very young grass 6 to 7 cm high.",
+      "name": "SCHUPPLI SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "A metabolic disorder in cattle associated with rationed grazing, temporary pasture, and nitrogenous fertilisers.",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "A digestive disorder in cattle increased by grazing very young grass.",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "A medical condition linked with grazing practices, mentioned alongside bloat.",
+      "name": "TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Grazing management practice involving variable allocation of grazing area that can endanger cow health.",
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Fertilisers applied to pasture, whose thoughtless and badly spaced application can increase grass tetany.",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Nutrient applied via fertilisers in large quantities, associated with increased grass tetany cases on English farms.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Magnesium salt administered via intravenous injections to treat grass tetany.",
+      "name": "MAGNESIUM SALT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Location of Mr. X's farm where multiple cases of grass tetany were recorded.",
+      "name": "LINCOLNSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Farmer in Lincolnshire who experienced numerous cases of grass tetany in his herd.",
+      "name": "MR. X",
+      "type": "PERSON",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Wife of Mr. X who mentioned the preparation of intravenous injection equipment.",
+      "name": "MRS. X",
+      "type": "PERSON",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Technology used to delimit grazing areas, requiring careful setup to avoid varying block sizes.",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Medical treatment used to combat grass tetany using magnesium salt.",
+      "name": "INTRAVENOUS INJECTIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2708"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Exclusive consumption of very young grass under the Schuppli system prevents the cow from ruminating.",
+      "source": "SCHUPPLI SYSTEM",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Grazing on very young grass considerably increases the chances of bloat and tetany in cows.",
+      "source": "VERY YOUNG GRASS",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Grazing on very young grass considerably increases the chances of tetany in cows.",
+      "source": "VERY YOUNG GRASS",
+      "target": "TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Rationed grazing on temporary pasture combined with nitrogenous fertilisers leads to a considerable increase in grass tetany.",
+      "source": "RATIONED GRAZING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Thoughtless and badly spaced application of nitrogenous fertilisers increases grass tetany.",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Mr. X's farm in Lincolnshire experienced numerous cases of grass tetany.",
+      "source": "LINCOLNSHIRE",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Mr. X suffered from 21 cases of grass tetany in his herd on his farm.",
+      "source": "MR. X",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Intravenous injections containing magnesium salt are used to treat cases of grass tetany.",
+      "source": "MAGNESIUM SALT",
+      "target": "INTRAVENOUS INJECTIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Intravenous injections are prepared and administered to treat grass tetany in cows.",
+      "source": "INTRAVENOUS INJECTIONS",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    },
+    {
+      "description": "Electric fencing is used to delimit the grazing area in rationed grazing systems.",
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2708"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Sweet liquid used to feed bees, made from sugar and water",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Solid food made by boiling sugar and water to the hard ball stage, used for feeding bees",
+      "name": "BEE CANDY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Dry granulated sugar used as an emergency food source for bees",
+      "name": "DRY SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Protein source used for feeding bees when natural pollen is scarce",
+      "name": "POLLEN SUBSTITUTE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Insects that consume the sugar syrup, candy, dry sugar, and pollen substitutes provided by the beekeeper",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "The central area of the beehive where brood is raised",
+      "name": "BROOD NEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Main ingredient used to make bee candy and syrup",
+      "name": "GRANULATED SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_098"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sugar syrup is fed to bees by applying it to frames or using a spray bottle",
+      "source": "SUGAR SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Bee candy is placed directly on the frames over the cluster as a food source for bees",
+      "source": "BEE CANDY",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Dry sugar is spread on the inner cover as an emergency food source utilized by bees",
+      "source": "DRY SUGAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Pollen substitute is made into patties and placed near the brood nest to feed bees",
+      "source": "POLLEN SUBSTITUTE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Granulated sugar is boiled with water to create sugar syrup",
+      "source": "GRANULATED SUGAR",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_098"
+    },
+    {
+      "description": "Granulated sugar is the primary ingredient used to make bee candy",
+      "source": "GRANULATED SUGAR",
+      "target": "BEE CANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_098"
+    }
+  ]
+}

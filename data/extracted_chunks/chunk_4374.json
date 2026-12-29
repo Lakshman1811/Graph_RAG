@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Plant used for building soil fertility and soil-conserving tillage methods",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Crops turned into the soil to improve fertility",
+      "name": "GREEN MANURES",
+      "type": "CROP",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Agricultural animals used to build soil fertility and integrated into farm management",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Tillage method used for soil conservation",
+      "name": "STRIP-CROPPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Financial loan used for items consumed within one year such as seed and fertilizer",
+      "name": "OPERATING LOANS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Input used in agricultural production, purchased using operating loans",
+      "name": "FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Berry crop planted for long-term production and sales",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Market where farmers sell produce directly to consumers",
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Short-term financial liabilities to be avoided in farm management",
+      "name": "SHORT-TERM DEBT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4374"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cover crops are utilized as a method to build and improve soil fertility.",
+      "source": "COVER CROPS",
+      "target": "GREEN MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Operating loans are utilized to purchase items like fertilizer used up within one year.",
+      "source": "OPERATING LOANS",
+      "target": "FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4374"
+    },
+    {
+      "description": "Blueberries are grown and sold directly at farmers' markets and local stores.",
+      "source": "BLUEBERRIES",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4374"
+    }
+  ]
+}

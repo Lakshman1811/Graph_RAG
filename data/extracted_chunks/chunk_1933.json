@@ -1,0 +1,141 @@
+{
+  "entities": [
+    {
+      "description": "An ethno-religious group known for traditional farming practices and use of horses instead of modern machinery.",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Draft animals used as a cost-competitive alternative to modern machinery in farming.",
+      "name": "HORSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Agricultural machinery used for tasks like plowing, hauling, and pulling implements.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Attachments and tools used with tractors for tasks such as tillage, planting, and cultivation.",
+      "name": "IMPLEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Equipment categorized by horsepower and size, typically ranging from 20 to 45 horsepower for small operations.",
+      "name": "CATEGORY I",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Equipment categorized by horsepower, typically ranging from 50 to 100 horsepower, often used for larger operations.",
+      "name": "CATEGORY II",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Tillage tools used for turning soil, including moldboard plows and chisel plows.",
+      "name": "TILLAGE TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Equipment used for planting crops, such as drills and corn planters.",
+      "name": "PLANTING IMPLEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Tools used for cultivating crops and managing weeds, including cultivators and rotary hoes.",
+      "name": "CULTIVATION TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Alternative low-cost farming equipment including hoes, shovels, rakes, and wheelbarrows.",
+      "name": "HAND TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "A vegetable farmer and frequent contributor to Small Farm Today magazine.",
+      "name": "STEVE SALT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "An agricultural publication that features contributions from farmers like Steve Salt.",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1933"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Amish utilize horses as a cost-competitive and traditional alternative to modern machinery.",
+      "source": "AMISH",
+      "target": "HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Tractors are paired with various implements to perform agricultural tasks such as plowing and hauling.",
+      "source": "TRACTOR",
+      "target": "IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Implements are classified into categories such as Category I based on horsepower ranges.",
+      "source": "IMPLEMENTS",
+      "target": "CATEGORY I",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Implements are also classified into categories such as Category II for higher horsepower operations.",
+      "source": "IMPLEMENTS",
+      "target": "CATEGORY II",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Tillage tools represent a specific category of tractor implements used for soil preparation.",
+      "source": "IMPLEMENTS",
+      "target": "TILLAGE TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Planting implements are utilized as part of tractor attachments for sowing crops.",
+      "source": "IMPLEMENTS",
+      "target": "PLANTING IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Cultivation tools are utilized as part of tractor implements for weed management and crop care.",
+      "source": "IMPLEMENTS",
+      "target": "CULTIVATION TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Steve Salt is a vegetable farmer who contributes to Small Farm Today magazine and praises hand tools.",
+      "source": "STEVE SALT",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    },
+    {
+      "description": "Steve Salt praises hand tools for their low cost, durability, and minimal environmental impact.",
+      "source": "STEVE SALT",
+      "target": "HAND TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1933"
+    }
+  ]
+}

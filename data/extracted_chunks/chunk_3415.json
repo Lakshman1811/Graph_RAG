@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Organic material produced by decomposition of waste, used as fertilizer in gardens",
+      "name": "COMPOST",
+      "type": "CROP",
+      "source_chunk": "chunk_3415"
+    },
+    {
+      "description": "A specific composting device with two boxes used for active fermentation and ripening",
+      "name": "NEW ZEALAND BOX",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3415"
+    },
+    {
+      "description": "Organic materials and scraps generated from residential households",
+      "name": "HOUSEHOLD WASTES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3415"
+    },
+    {
+      "description": "Refuse collected in dustbins, which can be reduced in bulk and weight via composting",
+      "name": "DUSTBIN REFUSE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3415"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The New Zealand box is used to facilitate the active fermentation and ripening of compost",
+      "source": "NEW ZEALAND BOX",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3415"
+    },
+    {
+      "description": "Household wastes serve as input materials that are processed into compost",
+      "source": "HOUSEHOLD WASTES",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3415"
+    },
+    {
+      "description": "Composting helps in reducing the bulk and weight of dustbin refuse",
+      "source": "COMPOST",
+      "target": "DUSTBIN REFUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3415"
+    }
+  ]
+}

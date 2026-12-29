@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "An educational initiative aimed at integrating local agriculture and food into schools",
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "An educational institution where pre-service teacher and dietitian training incorporates Farm to School instruction",
+      "name": "WESTERN CAROLINA UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "An individual quoted regarding Farm to School integration and USDA regulations",
+      "name": "EMILY JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "An educational space for children to experience growing food rather than production",
+      "name": "SCHOOL GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "A program working with schools to develop educational materials, nutrition programs, and farm field trips",
+      "name": "GROWING MINDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "A specific component of Growing Minds involving chefs conducting cooking classes linked to the curriculum",
+      "name": "FARM TO SCHOOL COOKING PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "Legislative committee before which Emily Jackson testified in 2007 regarding USDA regulations",
+      "name": "U.S. SENATE'S AGRICULTURE, NUTRITION, AND FORESTRY COMMITTEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "Regulatory body whose local procurement rules create confusion and challenges for schools wanting to buy local food",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1256"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Emily Jackson discusses integrating Farm to School instruction into teacher and dietitian training at Western Carolina University",
+      "source": "WESTERN CAROLINA UNIVERSITY",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "Emily Jackson is associated with Growing Minds and testifies about Farm to School programs",
+      "source": "EMILY JACKSON",
+      "target": "GROWING MINDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "Growing Minds operates the Farm to School Cooking Program as a popular component",
+      "source": "GROWING MINDS",
+      "target": "FARM TO SCHOOL COOKING PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "Emily Jackson testified to the U.S. Senate's Agriculture, Nutrition, and Forestry Committee regarding regulatory challenges",
+      "source": "EMILY JACKSON",
+      "target": "U.S. SENATE'S AGRICULTURE, NUTRITION, AND FORESTRY COMMITTEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1256"
+    },
+    {
+      "description": "USDA regulations regarding local procurement pose challenges and confusion for Farm to School programs",
+      "source": "USDA",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1256"
+    }
+  ]
+}

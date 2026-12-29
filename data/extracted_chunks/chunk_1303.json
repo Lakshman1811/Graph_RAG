@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Farmer and leader in the Navajo grassroots food movement, dedicated to traditional farming and culture.",
+      "name": "ROSE MARIE WILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "A garden pest known to affect squash and melons.",
+      "name": "SQUASH BUGS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Crop planted near squash, noted to be affected by squash bugs.",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Crop affected by squash bugs when planted too close to squash.",
+      "name": "MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Agricultural pest targeted using burning manure.",
+      "name": "GRASSHOPPERS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Natural fertilizer used to smoke out grasshoppers.",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Location of Rose Marie Williams's farm stand where traditional foods are sold.",
+      "name": "TUBA CITY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Livestock raised by Williams, typically presold for ceremonial purposes.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Staple food and ceremonial crop used by the Navajo people.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Cultural and political entity where Williams conducts workshops and consulting at chapter houses.",
+      "name": "NAVAJO NATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Community where Williams teaches farming at K-12 schools.",
+      "name": "HOPI",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1303"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Squash bugs move from squash plants to melons, stealing their flavor.",
+      "source": "SQUASH",
+      "target": "SQUASH BUGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Squash bugs affect melons when planted near squash.",
+      "source": "SQUASH BUGS",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Manure is burned in metal cans to eradicate grasshoppers.",
+      "source": "MANURE",
+      "target": "GRASSHOPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Rose Marie Williams runs a farm stand in Tuba City.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "TUBA CITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Rose Marie Williams raises sheep which are presold for ceremonies.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Rose Marie Williams utilizes corn as food and for ceremonial purposes.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Rose Marie Williams conducts workshops and consulting across the Navajo Nation.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "NAVAJO NATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    },
+    {
+      "description": "Rose Marie Williams teaches farming at Hopi and Navajo schools.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "HOPI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1303"
+    }
+  ]
+}

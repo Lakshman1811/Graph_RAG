@@ -1,0 +1,171 @@
+{
+  "entities": [
+    {
+      "name": "CATTLE",
+      "type": "CROP/ANIMAL taxon context/Livestock category (Livestock technically, but often categorized under animal production or livestock in agri schema. Let us use LIVESTOCK or CROP-equivalent category like LIVESTOCK / ANIMAL.) Wait, let us use LIVESTOCK or ANIMAL. Let us use LIVESTOCK as type or CROP depending on schema allowances. The prompt says 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE, etc.' Let us use LIVESTOCK or ANIMAL or CONCEPT. Let's use ANIMAL or LIVESTOCK or CONCEPT. Let's use LIVESTOCK for animal entities like cattle and hogs.) Let's use LIVESTOCK type for cattle and hogs, or CONCEPT. Let's use LIVESTOCK as a valid string value for type.",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Farm animals raised for meat or dairy, specifically mentioned in the context of feeding, housing, and manure spreading.",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Feed supplement used to speed up processes or feed animals.",
+      "name": "CATTLE CUBES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "A crop mentioned as a feed source for animals.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Farm equipment and infrastructure that require maintenance to lower costs and avoid replacement.",
+      "name": "BUILDINGS AND MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Farm animals including cattle and hogs that benefit from better treatment, health care, and stress-free environments.",
+      "name": "LIVESTOCK",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "System used to provide water to livestock, including ponds, submersible pumps, and plastic pipes.",
+      "name": "WATER SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Swine raised on the farm, mentioned in the context of hauling water to water tanks.",
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Organic component of soil that helps absorb rain and prevent runoff and erosion.",
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "The ability of soil to support plant growth, improved by composting, animal manures, and green manures.",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Process of decomposing organic material to improve soil fertility on large or small scales.",
+      "name": "COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Animal waste used to improve soil fertility, which can be spread naturally by pasturing animals or mechanically via manure spreaders.",
+      "name": "ANIMAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Crops grown specifically to be incorporated back into the soil to improve fertility as a cover crop.",
+      "name": "GREEN MANURES",
+      "type": "CROP",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Machinery used to spread piles of manure across fields, requiring fuel and labor.",
+      "name": "MANURE SPREADER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Method of letting animals graze on pastures so they naturally spread manure across the field.",
+      "name": "PASTURE GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Winter feed option that requires time, money, equipment, and daily hauling.",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4335"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cattle cubes are fed to livestock to speed along processes.",
+      "source": "CATTLE CUBES",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Corn is used as feed to speed along processes for livestock.",
+      "source": "CORN",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Water systems provide essential water to livestock on the farm.",
+      "source": "WATER SYSTEM",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Higher levels of organic matter allow soil to absorb more inches of rain per hour and prevent runoff.",
+      "source": "ORGANIC MATTER",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Composting is one of the processes used to improve and help soil fertility.",
+      "source": "COMPOSTING",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Animal manures improve and help maintain soil fertility.",
+      "source": "ANIMAL MANURES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Green manures used for cover crops improve soil fertility.",
+      "source": "GREEN MANURES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "A manure spreader is expensive machinery used to spread animal manures.",
+      "source": "MANURE SPREADER",
+      "target": "ANIMAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Pasture grazing allows animals to naturally spread animal manures across the field.",
+      "source": "PASTURE GRAZING",
+      "target": "ANIMAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    },
+    {
+      "description": "Putting up and hauling hay requires time, money, and equipment for winter forage.",
+      "source": "HAY",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4335"
+    }
+  ]
+}

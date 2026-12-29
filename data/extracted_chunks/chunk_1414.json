@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Person interviewed or quoted discussing local meats, chefs, and restaurant purchasing cooperatives",
+      "name": "MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Manager of the Farm to Table D.C. restaurant purchasing cooperative",
+      "name": "OREN MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Restaurant purchasing cooperative in Washington, D.C. managed by Oren Molovinsky",
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Capital city where the Farm to Table D.C. cooperative operates",
+      "name": "WASHINGTON, D.C.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Food industry professionals who value unique qualities in local meats and possess significant buying power",
+      "name": "CHEFS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Consumers of upscale dishes who perceive higher quality in meat associated with specific farms",
+      "name": "DINERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Agricultural producers who sell meat and benefit from selling whole animals",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Intermediaries in the food supply chain who provide products to restaurants",
+      "name": "PURVEYORS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Facility where animals are processed into meat products",
+      "name": "SLAUGHTERHOUSE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1414"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Oren Molovinsky manages the Farm to Table D.C. restaurant purchasing cooperative",
+      "source": "OREN MOLOVINSKY",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "The Farm to Table D.C. cooperative is located in Washington, D.C.",
+      "source": "FARM TO TABLE D.C.",
+      "target": "WASHINGTON, D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Molovinsky discusses how to appeal to chefs through local meats and whole-animal purchasing",
+      "source": "MOLOVINSKY",
+      "target": "CHEFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Chefs have immense buying power to change the food industry and influence purveyors",
+      "source": "CHEFS",
+      "target": "PURVEYORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Restaurants and cooperatives buy whole animals from farmers to ensure a viable market",
+      "source": "FARM TO TABLE D.C.",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Farmers schedule appointments with a slaughterhouse to ensure their animals are processed",
+      "source": "FARMERS",
+      "target": "SLAUGHTERHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1414"
+    },
+    {
+      "description": "Diners buy and consume dishes featuring locally raised meats from specific farms",
+      "source": "DINERS",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1414"
+    }
+  ]
+}

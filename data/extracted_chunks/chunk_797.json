@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPOfInterestInPasturesAndGrasslandsAndTheirVulnerabilityToWeatherConditionsAndDroughts.DescribeTheSignificanceOfRestPeriodsAndRationalGrazing.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGYOrManagementPracticeUsedToSpareGrassAndAllowItToWithstandUnfavourableAtmosphericConditionsAndDrought.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "TRANSHUMANCE",
+      "type": "TECHNOLOGYOrRotationSystemPracticedInHotDryRegionsWhereHerdsMoveFromPlainGrasslandsToMountainPasturesToProvideNecessaryRestPeriods.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "DROUGHT",
+      "type": "CONCEPTOrEnvironmentalConditionThatNegativelyAffectsGrasslandProductionAndStrengthensTheNeedForProperRestPeriods.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "LADY EVE BALFOUR",
+      "type": "PERSONWhoVisitedTheTexasResearchFoundationAndObservedEffortsToReEstablishPermanentPastures.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "TEXAS RESEARCH FOUNDATION",
+      "type": "ORGANIZATIONLocatedNearDallasInTexasInvolvedInReEstablishingPermanentPasturesOnBareSoils.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "RENNER",
+      "type": "LOCATIONNearDallasInTexasWhereTheTexasResearchFoundationIsLocated.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "DALLAS",
+      "type": "LOCATIONInTexasMentionedInTheContextOfVisitingTheTexasResearchFoundation.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "TEXAS",
+      "type": "LOCATIONWhereTranspiredObservationsOfPastureRestorationAndAgronomistEfforts.",
+      "source_chunk": "chunk_797"
+    },
+    {
+      "name": "SOUTHERN FRANCE",
+      "type": "LOCATIONKnownForHotDryRegionsWhereHerdsPractisedTranshumanceAsALargeScaleRotation.",
+      "source_chunk": "chunk_797"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_797"
+    },
+    {
+      "source": "TRANSHUMANCE",
+      "target": "SOUTHERN FRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_797"
+    },
+    {
+      "source": "LADY EVE BALFOUR",
+      "target": "TEXAS RESEARCH FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_797"
+    },
+    {
+      "source": "TEXAS RESEARCH FOUNDATION",
+      "target": "RENNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_797"
+    },
+    {
+      "source": "RENNER",
+      "target": "DALLAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_797"
+    },
+    {
+      "source": "DALLAS",
+      "target": "TEXAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_797"
+    },
+    {
+      "source": "DROUGHT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_797"
+    }
+  ]
+}

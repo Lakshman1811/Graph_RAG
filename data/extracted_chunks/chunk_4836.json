@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Enclosures used for rotational grazing of livestock",
+      "name": "PADDOCKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Equipment used for dividing pastures and controlling animal movement",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Method of managing livestock movement across pastures for optimal growth",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Livestock group managed together on pastures",
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Feeding livestock indoors during winter or low production periods",
+      "name": "STALL FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Conservation fodder harvested from grasslands",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Fermented high-moisture fodder stored for winter feed",
+      "name": "SILAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Farming systems focused primarily on grassland management",
+      "name": "GRASSLAND FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Plant species used in temporary swards within crop rotations",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Arable land used for growing crops and temporary pastures",
+      "name": "TILLAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4836"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing requires determining the stay of each herd and organizing electric fencing and paddocks.",
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Grassland farming operations harvest winter feed such as hay and silage from their swards.",
+      "source": "GRASSLAND FARMING",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Grassland farming operations harvest silage alongside hay for winter feed.",
+      "source": "GRASSLAND FARMING",
+      "target": "SILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4836"
+    },
+    {
+      "description": "Farms with a large proportion of tillage include temporary swards of legumes in their rotation.",
+      "source": "TILLAGE",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4836"
+    }
+  ]
+}

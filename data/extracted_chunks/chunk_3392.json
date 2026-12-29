@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Agricultural practices involving alternating different crops on the same land to restore soil health",
+      "name": "ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Agricultural system growing multiple crops together",
+      "name": "MIXED CROPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Agricultural practice of leaving land unplanted to recover fertility",
+      "name": "FALLOWING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Plant-based refuse generated from agricultural or related activities",
+      "name": "VEGETABLE WASTES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Excreta and organic refuse from humans and domestic animals",
+      "name": "ANIMAL WASTES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Chemical element and essential mineral for plant growth extracted from the subsoil",
+      "name": "PHOSPHATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Essential mineral nutrient for plants",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Organic matter in the soil formed by decomposed plant and animal material",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Geographical region referenced regarding soil fertility maintenance studies",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Natural ecological barrier that previously covered most agricultural fields",
+      "name": "FOREST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3392"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rotation and mixed crops are systems designed to restore vegetable growth variety and soil fertility",
+      "source": "ROTATION",
+      "target": "MIXED CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Fallowing is considered a part of the rotation principle used in agriculture",
+      "source": "FALLOWING",
+      "target": "ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Trees and undergrowth in forests accumulate essential stores of humus",
+      "source": "FOREST",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Forest roots break up the subsoil and search for minerals like phosphates and potash",
+      "source": "FOREST",
+      "target": "PHOSPHATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3392"
+    },
+    {
+      "description": "Forest roots extract minerals like potash from the subsoil",
+      "source": "FOREST",
+      "target": "POTASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3392"
+    }
+  ]
+}

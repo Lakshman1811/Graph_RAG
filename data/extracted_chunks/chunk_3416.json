@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "COMPOST",
+      "type": "CROP_INPUT",
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "name": "ANIMAL ACTIVATOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "name": "SOIL",
+      "type": "SUBSTANCE",
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "name": "MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "name": "MR. WAD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "name": "INDORE PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "name": "THE WASTE PRODUCTS OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3416"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ANIMAL ACTIVATOR",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "source": "SOIL",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3416"
+    },
+    {
+      "source": "INDORE PROCESS",
+      "target": "THE WASTE PRODUCTS OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3416"
+    }
+  ]
+}

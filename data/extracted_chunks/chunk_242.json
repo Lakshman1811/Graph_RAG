@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "name": "CHUCK",
+      "type": "PERSON\", \"description\": \"A farmer who transitioned from a magazine career to full-time emu farming and niche product marketing",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "EMU",
+      "type": "CROP\", \"description\": \"Livestock bred and slaughtered for meat, oil, carved eggs, and other products",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "EMU MEAT STICKS",
+      "type": "CONCEPT\", \"description\": \"Value-added meat product derived from emus\"",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "EMU SAUSAGE",
+      "type": "CONCEPT\", \"description\": \"Value-added processed meat product from emus",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "EMU OIL",
+      "type": "CONCEPT\", \"description\": \"Value-added oil product extracted from emus, used in items like pain rubs",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "CARVED EGGS",
+      "type": "CONCEPT\", \"description\": \"Decorative value-added product made from emu eggs",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "ADD-ON VALUE",
+      "type": "CONCEPT\", \"description\": \"The agricultural principle of processing raw commodities to create new, higher-value products to increase income and profit",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "BERRIES",
+      "type": "CROP\", \"description\": \"Raw agricultural fruit commodity that can be processed into jams and jellies",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "JAMS AND JELLIES",
+      "type": "CONCEPT\", \"description\": \"Value-added fruit products processed from berries for year-round sale",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "HOGS",
+      "type": "CROP\", \"description\": \"Livestock sold as a raw commodity or processed into sausage\"",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "ELK",
+      "type": "CROP\", \"description\": \"Add-on value animal utilized for velvet, craft projects, meat, and hides\"",
+      "source_chunk": "chunk_242"
+    },
+    {
+      "name": "RATITES",
+      "type": "CROP\", \"description\": \"Group of large flightless birds including emus used for meat, oil, carved eggs, leather, and feathers\"",
+      "source_chunk": "chunk_242"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CHUCK",
+      "target": "EMU",
+      "weight": 1.0,
+      "source_chunk": "chunk_242"
+    },
+    {
+      "source": "CHUCK",
+      "target": "EMU MEAT STICKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_242"
+    },
+    {
+      "source": "CHUCK",
+      "target": "EMU SAUSAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_242"
+    },
+    {
+      "source": "CHUCK",
+      "target": "EMU OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_242"
+    },
+    {
+      "source": "CHUCK",
+      "target": "CARVED EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_242"
+    },
+    {
+      "source": "BERRIES",
+      "target": "JAMS AND JELLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_242"
+    }
+  ]
+}

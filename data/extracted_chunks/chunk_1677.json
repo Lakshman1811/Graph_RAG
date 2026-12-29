@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "UNITED STATES",
+      "type": "ORGANIZATION/LOCATIONিয়াN/COUNTRY-GROUP-MEMBER-OR-SIMILAR or ORGANIZATION/COUNTRY or similar, let us use ORGANIZATION/LOCATION as context applies global politics or similar standard. Let us use ORGANIZATION or COUNTRY -> ORGANIZATION or LOCATION, let us stick to LOCATION for countries to be safe or ORGANIZATION. Let's use LOCATION for countries like UNITED STATES and USSR to be clear, or CONCEPT. Let's use COUNTRY as a common custom or ORGANIZATION/LOCATION. Let's use ORGANIZATION for nations in global politics or LOCATION. Let's use ORGANIZATION for geopolitical actors like UNITED STATES and USSR, or LOCATION. Let's use ORGANIZATION for UNITED STATES and USSR since they are geopolitical blocks/powers in global politics. Wait, let's use LOCATION/ORGANIZATION. Let's use ORGANIZATION for United States and USSR as global political powers, or just ORGANIZATION.",
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "name": "USSR",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "name": "BRANDT REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "name": "BRUNDTLAND REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "name": "NORTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "name": "SOUTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1677"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "UNITED STATES",
+      "target": "USSR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "source": "BRANDT REPORT",
+      "target": "NORTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "source": "BRANDT REPORT",
+      "target": "SOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "source": "BRUNDTLAND REPORT",
+      "target": "NORTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1677"
+    },
+    {
+      "source": "BRUNDTLAND REPORT",
+      "target": "SOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1677"
+    }
+  ]
+}

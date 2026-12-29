@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "PHEROMONES",
+      "type": "CHEMICAL WORKER INSECT SECRETIONS AND ODORS IN BEE COLONIES",
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "name": "BEE COLONY",
+      "type": "ORGANIZATION SOCIAL INSECT GROUP",
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "name": "QUEEN BEE",
+      "type": "PERSON CENTRAL BREEDING INSECT LEADER IN HIVE",
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "name": "BROOD",
+      "type": "CROP DEVELOPING INSECT STAGES OR LARVAE",
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "ORGANIZATION OR INDIVIDUAL CAST IN BEE COLONY",
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "name": "FLOWERS",
+      "type": "CROP PLANTS PROVIDING NECTAR",
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "name": "FORAGING",
+      "type": "CONCEPT SEARCH AND COLLECTION OF NECTAR AND RESOURCES",
+      "source_chunk": "chunk_2854"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "QUEEN BEE",
+      "target": "PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "source": "BROOD",
+      "target": "PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "source": "BEE COLONY",
+      "target": "PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "source": "BEE COLONY",
+      "target": "FORAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2854"
+    },
+    {
+      "source": "FLOWERS",
+      "target": "FORAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2854"
+    }
+  ]
+}

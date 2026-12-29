@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "NUC",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "The permanent structure housing the honeybee colony",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "The insects that make up the colony and are transferred from the nuc to the hive",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "The female leader of the honeybee colony",
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "The person managing and caring for the honeybee colonies",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "A standard quantity of bees packaged for transport and starting a new colony",
+      "name": "3-POUND PACKAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2885"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The nuc is moved and transferred into its permanent hive by the beekeeper",
+      "source": "NUC",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "The frames from the nuc containing bees are transferred into the hive",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "The queen is installed or transferred along with the bees into the hive",
+      "source": "QUEEN",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2885"
+    },
+    {
+      "description": "The beekeeper manages the initial setup, monitoring, and transfer of the bees and hive",
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2885"
+    }
+  ]
+}

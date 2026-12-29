@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Insects that live in colonies, maintain hives, and undergo population cycles influenced by climate and seasons",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2845"
+    },
+    {
+      "description": "Geographical region covering much of the continent where a specific population cycle of bee colonies is observed",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2845"
+    },
+    {
+      "description": "The annual variation in the number of individuals within a bee colony",
+      "name": "ANNUAL POPULATION CYCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2845"
+    },
+    {
+      "description": "The process of raising young bees, which begins in mid- or early winter",
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2845"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "North America is the region where the described population cycle of bee colonies typically occurs",
+      "source": "NORTH AMERICA",
+      "target": "ANNUAL POPULATION CYCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2845"
+    },
+    {
+      "description": "Bees undergo an annual population cycle that reflects their hive activity and environmental conditions",
+      "source": "BEES",
+      "target": "ANNUAL POPULATION CYCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2845"
+    },
+    {
+      "description": "Brood rearing is a key activity undertaken by bees that directly influences the colony population",
+      "source": "BEES",
+      "target": "BROOD REARING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2845"
+    }
+  ]
+}

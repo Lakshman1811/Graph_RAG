@@ -1,0 +1,138 @@
+{
+  "entities": [
+    {
+      "name": "RYE",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "A cover crop used to soak up excess nitrogen in the soil.",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "A cover crop effective at hanging onto phosphorus in the soil.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Nutrient absorbed by rye from the soil.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Nutrient held by hairy vetch in the soil.",
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Crops turned under to release nutrients into the soil.",
+      "name": "GREEN MANURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Grain crop planted after green manure crops are turned under.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Protected areas that modify weather effects like wind, frost, and temperature.",
+      "name": "MICROCLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Tool used to test soil temperatures daily.",
+      "name": "SOIL THERMOMETER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Plant used as a bio-indicator for temperature and weather stages.",
+      "name": "LILAC",
+      "type": "CROP",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Barrier used to control large microclimates and protect from wind.",
+      "name": "WINDBREAK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Material used to protect the ground, hold water, and reduce weeds, breaking down into organic matter.",
+      "name": "STRAW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Material used to protect the ground, though prone to breaking down into a mess.",
+      "name": "PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Bed elevated above ground level to keep plants safe from settling cold air.",
+      "name": "RAISED BED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4360"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rye sops up excess nitrogen in the soil.",
+      "source": "RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Hairy vetch hangs onto phosphorus in the soil.",
+      "source": "HAIRY VETCH",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Green manure crops release nutrients when plowed or disked under.",
+      "source": "GREEN MANURE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Green manure crops need to be turned under before planting corn.",
+      "source": "GREEN MANURE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Lilacs enter growth stages at specific temperatures measured to aid farm success.",
+      "source": "LILAC",
+      "target": "SOIL THERMOMETER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Windbreaks start the planning of a microclimate.",
+      "source": "WINDBREAK",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4360"
+    },
+    {
+      "description": "Straw is used to protect the ground and create a warmer environment for seedlings.",
+      "source": "STRAW",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4360"
+    }
+  ]
+}

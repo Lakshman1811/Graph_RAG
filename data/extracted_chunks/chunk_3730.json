@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Small hive beetle, a significant pest that affects honey bee colonies by destroying stored honey and contaminating combs.",
+      "name": "SMALL HIVE BEETLE",
+      "type": "PEST",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Honey bee colonies that are the primary host and target of the small hive beetle infestations.",
+      "name": "HONEY BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Environmental factor that strongly affects the spread, reproduction, and development of small hive beetles.",
+      "name": "TEMPERATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Geographic location mentioned as a warm southern state where the small hive beetle is considered a significant pest.",
+      "name": "GEORGIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Geographic location mentioned as a warm southern state affected by small hive beetles.",
+      "name": "FLORIDA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Contributor and photographer associated with documentation of small hive beetles in northern latitudes.",
+      "name": "JEFFREY W. LOTZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Agency mentioned in relation to photographic documentation and pest management context.",
+      "name": "FLORIDA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Environmental factor critical for successful pupation and growth of small hive beetles.",
+      "name": "SOIL MOISTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Physical characteristic of soil that influences the ability of small hive beetle pupae to burrow.",
+      "name": "SOIL COMPACTNESS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Moth species mentioned in contrast at the end of the text.",
+      "name": "WAX MOTH",
+      "type": "PEST",
+      "source_chunk": "chunk_3730"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Small hive beetles infest honey bee colonies, destroying honey and contaminating combs with larval feces.",
+      "source": "SMALL HIVE BEETLE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Temperature acts as a major limiting and driving factor for the reproduction, development, and spread of small hive beetles.",
+      "source": "TEMPERATURE",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Georgia is a warm southern state where small hive beetles are a significant pest.",
+      "source": "GEORGIA",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Florida is a warm southern state where small hive beetles are a significant pest.",
+      "source": "FLORIDA",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Jeffrey W. Lotz provided photo documentation associated with the Florida Department of Agriculture and Consumer Services.",
+      "source": "JEFFREY W. LOTZ",
+      "target": "FLORIDA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Soil moisture levels are critical environmental factors required for small hive beetles to pupate successfully.",
+      "source": "SOIL MOISTURE",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3730"
+    },
+    {
+      "description": "Soil compactness affects the ability of small hive beetle pupae to burrow into the ground.",
+      "source": "SOIL COMPACTNESS",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3730"
+    }
+  ]
+}

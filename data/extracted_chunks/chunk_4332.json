@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "name": "PROFITABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "name": "DEBT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "name": "LIVESTOCK SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "name": "CROPPING SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "name": "FEEDLOTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4332"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM",
+      "target": "PROFITABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "source": "FARM",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "source": "FARM",
+      "target": "DEBT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "source": "SUSTAINABILITY",
+      "target": "LIVESTOCK SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "source": "SUSTAINABILITY",
+      "target": "CROPPING SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4332"
+    },
+    {
+      "source": "SUSTAINABILITY",
+      "target": "FEEDLOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4332"
+    }
+  ]
+}

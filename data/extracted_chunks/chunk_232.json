@@ -1,0 +1,160 @@
+{
+  "entities": [
+    {
+      "description": "80-acre farming operation utilizing ruminants, poultry, and hogs with low inputs.",
+      "name": "FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Breed of hair sheep raised for farm conditions, excellent at converting grass into profits.",
+      "name": "KATAHDIN HAIR SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Monogastric farm animals raised alongside poultry, less efficient at converting pasture compared to ruminants.",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Monogastric farm animals raised for feed and direct sales.",
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Crop grown as feed for sausage hogs and poultry.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Japanese farmer famous for his natural farming methods and books like One Straw Revolution.",
+      "name": "MASANOBU FUKUOKA",
+      "type": "PERSON",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Fukuoka's book describing natural farming methods.",
+      "name": "ONE STRAW REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Fukuoka's book on natural farming.",
+      "name": "NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Crop grown by Masanobu Fukuoka on his d-acre field.",
+      "name": "RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Crop grown alongside rice by Masanobu Fukuoka.",
+      "name": "WINTER GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Perfection in farming, the farming of Nature following Buddhist philosophy.",
+      "name": "MAHAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "A category of natural farming defined by Masanobu Fukuoka.",
+      "name": "HINAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP_OR_LIVESTOCK_ANIMAL_CONCEPT_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIMAL_LIVESTOCK_ANIVALS",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_232"
+    },
+    {
+      "name": "NATURAL FARMING BOOKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_232"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The farm raises Katahdin Hair sheep as a primary efficient livestock.",
+      "source": "FARM",
+      "target": "KATAHDIN HAIR SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "The farm raises hogs, which are fed with open-pollinated corn.",
+      "source": "FARM",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "The farm grows corn to be used as feed for sausage hogs and poultry.",
+      "source": "CORN",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Masanobu Fukuoka authored the book One Straw Revolution.",
+      "source": "MASANOBU FUKUOKA",
+      "target": "ONE STRAW REVOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Masanobu Fukuoka authored the book Natural Farming.",
+      "source": "MASANOBU FUKUOKA",
+      "target": "NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Masanobu Fukuoka grows rice on his field using natural farming methods.",
+      "source": "MASANOBU FUKUOKA",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Masanobu Fukuoka grows winter grain on his field without inputs.",
+      "source": "MASANOBU FUKUOKA",
+      "target": "WINTER GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "description": "Mahayana natural farming is a foundational concept described by Masanobu Fukuoka.",
+      "source": "MASANOBU FUKUOKA",
+      "target": "MAHAYANA NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    },
+    {
+      "source": "MASANOBU FUKUOKA",
+      "target": "NATURAL FARMING BOOKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_232"
+    }
+  ]
+}

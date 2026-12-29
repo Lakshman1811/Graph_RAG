@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "A method of managing pastures involving scheduled rotations and periods of stay and rest.",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Fences used temporarily or provisionally to divide pastures and test management plans.",
+      "name": "PROVISIONAL FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Technology used for its cheapness and flexibility to create divisions in pastures at a limited cost.",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Permanent fencing used for the outside periphery of pastures.",
+      "name": "FIXED FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Livestock, such as dairy cows, managed on pasture systems.",
+      "name": "GRAZING STOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Crops grown in fields that need to be protected from straying livestock.",
+      "name": "GRAIN CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Trees planted in certain paddocks affecting the productive capacity of the land.",
+      "name": "APPLE-TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Enclosed areas of pasture used in rotation for grazing stock.",
+      "name": "PADDOCKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4907"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Electric fencing aids and develops the practice of rational grazing.",
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Graziers often install fixed fences after a few years of using electric fencing for rational grazing.",
+      "source": "FIXED FENCES",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Electric fencing is recommended for interior paddock divisions rather than outside perimeters.",
+      "source": "ELECTRIC FENCE",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Apple-trees planted within paddocks alter the productive capacity compared to bare paddocks.",
+      "source": "APPLE-TREES",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Grazing stock use the paddocks during the grazing rotation.",
+      "source": "GRAZING STOCK",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4907"
+    },
+    {
+      "description": "Grazing stock must be prevented from getting into grain crops belonging to a neighbour.",
+      "source": "GRAZING STOCK",
+      "target": "GRAIN CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4907"
+    }
+  ]
+}

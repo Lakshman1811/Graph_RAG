@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Large farm animals raised for meat or other products, requiring specific management such as behavioral control and manure handling",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1821"
+    },
+    {
+      "description": "Farm animals requiring specialized skills like shearing, tagging, docking, and flushing",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1821"
+    },
+    {
+      "description": "Beef cattle raised in farming enterprises requiring specific labor hours per head",
+      "name": "BEEF CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1821"
+    },
+    {
+      "description": "The workforce available on the farm, including the farmer and family members, measured in work hours",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1821"
+    },
+    {
+      "description": "Labor provided by family members utilizing individual skills to benefit the farm enterprise",
+      "name": "FAMILY LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1821"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sheep farming requires specific skills and labor hours, such as 4 hours per ewe as listed in labor charts",
+      "source": "LABOR",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1821"
+    },
+    {
+      "description": "Beef cattle enterprises require an assessed amount of labor, specifically 7 hours per cow according to labor charts",
+      "source": "LABOR",
+      "target": "BEEF CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1821"
+    },
+    {
+      "description": "Family labor utilizes the skills of family members to manage farm tasks and livestock enterprises",
+      "source": "FAMILY LABOR",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1821"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "name": "SUSTAINABLE FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "BALANCED FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1950"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BALANCED FARMING",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "source": "BALANCED FARMING",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "source": "LIVESTOCK",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1950"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1950"
+    }
+  ]
+}

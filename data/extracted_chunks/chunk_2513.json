@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "An influential agronomist and author known for his work on rotational grazing and permanent grassland management.",
+      "name": "ANDRÉ VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "The author of the foreword and a professor at the University of Durham who comments on André Voisin's work.",
+      "name": "M. MCG. COOPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "An academic institution where M. McG. Cooper is affiliated.",
+      "name": "UNIVERSITY OF DURHAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "Established pastures that have not been recently replanted, noted for high productivity under Voisin's management.",
+      "name": "PERMANENT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "Short-term pastures used in crop rotation systems.",
+      "name": "LEY FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "A nitrogen-fixing legume plant mentioned in the table of contents.",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "Fertilizers containing phosphorus and potassium applied to pastures.",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "The publisher of the edition containing these conservation classics.",
+      "name": "ISLAND PRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2513"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "M. McG. Cooper authored the foreword discussing and evaluating the agricultural practices and ideas of André Voisin.",
+      "source": "M. MCG. COOPER",
+      "target": "ANDRÉ VOISIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "M. McG. Cooper is affiliated with the University of Durham.",
+      "source": "M. MCG. COOPER",
+      "target": "UNIVERSITY OF DURHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "André Voisin achieved exceptionally high levels of pasture production from permanent grass rather than young leys.",
+      "source": "ANDRÉ VOISIN",
+      "target": "PERMANENT GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2513"
+    },
+    {
+      "description": "M. McG. Cooper compares ley farming practices with André Voisin's success using permanent grass and surface improvement.",
+      "source": "M. MCG. COOPER",
+      "target": "LEY FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2513"
+    }
+  ]
+}

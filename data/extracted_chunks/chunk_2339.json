@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON\", \"description\": \"A beekeeper who persisted with interstate honey shipments, experimenting with various railcars and methods to transport colonies.",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "N.E.",
+      "type": "PERSON\", \"description\": \"A meticulous beekeeper and businessman who viewed beekeeping as a commercial industry and wrote a company manual on detailed management.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "FLORENCE",
+      "type": "PERSON\", \"description\": \"John Miller's great-aunt who described N.E. as an extremist with a galloping personality.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "RITA MILLER",
+      "type": "PERSON\", \"description\": \"Author of Sweet Journey who wrote about N.E. and his habits.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "HENRY FORD",
+      "type": "PERSON\", \"description\": \"A business baron of the era of scientific management.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "JOHN D. ROCKEFELLER",
+      "type": "PERSON\", \"description\": \"A business baron of the era of scientific management.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP\", \"description\": \"Insects managed in hives for honey production and transported via interstate rail shipments.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP\", \"description\": \"The agricultural product gathered by bees and managed as a business commodity.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "MOJAVE DESERT",
+      "type": "LOCATION\", \"description\": \"A desert region where summer train travel posed risks of engine breakdowns and melting beeswax.\"y",
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "name": "SCIENTIFIC MANAGEMENT",
+      "type": "CONCEPT\", \"description\": \"The era's management philosophy focused on meticulous procedures, adopted by commercial beekeepers like N.E.\"y",
+      "source_chunk": "chunk_2339"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHN MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "source": "N.E.",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "source": "FLORENCE",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "source": "FLORENCE",
+      "target": "N.E.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2339"
+    },
+    {
+      "source": "RITA MILLER",
+      "target": "N.E.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2339"
+    }
+  ]
+}

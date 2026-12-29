@@ -1,0 +1,205 @@
+{
+  "entities": [
+    {
+      "description": "Cost category associated with temperature control in agricultural production",
+      "name": "TEMPERATURE MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Expenses related to gathering mature crops",
+      "name": "HARVESTING COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Cost category associated with handling crops after harvest",
+      "name": "POSTHARVEST COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Sorting and evaluating produce quality",
+      "name": "GRADING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Expenses associated with promoting and selling agricultural products",
+      "name": "MARKETING COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Sum of all expenses incurred during agricultural production",
+      "name": "TOTAL PRODUCTION COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Constant expenses that do not change with production volume",
+      "name": "TOTAL FIXED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Laboratory service used to analyze soil properties",
+      "name": "UNIVERSITY SOIL-TESTING LABORATORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Process of analyzing soil composition and nutrient levels",
+      "name": "SOIL TEST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Primary mechanical manipulation of soil, including crop residue removal",
+      "name": "MAJOR TILLAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Organic matter added to soil, requiring prior pH and soluble salt testing",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Raised soil structure used for growing crops, typically 6-10 inches high",
+      "name": "RAISED BED FORMATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Embossed plastic film used to cover soil beds",
+      "name": "PLASTIC MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Irrigation equipment featuring built-in drippers for precise water delivery",
+      "name": "IRRIGATION DRIP TAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Young plants used for crop establishment, ideally 5-6 weeks old",
+      "name": "TRANSPLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Soluble fertilizer applied at planting, such as formulations 20-20-20 or 9-45-15",
+      "name": "STARTER SOLUTION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Chemical agent for weed control, noted as unnecessary inside high tunnels",
+      "name": "HERBICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Chemical agent used to control insect pests",
+      "name": "INSECTICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Chemical agent used to prevent or control fungal diseases",
+      "name": "FUNGICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Protected growing structure used for intensive crop production",
+      "name": "HIGH TUNNEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Popular vegetable crop cultivated within high tunnels",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Vegetable crop that can follow tomatoes in existing plastic mulch",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Protective covering used over crops, noted as reusable",
+      "name": "ROW COVERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Supporting structures used with wire hoops in crop production",
+      "name": "STAKES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Curved wire supports used in conjunction with row covers or tunnels",
+      "name": "WIRE HOOPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3073"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Soil tests should be conducted by contacting a local university soil-testing laboratory",
+      "source": "SOIL TEST",
+      "target": "UNIVERSITY SOIL-TESTING LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Compost must be tested for pH and soluble salts before use",
+      "source": "COMPOST",
+      "target": "SOIL TEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Starter solution utilizes soluble fertilizers such as specific formulations",
+      "source": "STARTER SOLUTION",
+      "target": "STARTER SOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Herbicides are noted as not needed within the high tunnel during tomato production",
+      "source": "HERBICIDE",
+      "target": "HIGH TUNNEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Tomatoes are grown inside high tunnels requiring specific twine and pruning practices",
+      "source": "TOMATOES",
+      "target": "HIGH TUNNEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Peppers can be planted in existing plastic mulch following a tomato crop",
+      "source": "PEPPERS",
+      "target": "PLASTIC MULCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3073"
+    },
+    {
+      "description": "Wire hoops are used to support structures and rows in crop management",
+      "source": "WIRE HOOPS",
+      "target": "ROW COVERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3073"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "name": "TEMPERATURE LOG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "COLD CHAIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "PACKAGING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "MEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "BUYING CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "ELLS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "name": "JOEL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4167"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TEMPERATURE LOG",
+      "target": "COLD CHAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "SALATIN",
+      "target": "PACKAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "PETRILLI",
+      "target": "PACKAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "CHIPOTLE",
+      "target": "PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "CHIPOTLE",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    },
+    {
+      "source": "ELLS",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4167"
+    }
+  ]
+}

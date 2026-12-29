@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2727"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2727"
+    },
+    {
+      "name": "FIXED FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2727"
+    },
+    {
+      "name": "APPLE-TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_2727"
+    },
+    {
+      "name": "GRAIN CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2727"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2727"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2727"
+    },
+    {
+      "source": "FIXED FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2727"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2727"
+    }
+  ]
+}

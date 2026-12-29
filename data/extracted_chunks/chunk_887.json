@@ -1,0 +1,130 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Livestock that feeds on grass, whose health is endangered by poor nutritional balance",
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Nutrient applied to pastures that can cause excessive levels in very young grass",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Organic compounds rich in nitrogen found in grass",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "name": "CARBOHYDRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Dietary fiber component in grass essential for proper rumination",
+      "name": "FIBRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "name": "M. LATTEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Belgian government body associated with veterinary inspection",
+      "name": "BELGIAN MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Stomach compartment of ruminants where microbial fermentation takes place",
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "name": "MICRO-ORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Alkaline measure of acidity or basicity in the rumen contents",
+      "name": "PH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_887"
+    },
+    {
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_887"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Erroneous grazing systems fail to satisfy the requirements of the cow and endanger its health",
+      "source": "GRASS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "The Hohenheim system utilizes paddocks of very young grass saturated with nitrogen",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Very young grass contains excessive nitrogen relative to carbohydrates",
+      "source": "NITROGEN",
+      "target": "CARBOHYDRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "M. Latteur explained the cause of grass tetany based on excess ammonia and poor rumen conditions",
+      "source": "M. LATTEUR",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Excess ammonia from nitrogen dressings leads to alkaline pH and poor flora in the rumen",
+      "source": "AMMONIA",
+      "target": "RUMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_887"
+    },
+    {
+      "description": "Micro-organisms in the rumen cannot multiply sufficiently to cope with sudden nitrogen enrichment",
+      "source": "MICRO-ORGANISMS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_887"
+    }
+  ]
+}

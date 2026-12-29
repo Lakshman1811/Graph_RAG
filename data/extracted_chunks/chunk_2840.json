@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Insects known for learning capabilities, pheromone use, and complex hive behavior",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Chemical substances used by bees to govern their lives and communicate",
+      "name": "PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Human caretakers who manage and inspect bee hives",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "The structure where bees live and store food",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Female worker bees that make up the primary focus of daily life in the hive",
+      "name": "WORKER BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Male bees whose role is critical in the overall scheme of the hive",
+      "name": "DRONE",
+      "type": "CROP",
+      "source_chunk": "chunk_2840"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees lives are governed by pheromones or odors",
+      "source": "BEES",
+      "target": "PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Beekeepers visit and manage hives and interact with bees",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Beekeepers interact with bees through handling and attitude",
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Worker bees represent the primary active life within the hive",
+      "source": "WORKER BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2840"
+    },
+    {
+      "description": "Drones are part of the population inhabiting the hive alongside workers",
+      "source": "DRONE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2840"
+    }
+  ]
+}

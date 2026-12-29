@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4885"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4885"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4885"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_4885"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HOHENHEIM SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4885"
+    },
+    {
+      "source": "RATIONED GRAZING",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4885"
+    }
+  ]
+}

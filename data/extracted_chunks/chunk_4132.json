@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Unique grain native to the northern lakes of North America, central to the Anishinabeg culture and threatened by genetic engineering and misrepresentation",
+      "name": "NATIVE WILD RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Indigenous people for whom native wild rice is central to past and future survival",
+      "name": "ANISHINABEGS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Organization that includes representation from various sectors to help think through viable policy options",
+      "name": "GENETIC POLICY ALLIANCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Historical era that constructed a food system increasingly dependent on nonrenewable energy resources",
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Agricultural revolution that contributed to the food system's dependence on nonrenewable energy",
+      "name": "GREEN REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Nonrenewable energy resource heavily used in fertilizers, pesticides, and transport within the modern food system",
+      "name": "PETROLEUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Nonrenewable energy resource heavily used across the modern food system",
+      "name": "NATURAL GAS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Chemical inputs used in the industrial food system dependent on petroleum and natural gas",
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Chemical inputs used in the industrial food system dependent on petroleum and natural gas",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4132"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Anishinabegs view native wild rice as central to their past and future survival.",
+      "source": "ANISHINABEGS",
+      "target": "NATIVE WILD RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Genetic Policy Alliance can be contacted to seek assistance and understand legal precedents regarding native wild rice and agricultural policies.",
+      "source": "GENETIC POLICY ALLIANCE",
+      "target": "NATIVE WILD RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "The Industrial Revolution and the Green Revolution constructed a food system dependent on petroleum and natural gas.",
+      "source": "INDUSTRIAL REVOLUTION",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "The Green Revolution contributed to the food system's reliance on nonrenewable energy resources like petroleum and natural gas.",
+      "source": "GREEN REVOLUTION",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Fertilizers utilized in the food system depend heavily on petroleum and natural gas resources.",
+      "source": "FERTILIZERS",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4132"
+    },
+    {
+      "description": "Pesticides utilized in the food system depend heavily on petroleum and natural gas resources.",
+      "source": "PESTICIDES",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4132"
+    }
+  ]
+}

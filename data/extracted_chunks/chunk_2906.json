@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "BEE CLUSTER",
+      "type": "CROP/LIVESTOCK insect group in beekeeping context representing the colony of bees during winter",
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "name": "FEEDING CANDY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2906"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE CLUSTER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "source": "BEE CLUSTER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "source": "BEE CLUSTER",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2906"
+    },
+    {
+      "source": "SUGAR SYRUP",
+      "target": "BEE CLUSTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2906"
+    }
+  ]
+}

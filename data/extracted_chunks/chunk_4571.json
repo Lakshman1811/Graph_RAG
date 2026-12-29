@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "YORKSHIRE X HAMPSHIRE",
+      "type": "CROPETIC_BREED_OR_ANIMAL_BREED_CHANGE_TO_CROP_OR_LIVESTOCK_OR_CONCEPT_OR_TECHNOLOGY_LET_S_USE_CROP_OR_LIVESTOCK_AS_LIVESTOCK_CATEGORY_IS_NOT_EXPLICIT_BUT_CROP_IS_CLOSEST_OR_CONCEPT_OR_TECHNOLOGY_WAIT_LET_S_USE_ANIMAL_CONCEPT_OR_CONCEPT_OR_ORGANISM_OR_LIVESTOCK_ACTUALLY_SCHEMA_SAYS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_SO_CONCEPT_OR_TECHNOLOGY_OR_CROP_FOR_LIVESTOCK_ACTUALLY_LIVESTOCK_CAN_BE_CROP_EQUIVALENT_OR_CONCEPT_LET_S_USE_CROP_OR_CONCEPT_LET_S_USE_CROP_FOR_LIVESTOCK_PIGS_OR_CONCEPT_OR_TECHNOLOGY_LET_S_USE_CROP_AS_PER_SCHEMA_OR_CONCEPT_AND_LIVESTOCK_IN_DESCRIPTION_WAIT_SCHEMA_DOES_NOT_HAVE_LIVESTOCK_SO_LET_S_USE_CROP_OR_CONCEPT_LET_S_USE_CROP_FOR_PIGS_AND_CHICKENS_OR_CONCEPT_OR_TECHNOLOGY_LET_S_USE_CROP_FOR_LIVESTOCK_OR_CONCEPT_LET_S_USE_CROP_BECAUSE_ANIMALS_ARE_SIMILAR_OR_CONCEPT_LET_S_USE_CONCEPT_OR_CROP_ACTUALLY_LET_S_USE_CROP_FOR_FEEDER_PIGS_AND_CHICKENS_WAIT_CROP_IS_PLANTS_NORMALLY_SO_LET_S_USE_CONCEPT_OR_CROP_LET_S_USE_CROP_OR_TECHNOLOGY_LET_S_USE_CONCEPT_FOR_PIGS_AND_CHICKENS_WAIT_LET_S_USE_CROP_OR_CONCEPT_LET_S_USE_CONCEPT_FOR_THEM_AND_TECHNOLOGY_FOR_CHICKEN_TRACTORS_LET_S_USE_CONCEPT_FOR_ALL_LIVESTOCK_OR_CROP_AS_IT_FITS_FARMING_PRODUCTS",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Crossbred feeder pigs mentioned as part of the short-term farming goals",
+      "name": "FEEDER PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Person from whom feeder pigs are purchased",
+      "name": "BOB SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Portable cages that allow chickens to graze in the garden and fertilize it",
+      "name": "CHICKEN TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Birds raised for meat and eggs in the farm plan",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Ready-to-lay female chickens raised for egg production",
+      "name": "PULLETS",
+      "type": "CROP",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Publication that receives calls and provides advice to farmers",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Specialty crop grown by farmers without a prior marketing plan",
+      "name": "SPECIALTY POPCORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Resource office consulted for forming a farm business plan",
+      "name": "SMALL BUSINESS DEVELOPMENT OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4571"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bob Smith is the seller of the 4 crossbred feeder pigs in the farming goals.",
+      "source": "BOB SMITH",
+      "target": "FEEDER PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Chicken tractors are built and utilized to house chickens, allowing them to graze and fertilize gardens.",
+      "source": "CHICKEN TRACTORS",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4571"
+    },
+    {
+      "description": "Small Farm Today magazine receives calls from farmers growing specialty popcorn and other products.",
+      "source": "SMALL FARM TODAY",
+      "target": "SPECIALTY POPCORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4571"
+    }
+  ]
+}

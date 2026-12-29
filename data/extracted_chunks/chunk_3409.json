@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural method developed by Sir Albert Howard based on natural law and composting organic waste",
+      "name": "INDORE PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "High quality decomposed organic material produced by the Indore method",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "Cultivated plants grown for food or other uses",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "Synthetic or chemical fertilizers produced by industry, often contrasted with organic farming",
+      "name": "ARTIFICIAL FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "Natural biogeochemical cycle involving nitrogen that is essential for composting and soil fertility",
+      "name": "NITROGEN CYCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "An open-air dairying method where animals disperse their own wastes naturally",
+      "name": "HOSIER SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3409"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Indore Process relies on producing high quality compost to ensure health and disease resistance in crops.",
+      "source": "INDORE PROCESS",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "High quality compost is a prerequisite for achieving quality and resistance to disease in crops.",
+      "source": "COMPOST",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "The nitrogen cycle provides additional vegetable matter and is crucial for composting and land fertility.",
+      "source": "NITROGEN CYCLE",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3409"
+    },
+    {
+      "description": "The Hosier system is an open-air dairying method that integrates animal wastes with vegetable wastes for fertility.",
+      "source": "HOSIER SYSTEM",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3409"
+    }
+  ]
+}

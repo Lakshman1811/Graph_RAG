@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "description": "Region including the United States where certain insects and animals interact with bee hives",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Country where specific regions, notably the South, experience severe issues with certain ant species",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Insects that occasionally live in hives or become a serious problem in areas like the South",
+      "name": "ANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Insect pests that pose a serious threat to weak bee colonies or empty equipment by destroying comb",
+      "name": "WAX MOTHS",
+      "type": "CROP",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Managed insect colonies targeted by pests like ants and wax moths",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Method of defending hives from ants by elevating the structure",
+      "name": "RAISING THE HIVE ON LEGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Sticky substances applied to hive legs to trap insects like ants",
+      "name": "STICKY SUBSTANCES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "BEARS",
+      "type": "ORGANISM OF CONCERN or ANIMAL pest/predator affecting bees if any, categorized here as ANIMAL or CONCEPT/ORGANISM. Let us use ANIMAL or PEST or just ORGANISM. Standard in schema is CONCEPT, DISEASE, CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION. Let us use ANIMAL or PEST, or since type is flexible, use PEST or ANIMAL. Let us use PEST or just follow general categories like ORGANIZATION/PERSON/LOCATION/CONCEPT. Let us use CONCEPT or PEST as general type. Let's use PEST for pests of bees like wax moths/ants/bears/skunks/mice/yellow jackets/opossums/birds/martins/kingbirds. Wait, ants and wax moths were classified under generic categories. Let us use PEST or ANIMAL. Let's use ANIMAL for wildlife pests like BEARS, SKUNKS, MICE, YELLOW JACKETS, OPOSSUMS, BIRDS, MARTINS, KINGBIRDS. Wait, let's keep it simple: ANIMAL or PEST. Let's use ANIMAL as type.",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "SKUNKS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "MICE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "YELLOW JACKETS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "OPOSSUMS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "BIRDS",
+      "type": "RESOURCE",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "MARTINS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "KINGBIRDS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "SOUTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "CANS OF OIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "EMPTY SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_134"
+    },
+    {
+      "name": "GOOD HIVE MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_134"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ants can invade bee colonies and cause their demise in certain areas",
+      "source": "ANTS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Wax moths are a particular threat to weak bee colonies or empty equipment",
+      "source": "WAX MOTHS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Raising the hive on legs is an often practiced defense against ants",
+      "source": "RAISING THE HIVE ON LEGS",
+      "target": "ANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_134"
+    },
+    {
+      "description": "Sticky substances are painted on legs to trap insects like ants",
+      "source": "STICKY SUBSTANCES",
+      "target": "ANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_134"
+    }
+  ]
+}

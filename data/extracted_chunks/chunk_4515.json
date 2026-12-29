@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "description": "An alternative livestock operation requiring specific handling and antler velvet knowledge",
+      "name": "ELK FARMING",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Traditional livestock farming compared with elk farming",
+      "name": "CATTLE FARMING",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "A product harvested from elk antlers",
+      "name": "VELVET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Skills related to managing field crops like soils, plowing, and pest control",
+      "name": "FIELD-CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Skills related to managing vegetable crops including vertical growing and raised beds",
+      "name": "VEGETABLE-CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Skills related to managing vine and bramble crops including pruning and adding value",
+      "name": "VINE- AND BRAMBLE-CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Skills and practices required for raising cattle including breeding, dehorning, and milking",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Skills and practices required for raising hogs including castration and birthing",
+      "name": "HOG",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Skills and practices required for raising sheep including tagging and docking",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4515"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elk farming has different skill requirements compared to cattle farming",
+      "source": "ELK FARMING",
+      "target": "CATTLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4515"
+    },
+    {
+      "description": "Elk farming requires knowledge of collecting velvet from antlers",
+      "source": "ELK FARMING",
+      "target": "VELVET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4515"
+    }
+  ]
+}

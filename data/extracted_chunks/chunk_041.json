@@ -1,0 +1,162 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK insect managed in agriculture for honey production and pollination purposes, requiring proper nutrition, feeding, and management to prevent swarming and ensure colony survival.",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "ROYAL JELLY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "NUTRITION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON\", \"description\": \"A person who manages and cares for bee colonies",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "BROOD",
+      "type": "CROP\", \"description\": \"The developing honey bee eggs, larvae, and pupae",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CONCEPT\", \"description\": \"Plant secretion gathered by bees and converted into honey",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL\", \"description\": \"Essential substance supplemented by bees to maintain a balanced diet",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "CARBOHYDRATES",
+      "type": "CHEMICAL\", \"description\": \"Nutrient component derived from honey in the bee diet",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL\", \"description\": \"Nutrient component derived from pollen in the bee diet",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "FATS",
+      "type": "CHEMICAL\", \"description\": \"Nutrient component derived from pollen in the bee diet",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "VITAMINS",
+      "type": "CHEMICAL\", \"description\": \"Micronutrients derived from honey and pollen in the bee diet",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "MINERALS",
+      "type": "CHEMICAL\", \"description\": \"Micronutrients derived from honey and pollen in the bee diet",
+      "source_chunk": "chunk_041"
+    },
+    {
+      "name": "LARVA",
+      "type": "CONCEPT\", \"description\": \"Developmental stage of honey bees requiring specific nutrition like royal jelly\"}",
+      "source_chunk": "chunk_041"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY BEE",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "NUTRITION",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "BEEKEEPING",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "NECTAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "POLLEN",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "HONEY",
+      "target": "CARBOHYDRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    },
+    {
+      "source": "ROYAL JELLY",
+      "target": "LARVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_041"
+    }
+  ]
+}

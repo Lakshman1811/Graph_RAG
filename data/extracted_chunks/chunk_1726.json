@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "The ethical and philosophical view emphasizing individual well-being",
+      "name": "UTILITARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "The ethical framework protecting individuals' moral and legal claims, applied here to future generations",
+      "name": "RIGHTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Philosopher who contributed to reconciling rights and consequentialism",
+      "name": "RONALD DWORKIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Philosopher and economist who worked on consequentialism and autonomy",
+      "name": "AMARTYA SEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "An approach to sustainability emphasizing the preservation of natural capital and renewable capacity",
+      "name": "STRONG SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "An approach focusing on the systemic health and regeneration capacity of ecosystems and renewable resources",
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Environmental assets that must be preserved for present and future generations",
+      "name": "NATURAL CAPITAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Resources that can be renewed within their capacity for regeneration",
+      "name": "RENEWABLE NATURAL RESOURCES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "The subsystem comprising renewable resources and their capacity for regeneration",
+      "name": "RENEWABLE RESOURCE SUBSYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Scientific research dedicated to agriculture and crop yields",
+      "name": "AGRICULTURAL SCIENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Biological productivity and output of agricultural systems",
+      "name": "YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Agricultural practices driven by industrial models affecting rural populations and resource dependence",
+      "name": "INDUSTRIALIZATION IN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1726"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ronald Dworkin and Amartya Sen accomplished key work in reconciling rights and autonomy approaches with consequentialism.",
+      "source": "RONALD DWORKIN",
+      "target": "RIGHTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Amartya Sen worked alongside Ronald Dworkin on reconciling rights and consequentialism.",
+      "source": "AMARTYA SEN",
+      "target": "RIGHTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Strong sustainability incorporates the rights of unborn future generations.",
+      "source": "STRONG SUSTAINABILITY",
+      "target": "RIGHTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Functional integrity offers an alternative perspective to welfare or rights in understanding sustainability.",
+      "source": "FUNCTIONAL INTEGRITY",
+      "target": "STRONG SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Natural capital is preserved by utilizing renewable natural resources within their capacity for regeneration.",
+      "source": "NATURAL CAPITAL",
+      "target": "RENEWABLE NATURAL RESOURCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Sustainability is framed around the integrity of the renewable resource subsystem.",
+      "source": "RENEWABLE RESOURCE SUBSYSTEM",
+      "target": "STRONG SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Agricultural science generates technology crucial to meeting food needs and supporting agricultural systems.",
+      "source": "AGRICULTURAL SCIENCE",
+      "target": "YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    },
+    {
+      "description": "Industrialization in agriculture has accompanied increases in yield while depleting rural populations.",
+      "source": "INDUSTRIALIZATION IN AGRICULTURE",
+      "target": "YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1726"
+    }
+  ]
+}

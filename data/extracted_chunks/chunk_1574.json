@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Fictional family migrating to California during the Great Depression",
+      "name": "JOADS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "State in the United States known for large-scale fruit and vegetable production",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Protagonist of the novel who commits killings and becomes a fugitive",
+      "name": "TOM JOAD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Former preacher and companion to the Joad family",
+      "name": "CASY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Author of The Grapes of Wrath",
+      "name": "STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Agricultural machinery that displaced tenant farmers from the land",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Literary classic depicting the struggles of migrant workers in the 1930s",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Industrial model under which farming was conducted in California",
+      "name": "CALIFORNIA AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1574"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Joads migrate to California expecting abundance but find exclusion and poverty",
+      "source": "JOADS",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Tom Joad is a member of the Joad family who eventually has to abandon them",
+      "source": "TOM JOAD",
+      "target": "JOADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Casy serves as the family's onetime preacher and is associated with the Joads",
+      "source": "CASY",
+      "target": "JOADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Tractors broke the land and cast people like the Joads onto the road",
+      "source": "TRACTORS",
+      "target": "JOADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "Steinbeck authored The Grapes of Wrath and explored social roles and agricultural economics",
+      "source": "STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1574"
+    },
+    {
+      "description": "California agriculture is discussed in the context of industrial models and exploited workers",
+      "source": "CALIFORNIA AGRICULTURE",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1574"
+    }
+  ]
+}

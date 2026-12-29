@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Leader of the farm crew, mentioned by Stuart and the author",
+      "name": "HUBBARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "A student worker on the farm driving the author to the pasture fields and managing cattle",
+      "name": "STUART",
+      "type": "PERSON",
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Author of an article about mob-stocking read by the farm crew",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Farm associated with Joel Salatin mentioned in an article",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Grazing technique involving ultra-high stocking density",
+      "name": "MOB-STOCKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Livestock managed by Stuart on the pasture fields",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "A rising junior on the farm crew working with swine",
+      "name": "COLLEEN VETTI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Animals managed by Colleen Vetti on the swine crew",
+      "name": "SWINE",
+      "type": "CROP",
+      "source_chunk": "chunk_1280"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin wrote an article about mob-stocking that was read by Stuart and the farm crew",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Stuart and the farm crew learned about and implemented mob-stocking based on Joel Salatin's article",
+      "source": "STUART",
+      "target": "MOB-STOCKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Stuart manages and moves the cattle across the pasture fields",
+      "source": "STUART",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1280"
+    },
+    {
+      "description": "Colleen Vetti works on the swine crew managing, feeding, and processing swine",
+      "source": "COLLEEN VETTI",
+      "target": "SWINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1280"
+    }
+  ]
+}

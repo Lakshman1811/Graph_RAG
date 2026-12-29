@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "MILK",
+      "type": "CROPPROFILE or LIVESTOCK PRODUCT (CROP/LIVESTOCK PRODUCT equivalent in context 'MILK' is fine as LIVESTOCK PRODUCT or CROP, let's use CROP/PRODUCT or CONCEPT/CROP for milk production context, but schema asks for predefined categories like CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let us classify 'MILK' as CROP/PRODUCT or CONCEPT - wait, standard category 'CROP' or 'CONCEPT' fits well). Let's use CONCEPT for milk production metrics or CROP if broadly agricultural. Let's use CONCEPT for milk production metrics, or better, CROP/LIVESTOCK. Let's stick to CROP or CONCEPT. Let's use CONCEPT for 'MILK' production data, or CROP since it is a farm output.",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "LINSEED CAKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "WHEAT STRAW",
+      "type": "CROP",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "ENSILED SUGAR BEET TOPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "name": "SUPPLEMENTARY FEEDING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2760"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OATS",
+      "target": "SUPPLEMENTARY FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "source": "LINSEED CAKE",
+      "target": "SUPPLEMENTARY FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "source": "HAY",
+      "target": "SUPPLEMENTARY FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "source": "WHEAT STRAW",
+      "target": "SUPPLEMENTARY FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "source": "ENSILED SUGAR BEET TOPS",
+      "target": "SUPPLEMENTARY FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "source": "SUPPLEMENTARY FEEDING",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2760"
+    },
+    {
+      "source": "PASTURE",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2760"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "description": "A cereal grain used for producing cornmeal, animal feed, and other products",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "A milled product made from corn, generating higher profit margins compared to raw corn",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Soybeans specifically grown for tofu production",
+      "name": "TOFU SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Specialty corn variety used for popping",
+      "name": "POPCORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "White variety of corn used for specific market needs",
+      "name": "WHITE CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Corn grown for decorative purposes rather than standard consumption",
+      "name": "INDIAN CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Specialized agricultural markets targeting specific consumer segments or products",
+      "name": "NICHE MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Chemicals used to kill unwanted plants or weeds",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Chemicals used to destroy pests",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Medicines used to prevent and treat bacterial infections in livestock",
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Hormones used to accelerate growth in livestock",
+      "name": "GROWTH HORMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Traditional major field crops including wheat and beans",
+      "name": "COMMODITY CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4579"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn is processed and sold as cornmeal to increase net income and profit margins",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Growing alternative crop varieties like popcorn, white corn, and tofu soybeans typically requires contracting rather than direct marketing",
+      "source": "COMMODITY CROPS",
+      "target": "POPCORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4579"
+    },
+    {
+      "description": "Raising products without chemicals such as herbicides, pesticides, antibiotics, and growth hormones provides an excellent marketing approach for niche markets",
+      "source": "HERBICIDES",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4579"
+    }
+  ]
+}

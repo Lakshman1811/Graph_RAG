@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Author of the observations regarding pig remedies and soil experiments.",
+      "name": "LADY EVE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Livestock mentioned in the text, subject to scouring and other disorders.",
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "A gastrointestinal disorder affecting young pigs.",
+      "name": "SCOUR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Natural soil rich in humus and free from chemicals, used as a remedy.",
+      "name": "FERTILE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Soil that is depleted of nutrients or treated with chemicals, failing to cure disease.",
+      "name": "CHEMICAL TREATED SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Soil from fresh mole hills collected above snow, used for feeding young pigs.",
+      "name": "MOLE HILL SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Mineral supplement sometimes added to the soil given to pigs.",
+      "name": "CHALK",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Respiratory issues resulting from inadequate air or poor housing conditions.",
+      "name": "LUNG DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Hard flooring in piggeries causing discomfort and potential health issues for livestock.",
+      "name": "CONCRETE FLOORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Agricultural expert and farmer noted for livestock care and feeding methods on his farm.",
+      "name": "MR. FRIEND SYKES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "name": "CHANTRY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Location in Wiltshire associated with Mr. Friend Sykes' farm.",
+      "name": "WILTSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3364"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lady Eve experimented with fertile soil to cure scour in young pigs.",
+      "source": "LADY EVE",
+      "target": "PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Fertile soil successfully cures scour in young pigs.",
+      "source": "FERTILE SOIL",
+      "target": "SCOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Chemical treated soil has no effect in curing the disease in pigs.",
+      "source": "CHEMICAL TREATED SOIL",
+      "target": "SCOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Pigs eat mole hill soil voraciously to prevent or cure disorders.",
+      "source": "MOLE HILL SOIL",
+      "target": "PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Chalk is added to the soil provided to the pigs.",
+      "source": "CHALK",
+      "target": "FERTILE SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Lying on cold concrete floors with insufficient bedding can lead to lung disease in young pigs.",
+      "source": "CONCRETE FLOORS",
+      "target": "LUNG DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Mr. Friend Sykes operates a 750-acre farm at Chantry in Wiltshire.",
+      "source": "MR. FRIEND SYKES",
+      "target": "CHANTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    },
+    {
+      "description": "Chantry is located in Wiltshire.",
+      "source": "CHANTRY",
+      "target": "WILTSHIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3364"
+    }
+  ]
+}

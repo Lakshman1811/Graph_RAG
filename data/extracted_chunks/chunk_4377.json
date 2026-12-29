@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Crops planted to cover the soil, help eliminate weather-related variables, and build organic matter",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Method of limited water usage mentioned as a strategy to mitigate weather issues",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Purchased agricultural inputs targeted for reduction through better production strategies",
+      "name": "CHEMICAL PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Japanese farmer who developed the do-nothing method of farming",
+      "name": "MASANOBU FUKUOKA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Grassman who helped change the term intensive grazing to management-intensive grazing",
+      "name": "JIM GERRISH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Editor of the Stockman Grass Farmer newspaper who contributed to the concept of management-intensive grazing",
+      "name": "ALLAN NATION",
+      "type": "PERSON",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Newspaper focused on grass farming edited by Allan Nation",
+      "name": "STOCKMAN GRASS FARMER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Grazing management technique emphasizing thinking process and management in farm success",
+      "name": "MANAGEMENT-INTENSIVE GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Breed of sheep noted for efficiently converting pasture into profits",
+      "name": "KATAHDIN HAIR SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Crop grown as feed for sausage hogs and poultry",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Animals raised on the farm and fed with corn",
+      "name": "SAUSAGE HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Animals raised on the farm alongside hogs",
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_4377"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Allan Nation is the editor of the Stockman Grass Farmer newspaper",
+      "source": "ALLAN NATION",
+      "target": "STOCKMAN GRASS FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Jim Gerrish and Allan Nation changed the term intensive grazing to management-intensive grazing",
+      "source": "JIM GERRISH",
+      "target": "MANAGEMENT-INTENSIVE GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Allan Nation and Jim Gerrish collaborated on the concept of management-intensive grazing",
+      "source": "ALLAN NATION",
+      "target": "MANAGEMENT-INTENSIVE GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Masanobu Fukuoka developed the do-nothing farming technique",
+      "source": "MASANOBU FUKUOKA",
+      "target": "MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Corn is grown to serve as feed for sausage hogs and poultry",
+      "source": "CORN",
+      "target": "SAUSAGE HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4377"
+    },
+    {
+      "description": "Corn is grown to serve as feed for poultry",
+      "source": "CORN",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4377"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "COW-DUNG",
+      "type": "CHEMICAL / ORGANIC MATERIALANIMAL WASTE",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "CHINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "MANURE HEAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "SHEET-COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "SUBSOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "AZOTOBACTER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "ATMOSPHERIC NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "CEREALS",
+      "type": "CROP",
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "name": "GREEN-MANURES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3403"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CHINA",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "source": "COW-DUNG",
+      "target": "MANURE HEAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "source": "SHEET-COMPOSTING",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "source": "AZOTOBACTER",
+      "target": "ATMOSPHERIC NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "source": "SUBSOILING",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "source": "MANURE HEAP",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3403"
+    },
+    {
+      "source": "CEREALS",
+      "target": "SHEET-COMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3403"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPERS",
+      "type": "PERSON_GROUP",
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "name": "BEAR",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "name": "BEEHIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "name": "AFRICANIZED BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "name": "BRAZIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "name": "AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "name": "APIS MELLIFERA SCUTELLATA",
+      "type": "CROP",
+      "source_chunk": "chunk_2946"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEAR",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "source": "BEEKEEPERS",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "source": "APIS MELLIFERA SCUTELLATA",
+      "target": "AFRICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2946"
+    },
+    {
+      "source": "APIS MELLIFERA SCUTELLATA",
+      "target": "BRAZIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2946"
+    }
+  ]
+}

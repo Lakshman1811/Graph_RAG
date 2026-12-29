@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Chemical compound used as a supplement in animal diets, breaking down into ammonia.",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Livestock species commonly used in beef production and feeding experiments.",
+      "name": "BEEF CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Livestock species requiring a higher protein concentration in the diet.",
+      "name": "DAIRY CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Geographical location where maize plays a major part in cattle feeding.",
+      "name": "U.S.A.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Geographical region where maize plays a smaller part in cattle feeding compared to the U.S.A.",
+      "name": "NORTHERN EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Cereal grain widely used in cattle feeding, especially in the U.S.A.",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Ruminant livestock species studied for protein conversion rates in the rumen.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Chief protein found in maize, known to convert very slowly into ammonia in the rumen.",
+      "name": "ZEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Research institution in Scotland that conducted experiments on the digestion of nitrogenous substances by ruminants.",
+      "name": "ROWETT INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Milk protein whose rapid conversion to ammonia in the rumen causes loss of nitrogen in the urine.",
+      "name": "CASEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Pregnant female sheep used in feeding experiments with casein supplements.",
+      "name": "PREGNANT EWES",
+      "type": "CROP",
+      "source_chunk": "chunk_881"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beef cattle have shown the best results with urea supplementation compared to other livestock.",
+      "source": "UREA",
+      "target": "BEEF CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Dairy cattle require a higher protein concentration in the diet and have fewer favourable experiences with urea.",
+      "source": "UREA",
+      "target": "DAIRY CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Maize plays a much larger part in cattle feeding in the U.S.A.",
+      "source": "MAIZE",
+      "target": "U.S.A.",
+      "weight": 1.0,
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Zein is identified as the chief protein of maize.",
+      "source": "MAIZE",
+      "target": "ZEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "McDonald studied the rates at which zein was converted to ammonia in the rumen of sheep.",
+      "source": "ZEIN",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Workers of the Rowett Institute carried out experiments about the digestion of nitrogenous substances by the ruminant.",
+      "source": "ROWETT INSTITUTE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_881"
+    },
+    {
+      "description": "Casein supplements were fed to pregnant ewes to observe nitrogen conversion.",
+      "source": "CASEIN",
+      "target": "PREGNANT EWES",
+      "weight": 1.0,
+      "source_chunk": "chunk_881"
+    }
+  ]
+}

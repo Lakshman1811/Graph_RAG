@@ -1,0 +1,125 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/INSECT GROUPS (INSECT/POLLINATOR CONCEPTUALIZED AS AGRICULTURAL INPUT/ASSET IN TEXT CROP CONTEXTS OR CROP POLLINATOR IN TEXT CONTEXTS CROP CATEGORY EXTENSION). CAN BE CATEGORIZED AS CONCEPT/ORGANISM OR CROP DEPENDING ON SCHEMA. LET'S USE 'ORGANISM' OR 'CROP' (IN TEXT AS A CROP POLLINATOR INPUT). LET'S USE CROP/ORGANISM. TYPE: ORGANISM (OR CROP). LET'S USE CROP OR ORGANISM? TEXT REFERS TO HONEY BEES AND THEIR GENOME DECODED AND CCD THREATENED. LET'S USE 'ORGANISM' OR 'CROP'. WAIT, TEXT SAYS 'HONEY BEE'. TYPE: ORGANISM OR CROP? LET'S USE 'CROP' OR 'ORGANISM'. LET'S USE 'CROP' SINCE IT'S ESSENTIAL FOR ALMOND CROPS. WAIT, TYPE CAN BE 'ORGANISM'. LET'S USE 'ORGANISM'. DESCRIPTION: 'Insects critical for pollination, especially in almond farming, affected by Colony Collapse Disorder.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "BEEKEEPERS",
+      "type": "PERSON/PROFESSIONAL GROUP OR ORGANIZATION/COMMUNITY. LET'S USE PERSON OR CONCEPT/ORGANIZATION. TYPE: PERSON. DESCRIPTION: 'Professionals who raise and manage honey bees, facing economic and practical challenges.'O",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON. DESCRIPTION: 'A beekeeper that the author was drawn to and acquainted with in the industry.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "CCD",
+      "type": "DISEASE. DESCRIPTION: 'Colony Collapse Disorder, a mysterious and devastating phenomenon affecting honey bee populations with fortuitous timing regarding genetic research.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "HONEY BEE GENOME",
+      "type": "TECHNOLOGY/CONCEPT. DESCRIPTION: 'Decoded genetic information providing insights into the honey bee constitution, strengths, and vulnerabilities.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "WASHINGTON, D.C.",
+      "type": "LOCATION. DESCRIPTION: 'Location where a group of scientists met and released a report on the decline of pollinators.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION. DESCRIPTION: 'State that has surveyed bee populations for the last 150 years, noting declines in species.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "VANENGELSDORP",
+      "type": "PERSON. DESCRIPTION: 'Expert who discussed bee population surveys in Pennsylvania and public sympathy discrepancies between bees and bats.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "BATS",
+      "type": "ORGANISM. DESCRIPTION: 'Flying mammals that have disappeared in droves due to white nose syndrome, receiving less public sympathy and research funding than bees.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "WHITE NOSE SYNDROME",
+      "type": "DISEASE. DESCRIPTION: 'A mysterious ailment responsible for the mass disappearance of bats.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "ALMOND INDUSTRY",
+      "type": "ORGANIZATION/INDUSTRY. DESCRIPTION: 'An agricultural industry heavily dependent on honey bee pollination that has poured money into bee research during the CCD years.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "JOE TRAYNOR",
+      "type": "PERSON. DESCRIPTION: 'Bee broker who described CCD as a multimillion dollar gift for the U.S. bee industry regarding its public relations and research funding.'",
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "name": "U.S. BEE INDUSTRY",
+      "type": "ORGANIZATION. DESCRIPTION: 'The commercial honey bee sector in the United States that benefited financially and reputationally from public awareness around CCD.'",
+      "source_chunk": "chunk_2434"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILLER",
+      "target": "BEEKEEPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "CCD",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "HONEY BEE GENOME",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "PENNSYLVANIA",
+      "target": "VANENGELSDORP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "WHITE NOSE SYNDROME",
+      "target": "BATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "ALMOND INDUSTRY",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "ALMOND INDUSTRY",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "CCD",
+      "target": "U.S. BEE INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    },
+    {
+      "source": "JOE TRAYNOR",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2434"
+    }
+  ]
+}

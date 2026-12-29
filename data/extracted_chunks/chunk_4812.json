@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "System of grazing involving short rest periods, which can lead to nutritional imbalance in livestock",
+      "name": "INTENSIVE GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "Livestock animal that feeds on grass in grazing systems",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "Young forage consumed by livestock",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "Medical condition associated with the increase of temporary swards in relation to permanent grassland",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "Agricultural practice involving temporary swards",
+      "name": "LEY FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "Author's particular system of grazing governed by universal laws",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "Graminaceous plant species cited as an example of re-growth behavior",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4812"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An intensive grazing system with short rest periods provides very young grass to the cow",
+      "source": "INTENSIVE GRAZING SYSTEM",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "The cow feeds on very young grass in intensive grazing systems",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "The phenomenon of grass tetany is accentuated when ley farming increases temporary swards",
+      "source": "LEY FARMING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4812"
+    },
+    {
+      "description": "Wheat is cited as a graminaceous plant example to explain grass re-growth and root reserves",
+      "source": "WHEAT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4812"
+    }
+  ]
+}

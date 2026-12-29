@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "An urban farm known for staying lean and avoiding expensive equipment.",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "Co-founder of Greensgrow who advocates for low capital investment and flexibility.",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "Hydroponic crop grown by Greensgrow.",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "Executive director of Jones Valley Urban Farm.",
+      "name": "EDWIN MARTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "Urban farm located in Knoxville, Tennessee.",
+      "name": "JONES VALLEY URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "City where Jones Valley Urban Farm is located.",
+      "name": "KNOXVILLE, TENNESSEE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_454"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_454"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy is the founder or partner associated with Greensgrow, advocating for lean equipment investment.",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "Greensgrow initially invested in equipment for growing hydroponic lettuce.",
+      "source": "GREENSGROW",
+      "target": "HYDROPONIC LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "Edwin Marty is the executive director of Jones Valley Urban Farm.",
+      "source": "EDWIN MARTY",
+      "target": "JONES VALLEY URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_454"
+    },
+    {
+      "description": "Jones Valley Urban Farm is located in Knoxville, Tennessee.",
+      "source": "JONES VALLEY URBAN FARM",
+      "target": "KNOXVILLE, TENNESSEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_454"
+    }
+  ]
+}

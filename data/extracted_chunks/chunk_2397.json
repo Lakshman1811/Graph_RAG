@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "An individual involved in stealing bees",
+      "name": "ALLRED",
+      "type": "PERSON",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "A bee guy who caught Allred in the act",
+      "name": "KNOEFFLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "A person who heard about Allred's bee stealing activities",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "A valuable crop associated with beekeeping and pollination in the Central Valley",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Insects that get stolen or engage in robbing hives",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Author who wrote about the robbing of hives and thieving bees",
+      "name": "LORENZO LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Animals that grab honey, bees, and larvae",
+      "name": "BEARS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Animals that eat honey, bees, and larvae",
+      "name": "SKUNKS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Animals that consume honey, bees, and larvae",
+      "name": "HONEY BADGERS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Geographical region where beehives are moved on trucks during almond season",
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2397"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Knoeffler caught Allred in the act in a bee yard",
+      "source": "KNOEFFLER",
+      "target": "ALLRED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Miller is bewildered by Allred's decision to steal bees instead of almonds",
+      "source": "MILLER",
+      "target": "ALLRED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Lorenzo Langstroth wrote observations about thieving bees and stolen honey",
+      "source": "LORENZO LANGSTROTH",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Bees are moved up and down the Central Valley during almond season",
+      "source": "BEES",
+      "target": "CENTRAL VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2397"
+    },
+    {
+      "description": "Almonds are associated with the season during which millions of beehives are moved in the Central Valley",
+      "source": "ALMONDS",
+      "target": "CENTRAL VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2397"
+    }
+  ]
+}

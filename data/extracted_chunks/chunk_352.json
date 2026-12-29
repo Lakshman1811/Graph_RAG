@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Author or contributor of the book discussed in the text, known for eloquent prose.",
+      "name": "COBB",
+      "type": "PERSON",
+      "source_chunk": "chunk_352"
+    },
+    {
+      "description": "Photographer whose compelling photo essays help reimagine the food system.",
+      "name": "JASON HOUSTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_352"
+    },
+    {
+      "description": "A social movement focused on localizing food systems, supporting community agriculture, and sustainable practices.",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_352"
+    },
+    {
+      "description": "Specific crop mentioned as an example of fresh produce desired by people involved in the food movement.",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_352"
+    },
+    {
+      "name": "LOCAL FOOD SYSTEMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_352"
+    },
+    {
+      "name": "COMMUNITY FOOD GARDENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_352"
+    },
+    {
+      "name": "GLEANING NETWORKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_352"
+    },
+    {
+      "name": "AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_352"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cobb contributed eloquent prose to the work that reimagines the food system alongside Jason Houston's photo essays.",
+      "source": "COBB",
+      "target": "JASON HOUSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_352"
+    },
+    {
+      "description": "People involved in the grassroots food movement are motivated by desires such as selling fresh tomatoes to local restaurants.",
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_352"
+    },
+    {
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "LOCAL FOOD SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_352"
+    },
+    {
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "COMMUNITY FOOD GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_352"
+    },
+    {
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "GLEANING NETWORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_352"
+    },
+    {
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_352"
+    }
+  ]
+}

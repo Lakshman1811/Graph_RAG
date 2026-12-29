@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "name": "FARMERS MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "name": "ROADSIDE STANDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "name": "PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "name": "CUSTOMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4393"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMER",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "source": "CUSTOMER",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "source": "FARMER",
+      "target": "ROADSIDE STANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "source": "CUSTOMER",
+      "target": "ROADSIDE STANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "source": "FARMER",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "source": "CUSTOMER",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "source": "FARMER",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    },
+    {
+      "source": "CSA",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4393"
+    }
+  ]
+}

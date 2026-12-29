@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "An organization or union representing cows and their working conditions regarding grass gathering",
+      "name": "UNION OF COWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "A researcher who carried out pioneer investigations in 1942-43 on grass harvesting by cattle",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "A researcher in Scotland who studied average results of grass harvested by cattle on pastures",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "A researcher at the Hohenheim Institute in Germany who measured quantities of grass harvested by three different breeds of cows",
+      "name": "SCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "An institute in Germany where Schmidt, Mehner, and Grabisch conducted studies on grass harvesting by cows",
+      "name": "HOHENHEIM INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "Researchers who conducted a recent study at the Hohenheim Institute regarding grass gathering by cows",
+      "name": "MEHNER AND GRABISCH",
+      "type": "PERSON",
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "The optimal height of grass around 6 inches that allows cows to harvest most efficiently",
+      "name": "OPTIMUM GRASS HEIGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "Cattle or cows used as animals for harvesting grass in pastures",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_839"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Johnstone-Wallace carried out early investigations on the quantities of grass harvested by cattle",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "Waite conducted research in Scotland measuring the quantities of grass harvested by cattle on pastures of varying heights",
+      "source": "WAITE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "Schmidt measured the quantities of grass harvested by different breeds of cows at the Hohenheim Institute",
+      "source": "SCHMIDT",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "Schmidt measured grass harvested by three different breeds of cows",
+      "source": "SCHMIDT",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "Mehner and Grabisch conducted a recent study at the Hohenheim Institute measuring fresh grass gathered by cows",
+      "source": "MEHNER AND GRABISCH",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "Mehner and Grabisch studied the amounts of fresh grass gathered by cows",
+      "source": "MEHNER AND GRABISCH",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_839"
+    },
+    {
+      "description": "The optimum grass height allows cattle to work most efficiently at harvesting grass",
+      "source": "OPTIMUM GRASS HEIGHT",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_839"
+    }
+  ]
+}

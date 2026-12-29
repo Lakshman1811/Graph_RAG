@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "PADDOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "name": "FENCING WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "name": "TROUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "name": "PERMANENT PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "name": "TEMPORARY PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2731"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PADDOCK",
+      "target": "FENCING WIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "source": "TROUGH",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "source": "PERMANENT PASTURE",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2731"
+    },
+    {
+      "source": "TEMPORARY PASTURE",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2731"
+    }
+  ]
+}

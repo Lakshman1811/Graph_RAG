@@ -1,0 +1,33 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP0RPRODUCT0RFOODITEM",
+      "source_chunk": "chunk_3822"
+    },
+    {
+      "name": "BOOTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3822"
+    },
+    {
+      "name": "VENDOR",
+      "type": "PERSON0ROGANIZATION",
+      "source_chunk": "chunk_3822"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VENDOR",
+      "target": "BOOTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3822"
+    },
+    {
+      "source": "VENDOR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3822"
+    }
+  ]
+}

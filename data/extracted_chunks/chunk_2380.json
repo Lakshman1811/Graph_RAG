@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "A tree species producing stone fruits related to cherries, plums, and peaches, widely grown in California for its edible kernel.",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Chemical fertilizer applied to the soil in almond orchards.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Chemical fertilizer used alongside nitrogen to till the soil in almond orchards.",
+      "name": "PHOSPHATE FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Chemicals used to keep the ground under the tree canopies clear of weeds.",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Chemicals sprayed on almond trees to combat diseases like jacket rot and ground rot.",
+      "name": "FUNGICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Chemicals used to combat worm infestations in almond trees.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "A fungal disease affecting almond trees.",
+      "name": "JACKET ROT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "A fungal disease affecting almond trees and managed with fungicides.",
+      "name": "GROUND ROT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "A region in California where almond orchards thrive in the hot, dry climate.",
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Religious group that brought almond trees to the California coast in the 1760s.",
+      "name": "FRANCISCAN MISSIONARIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Historical trade route through which almond trees may have been dispersed from China to the Mediterranean.",
+      "name": "SILK ROAD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2380"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen fertilizers are applied to the soil in almond orchards to support growth.",
+      "source": "NITROGEN",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Phosphate fertilizers are used to till the soil for almond trees.",
+      "source": "PHOSPHATE FERTILIZERS",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Herbicides are used on the ground beneath almond trees to keep the area clear.",
+      "source": "HERBICIDES",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Fungicides are sprayed on almond trees to combat diseases like jacket rot.",
+      "source": "FUNGICIDES",
+      "target": "JACKET ROT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Fungicides are sprayed on almond trees to combat ground rot.",
+      "source": "FUNGICIDES",
+      "target": "GROUND ROT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Franciscans brought almond trees to the California coast in the 1760s.",
+      "source": "FRANCISCAN MISSIONARIES",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2380"
+    },
+    {
+      "description": "Almond orchards were planted in the Central Valley where trees thrived in the hot, dry climate.",
+      "source": "CENTRAL VALLEY",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2380"
+    }
+  ]
+}

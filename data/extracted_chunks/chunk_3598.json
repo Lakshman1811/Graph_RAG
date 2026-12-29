@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "BEE HIVE",
+      "type": "TECHNOLOGY', 'description': 'The structure used to house a colony of bees, consisting of multiple boxes, supers, frames, and a bottom board.",
+      "source_chunk": "chunk_3598"
+    },
+    {
+      "name": "SUPER",
+      "type": "TECHNOLOGY', 'description': 'A box added to a beehive to provide additional space for honey storage or colony expansion.",
+      "source_chunk": "chunk_3598"
+    },
+    {
+      "name": "BOTTOM BOARD",
+      "type": "TECHNOLOGY', 'description': 'The floor of the beehive colony located at the very bottom.",
+      "source_chunk": "chunk_3598"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "CONCEPT', 'description': 'The area within the hive where the queen lays eggs and brood is raised.",
+      "source_chunk": "chunk_3598"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT', 'description': 'The food resource gathered and stored by bees in the frames and supers.",
+      "source_chunk": "chunk_3598"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUPER",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3598"
+    },
+    {
+      "source": "BOTTOM BOARD",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3598"
+    },
+    {
+      "source": "HONEY",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3598"
+    }
+  ]
+}

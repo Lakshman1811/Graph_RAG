@@ -1,0 +1,196 @@
+{
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Shelled grain product evaluated for its pricing and processing into cornmeal.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Processed grain product derived from corn, yielding higher gross profit.",
+      "name": "CORNMEAL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Farmer in Mexico, Missouri who successfully transitioned to organic farming.",
+      "name": "CURTIS BENNETT",
+      "type": "PERSON",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "City and state where Curtis Bennett's farming operation is located.",
+      "name": "MEXICO, MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Event where Curtis Bennett met a landowner, launching his independent farming career.",
+      "name": "NATIONAL SMALL FARM TRADE SHOW AND CONFERENCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Crops grown organically by Curtis Bennett, including food-grade varieties.",
+      "name": "ORGANIC CORN AND TOFU SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Foliar fertilizer used by Curtis Bennett on his crops at $18 per acre for corn and $12 for soybeans.",
+      "name": "ORGANIC FISH EMULSION FOLIAR FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Plant sown between August 15 and September 15 to provide nitrogen for the following year's crops.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Nutrient fixed by hairy vetch and crop rotation used to fertilize corn without purchasing chemical nitrogen.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Cover crop used as a green-manure and for weed control.",
+      "name": "ANNUAL RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Agricultural cooperative in Iowa of which Curtis Bennett is a member and board director.",
+      "name": "HEARTLAND ORGANIC MARKETING COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "State where the Heartland Organic Marketing Cooperative is based.",
+      "name": "IOWA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "State where most of Curtis Bennett's corn is sent for taco chips and burrito wraps.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "name": "TOFU SOYBEANS",
+      "type": "CROPIZED",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "name": "GREEN-MANURE CROP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "name": "WEED CONTROL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_237"
+    },
+    {
+      "name": "JAPANESE BUYERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_237"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn can be processed into cornmeal to add value and increase gross profit per pound.",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Curtis Bennett operates a farm located in Mexico, Missouri.",
+      "source": "CURTIS BENNETT",
+      "target": "MEXICO, MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Curtis Bennett attended the National Small Farm Trade Show and Conference where he found land to start his farm.",
+      "source": "CURTIS BENNETT",
+      "target": "NATIONAL SMALL FARM TRADE SHOW AND CONFERENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Curtis Bennett grows organic corn and tofu soybeans on his farm.",
+      "source": "CURTIS BENNETT",
+      "target": "ORGANIC CORN AND TOFU SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Curtis Bennett applies organic fish emulsion foliar fertilizer to his corn and soybeans.",
+      "source": "CURTIS BENNETT",
+      "target": "ORGANIC FISH EMULSION FOLIAR FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Curtis Bennett sows hairy vetch to provide nitrogen for the subsequent year's corn crop.",
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Curtis Bennett is a member and board member of the Heartland Organic Marketing Cooperative.",
+      "source": "CURTIS BENNETT",
+      "target": "HEARTLAND ORGANIC MARKETING COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "The Heartland Organic Marketing Cooperative is located in Iowa.",
+      "source": "HEARTLAND ORGANIC MARKETING COOPERATIVE",
+      "target": "IOWA",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "description": "Curtis Bennett's corn is shipped to California for use in natural foods like taco chips and burrito wraps.",
+      "source": "CORN",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "source": "CURTIS BENNETT",
+      "target": "TOFU SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "source": "ANNUAL RYE",
+      "target": "GREEN-MANURE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "source": "ANNUAL RYE",
+      "target": "WEED CONTROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    },
+    {
+      "source": "TOFU SOYBEANS",
+      "target": "JAPANESE BUYERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_237"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Measurement of livestock density per acre used in grazing management calculations",
+      "name": "LIVESTOCK UNITS PER ACRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "Measurement of animal density per hectare used in grazing management calculations",
+      "name": "ANIMAL UNITS PER HECTARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "Yield of available herbage or grass used to calculate grazing intensity and area requirements",
+      "name": "HERBAGE YIELD",
+      "type": "CROP",
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "Table detailing relationships between period of occupation, stocking density, grazing intensity, and area needed for a daily ration",
+      "name": "TABLE 41",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "Management system for pastures focusing on the period of occupation and structured rest periods",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "Subdivision of pasture land utilized in a rational grazing plan",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "The duration of time livestock spend grazing a specific paddock, influencing the rest period",
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "The recovery duration provided to paddocks between grazing cycles",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_902"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Table 41 presents the relationship between stocking density, period of occupation, and grazing intensity",
+      "source": "TABLE 41",
+      "target": "STOCKING DENSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "The period of stay of each livestock group directly influences the duration of the rest period for paddocks",
+      "source": "PERIOD OF STAY",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_902"
+    },
+    {
+      "description": "Rational grazing plans require the determination of the number of paddocks as a primary basis",
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_902"
+    }
+  ]
+}

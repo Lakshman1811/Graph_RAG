@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "description": "An heirloom variety of pumpkin being preserved and saved in a seed bank.",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "An endangered corn variety rescued from near extinction, used by the Mvskoke to make a traditional cracked-corn soup.",
+      "name": "SOFKEE CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "An organization supporting social change movements, toxics and environmental justice, and sustainable agricultural and food systems.",
+      "name": "JESSIE SMITH NOYES FOUNDATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "An initiative that connects with minority farmers, develops resource manuals, and established a local farmers' market in Okmulgee.",
+      "name": "MFSI",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "The first local farmers' market in Okmulgee since the 1930s established by MFSI as a local outlet for farmers' produce.",
+      "name": "OKMULGEE FARMERS' MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "A nonprofit advocating prosperity and unity for First Nations people through redefining identity and connecting with the past.",
+      "name": "FIRST NATIONS UNITED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "A health issue linked to diet and food systems that is prevalent among Native peoples and addressed through youth running events.",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "A health issue linked to diet among Native peoples.",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "Staff member for MFSI who writes about youth running and traditional agricultural practices.",
+      "name": "CASSANDRA THOMPSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "An individual associated with MFSI who discusses the support from the Jessie Smith Noyes Foundation and envisions tribal food policies.",
+      "name": "KARHU",
+      "type": "PERSON",
+      "source_chunk": "chunk_594"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Jessie Smith Noyes Foundation supports sustainable agricultural and food systems and connects with MFSI to mentor their efforts.",
+      "source": "JESSIE SMITH NOYES FOUNDATION",
+      "target": "MFSI",
+      "weight": 1.0,
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "MFSI established the first local farmers' market in Okmulgee to provide an outlet for farmers and fresh food to the community.",
+      "source": "MFSI",
+      "target": "OKMULGEE FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_594"
+    },
+    {
+      "description": "Cassandra Thompson writes as staff for MFSI regarding youth running and traditional agricultural practices.",
+      "source": "CASSANDRA THOMPSON",
+      "target": "MFSI",
+      "weight": 1.0,
+      "source_chunk": "chunk_594"
+    }
+  ]
+}

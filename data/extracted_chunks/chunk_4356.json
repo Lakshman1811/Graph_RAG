@@ -1,0 +1,125 @@
+{
+  "entities": [
+    {
+      "description": "Cattle breed developed in mountainous areas with short growing seasons",
+      "name": "IRISH DEXTER CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Agricultural crop that needs water during silking and fertilization",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Agricultural crops with water requirements highest just before maturity",
+      "name": "TREE FRUITS AND BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Plant disease that attacks tomatoes in hot and humid weather",
+      "name": "TOMATO BLIGHT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Vegetable affected by tomato blight",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Cereal crop whose harvest is associated with hot, dry days in July and August",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Geographical region associated with wheat harvest",
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Plant disease that can cut wheat yield in half in hot and humid weather",
+      "name": "RUST",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Country serving as a source of rust spores carried by wind",
+      "name": "CANADA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "State affected by wind-carried rust spores",
+      "name": "TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Parasites that need moisture and rainfall to infect hogs and turkeys",
+      "name": "ROUNDWORMS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Livestock animals infected by roundworms",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Livestock animals infected by roundworms",
+      "name": "TURKEYS",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Livestock animals affected by worm problems linked to rain and warm temperatures",
+      "name": "SHEEP AND GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4356"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tomato blight attacks tomatoes under hot and humid weather conditions",
+      "source": "TOMATO BLIGHT",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Rust disease can cut wheat yield in half during hot and humid weather",
+      "source": "RUST",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Wind carries rust spores from mature wheat in Canada to Texas",
+      "source": "CANADA",
+      "target": "TEXAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Roundworms require moisture and rainfall to infect hogs",
+      "source": "ROUNDWORMS",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4356"
+    },
+    {
+      "description": "Roundworms require moisture and rainfall to infect turkeys",
+      "source": "ROUNDWORMS",
+      "target": "TURKEYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4356"
+    }
+  ]
+}

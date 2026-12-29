@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "RUMINANT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "MICRO-ORGANISMS",
+      "type": "BIOLOGICAL",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "AMINO ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "NON-PROTEIN NITROGENOUS SUBSTANCES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "name": "THERESE TERROINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4800"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "source": "RUMINANT",
+      "target": "MICRO-ORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "source": "MICRO-ORGANISMS",
+      "target": "RUMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "source": "BACTERIA",
+      "target": "AMINO ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "source": "MICRO-ORGANISMS",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "source": "UREA",
+      "target": "NON-PROTEIN NITROGENOUS SUBSTANCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4800"
+    },
+    {
+      "source": "THERESE TERROINE",
+      "target": "NON-PROTEIN NITROGENOUS SUBSTANCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4800"
+    }
+  ]
+}

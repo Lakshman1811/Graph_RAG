@@ -1,0 +1,79 @@
+{
+  "chunk_id": "chunk_4202",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "JACKSON",
+      "type": "PERSON",
+      "description": "Charlie Jackson, who works at ASAP and focuses on strategies to help young people become successful farmers, messaging, and land ownership pathways.",
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "description": "An organization with an impressive track record that works within the food system and tackles agricultural challenges.",
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "name": "PETER MARKS",
+      "type": "PERSON",
+      "description": "An individual working alongside Jackson who discusses the complexities and distribution challenges within the food system.",
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "name": "AMERICA",
+      "type": "LOCATION",
+      "description": "The country where communities will apply proven models to grow its own food and support new farmers.",
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "name": "JOHN MUIR",
+      "type": "PERSON",
+      "description": "A historical figure whose quote about interconnectedness is paraphrased by Jackson to describe the food system.",
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "name": "CHARLIE JACKSON",
+      "type": "PERSON",
+      "description": "Leader at ASAP discussing strategies for supporting new farmers and exploring the complexity of the food system.",
+      "source_chunk": "chunk_4202"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JACKSON",
+      "target": "ASAP",
+      "description": "Jackson is a staff member at ASAP and helps drive its strategies and messaging regarding farming.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "source": "PETER MARKS",
+      "target": "ASAP",
+      "description": "Peter Marks works with ASAP and discusses the complexities of the food system alongside Jackson.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "source": "JACKSON",
+      "target": "JOHN MUIR",
+      "description": "Jackson paraphrases John Muir when discussing the interconnected nature of the food system.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "source": "ASAP",
+      "target": "AMERICA",
+      "description": "ASAP's work helps communities throughout America develop creative models for the next generation of farmers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4202"
+    },
+    {
+      "source": "CHARLIE JACKSON",
+      "target": "ASAP",
+      "description": "Charlie Jackson emphasizes the work and staff of ASAP in understanding the food system.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4202"
+    }
+  ]
+}

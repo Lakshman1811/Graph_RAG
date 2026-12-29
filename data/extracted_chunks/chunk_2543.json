@@ -1,0 +1,78 @@
+{
+  "chunk_id": "chunk_2543",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "GRASSLAND RESEARCH STATIONS",
+      "type": "ORGANIZATION",
+      "description": "Regional stations responsible for the regular and continuous measurement of grass growth and potentially issuing warnings regarding growth vigor.",
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "name": "MILDEW",
+      "type": "PEST_DISEASE",
+      "description": "A disease for which warnings are currently issued by research stations.",
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "name": "COLORADO BEETLE",
+      "type": "PEST_DISEASE",
+      "description": "A pest for which warnings are currently issued by research stations.",
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "name": "GRASSLAND FARMERS",
+      "type": "PERSON",
+      "description": "Farmers who manage grasslands and can be warned by alarm services about failing grass growth or vigorous growth.",
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "description": "A fertilizer dressing used to sustain failing grass growth.",
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "description": "A chemical element applied as a dressing, the reduction of which is advised when grass growth is vigorous.",
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "name": "HERBAGE",
+      "type": "CROP",
+      "description": "Plant matter comprising grass and flora whose yield and growth are studied in relation to management and climate.",
+      "source_chunk": "chunk_2543"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRASSLAND RESEARCH STATIONS",
+      "target": "MILDEW",
+      "description": "Grassland Research Stations issue warnings regarding attacks by mildew.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "source": "GRASSLAND RESEARCH STATIONS",
+      "target": "COLORADO BEETLE",
+      "description": "Grassland Research Stations issue warnings regarding attacks by Colorado Beetle.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "source": "GRASSLAND RESEARCH STATIONS",
+      "target": "GRASSLAND FARMERS",
+      "description": "Grassland Research Stations could provide a warning service to grassland farmers regarding grass growth variations.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2543"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "HERBAGE",
+      "description": "A heavier dressing of nitrate of lime is used to sustain failing grass growth of herbage.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2543"
+    }
+  ]
+}

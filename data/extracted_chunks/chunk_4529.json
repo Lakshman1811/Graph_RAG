@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "name": "FINANCIAL AND PERFORMANCE RECORDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "COST OF PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "VETERINARY SKILLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "CARPENTRY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "ELECTRICAL SKILLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "MACHINERY REPAIR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "STOCKMAN SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4529"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FINANCIAL AND PERFORMANCE RECORDS",
+      "target": "COST OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "source": "VETERINARY SKILLS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4529"
+    },
+    {
+      "source": "STOCKMAN SKILLS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4529"
+    }
+  ]
+}

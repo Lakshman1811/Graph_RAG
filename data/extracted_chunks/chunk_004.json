@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Insects critical for pollination and honey production managed by beekeepers.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Human practitioners who manage and care for bee colonies.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "The practice of breeding and maintaining bee colonies, primarily for honey and pollination.",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "The process by which bees transfer pollen to fertilize plants and ensure adequate crop yield.",
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "A sweet food made by bees using nectar from flowers.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Wild bee colonies living without human management that frequently face environmental threats.",
+      "name": "FERAL COLONIES",
+      "type": "CROP",
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "A continent where honey bees often have a tenuous grip on life and face various survival challenges.",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Biological or environmental challenges including diseases, droughts, winters, and predators affecting bee survival.",
+      "name": "DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_004"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers manage and take care of bees and their colonies.",
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Beekeeping involves keeping and managing bees.",
+      "source": "BEEKEEPING",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Bees provide the vital service of pollination for crops and plants.",
+      "source": "BEES",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Beekeeping yields benefits such as honey production.",
+      "source": "BEEKEEPING",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Feral colonies reside and face survival challenges in North America.",
+      "source": "FERAL COLONIES",
+      "target": "NORTH AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_004"
+    },
+    {
+      "description": "Diseases and environmental factors threaten the survival of bee colonies.",
+      "source": "DISEASE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_004"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "BEAUTY",
+      "type": "PERSON or ANIMAL (COW)",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "The highest milk yielder in England, producing 15 gallons of milk per day.",
+      "name": "BEAUTY",
+      "type": "COW",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "An academic institution visited by the author where high milk yields were studied.",
+      "name": "ROYAL COLLEGE AT CIRENCESTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "A professor whose calculations determined the feed requirements for high milk yielding cows.",
+      "name": "PROFESSOR BOUTFLOUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "A professor who described the daily timetable of the high-yielding cow.",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Then Vice-Principal of the College who provided an illustration of the feeding method.",
+      "name": "KENNETH RUSSELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Feed consumed by the cow alongside concentrates, harvested from pastures.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "A high-quantity mixture fed to the cow to support milk yield.",
+      "name": "CONCENTRATE MIXTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Agricultural product yielded by dairy cows, reaching 15 gallons per day in the described case.",
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_982"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beauty was giving 15 gallons of milk per day at the Royal College at Cirencester.",
+      "source": "BEAUTY",
+      "target": "ROYAL COLLEGE AT CIRENCESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Beauty ate 60 lbs of special concentrate in accordance with Professor Boutflour's calculations.",
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "BEAUTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Professor Johnstone-Wallace described the daily timetable of Beauty.",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "BEAUTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Kenneth Russell provided an illustration of the feeding method used for cows at the college.",
+      "source": "KENNETH RUSSELL",
+      "target": "ROYAL COLLEGE AT CIRENCESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Beauty consumed both grass and a special concentrate mixture to produce milk.",
+      "source": "BEAUTY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_982"
+    },
+    {
+      "description": "Beauty consumed a special concentrate mixture alongside grass.",
+      "source": "BEAUTY",
+      "target": "CONCENTRATE MIXTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_982"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Farm animals studied for their grazing and herd behavior.",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4755"
+    },
+    {
+      "description": "Researcher who conducted unusual experiments on twin cows to study herd behavior.",
+      "name": "JOHN HANCOCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_4755"
+    },
+    {
+      "description": "An animal used in experiments to cause excitement and observe herd reaction.",
+      "name": "DOG",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4755"
+    },
+    {
+      "description": "The behavioral tendency of cows to move, graze, and rest together in groups.",
+      "name": "HERD INSTINCT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4755"
+    },
+    {
+      "description": "Environmental factor that strongly influences whether cows form open or close groups.",
+      "name": "EXTERNAL TEMPERATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4755"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Hancock carried out a very unusual experiment using twin cows divided into two groups.",
+      "source": "JOHN HANCOCK",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4755"
+    },
+    {
+      "description": "Cows exhibit herd instinct by tending to graze, travel, and rest together in accordance with certain rules.",
+      "source": "COWS",
+      "target": "HERD INSTINCT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4755"
+    },
+    {
+      "description": "External temperature strongly influences the tendency of cows to form open or close groups.",
+      "source": "EXTERNAL TEMPERATURE",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4755"
+    },
+    {
+      "description": "The introduction of a dog causes great excitement in cows, disrupting their current activities like grazing or ruminating.",
+      "source": "DOG",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4755"
+    }
+  ]
+}

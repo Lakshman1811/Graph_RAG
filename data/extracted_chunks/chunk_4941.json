@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "ANIMAL UNITS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Livestock carry exerting pressure on the pasture, adjusted by supplements.",
+      "name": "LIVESTOCK CARRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Nutritional equivalent measure used to calculate pasture production.",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Valuable foodstuff often in short supply, not considered by the starch-equivalent method.",
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "System of pasture management used by the author.",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Nutrient applied to pastures at moderate quantities in 1954.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Pastures managed and analyzed by André Voisin in 1954.",
+      "name": "VOISIN PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Government department involved in agricultural services and surveys.",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4941"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Livestock carry exerts pressure and consumes starch equivalent produced by the pasture.",
+      "source": "LIVESTOCK CARRY",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Rational grazing was practiced on the Voisin pastures in 1954.",
+      "source": "RATIONAL GRAZING",
+      "target": "VOISIN PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "Nitrogen was applied as a fertilizer to the Voisin pastures.",
+      "source": "NITROGEN",
+      "target": "VOISIN PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4941"
+    },
+    {
+      "description": "The Department of Agriculture sent an advisor to record stock movements and yields on the pastures.",
+      "source": "DEPARTMENT OF AGRICULTURE",
+      "target": "VOISIN PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4941"
+    }
+  ]
+}

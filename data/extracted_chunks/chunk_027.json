@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "The reproductive female bee responsible for laying eggs in the colony",
+      "name": "QUEEN BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Immature bee stage following the hatching of an egg",
+      "name": "LARVA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Immature female bee that performs various tasks in the hive and as a field bee",
+      "name": "WORKER BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Male bee resulting from an unfertilized egg",
+      "name": "DRONE BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Nutritious secretion fed to young larvae, produced by glands in the heads of nurse bees",
+      "name": "ROYAL JELLY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Dietary food for older larvae consisting of glandular secretions mixed with honey and pollen",
+      "name": "BROOD FOOD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Sweet food substance processed from nectar by bees",
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Fine powdery plant material collected by bees as a food supply",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Sweet plant secretion collected by bees to make honey",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Resinous material collected from trees by bees used to strengthen comb and seal cracks",
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Developmental stage of the bee between larva and adult",
+      "name": "PUPA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_027"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nurse bees feed royal jelly to young worker larvae for the first 3 days",
+      "source": "ROYAL JELLY",
+      "target": "LARVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Worker larvae are fed brood food containing honey and pollen after the initial 3 days",
+      "source": "BROOD FOOD",
+      "target": "LARVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "The queen bee deposits eggs into cells which hatch into larvae after 3 days",
+      "source": "QUEEN BEE",
+      "target": "LARVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Worker bees forage for pollen as part of their food supply tasks",
+      "source": "WORKER BEE",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Worker bees forage for nectar and process it into honey",
+      "source": "WORKER BEE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Worker bees collect propolis from the bark and buds of trees",
+      "source": "WORKER BEE",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_027"
+    },
+    {
+      "description": "Larvae develop into pupae after spinning a cocoon at the end of the larval period",
+      "source": "LARVA",
+      "target": "PUPA",
+      "weight": 1.0,
+      "source_chunk": "chunk_027"
+    }
+  ]
+}

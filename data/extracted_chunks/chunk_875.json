@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, PLANT, FORAGE",
+      "source_chunk": "chunk_875"
+    },
+    {
+      "name": "COWS",
+      "type": "ANIMAL, LIVESTOCK",
+      "source_chunk": "chunk_875"
+    },
+    {
+      "name": "PROGRESSIVE DEFOLIATION",
+      "type": "TECHNOLOGY, MANAGEMENT PRACTICE",
+      "source_chunk": "chunk_875"
+    },
+    {
+      "name": "CREAMING",
+      "type": "TECHNOLOGY, MANAGEMENT PRACTICE",
+      "source_chunk": "chunk_875"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP, PLANT",
+      "source_chunk": "chunk_875"
+    },
+    {
+      "name": "RYE-GRASS",
+      "type": "CROP, PLANT",
+      "source_chunk": "chunk_875"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP, PLANT",
+      "source_chunk": "chunk_875"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROGRESSIVE DEFOLIATION",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_875"
+    },
+    {
+      "source": "CREAMING",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_875"
+    },
+    {
+      "source": "COWS",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_875"
+    },
+    {
+      "source": "COWS",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_875"
+    },
+    {
+      "source": "COWS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_875"
+    }
+  ]
+}

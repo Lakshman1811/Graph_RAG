@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "name": "TOP BAR HIVE",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_3575"
+    },
+    {
+      "description": "An alternative beekeeping hive design with horizontal orientation and angled sides.",
+      "name": "TBH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3575"
+    },
+    {
+      "description": "A standard vertical beekeeping hive design that mimics a standing hollow tree.",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3575"
+    },
+    {
+      "description": "A subspecies of honey bee noted for preferring vertical comb building.",
+      "name": "EUROPEAN HONEY BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3575"
+    },
+    {
+      "description": "Honey bee subspecies or populations adapted to specific African climates and habits.",
+      "name": "AFRICAN HONEY BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3575"
+    },
+    {
+      "description": "A specific design variation of the top bar hive requiring minimal lumber.",
+      "name": "KTBH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3575"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The European honey bee prefers the vertical orientation of the Langstroth hive over the horizontal shape of the TBH.",
+      "source": "EUROPEAN HONEY BEE",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3575"
+    },
+    {
+      "description": "The TBH shape is considered potentially ideal for the African honey bee given its habits and climate.",
+      "source": "AFRICAN HONEY BEE",
+      "target": "TBH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3575"
+    },
+    {
+      "description": "The KTBH is a design variation of the top bar hive adapted for regions with scarce lumber resources.",
+      "source": "KTBH",
+      "target": "TOP BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3575"
+    }
+  ]
+}

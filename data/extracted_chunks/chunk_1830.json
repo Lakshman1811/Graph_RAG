@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Natural energy source used for photosynthesis, heat generation, water collection, and sanitization",
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Agricultural practice of growing different types of crops in the same area in sequenced seasons to nourish the soil",
+      "name": "CROP ROTATIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Commercial products used to nourish soil which can be reduced by using crop rotations",
+      "name": "COMMERCIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Natural resource used to generate power and provide water for crops and livestock",
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Process by which leguminous plants add nitrogen to the soil",
+      "name": "NITROGEN FIXATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Plants such as clover, lespedeza, and alfalfa that have higher protein content",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Free-living bacteria that can fix the nitrogen of the air into the soil",
+      "name": "AZOTOBACTERS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Animals raised on the farm that provide manure and energy",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Animal waste used in raw or compost form to enrich the soil",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1830"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Crop rotations use plants to nourish the soil, improving yields without commercial fertilizers",
+      "source": "CROP ROTATIONS",
+      "target": "COMMERCIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Leguminous plants perform nitrogen fixation, eliminating the need for adding commercial nitrogen",
+      "source": "NITROGEN FIXATION",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Azotobacters are found in soil with high organic content and fix nitrogen into the soil",
+      "source": "AZOTOBACTERS",
+      "target": "NITROGEN FIXATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1830"
+    },
+    {
+      "description": "Livestock produce manure which can be used to enrich soil",
+      "source": "LIVESTOCK",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1830"
+    }
+  ]
+}

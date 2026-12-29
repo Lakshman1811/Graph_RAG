@@ -1,0 +1,204 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated for its grains, mentioned in breeding and yield increase contexts",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Agricultural expert and colleague who confirmed yield increase results through humus content improvement",
+      "name": "GEORGE CLARKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Location in the United Provinces where George Clarke conducted experiments",
+      "name": "SHAHJAHAN-PUR",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Organic matter in soil crucial for fertility and crop yield",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Crops whose yields were trebled by building up humus content and adopting green-manuring",
+      "name": "SUGARCANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Agricultural practice involving incorporation of un-matured green plants into soil to improve fertility",
+      "name": "GREEN-MANURING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Valley in Baluchistan featuring loess soils where experimental farming was conducted",
+      "name": "QUETTA VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Region in Baluchistan with loess soils",
+      "name": "BALUCHISTAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Soil condition affecting aeration and crop production when moisture and drainage are mismanaged",
+      "name": "ANAEROBIC SOIL FLORA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Salts that develop when soil becomes anaerobic and dies",
+      "name": "ALKALI SALTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Deep-rooting plant used by tribesmen to keep alkali conditions at bay",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Organic manure used as surface dressings in fruit orchards",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Agricultural system combining fruit growing with livestock and animal manure usage",
+      "name": "MIXED FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Crops grown in narrow ditches in local methods to save irrigation water and protect from winds",
+      "name": "VINES",
+      "type": "CROP",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Fruit produced by vines in the local agricultural methods",
+      "name": "GRAPES",
+      "type": "CROP",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Country where traditional varieties had been in cultivation for centuries",
+      "name": "AFGHANISTAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Region contrasted with local disease-resistant agricultural methods",
+      "name": "WESTERN EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Synthetic fertilizers widely used in western Europe",
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Chemical sprays used in western Europe for disease control",
+      "name": "POISON SPRAYS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3206"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "George Clarke conducted agricultural experiments at his experiment station in Shahjahan-pur",
+      "source": "GEORGE CLARKE",
+      "target": "SHAHJAHAN-PUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "George Clarke used green-manuring and built up humus content to increase sugarcane and wheat yields",
+      "source": "GEORGE CLARKE",
+      "target": "SUGARCANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "George Clarke increased wheat yields by building up humus content and using green-manuring",
+      "source": "GEORGE CLARKE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Building up humus content is the core mechanism used by George Clarke to improve soil fertility",
+      "source": "GEORGE CLARKE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Green-manuring was adopted by George Clarke to treble crop yields",
+      "source": "GREEN-MANURING",
+      "target": "SUGARCANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Failure to maintain soil aeration leads to anaerobic soil flora",
+      "source": "ANAEROBIC SOIL FLORA",
+      "target": "ALKALI SALTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Tribesmen used lucerne with deep-rooting systems to keep alkali conditions at bay",
+      "source": "LUCERNE",
+      "target": "ALKALI SALTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Tribesmen applied farmyard manure as surface dressings to protect fruit orchards",
+      "source": "FARMYARD MANURE",
+      "target": "LUCERNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Vines were planted in narrow ditches and manured with farmyard manure",
+      "source": "FARMYARD MANURE",
+      "target": "VINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Vines produced healthy grapes without signs of running out or disease",
+      "source": "VINES",
+      "target": "GRAPES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Western Europe is contrasted with local disease-resistant methods due to the universal use of artificial manures and poison sprays",
+      "source": "WESTERN EUROPE",
+      "target": "ARTIFICIAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    },
+    {
+      "description": "Western Europe utilizes poison sprays alongside artificial manures",
+      "source": "WESTERN EUROPE",
+      "target": "POISON SPRAYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3206"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGYING SYSTEM AND PRACTICE",
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGYING SYSTEM AND PRACTICE",
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "name": "MILK YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "name": "SUPPLEMENTARY FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "name": "FEED TABLES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4774"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "source": "SUPPLEMENTARY FEEDING",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "source": "FEED TABLES",
+      "target": "SUPPLEMENTARY FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4774"
+    },
+    {
+      "source": "FARMER",
+      "target": "SUPPLEMENTARY FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4774"
+    }
+  ]
+}

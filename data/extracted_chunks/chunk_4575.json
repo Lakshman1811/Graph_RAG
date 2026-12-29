@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "A cereal grain used as an example for calculating gross revenues and value-added products",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "A processed food product made from corn, used to illustrate increased gross revenues through value addition",
+      "name": "CORNMEAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "An approach to farming characterized by growing crops or livestock first and finding buyers later, relying on wholesale prices",
+      "name": "TRADITIONAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "An agricultural approach that identifies market demand first, adds value, and utilizes direct marketing for greater profitability",
+      "name": "ALTERNATIVE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "A marketing strategy where farmers sell directly to consumers at retail prices rather than wholesale",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "The process of enhancing the economic value of a raw agricultural product by turning it into a retail consumer item",
+      "name": "ADDED VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "A geographic location mentioned as a setting where roadside displays of pumpkins attract buyers and tourists",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "A transportation route in southwestern Vermont associated with roadside agricultural displays and direct marketing",
+      "name": "U.S. ROUTE 7",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "An agricultural produce item displayed along U.S. Route 7 to attract consumers and buyers",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4575"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn is processed or sold as cornmeal to demonstrate the revenue advantage of value-added products",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "Alternative agriculture utilizes added value and direct marketing strategies to achieve greater profits compared to traditional agriculture",
+      "source": "ALTERNATIVE AGRICULTURE",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "Alternative agriculture focuses on creating added value products to increase farmer profits",
+      "source": "ALTERNATIVE AGRICULTURE",
+      "target": "ADDED VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "Pumpkins are showcased in roadside displays along U.S. Route 7 in Vermont to engage in direct marketing to consumers",
+      "source": "VERMONT",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4575"
+    },
+    {
+      "description": "U.S. Route 7 serves as the location where pumpkins are displayed to attract potential buyers",
+      "source": "U.S. ROUTE 7",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4575"
+    }
+  ]
+}

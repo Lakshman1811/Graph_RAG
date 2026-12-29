@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "DONNA BUONO",
+      "type": "PERSON, FARMER, TAXPAYER",
+      "source_chunk": "chunk_3135"
+    },
+    {
+      "name": "INTERNAL REVENUE SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3135"
+    },
+    {
+      "name": "SCHEDULE F",
+      "type": "TECHNOLOGY, DOCUMENT",
+      "source_chunk": "chunk_3135"
+    },
+    {
+      "name": "FORM 1040",
+      "type": "TECHNOLOGY, DOCUMENT",
+      "source_chunk": "chunk_3135"
+    },
+    {
+      "name": "FARM JOURNAL",
+      "type": "TECHNOLOGY, DOCUMENT",
+      "source_chunk": "chunk_3135"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "INTERNAL REVENUE SERVICE",
+      "target": "DONNA BUONO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3135"
+    },
+    {
+      "source": "DONNA BUONO",
+      "target": "FARM JOURNAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3135"
+    },
+    {
+      "source": "SCHEDULE F",
+      "target": "FORM 1040",
+      "weight": 1.0,
+      "source_chunk": "chunk_3135"
+    }
+  ]
+}

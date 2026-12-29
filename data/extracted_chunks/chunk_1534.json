@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Commercial entities that profited from shipping grain and manufactured goods",
+      "name": "RAILROADS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1534"
+    },
+    {
+      "description": "Major corporations involved in the grain trade that influenced agricultural politics",
+      "name": "GRAIN COMPANIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1534"
+    },
+    {
+      "description": "Agricultural producers operating family-owned farms, often opposed to corporate interests",
+      "name": "FAMILY FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1534"
+    },
+    {
+      "description": "Author and intellectual who wrote 'Factories in the Fields' advocating for an industrial vision of agriculture",
+      "name": "CAREY MCWILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1534"
+    },
+    {
+      "description": "Book published in 1939 describing facts on the ground and advocating an industrial vision of agriculture",
+      "name": "FACTORIES IN THE FIELDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1534"
+    },
+    {
+      "description": "Epic novel of American agriculture published in 1939",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1534"
+    },
+    {
+      "description": "Figure who called to see agriculture as just another sector in the industrial economy after World War II",
+      "name": "A. WHITNEY GRISWOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1534"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Railroads worked in concert with major grain companies to dominate agricultural politics and ensure cheap food availability",
+      "source": "RAILROADS",
+      "target": "GRAIN COMPANIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1534"
+    },
+    {
+      "description": "Carey McWilliams authored the book 'Factories in the Fields' which advocated an industrial vision of agriculture",
+      "source": "CAREY MCWILLIAMS",
+      "target": "FACTORIES IN THE FIELDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1534"
+    }
+  ]
+}

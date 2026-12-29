@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "BROME GRASS",
+      "type": "CROP dakota brome grass species used in palatability trials and harvested by bullocks",
+      "source_chunk": "chunk_842"
+    },
+    {
+      "name": "FESCUE",
+      "type": "CROP grass species used in grazing trials yielding lower dry matter harvest",
+      "source_chunk": "chunk_842"
+    },
+    {
+      "name": "BULLOCKS",
+      "type": "ANIMAL livestock used in grazing and palatability trials to harvest dry matter",
+      "source_chunk": "chunk_842"
+    },
+    {
+      "name": "COW",
+      "type": "ANIMAL livestock standard reference used for weight and feed table calculations",
+      "source_chunk": "chunk_842"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT harvested plant material quantity measured during grazing trials",
+      "source_chunk": "chunk_842"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT management practice involving dividing herds into groups to graze pastures sequentially",
+      "source_chunk": "chunk_842"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BULLOCKS",
+      "target": "BROME GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_842"
+    },
+    {
+      "source": "BULLOCKS",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_842"
+    },
+    {
+      "source": "BULLOCKS",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_842"
+    },
+    {
+      "source": "COW",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_842"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "BULLOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_842"
+    }
+  ]
+}

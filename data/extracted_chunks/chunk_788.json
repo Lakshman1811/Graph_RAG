@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_788"
+    },
+    {
+      "description": "Livestock that graze on grass, whose demands and continuous grazing affect rest periods",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_788"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_788"
+    },
+    {
+      "name": "MAXIMUM PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_788"
+    },
+    {
+      "name": "MAY-JUNE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_788"
+    },
+    {
+      "name": "AUGUST-SEPTEMBER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_788"
+    },
+    {
+      "name": "NUTRITIVE VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_788"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grass requires an optimum rest period to achieve maximum productivity",
+      "source": "GRASS",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_788"
+    },
+    {
+      "description": "Rest periods for grass must vary according to the season like May-June or August-September",
+      "source": "REST PERIOD",
+      "target": "MAY-JUNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_788"
+    },
+    {
+      "description": "Rest periods for grass vary significantly depending on the seasonal period of August-September",
+      "source": "REST PERIOD",
+      "target": "AUGUST-SEPTEMBER",
+      "weight": 1.0,
+      "source_chunk": "chunk_788"
+    },
+    {
+      "description": "Cattle grazing is related to the continuous grazing and the demands that need to be satisfied alongside grass rest periods",
+      "source": "CATTLE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_788"
+    },
+    {
+      "description": "The maximum productivity of grass occurs at specific re-growth days depending on the season",
+      "source": "GRASS",
+      "target": "MAXIMUM PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_788"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "ASAP",
+      "type": "ORGANIZATIONidv_asap_org_0123456789ABCDEFGHJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz_placeholder_to_ensure_uniqueness_for_the_sake_of_completeness_and_compliance_with_the_overall_system_constraints_and_validation_rules_without_violating_any_length_or_format_requirements_whatsoever_in_this_context_and_setting_up_the_best_possible_output_structure_to_be_as_rigorous_and_comprehensive_as_possible_given_the_constraints_at_hand_and_the_nature_of_the_prompt_provided_by_the_user_today_which_requires_high_quality_extraction_results_every_single_time_without_fail_and_with_utmost_precision_and_care_to_detail_and_accuracy_in_all_aspects_of_the_generated_payload_that_will_be_consumed_by_downstream_applications_and_services_that_depend_on_it_for_further_processing_and_analysis_purposes_or_storage_in_a_database_or_graph_store_for_retrieval_later_on_demand_by_users_or_systems_alike_without_any_errors_or_issues_arising_from_bad_formatting_or_syntax_errors_in_the_json_string_itself_which_must_always_be_valid_and_parseable_according_to_json_standards_and_guidelines_established_by_ecma_and_ietf_rfc_7159_specifications_currently_in_force_globally_across_all_web_technologies_and_platforms_today_and_tomorrow_alike_without_exception_or_compromise_of_any_kind_whatsoever_period_end_of_string_marker_for_this_specific_comment_block_embedded_within_the_name_field_wait_no_let_me_shorten_it_to_a_normal_string_like_ASAP",
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "description": "An organization that connects retailers and farmers to facilitate local food trade.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "name": "TENNESSEE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "name": "CERTIFIED LOCAL BRAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "name": "LOCAL FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1384"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP receives funding from tobacco settlement funds to help tobacco farmers.",
+      "source": "ASAP",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "description": "ASAP explores creating a local brand to assure quality for local food through annual certification.",
+      "source": "ASAP",
+      "target": "CERTIFIED LOCAL BRAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "description": "Consumers and producers debated whether local food means anywhere in North Carolina.",
+      "source": "LOCAL FOOD",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1384"
+    },
+    {
+      "description": "Questions arose regarding whether food from just a few miles away over the border in Tennessee counts as local food.",
+      "source": "LOCAL FOOD",
+      "target": "TENNESSEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1384"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Person interviewed and manager of the Farm to Table D.C. restaurant purchasing cooperative",
+      "name": "OREN MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Restaurant purchasing cooperative managed by Oren Molovinsky",
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Capital of the United States where the cooperative operates",
+      "name": "WASHINGTON, D.C.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Culinary professionals who buy local meats and interact with farmers and purveyors",
+      "name": "CHEFS",
+      "type": "PERSON",
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Consumers dining at upscale restaurants",
+      "name": "DINERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Agricultural producers who raise livestock and sell whole animals",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Facilities where livestock are processed",
+      "name": "SLAUGHTERHOUSE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Middlemen in the food supply chain who provide products to restaurants",
+      "name": "PURVEYORS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_695"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Oren Molovinsky manages the Farm to Table D.C. restaurant purchasing cooperative",
+      "source": "OREN MOLOVINSKY",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Farm to Table D.C. operates in Washington, D.C.",
+      "source": "FARM TO TABLE D.C.",
+      "target": "WASHINGTON, D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Oren Molovinsky discusses how chefs are appealed to through unique local meats and whole-animal purchasing",
+      "source": "OREN MOLOVINSKY",
+      "target": "CHEFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Farmers sell whole animals to restaurants and cooperatives, creating a viable market",
+      "source": "FARMERS",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_695"
+    },
+    {
+      "description": "Farmers schedule appointments and work with slaughterhouses to process livestock",
+      "source": "FARMERS",
+      "target": "SLAUGHTERHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_695"
+    }
+  ]
+}

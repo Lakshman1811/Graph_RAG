@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Plant species used for forage and pasture production, whose growth and nutrient yields are analyzed under different rest period systems.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Researcher who carefully analysed the grass produced with three systems of resting and conducted experiments on grass growth.",
+      "name": "ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Nutrient component measured in the grass production analysis, showing an increase in annual output.",
+      "name": "CRUDE PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Measure of energy value in the grass produced, which showed a significant increase with long rest periods.",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Nitrogen measurement used in the assessment of protein content in grass.",
+      "name": "KJEHLDAHL NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Management practice involving intervals of rest for pastures, significantly influencing grass production and nutrient yield.",
+      "name": "REST PERIOD SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Another researcher whose results are compared with the findings on daily grass growth.",
+      "name": "LINEHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Grazing method compared against rotational resting systems, associated with lower productivity.",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_793"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Zürn analyzed the grass produced under different resting systems to determine nutritive value and nutrient production.",
+      "source": "ZÜRN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "The application of different rest periods directly affects the production of starch equivalent in grass.",
+      "source": "REST PERIOD SYSTEM",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "The rest period system influences the annual output and accumulation of crude protein in grass.",
+      "source": "REST PERIOD SYSTEM",
+      "target": "CRUDE PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Kjehltoahl nitrogen is used to measure and calculate the protein content found within the grass.",
+      "source": "GRASS",
+      "target": "KJEHLDAHL NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Zürn's experiments provided empirical results regarding daily growth that align with Linehan's results.",
+      "source": "ZÜRN",
+      "target": "LINEHAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_793"
+    },
+    {
+      "description": "Long rest periods provided a significant production advantage when compared with continuous grazing.",
+      "source": "REST PERIOD SYSTEM",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_793"
+    }
+  ]
+}

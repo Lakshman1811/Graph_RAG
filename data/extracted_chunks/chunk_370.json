@@ -1,0 +1,190 @@
+{
+  "entities": [
+    {
+      "description": "An organization that supports home gardeners through mentorship, seeds, newsletters, and workshops",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Representative or spokesperson for Growing Gardens who discusses gardeners' expertise levels",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Perennial fruit crop provided as basic supplies to first-year gardeners",
+      "name": "RASPBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Perennial fruit crop provided as basic supplies to first-year gardeners",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Vegetable crop supported by provided plant starts and tomato cages",
+      "name": "TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "A for-profit enterprise providing garden design, installation, maintenance, and pest management services",
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Location where the Seattle Urban Farm Company operates",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Co-founder of the Seattle Urban Farm Company who lived at Denison University's Homestead",
+      "name": "COLIN MCCRATE",
+      "type": "PERSON",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Co-founder of the Seattle Urban Farm Company who lived at Denison University's Homestead",
+      "name": "BRAD HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "University where Colin McCrate and Brad Halm lived at the Homestead community",
+      "name": "DENISON UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Student-run intentional community focused on ecological sustainability",
+      "name": "HOMESTEAD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "name": "LEARN AND GROW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "name": "ROBIN PROEBSTING",
+      "type": "PERSON",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_370"
+    },
+    {
+      "name": "VEGETABLE GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_370"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lippoldt speaks on behalf of or within the context of Growing Gardens and its gardeners",
+      "source": "LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Growing Gardens distributes raspberries to first-year gardeners",
+      "source": "GROWING GARDENS",
+      "target": "RASPBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Growing Gardens distributes blueberries to first-year gardeners",
+      "source": "GROWING GARDENS",
+      "target": "BLUEBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Seattle Urban Farm Company operates within Seattle",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Colin McCrate is a co-founder and leader of the Seattle Urban Farm Company",
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Brad Halm is a co-founder and leader of the Seattle Urban Farm Company",
+      "source": "BRAD HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Colin McCrate and Brad Halm lived at Denison University's Homestead as college students",
+      "source": "COLIN MCCRATE",
+      "target": "DENISON UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Colin McCrate and Brad Halm lived at Denison University's Homestead as college students",
+      "source": "BRAD HALM",
+      "target": "DENISON UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "description": "Homestead is located at Denison University",
+      "source": "HOMESTEAD",
+      "target": "DENISON UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "source": "GROWING GARDENS",
+      "target": "LEARN AND GROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "source": "ROBIN PROEBSTING",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "VEGETABLE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "HOMESTEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    },
+    {
+      "source": "BRAD HALM",
+      "target": "HOMESTEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_370"
+    }
+  ]
+}

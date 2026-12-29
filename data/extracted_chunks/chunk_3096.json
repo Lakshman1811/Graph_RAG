@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "NORTH CAROLINA STATE UNIVERSITY",
+      "type": "ORGANIZATIONNOWLEDGE_BASEEBASED_EXTENSION_SERVICES_AND_FACT_SHEETS_ON_AGRICULTURENCES_PROGRAMSSNCSS_PROGRAMSIONS_SUCH_AS_HERBICIDE_CARRYOVER_IN_HAY_AND_MANURE_COMPONENTS_AND_GRASS_CLIPPINGS_FROM_NC_STATE_EXTENSION_RESOURCES_OFFERING_RESEARCH_AND_EDUCATIONAL_GUIDANCE_TO_FARMERS_AND_GARDENERS_ACROSS_THE_REGION_AND_BEYOND_TO_SUPPORT_SUSTAINABLE_AND_ORGANIC_FARMING_PRACTICES_WITH_RELIABLE_SCIENTIFICALLY_GROUNDED_INFORMAT",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "An academic and practical discipline focused on the cultivation of multiple crops for diverse markets, requiring careful management of soil, water, pests, and ecological balance.",
+      "name": "DIVERSIFIED MARKET FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Harmful organisms that attack and damage crops, managed through ecological methods or pesticides in agricultural settings.",
+      "name": "INSECT PESTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Plant pathogens and maladies that affect crop health, requiring disease resistance and optimum growing conditions for prevention.",
+      "name": "DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Insects that provide natural pest control by preying on harmful pest species on the farm.",
+      "name": "BENEFICIAL INSECTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Chemical pest control products that kill a wide range of organisms, posing negative effects on human and environmental health and disrupting ecological balance.",
+      "name": "BROAD-SPECTRUM PESTICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "An organization that provides a list of approved pest-control products for certified organic farmers.",
+      "name": "ORGANIC MATERIALS REVIEW INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "A book recommended for identifying garden insects.",
+      "name": "GARDEN INSECTS OF NORTH AMERICA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "A guide recommended for the identification and control of pests on small farms and gardens.",
+      "name": "PESTS OF THE SMALL FARM AND GARDEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3096"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "North Carolina State University publishes extension fact sheets related to agricultural management such as herbicide carryover.",
+      "source": "NORTH CAROLINA STATE UNIVERSITY",
+      "target": "DIVERSIFIED MARKET FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Diversified market farming requires managing and controlling insect pests and diseases to keep crops healthy.",
+      "source": "DIVERSIFIED MARKET FARMING",
+      "target": "INSECT PESTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Beneficial insects act as a natural solution to pest problems by controlling harmful insects on the farm.",
+      "source": "BENEFICIAL INSECTS",
+      "target": "INSECT PESTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Broad-spectrum pesticides kill both pests and beneficial insects, disrupting the natural ecological balance.",
+      "source": "BROAD-SPECTRUM PESTICIDE",
+      "target": "BENEFICIAL INSECTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "The Organic Materials Review Institute provides lists of approved pest-control products for certified organic farmers.",
+      "source": "ORGANIC MATERIALS REVIEW INSTITUTE",
+      "target": "ORGANIC MATERIALS REVIEW INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Garden Insects of North America is recommended as a resource for insect identification by farmers.",
+      "source": "GARDEN INSECTS OF NORTH AMERICA",
+      "target": "INSECT PESTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3096"
+    },
+    {
+      "description": "Pests of the Small Farm and Garden is used as a reference book for identifying and controlling farm and garden pests.",
+      "source": "PESTS OF THE SMALL FARM AND GARDEN",
+      "target": "INSECT PESTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3096"
+    }
+  ]
+}

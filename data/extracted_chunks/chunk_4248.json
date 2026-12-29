@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "A major newspaper that featured quotes from Rabins.",
+      "name": "WASHINGTON POST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "A nonprofit organization founded in 1999 to preserve organic farming and pioneer gleaning programs in Marin County.",
+      "name": "MARIN ORGANIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Geographical region just north of San Francisco where Marin Organic operates.",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "County in California where Marin Organic's farming preservation and gleaning activities take place.",
+      "name": "MARIN COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Volunteer team organized by Marin Organic that meets weekly at local farms to glean fruits and vegetables.",
+      "name": "MARIN ORGANIC GLEAN TEAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Local media outlet that interviewed Helge Hellberg regarding the financial aspects of gleaning.",
+      "name": "MARIN INDEPENDENT JOURNAL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Former director of Marin Organic who commented on the fiscal benefits of the gleaning program.",
+      "name": "HELGE HELLBERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "An initiative founded by Marin Organic on September 20, 2010, to encourage community gleaning nationwide.",
+      "name": "NATIONAL GLEANING DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "A cooperative of individuals and faith communities founded in 2010 to alleviate hunger in Kentucky.",
+      "name": "FAITH FEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "State where Faith Feeds was founded to alleviate hunger.",
+      "name": "KENTUCKY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4248"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Marin Organic is located just north of San Francisco.",
+      "source": "MARIN ORGANIC",
+      "target": "SAN FRANCISCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Marin Organic was founded in and operates within Marin County.",
+      "source": "MARIN ORGANIC",
+      "target": "MARIN COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "The Marin Organic Glean Team is operated by Marin Organic to harvest leftover produce.",
+      "source": "MARIN ORGANIC GLEAN TEAM",
+      "target": "MARIN ORGANIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Helge Hellberg served as the former director of Marin Organic.",
+      "source": "HELGE HELLBERG",
+      "target": "MARIN ORGANIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Helge Hellberg spoke to the Marin Independent Journal about the fiscal advantages of the gleaning program.",
+      "source": "HELGE HELLBERG",
+      "target": "MARIN INDEPENDENT JOURNAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Marin Organic founded National Gleaning Day to promote community gleaning across the nation.",
+      "source": "MARIN ORGANIC",
+      "target": "NATIONAL GLEANING DAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4248"
+    },
+    {
+      "description": "Faith Feeds was founded in Kentucky to alleviate hunger.",
+      "source": "FAITH FEEDS",
+      "target": "KENTUCKY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4248"
+    }
+  ]
+}

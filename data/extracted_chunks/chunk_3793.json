@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "POLLEN",
+      "type": "CROP EXPERIENCED CONCEPT or BIOLOGICAL MATERIAL (set as CONCEPT/ORGANIC MATTER in context of bees/hive, let us use CONCEPT or BIOLOGICAL MATERIAL, using CONCEPT as default category bucket or CROP/BIOLOGICAL MAT - stick to CONCEPT or CROP. Let us use CONCEPT for 'contaminated pollen'). Let us make it CONCEPT: CONTAMINATED POLLEN",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Contaminated pollen brought back to the hive",
+      "name": "CONTAMINATED POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Substance produced by bees to entomb contaminated cells",
+      "name": "WAX AND PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Regulatory and government bodies responsible for health and environmental protection",
+      "name": "REGULATORY AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Corporations that manufacture chemicals and provide safety data",
+      "name": "CHEMICAL CORPORATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "A toxic breakdown product produced as imidacloprid degrades",
+      "name": "IMIDACLOPRID OLEFIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "A systemic neonicotinoid insecticide",
+      "name": "IMIDACLOPRID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Chemicals used as pesticides that disrupt endocrine systems",
+      "name": "ENDOCRINE-DISRUPTING CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Historical figure known for the saying that the dosage makes the poison",
+      "name": "PARACELSUS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3793"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Imidacloprid degrades in the environment to produce the breakdown product imidacloprid olefin",
+      "source": "IMIDACLOPRID",
+      "target": "IMIDACLOPRID OLEFIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Regulatory agencies rely on chemical corporations for safety trial data due to limited funding",
+      "source": "REGULATORY AGENCIES",
+      "target": "CHEMICAL CORPORATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3793"
+    },
+    {
+      "description": "Endocrine-disrupting chemicals are frequently utilized as pesticides",
+      "source": "ENDOCRINE-DISRUPTING CHEMICALS",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3793"
+    }
+  ]
+}

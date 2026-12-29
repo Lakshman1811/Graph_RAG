@@ -1,0 +1,164 @@
+{
+  "entities": [
+    {
+      "description": "Insects that arrived in the United States from South Africa and damage beehives by eating larvae, pollen, and honey.",
+      "name": "SMALL HIVE BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Insects named after Tom Rasberry that damage beehives and infrastructure after arriving at a Houston port.",
+      "name": "CRAZY RASBERRY ANTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Exterminator who figured out how to kill crazy Rasberry ants.",
+      "name": "TOM RASBERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Pathogen that infests bee brains and makes them unusually aggressive.",
+      "name": "KAKUGO VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Pathogen that affects bees and beehives.",
+      "name": "KASHMIR BEE VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Pathogen that affects bees and beehives.",
+      "name": "ISRAELI ACUTE PARALYSIS VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Pathogen that affects bees and beehives.",
+      "name": "BLACK QUEEN CELL VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Pathogen that affects bees and beehives.",
+      "name": "DEFORMED WING VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Crop whose large-scale pollination needs drove massive migratory beekeeping practices.",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Beekeeper who first took his dad's bees to a California almond orchard in 1974.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Beekeeper and father of John Miller, part of the migratory beekeeping family history.",
+      "name": "JOHN'S DAD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Location in the United States where bees were overwintered by the Miller family.",
+      "name": "IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "State where John Miller brought bees to almond orchards, driving the rise of migratory beekeeping.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Supplier of bees and queens in Live Oak, California.",
+      "name": "EUGENE WALKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "John's grandfather who stopped migrating and set up a beekeeping operation in Idaho in 1919.",
+      "name": "EARL MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Earl's brother and part of the peripatetic beekeeping family.",
+      "name": "WOODROW MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Earl's father and part of the peripatetic beekeeping family.",
+      "name": "N.E. MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2374"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tom Rasberry figured out how to kill crazy Rasberry ants.",
+      "source": "TOM RASBERRY",
+      "target": "CRAZY RASBERRY ANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Crazy Rasberry ants inflict grave damage on beehives by dining on larvae and moving into collapsed hives.",
+      "source": "CRAZY RASBERRY ANTS",
+      "target": "BEEHIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Kakugo virus infests bee brains and makes them unusually aggressive.",
+      "source": "KAKUGO VIRUS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "The demand for almond pollination is credited with driving the rapid wave-like spread of invasive pests and migratory beekeeping.",
+      "source": "ALMOND",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "John Miller took his dad's bees to a California almond orchard in 1974.",
+      "source": "JOHN MILLER",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "The Miller family overwintered their bee colonies in Idaho.",
+      "source": "JOHN MILLER",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "Eugene Walker provided five hundred three-pound packages of bees and queens to the Millers.",
+      "source": "EUGENE WALKER",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    },
+    {
+      "description": "John's grandfather Earl set up his beekeeping operation in Idaho in 1919.",
+      "source": "EARL MILLER",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2374"
+    }
+  ]
+}

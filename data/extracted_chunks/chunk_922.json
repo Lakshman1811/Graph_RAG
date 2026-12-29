@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALIZED ELEMENT OR NUTRIENT IN FERTILIZERS AND SOILS REQUIRED FOR CROP AND PASTURE GROWTH",
+      "source_chunk": "chunk_922"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL FERTILIZER USED AS A SOURCE OF NITROGEN FOR AGRICULTURAL PURPOSES",
+      "source_chunk": "chunk_922"
+    },
+    {
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION GEOGRAPHICAL REGION MENTIONED FOR APPLICATION OF FERTILIZER SYSTEMS",
+      "source_chunk": "chunk_922"
+    },
+    {
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION REGION IN NORMANDY, FRANCE, KNOWN FOR SPECIFIC AGRICULTURAL AND PASTURE PRACTICES",
+      "source_chunk": "chunk_922"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP TEMPORARY PASTURE CROP PLANTED IN ROTATIONS AND GRAZED OR MOWN",
+      "source_chunk": "chunk_922"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP CEREAL CROP SOWN UNDER WHICH YOUNG CLOVER IS ESTABLISHED",
+      "source_chunk": "chunk_922"
+    },
+    {
+      "name": "SCLEROTINIA",
+      "type": "DISEASE FUNGAL PATHOGEN AFFECTING CROPS, WHOSE ATTACKS CAN BE REDUCED BY SOIL COMPRESSION FROM GRAZING ANIMALS",
+      "source_chunk": "chunk_922"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NITRATE OF LIME",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_922"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "NORTH-WEST EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_922"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "PAYS DE CAUX",
+      "weight": 1.0,
+      "source_chunk": "chunk_922"
+    },
+    {
+      "source": "OATS",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_922"
+    },
+    {
+      "source": "SCLEROTINIA",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_922"
+    }
+  ]
+}

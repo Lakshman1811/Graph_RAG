@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, GRASSLAND SCIENCE",
+      "source_chunk": "chunk_4714"
+    },
+    {
+      "name": "PROFESSOR ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4714"
+    },
+    {
+      "name": "ADMONT GRASSLAND EXPERIMENTAL CENTRE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4714"
+    },
+    {
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4714"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4714"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROFESSOR ZÜRN",
+      "target": "ADMONT GRASSLAND EXPERIMENTAL CENTRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4714"
+    },
+    {
+      "source": "ADMONT GRASSLAND EXPERIMENTAL CENTRE",
+      "target": "AUSTRIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4714"
+    },
+    {
+      "source": "PROFESSOR ZÜRN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4714"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL taxon context equivalent in livestock context, livestock category preferred concept here is LIVESTOCK or ANIMAL, but let us use ANIMAL or LIVESTOCK. Wait schema allows standard tags. Let's use ANIMAL for cow, or just LIVESTOCK. Let's use CROP/LIVESTOCK general. Or use ANIMAL. Let's use LIVESTOCK or ANIMAL. Let's use CROP/LIVESTOCK general category or standard 'LIVESTOCK'. Actually let's use 'LIVESTOCK'. Or just LIVESTOCK since it is agriculture. Let's use LIVESTOCK description refers to cows in the text.",
+      "source_chunk": "chunk_4750"
+    },
+    {
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4750"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4750"
+    },
+    {
+      "name": "UNION OF COWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4750"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4750"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "entities": [
+    {
+      "description": "Mammals that pose a threat to bee hives and apiaries",
+      "name": "BEARS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Protective barrier used to keep wildlife away from bee yards",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Renewable energy source used to charge batteries in isolated areas",
+      "name": "SOLAR PANELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Material used to suppress vegetation growth under fences",
+      "name": "LANDSCAPE FABRIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Person who suggests using barbed wire for electric fences",
+      "name": "BILL MRAZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Type of wire suggested as an alternative to standard electric fence wire",
+      "name": "BARBED WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Alternative animal pests that can be deterred by electric fences",
+      "name": "SKUNKS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Lightweight posts commonly used for temporary electric fences",
+      "name": "FIBERGLASS ELECTRIC FENCE POSTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Food items hung from a hot wire to attract and shock bears",
+      "name": "BAIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Backup security measure used to hold hive components together",
+      "name": "NYLON STRAPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Durable alternative to nylon straps used in Australia to secure hives",
+      "name": "METAL STRAPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "International beekeeping congress attended in 2007",
+      "name": "APIMONDIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Geographical region known for migratory beekeeping and metal hive straps",
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3744"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Solar panels are used to help keep the battery charged for the electric fence in isolated locations.",
+      "source": "SOLAR PANELS",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Landscape fabric or carpeting is used to keep down the growth of vegetation under the electric fence.",
+      "source": "LANDSCAPE FABRIC",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Bill Mraz suggests using strands of barbed wire in place of standard electric fence wire.",
+      "source": "BILL MRAZ",
+      "target": "BARBED WIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Barbed wire can be used in place of standard electric fence wire to deter animals.",
+      "source": "BARBED WIRE",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Electric fences are deployed to deter bears from invading apiaries.",
+      "source": "ELECTRIC FENCE",
+      "target": "BEARS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Lower strands of electric wire may also be effective in deterring skunks.",
+      "source": "ELECTRIC FENCE",
+      "target": "SKUNKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Fiberglass electric fence posts are used to construct temporary electric fences to deter bears.",
+      "source": "FIBERGLASS ELECTRIC FENCE POSTS",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Bait is sometimes hung from a hot wire on the electric fence to attract bears.",
+      "source": "BAIT",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Nylon straps are used as a backup system to secure hives if the electric fence fails.",
+      "source": "NYLON STRAPS",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "Beekeepers in Australia use single-piece metal straps to hold together hives.",
+      "source": "AUSTRALIA",
+      "target": "METAL STRAPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    },
+    {
+      "description": "The author observed metal straps while attending the Apimondia congress in Australia.",
+      "source": "APIMONDIA",
+      "target": "AUSTRALIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3744"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "entities": [
+    {
+      "description": "An individual who needed a new garden, inspiring his friends to start a larger agricultural project",
+      "name": "LAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "A stained glass artist with special needs who helped start the urban farm project",
+      "name": "DERECK CUNNINGHAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "An environmental lawyer who structured the land purchase deal for the urban farm",
+      "name": "VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "The property containing abandoned greenhouses and roses, selected for the urban farm",
+      "name": "SCHENKEL PROPERTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "The agricultural project created by the four friends to help disadvantaged people",
+      "name": "URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "City government that completed an initial assessment of the Schenkel site and neighboring plot",
+      "name": "CITY OF LYNCHBURG",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Chemical contaminants found on the project site during the preliminary assessment",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Heavy metal contaminant found on the project site",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Chemical contaminant found in barrels on the neighboring manufacturing site",
+      "name": "PAINT SOLVENT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "A synthetic chemical once widely used as an insecticide and delousing agent",
+      "name": "DDT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "A deadly vector-borne disease historically combated by insecticides like DDT",
+      "name": "MALARIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Flowers historically grown and maintained on the Schenkel property",
+      "name": "ROSES",
+      "type": "CROP",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "name": "COMPOST",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "name": "SEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "name": "SPINA BIFIDA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_496"
+    },
+    {
+      "name": "MOSQUITOES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_496"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dereck Cunningham learned how to garden by working beside his grandfather",
+      "source": "DERECK CUNNINGHAM",
+      "target": "LAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Van Ness and his partners toured and selected the Schenkel property to build an urban farm",
+      "source": "VAN NESS",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "The partners converted the Schenkel property into an urban farm",
+      "source": "URBAN FARM",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "The city of Lynchburg assessed the Schenkel site and found pesticide and lead contamination",
+      "source": "CITY OF LYNCHBURG",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Pesticides were detected on the Schenkel site during the preliminary assessment",
+      "source": "PESTICIDES",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Lead was detected on the Schenkel site during the preliminary assessment",
+      "source": "LEAD",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "Paint solvent was found in barrels on the neighboring manufacturing site",
+      "source": "PAINT SOLVENT",
+      "target": "CITY OF LYNCHBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "DDT was used historically for killing mosquitoes that carried malaria",
+      "source": "DDT",
+      "target": "MALARIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "description": "The Schenkel family history includes the cultivation of roses on their property",
+      "source": "ROSES",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "source": "DERECK CUNNINGHAM",
+      "target": "SPINA BIFIDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "source": "GREENHOUSES",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "source": "URBAN FARM",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    },
+    {
+      "source": "DDT",
+      "target": "MOSQUITOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_496"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "An ideology and cultural stance centered on agriculture and rural life as a source of virtue and model for society.",
+      "name": "AGRARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2075"
+    },
+    {
+      "description": "The moral responsibility and practice of using nature for human flourishing while respecting ecosystem constraints.",
+      "name": "STEWARDSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2075"
+    },
+    {
+      "description": "A virtue representing personal initiative and reliance on direct experience rather than conventions, prominent in farming.",
+      "name": "SELF-RELIANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2075"
+    },
+    {
+      "description": "The broader system involving food production, farming, consumption, and community participation.",
+      "name": "FOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2075"
+    },
+    {
+      "description": "Domesticated animals tended to by farmers within the agricultural context.",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_2075"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agrarianism and the agrarian vision promote the virtue of stewardship throughout society.",
+      "source": "AGRARIANISM",
+      "target": "STEWARDSHIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2075"
+    },
+    {
+      "description": "The vision of agriculture helps people discover and develop the virtue of self-reliance.",
+      "source": "FOOD SYSTEM",
+      "target": "SELF-RELIANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2075"
+    },
+    {
+      "description": "Stewardship provides a framework for interacting with nature and natural systems within the food system.",
+      "source": "STEWARDSHIP",
+      "target": "FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2075"
+    }
+  ]
+}

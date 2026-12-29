@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "The cultivation of aquatic organisms such as fish, shrimp, and shellfish.",
+      "name": "AQUACULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "An organization tracking trade in seafood products.",
+      "name": "GLOBAL AQUACULTURE ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "The United States Department of Agriculture, which spends funds on aquaculture and crop research.",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "A freshwater fish species commonly raised in cages.",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "A fish species raised for breeding stock, meat, or fee fishing.",
+      "name": "TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "A fish species raised for breeding stock, meat, or fee fishing.",
+      "name": "BASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "A meat fish used in recirculating systems.",
+      "name": "TILAPIA",
+      "type": "CROP",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "Crustacean species making up a large percentage of seafood consumed in the United States.",
+      "name": "SHRIMP",
+      "type": "CROP",
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "The raising of worms for bait, farm fields, or compost kits.",
+      "name": "VERMICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1916"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Global Aquaculture Association reports on seafood product trade and statistics.",
+      "source": "GLOBAL AQUACULTURE ASSOCIATION",
+      "target": "AQUACULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "The USDA allocates funds to aquaculture and crop research.",
+      "source": "USDA",
+      "target": "AQUACULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "Catfish are produced using aquaculture techniques and raised in cages.",
+      "source": "AQUACULTURE",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "Trout are raised using aquaculture for various purposes including meat and fee fishing.",
+      "source": "AQUACULTURE",
+      "target": "TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "Bass are raised using aquaculture for various purposes.",
+      "source": "AQUACULTURE",
+      "target": "BASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "Tilapia are utilized as meat fish in recirculating aquaculture systems.",
+      "source": "AQUACULTURE",
+      "target": "TILAPIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1916"
+    },
+    {
+      "description": "Shrimp is a major seafood product produced and consumed via aquaculture.",
+      "source": "AQUACULTURE",
+      "target": "SHRIMP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1916"
+    }
+  ]
+}

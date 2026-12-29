@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON\", \"description\": \"An expert in crop production and grassland management in Bonn who wrote about rotational grazing and the time factor",
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "name": "GEITH",
+      "type": "PERSON\", \"description\": \"A researcher or agriculturalist who advised on stocking density rules for grazing before his death",
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "name": "BONN",
+      "type": "LOCATION\", \"description\": \"Location associated with Professor Klapp and plant production studies",
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "CONCEPT\", \"description\": \"A grazing management system where livestock are moved between paddocks in a planned rotation, historically lacking consideration for the time factor",
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "name": "STOCKING DENSITY",
+      "type": "TECHNOLOGY\", \"description\": \"A measure of the number of animals or liveweight per unit of area, such as cwt per acre or kg per hectare",
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "name": "TIME FACTOR",
+      "type": "CONCEPT\", \"description\": \"The crucial element of duration in paddock occupation and rotation that pioneers initially neglected in grassland management",
+      "source_chunk": "chunk_4870"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "BONN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "GEITH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "source": "GEITH",
+      "target": "STOCKING DENSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4870"
+    },
+    {
+      "source": "TIME FACTOR",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4870"
+    }
+  ]
+}

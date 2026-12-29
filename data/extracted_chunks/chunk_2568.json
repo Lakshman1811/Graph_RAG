@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Vegetation consumed by livestock, which can cause health issues if it has high non-protein nitrogen content",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Domesticated livestock whose digestion and grazing behavior are discussed in relation to grass consumption",
+      "name": "ANIMAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Researcher from the Pasture Research Laboratory in Pennsylvania who studied nitrogen in young grass",
+      "name": "SULLIVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Research facility in Pennsylvania focusing on pasture studies",
+      "name": "PASTURE RESEARCH LABORATORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "State in the United States where the Pasture Research Laboratory is located",
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Form of nitrogen found in young grass that can cause digestive disturbances",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Digestive issues resulting from animals feeding exclusively on young grass with high non-protein nitrogen",
+      "name": "DIGESTIVE DISTURBANCES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Livestock category that includes ruminants like cows",
+      "name": "RUMINANT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Researcher whose work is the basis for Table 25 regarding grass composition",
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Livestock that harvests and grazes on grass",
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2568"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sullivan is affiliated with the Pasture Research Laboratory in Pennsylvania",
+      "source": "SULLIVAN",
+      "target": "PASTURE RESEARCH LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "The Pasture Research Laboratory is located in Pennsylvania",
+      "source": "PASTURE RESEARCH LABORATORY",
+      "target": "PENNSYLVANIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Sullivan studied non-protein nitrogen levels in young grass",
+      "source": "SULLIVAN",
+      "target": "NON-PROTEIN NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Young grass contains non-protein nitrogen",
+      "source": "GRASS",
+      "target": "NON-PROTEIN NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "High levels of non-protein nitrogen in grass fed exclusively to animals can cause serious digestive disturbances",
+      "source": "NON-PROTEIN NITROGEN",
+      "target": "DIGESTIVE DISTURBANCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Grass endangering the health of the animal leads to digestive disturbances",
+      "source": "GRASS",
+      "target": "DIGESTIVE DISTURBANCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "Geith's work provides the basis for Table 25 regarding the approximate composition of grass",
+      "source": "GEITH",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    },
+    {
+      "description": "The cow harvests and grazes on grass",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2568"
+    }
+  ]
+}

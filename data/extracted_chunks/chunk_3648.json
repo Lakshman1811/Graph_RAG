@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "The mother bee of the colony responsible for egg-laying, often sought during hive inspections",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "Structure used to house honeybees, containing frames and combs",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "Wooden or plastic structures inside the hive where bees build comb and rear brood",
+      "name": "FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "The wax structure built by bees on frames for storing honey and raising brood",
+      "name": "COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "The area of the hive where the queen lays eggs and brood is raised",
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "Substance used in moderation during hive inspections to keep bees manageable",
+      "name": "SMOKE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "The practice of raising and managing honeybees",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3648"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The queen bee naturally lives and hides deep within the dark recesses of the hive",
+      "source": "QUEEN BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "The queen bee runs away from light toward the shaded side or bottom edge of the frame",
+      "source": "QUEEN BEE",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "Frames contain combs where the queen bee can be found and searched for using a spiral pattern",
+      "source": "FRAME",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "The brood nest is inspected frame by frame to locate the queen bee",
+      "source": "BROOD NEST",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3648"
+    },
+    {
+      "description": "Smoke is used carefully during beekeeping inspections to manage the bees",
+      "source": "SMOKE",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3648"
+    }
+  ]
+}

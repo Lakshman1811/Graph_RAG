@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSONING_ROLE_CONCEPT",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "POLLEN SUBSTITUTE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "SPRING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "WINTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "TOP FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "name": "NATURAL POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2908"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "POLLEN SUBSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "source": "POLLEN SUBSTITUTE",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2908"
+    },
+    {
+      "source": "SUGAR SYRUP",
+      "target": "POLLEN SUBSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2908"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "description": "Co-founder of Greensgrow, leading the urban farm through challenging beginnings and expansion efforts.",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Co-founder of Greensgrow who left the farm after three years of high stress.",
+      "name": "SEREDUK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "An urban farm in Philadelphia operating a CSA, garden nursery, and farmers' market.",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "United States government agency that awarded Greensgrow a Sustainable Development Challenge Grant.",
+      "name": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Grant awarded by the EPA to Greensgrow to assist in developing a replicable model.",
+      "name": "SUSTAINABLE DEVELOPMENT CHALLENGE GRANT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Initial crop grown hydroponically by the founders in a rough urban neighborhood.",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Alternative fuel made and used by Greensgrow for its farm vehicles.",
+      "name": "BIODIESEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Neighborhood in Philadelphia where Greensgrow is located.",
+      "name": "KENSINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Business venture started by Corboy to extend the season and generate income early in the year.",
+      "name": "NURSERY BUSINESS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Community Supported Agriculture distribution system used by Greensgrow to provide fresh food to local households.",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1185"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy co-founded and leads Greensgrow urban farm.",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Sereduk co-founded Greensgrow with Corboy before leaving after three years.",
+      "source": "SEREDUK",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "The U.S. Environmental Protection Agency awarded Greensgrow a Sustainable Development Challenge Grant.",
+      "source": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "The Sustainable Development Challenge Grant was awarded to Greensgrow to help develop a replicable model.",
+      "source": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "SUSTAINABLE DEVELOPMENT CHALLENGE GRANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Greensgrow is located in the Kensington neighborhood of Philadelphia.",
+      "source": "GREENSGROW",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Greensgrow produces biodiesel to run its farm vehicles.",
+      "source": "GREENSGROW",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Corboy started a nursery business as part of Greensgrow to improve financial stability and extend the productive season.",
+      "source": "CORBOY",
+      "target": "NURSERY BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Greensgrow operates a nursery business that provides significant early-year income.",
+      "source": "GREENSGROW",
+      "target": "NURSERY BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    },
+    {
+      "description": "Greensgrow manages a CSA program to distribute fresh local food to households.",
+      "source": "GREENSGROW",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1185"
+    }
+  ]
+}

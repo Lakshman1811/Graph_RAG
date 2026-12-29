@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Grass production discussed in terms of seasonal fluctuations and nitrogen usage",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Nutrient used for grass production and yield increases",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Location mentioned in relation to specific grass production conditions",
+      "name": "ADMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Organization that provided Table 11 illustrating starch equivalent production",
+      "name": "RUHR NITROGEN SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Fertilizers containing nitrogen used on grassland",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Measure of energy value derived from rotational grassland",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Crop mentioned alongside grass as an efficient factory for nitrogen conversion",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Fertilizer containing phosphorus and potassium required to support nitrogen usage",
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Source of phosphoric acid applied to herbage",
+      "name": "SLAG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Alternative phosphate fertilizer applied to herbage",
+      "name": "SUPERPHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Source of potassium used in herbage fertilization",
+      "name": "POTASSIUM CHLORIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Nitrate compounds used in fertilization",
+      "name": "NITRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2546"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "One unit of nitrogen produces approximately 100 units of grass at the beginning of the season at Admont",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Ruhr Nitrogen Society provided Table 11 illustrating starch equivalent production from rotational grassland",
+      "source": "RUHR NITROGEN SOCIETY",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Judicious application of nitrogenous fertiliser increases the yield of rotational grassland",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Grass and sugar beet are efficient factories for converting nitrogenous fertiliser into protein",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Use of large quantities of nitrogenous fertiliser is only possible if dressings of phospho-potassic fertiliser correspond",
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "NITROGENOUS FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2546"
+    },
+    {
+      "description": "Slag is applied to herbage as the source of phosphoric acid",
+      "source": "SLAG",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2546"
+    }
+  ]
+}

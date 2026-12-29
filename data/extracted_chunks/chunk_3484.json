@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Veterinary surgeon who examines animals and declares them clean",
+      "name": "VETERINARY SURGEON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Natural food grown on humus-filled land without artificial manures",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Artificial chemical fertilizers that were never applied to the land",
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Major Morris of Aston Tirrold, Berkshire, a knowledgeable trainer of thoroughbreds and grass-grower",
+      "name": "MAJOR MORRIS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "name": "ASTON TIRROLD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "name": "BERKSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "name": "CHANTRY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "name": "RICHINGS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Leguminous forage plants grown alongside grass on thin soil",
+      "name": "CLOVERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Farming husbandry item focused on proper soil preparation",
+      "name": "GOOD CULTIVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Farming husbandry item to maintain weed-free soil",
+      "name": "CLEAN LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Farming husbandry item focused on breaking up subsoil",
+      "name": "SUBSOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Farming husbandry item focused on applying organic matter to soil",
+      "name": "ORGANIC MANURING",
+      "type": "TECHNIQUE",
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "A traditional saying emphasizing the value of good cultivation over dung",
+      "name": "WILTSHIRE SAYING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3484"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Major Morris farmed light down-land in Berkshire and grew heavy crops of grass and clovers",
+      "source": "MAJOR MORRIS",
+      "target": "BERKSHIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Major Morris grew heavy crops of grass on his farm",
+      "source": "MAJOR MORRIS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Major Morris grew heavy crops of clovers on his farm",
+      "source": "MAJOR MORRIS",
+      "target": "CLOVERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Grass was grown on land where no artificial manures had ever been applied",
+      "source": "GRASS",
+      "target": "ARTIFICIAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3484"
+    },
+    {
+      "description": "Fertility on all land is brought about by good cultivation, clean land, subsoiling, and organic manuring",
+      "source": "GOOD CULTIVATION",
+      "target": "ORGANIC MANURING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3484"
+    }
+  ]
+}

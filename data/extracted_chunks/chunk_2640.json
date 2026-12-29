@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "A fenced area of land used for grazing livestock, measured in acres or hectares",
+      "name": "PADDOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2640"
+    },
+    {
+      "description": "The number of animals or live weight per unit of area at a specific time during grazing",
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2640"
+    },
+    {
+      "description": "A sub-division of the herd grazing separate areas simultaneously",
+      "name": "HERD GROUP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2640"
+    },
+    {
+      "description": "The total duration during which a single group of animals grazes a specific paddock in each rotation",
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2640"
+    },
+    {
+      "description": "The total cumulative time during which a paddock is grazed by all groups combined in each rotation",
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2640"
+    },
+    {
+      "description": "The duration between two grazing passages when the grass or pasture is allowed to recover without grazing",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2640"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Stocking density is inversely proportional to the number of groups and the area of the paddocks being grazed",
+      "source": "STOCKING DENSITY",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2640"
+    },
+    {
+      "description": "The period of occupation of a paddock is determined by the sum of the periods of stay of the individual groups",
+      "source": "PERIOD OF OCCUPATION",
+      "target": "PERIOD OF STAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2640"
+    },
+    {
+      "description": "The rest period of a paddock depends on the mean period of stay and the number of paddocks resting",
+      "source": "REST PERIOD",
+      "target": "PERIOD OF STAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2640"
+    }
+  ]
+}

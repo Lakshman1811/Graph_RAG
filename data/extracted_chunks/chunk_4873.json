@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "ASSOCIATION FOR GRASSLAND IMPROVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "name": "TETHER GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "name": "TEMPORARY PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4873"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ASSOCIATION FOR GRASSLAND IMPROVEMENT",
+      "target": "FRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "source": "TETHER GRAZING",
+      "target": "TEMPORARY PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "source": "PAYS DE CAUX",
+      "target": "TETHER GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4873"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "TETHER GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4873"
+    }
+  ]
+}

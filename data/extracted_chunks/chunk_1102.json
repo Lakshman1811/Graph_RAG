@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "City where Grant resides and forages for blackberries and raises small animals",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Person who raises goats, chickens, and forages wild blackberries in Seattle",
+      "name": "GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Small livestock raised by Grant for milk and meat",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Poultry raised by Grant alongside her goats",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Invasive wild plant foraged by Grant as feed for her goats",
+      "name": "BLACKBERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Local office suggested for contacting to find a stud buck for breeding goats",
+      "name": "COOPERATIVE EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Dairy product produced by Grant from goat milk",
+      "name": "CHÈVRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Dairy product produced by Grant from goat milk",
+      "name": "MOZZARELLA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Conjugated linoleic acid found in high levels in goat milk, noted as an anticarcinogen",
+      "name": "CLA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1102"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grant lives in Seattle and forages blackberries and keeps small animals there",
+      "source": "GRANT",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Grant forages wild blackberry to feed her goats",
+      "source": "GRANT",
+      "target": "BLACKBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Grant raises goats and chickens in her mini-farm setup",
+      "source": "GRANT",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Grant raises chickens alongside her goats",
+      "source": "GRANT",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Grant uses milk from her goats to make chèvre and mozzarella cheese",
+      "source": "GOATS",
+      "target": "CHÈVRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Grant uses milk from her goats to make mozzarella cheese",
+      "source": "GOATS",
+      "target": "MOZZARELLA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1102"
+    },
+    {
+      "description": "Goat milk naturally contains high levels of CLA",
+      "source": "GOATS",
+      "target": "CLA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1102"
+    }
+  ]
+}

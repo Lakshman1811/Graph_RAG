@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "A farmer who sells animals through the restaurant cooperative at a guaranteed price, increasing her profit margin.",
+      "name": "TATMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4224"
+    },
+    {
+      "description": "The coordinator for Farm to Table D.C. who created the restaurant cooperative and the new supply chain.",
+      "name": "MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4224"
+    },
+    {
+      "description": "A nonprofit distributor that assists people recovering from homelessness, addiction, and incarceration while providing culinary training and job placement.",
+      "name": "D.C. CENTRAL KITCHEN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4224"
+    },
+    {
+      "description": "A weekly wholesale market outlet for Mennonite and other valley farmers where DCCK became the largest single buyer of produce.",
+      "name": "SHENANDOAH VALLEY PRODUCE AUCTION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4224"
+    },
+    {
+      "description": "An initiative coordinated by Molovinsky that facilitates buying local meats and produce directly from farmers.",
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4224"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "D.C. Central Kitchen acts as the single distributor for the restaurant cooperative managed by Molovinsky.",
+      "source": "MOLOVINSKY",
+      "target": "D.C. CENTRAL KITCHEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4224"
+    },
+    {
+      "description": "D.C. Central Kitchen became the largest single buyer of produce at the Shenandoah Valley Produce Auction.",
+      "source": "D.C. CENTRAL KITCHEN",
+      "target": "SHENANDOAH VALLEY PRODUCE AUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4224"
+    },
+    {
+      "description": "Molovinsky serves as the coordinator for Farm to Table D.C.",
+      "source": "MOLOVINSKY",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4224"
+    }
+  ]
+}

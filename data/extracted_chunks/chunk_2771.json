@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure who taught about paddock grazing intervals in 1777",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "An agricultural system whose pioneers concentrated on stocking density",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Grazing management practice that has often been poorly implemented",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Chemical element often confused with protein in animal nutrition",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Nutritional element identified as a limiting factor in animal rations at the beginning of the twentieth century",
+      "name": "PROTEIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Medical condition caused by the combined effects of poorly rationed grazing and ploughing up permanent pastures",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Medical condition resulting from poor grazing practices and pasture management",
+      "name": "TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Congress whose proceedings ignored grazing management",
+      "name": "INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Congress whose 1954 report contained only one paper dealing with pasture management",
+      "name": "EUROPEAN GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2771"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "James Anderson taught about paddock grazing intervals and rest periods in 1777",
+      "source": "JAMES ANDERSON",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "The pioneers of the Hohenheim System concentrated on stocking density and neglected the time factor",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Nitrogen and protein were and still are confused in animal nutrition studies",
+      "source": "NITROGEN",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Badly rationed grazing and ploughing up permanent pastures give rise to bloat and tetany",
+      "source": "RATIONED GRAZING",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2771"
+    },
+    {
+      "description": "Badly rationed grazing and ploughing up permanent pastures produce tetany",
+      "source": "RATIONED GRAZING",
+      "target": "TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2771"
+    }
+  ]
+}

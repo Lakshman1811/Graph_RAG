@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "description": "A queen cell found along the outer edge of the comb indicating a colony's intention to swarm.",
+      "name": "SWARM CELL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "The uppermost cross-member of a frame that rests in supers or hive bodies.",
+      "name": "TOP BAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A type of hive that uses top bars instead of full frames for natural comb building.",
+      "name": "TOP BAR HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A microscopic mite that lives in the trachea of the honey bee.",
+      "name": "TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "An insect belonging to the Apis mellifera species.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A multipronged instrument used to scratch cappings off honey cells.",
+      "name": "UNCAPPING FORK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A parasitic mite from Asia that attacks European honey bee colonies and transmits viruses.",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A specific honey bee subspecies or regional population known as the native host for Varroa.",
+      "name": "EUROPEAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A genetic characteristic where worker bees remove infested brood to break the mite reproductive cycle.",
+      "name": "VARROA-SENSITIVE HYGIENE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "Abbreviation for varroa-sensitive hygiene.",
+      "name": "VSH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A queen bee that has not gone on a mating flight and cannot lay fertilized eggs.",
+      "name": "VIRGIN QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A moth that parasitizes weak or dead honey bee colonies.",
+      "name": "WAX MOTH",
+      "type": "CROP",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "The larval stage of the wax moth that damages honeycombs.",
+      "name": "WAX WORM",
+      "type": "CROP",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "A female honey bee with an underdeveloped reproductive system carrying out most colony work.",
+      "name": "WORKER BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "Young worker bees in the larval and pupal stages.",
+      "name": "WORKER BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3876"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tracheal mites reside inside the trachea of the honey bee.",
+      "source": "TRACHEAL MITE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "Varroa mites parasitize European honey bee colonies.",
+      "source": "VARROA",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "Varroa-sensitive hygiene is also known by the abbreviation VSH.",
+      "source": "VARROA-SENSITIVE HYGIENE",
+      "target": "VSH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "Wax worms are the larval stage of the wax moth.",
+      "source": "WAX WORM",
+      "target": "WAX MOTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3876"
+    },
+    {
+      "description": "Worker brood consists of young worker bees in larval and pupal stages.",
+      "source": "WORKER BROOD",
+      "target": "WORKER BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3876"
+    }
+  ]
+}

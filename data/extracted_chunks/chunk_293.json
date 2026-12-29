@@ -1,0 +1,111 @@
+{
+  "entities": [
+    {
+      "description": "Vegetable crop mentioned for recipes",
+      "name": "OKRA",
+      "type": "CROP",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Electronic device used for farm management and information access",
+      "name": "COMPUTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Farmer mentioned as offering guidelines for tool and equipment usage",
+      "name": "STEVE SALT",
+      "type": "PERSON",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Inexpensive hand tool used on up to about a half acre of crops",
+      "name": "HAND HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Inexpensive hand tool used on up to about a half acre of crops",
+      "name": "WHEEL HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Inexpensive hand tool used on up to about a half acre of crops",
+      "name": "PUSH PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Tractor type ranging from 5 to 20 horsepower, suitable for ½ to 2 acres",
+      "name": "TWO-WHEEL WALK-BEHIND TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Tractor type used for larger acreage in combination with two-wheel tractors",
+      "name": "FOUR-WHEEL RIDE-ON TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "8-horsepower tiller used on the author's farm",
+      "name": "BCS TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "23.5-horsepower tractor used on the author's farm",
+      "name": "FORD TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Cereal crop picked by neighbor's harvester and hand-picked for hogs",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Livestock fed with corn early in the season",
+      "name": "HOG",
+      "type": "CROP",
+      "source_chunk": "chunk_293"
+    },
+    {
+      "name": "GRAZING",
+      "type": "CONCEPT-ACTIVITY-GRAZING-TIPS-USEFUL-INFORMATION-DOWNLOADABLE-DATA-FROM-THE-TEXT-CHUNK-AND-RELEVANT-FOR-FARMING-OPERATIONS-AND-LIVESTOCK-MANAGEMENT-1153835639",
+      "source_chunk": "chunk_293"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Steve Salt offers guidelines for tool and equipment usage including hand tools and tractors.",
+      "source": "STEVE SALT",
+      "target": "TWO-WHEEL WALK-BEHIND TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Steve Salt provides guidelines on hand tools like hand hoes, wheel hoes, and push plows.",
+      "source": "STEVE SALT",
+      "target": "HAND HOE",
+      "weight": 1.0,
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "The author uses a BCS tiller as part of their farm equipment combination.",
+      "source": "BCS TILLER",
+      "target": "FORD TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_293"
+    },
+    {
+      "description": "Corn is harvested by a neighbor's harvester and also fed to hogs.",
+      "source": "CORN",
+      "target": "HOG",
+      "weight": 1.0,
+      "source_chunk": "chunk_293"
+    }
+  ]
+}

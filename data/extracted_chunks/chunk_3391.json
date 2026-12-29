@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Natural processes including weathering and denudation that create and interchange soils.",
+      "name": "WEATHERING AND DENUDATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Biological agents that continually add subsoil constituents to the topsoil.",
+      "name": "EARTHWORM",
+      "type": "CROP",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Vegetable growths that act as agents for catching and using the power of the sun as a source of fertility.",
+      "name": "VEGETABLE GROWTHS",
+      "type": "CROP",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "The final source of fertility captured by vegetable growths.",
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Wastes from living creatures and decomposition products of dead bodies, widely dispersed in nature.",
+      "name": "ANIMAL WASTES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Microscopic organisms acting on factors of fertility in biological, physical, and chemical transformations.",
+      "name": "FUNGI AND BACTERIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Agricultural systems designed to restore the variety of vegetable growths sacrificed for convenient cultivation.",
+      "name": "ROTATION AND MIXED CROPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Geographical region practicing agriculture involving long-term intrusions.",
+      "name": "WESTERN AGRICULTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Type of agriculture involving long-term intrusions.",
+      "name": "PLANTATION AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3391"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Weathering and denudation act as agencies of water or wind to create and interchange soils.",
+      "source": "WEATHERING AND DENUDATION",
+      "target": "WEATHERING AND DENUDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Vegetable growths act as agents for catching and using the power of the sun.",
+      "source": "VEGETABLE GROWTHS",
+      "target": "SUN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Microscopic fungi and bacteria transform factors of fertility in biological, physical, and chemical characters.",
+      "source": "FUNGI AND BACTERIA",
+      "target": "ANIMAL WASTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3391"
+    },
+    {
+      "description": "Systems of rotation and mixed crops restore the variety of vegetable growths sacrificed for cultivation.",
+      "source": "ROTATION AND MIXED CROPS",
+      "target": "VEGETABLE GROWTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3391"
+    }
+  ]
+}

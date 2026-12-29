@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "description": "Feed preserved for winter livestock consumption",
+      "name": "WINTER FEED",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Crop harvested and stored to extend its utility across seasons",
+      "name": "EAR CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Forage crop baled and stored as a reserve for bad years",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Vegetable crop stored for future use",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Female animals kept to reduce replacement costs and improve livestock quality",
+      "name": "FEMALE LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Male sheep used for breeding purposes",
+      "name": "RAMS",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Crops planted to build soil health and create a reserve of nutrients",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Essential elements in the soil that form the basis of farm sustainability",
+      "name": "NUTRIENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Natural resource growing on the farm used for sales or firewood",
+      "name": "TIMBER",
+      "type": "CROP",
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Comprehensive practice encompassing production cost, labor, land use, and soil maintenance",
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4460"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Preserving crops like hay creates a reserve against bad years",
+      "source": "HAY",
+      "target": "WINTER FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Cover crops and crop rotation build a reserve of nutrients in the soil",
+      "source": "COVER CROPS",
+      "target": "NUTRIENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4460"
+    },
+    {
+      "description": "Quality soil acts as a reserve that forms the basis of farm sustainability",
+      "source": "NUTRIENTS",
+      "target": "FARM MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4460"
+    }
+  ]
+}

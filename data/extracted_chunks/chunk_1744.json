@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "The general well-being and health of animals, especially in agricultural contexts",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "Animals raised for agricultural purposes such as meat, eggs, or milk",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "The rate at which animals die within a specific production system or environment",
+      "name": "MORTALITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "The state of California in the United States, noted for passing a ballot initiative regarding livestock production",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "The industry focused on the production of eggs, often involving industrial-style facilities",
+      "name": "EGG INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "An academic and practical field concerned with moral issues in agriculture, including animal welfare",
+      "name": "AGRICULTURAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "A concept relating to the long-term viability and ethical considerations of agricultural practices",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1744"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mortality rates are often debated as a primary indicator for assessing animal welfare in livestock production.",
+      "source": "MORTALITY",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "Livestock production systems directly impact and are evaluated based on animal welfare outcomes.",
+      "source": "LIVESTOCK",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "California voters passed ballot initiatives that heavily impact production practices within the egg industry.",
+      "source": "CALIFORNIA",
+      "target": "EGG INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1744"
+    },
+    {
+      "description": "Agricultural ethics provides the framework and values needed to navigate complex puzzles surrounding animal welfare.",
+      "source": "AGRICULTURAL ETHICS",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1744"
+    }
+  ]
+}

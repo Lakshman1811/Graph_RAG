@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept by beekeepers for honey production and pollination, possessing a natural fear of fire and utilizing pheromones for communication.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Chemical signals used by bees to warn the colony of danger and rally for defense.",
+      "name": "WARNING PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Tool used by beekeepers to produce smoke, distracting bees and masking alarm pheromones during hive inspection.",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Basic necessity used by beekeepers alongside the smoker and veil.",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Basic protective equipment used in beekeeping.",
+      "name": "VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Alternative food source provided by some beekeepers to help colonies survive winter after honey removal.",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Regulatory frameworks that prohibit exploitative and disrespectful beekeeping practices.",
+      "name": "ORGANIC STANDARDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3547"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers use a smoker to send smoke into the hive, distracting the honey bees and masking their alarm pheromones.",
+      "source": "SMOKER",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Warning pheromones are produced by honey bees to warn the colony of intruders and danger.",
+      "source": "HONEY BEE",
+      "target": "WARNING PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Smoke from the smoker masks the warning pheromones released by guard bees.",
+      "source": "SMOKER",
+      "target": "WARNING PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Some beekeepers feed sugar syrup to honey bees so they can survive winter months after honey harvesting.",
+      "source": "SUGAR SYRUP",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3547"
+    },
+    {
+      "description": "Organic standards prohibit exploitative practices and disrespect toward the honey bee.",
+      "source": "ORGANIC STANDARDS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3547"
+    }
+  ]
+}

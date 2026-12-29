@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "A community supported fishery initiative that connects local fishers with consumers, delivering fresh seafood to the Duke University campus.",
+      "name": "WALKING FISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "One of the founders of Walking Fish and a Duke University graduate student.",
+      "name": "JOSH STOLL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "A university campus where Walking Fish delivers seafood for shareholder pickup.",
+      "name": "DUKE UNIVERSITY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "A fishing method involving spearing fish, used to harvest flounder for the CSF with virtually no bycatch.",
+      "name": "GIGGING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "A fishing method that uses nets and is considered controversial due to the potential harm to sea turtles.",
+      "name": "GILL NETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "A common type of seafood harvested and sold through the Walking Fish CSF.",
+      "name": "FLOUNDER",
+      "type": "CROP",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Community Supported Agriculture, an established model in the local and organic foods movement, often compared to CSFs.",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Community Supported Fishery, a model aimed at providing fair income to fishers and changing the seafood industry.",
+      "name": "CSF",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "A science-based and peer-reviewed educational program run by the Monterey Bay Aquarium that rates seafood sustainability.",
+      "name": "SEAFOOD WATCH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "An aquarium in California that runs the Seafood Watch program.",
+      "name": "MONTEREY BAY AQUARIUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "A state in the United States where the Monterey Bay Aquarium is located.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1336"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Josh Stoll is one of the founders of the Walking Fish CSF and a Duke University graduate student.",
+      "source": "JOSH STOLL",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Josh Stoll is affiliated with Duke University as a graduate student.",
+      "source": "JOSH STOLL",
+      "target": "DUKE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Walking Fish delivers seafood to the Duke University campus for shareholder pickup.",
+      "source": "WALKING FISH",
+      "target": "DUKE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Gigging is used to harvest flounder for the Walking Fish CSF.",
+      "source": "GIGGING",
+      "target": "FLOUNDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Gill nets are sometimes used as a fishing method for the CSF alongside gigging.",
+      "source": "GILL NETS",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Monterey Bay Aquarium runs the Seafood Watch program to rate seafood sustainability.",
+      "source": "MONTEREY BAY AQUARIUM",
+      "target": "SEAFOOD WATCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1336"
+    },
+    {
+      "description": "Monterey Bay Aquarium is located in California.",
+      "source": "MONTEREY BAY AQUARIUM",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1336"
+    }
+  ]
+}

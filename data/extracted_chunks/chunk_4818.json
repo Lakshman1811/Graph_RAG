@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Domestic bovine livestock commonly used for milk and meat production",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Young horses used in the herd composition examples",
+      "name": "COLT",
+      "type": "CROP",
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Ovine livestock included in pasture grazing calculations",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Standard measurement unit used to compare the feed and forage consumption of different livestock classes",
+      "name": "ANIMAL UNIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Standardized measure of pasture production based on grazing days of animal units",
+      "name": "COW-DAYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Legume crop used for specialized grazing of bullocks",
+      "name": "RED-CLOVER LEY",
+      "type": "CROP",
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Male bovine livestock mentioned in the grazing transfer context",
+      "name": "BULLOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4818"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows, colts, and sheep comprise the livestock herd measured in animal units",
+      "source": "COW",
+      "target": "ANIMAL UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Colts are part of the mixed livestock herd evaluated via animal units",
+      "source": "COLT",
+      "target": "ANIMAL UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Sheep are part of the mixed livestock herd evaluated via animal units",
+      "source": "SHEEP",
+      "target": "ANIMAL UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Cow-days are calculated based on the grazing duration and count of animal units",
+      "source": "ANIMAL UNIT",
+      "target": "COW-DAYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4818"
+    },
+    {
+      "description": "Bullocks are transferred from the pasture to graze on red-clover leys",
+      "source": "BULLOCK",
+      "target": "RED-CLOVER LEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4818"
+    }
+  ]
+}

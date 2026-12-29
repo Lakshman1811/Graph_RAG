@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Person quoted in the text discussing farm tours and adult education regarding food",
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4072"
+    },
+    {
+      "description": "Organization mentioned as working with a local distributor to connect farmers with schools",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4072"
+    },
+    {
+      "description": "Local distributor that was already delivering to schools and expanded its network",
+      "name": "CAROLINA PRODUCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4072"
+    },
+    {
+      "description": "School location serving as a pilot kitchen for fresh food initiatives",
+      "name": "ABERNETHY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4072"
+    },
+    {
+      "description": "School program featuring a particular fruit or vegetable grown in Oregon",
+      "name": "HARVEST OF THE MONTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4072"
+    },
+    {
+      "description": "Fruit featured as the Harvest of the Month ingredient",
+      "name": "PEAR",
+      "type": "CROP",
+      "source_chunk": "chunk_4072"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Appalachian Sustainable Agriculture Project tapped into the network of Carolina Produce to expand distribution to schools",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "CAROLINA PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4072"
+    },
+    {
+      "description": "Abernethy acts as a pilot kitchen for the school district within the context of the food initiative",
+      "source": "ABERNETHY",
+      "target": "HARVEST OF THE MONTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4072"
+    },
+    {
+      "description": "Pear is featured as the ingredient in the Harvest of the Month program",
+      "source": "HARVEST OF THE MONTH",
+      "target": "PEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4072"
+    }
+  ]
+}

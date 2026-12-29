@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL (OR LIVESTOCK CONCEPT - USUAL CATEGORY LIVESTOCK/ANIMAL NOT GIVEN, SO CONCEPT OR ORGANIZATION-LIKE, BUT LET'S USE CONCEPT OR LIVESTOCK CATEGORY IF AVAILABLE. SCHEMAS SAYS CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. WE WILL USE CONCEPT OR ANIMAL AS CONCEPT.)",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "SALT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "COTTON CAKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "J. W. GREGOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "MICRO-FLORA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "name": "UNIVERSITY OF KENTUCKY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4789"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WHITE CLOVER",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "source": "COCKSFOOT",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "source": "SALT",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "source": "COTTON CAKE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "source": "J. W. GREGOR",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4789"
+    },
+    {
+      "source": "MICRO-FLORA",
+      "target": "RUMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4789"
+    }
+  ]
+}

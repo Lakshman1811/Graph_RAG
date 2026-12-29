@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated for its edible fruit",
+      "name": "STRAWBERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Organic matter used as fertilizer and soil conditioner",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Agricultural location mentioned in relation to the strawberry industry",
+      "name": "SOUTHAMPTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Location of a controlled tip containing humus near Southampton",
+      "name": "BITTERNE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Plant cultivated for its fruit, studied regarding virus recovery",
+      "name": "RASPBERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Location where virus recovery in raspberries was observed",
+      "name": "LEVENS HALL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Geographical region where raspberry recovery was observed between 1940 and 1943",
+      "name": "WESTMORLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Head gardener at Levens Hall who tested soil management on virus-infected raspberries",
+      "name": "MR. F. C. KING",
+      "type": "PERSON",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Specific variety of raspberry used in the recovery experiment",
+      "name": "LLOYD GEORGE",
+      "type": "CROP",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Organic fertilizer produced from decomposed organic matter",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Agricultural location where peach fly attacks were noted",
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Pest that attacked crops at Pusa",
+      "name": "PEACH FLY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3344"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Humus is proposed as a remedy and fertilizer to assist the strawberry industry in Southampton",
+      "source": "HUMUS",
+      "target": "STRAWBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Bitterne contains controlled tips acting as a humus mine that could supply strawberry growers",
+      "source": "BITTERNE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Mr. F. C. King used compost to achieve recovery from virus disease in raspberries at Levens Hall",
+      "source": "COMPOST",
+      "target": "RASPBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Mr. F. C. King managed the raspberry plot at Levens Hall",
+      "source": "MR. F. C. KING",
+      "target": "LEVENS HALL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Lloyd George is the specific virus-infected raspberry variety used in the experiment",
+      "source": "LLOYD GEORGE",
+      "target": "RASPBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3344"
+    },
+    {
+      "description": "Peach fly attacks occurred at Pusa towards the end of the crop season",
+      "source": "PEACH FLY",
+      "target": "PUSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3344"
+    }
+  ]
+}

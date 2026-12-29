@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Philosophical concept relating to culture, shared meals, and the social dimensions of eating discussed by Borgmann.",
+      "name": "CULTURE OF THE TABLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Symbolic and social meal celebrated annually in the United States, linking people to friends, family, and history.",
+      "name": "THANKSGIVING DINNER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Philosopher referenced in the text regarding environmental philosophy and language.",
+      "name": "SAGOFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Philosopher mentioned alongside Sagoff regarding language and environmental philosophy.",
+      "name": "SELLARS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Scholar whose social psychology work assigns food consumption to the realm of magical thinking.",
+      "name": "CLAUDE FISCHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Anthropologist whose concept of magical thinking is utilized by Claude Fischler in relation to food consumption.",
+      "name": "MARCEL MAUSS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Concept derived from Marcel Mauss involving metonymy and presumptive contagion through food consumption.",
+      "name": "MAGICAL THINKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Phenomenon related to food choices, risk preferences, and reactions explained through social psychology and magical thinking.",
+      "name": "FOOD SCARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1628"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sagoff and Sellars are both referenced by the author regarding how we inhabit our own language in environmental philosophy.",
+      "source": "SAGOFF",
+      "target": "SELLARS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Claude Fischler's social psychology work derives magical thinking from Marcel Mauss.",
+      "source": "CLAUDE FISCHLER",
+      "target": "MARCEL MAUSS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Claude Fischler's social psychology assigns food consumption to the realm of magical thinking.",
+      "source": "CLAUDE FISCHLER",
+      "target": "MAGICAL THINKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1628"
+    },
+    {
+      "description": "Magical thinking helps explain reactions that give rise to food scares and risk preferences.",
+      "source": "MAGICAL THINKING",
+      "target": "FOOD SCARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1628"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element studied in relation to ruminant digestion",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Author of an excellent review on nitrogen in ruminants",
+      "name": "THRSE TERROINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Simple and cheap nitrogenous substance used in ruminant feeding",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Research institution known for admirable work on ruminant digestion",
+      "name": "ROWETT INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Scotland location associated with the Rowett Institute",
+      "name": "SCOTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Eminent Rowett worker and Nobel prize-winner",
+      "name": "SYNGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "True stomach of a ruminant",
+      "name": "ABOMASUM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Microbial protein built by micro-organisms from broken down food protein",
+      "name": "MICROBIAL PROTEIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Compound converted from broken down protein and absorbed directly from the rumen",
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Stomach compartment where microbial action takes place",
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Small intestine of the animal",
+      "name": "SMALL INTESTINE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Animal used in experiments to test the quality of rumen micro-organisms protein",
+      "name": "RATS",
+      "type": "CROP",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Animals fed exclusively on proteins that are ill-balanced for rats, chickens and men",
+      "name": "RUMINANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Animal species mentioned in protein feeding comparisons",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Animal species mentioned in protein feeding comparisons",
+      "name": "MEN",
+      "type": "CROP",
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Non-protein nitrogen upgraded to microbial protein in the rumen",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_879"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thrse Terroine compiled an excellent review on nitrogen by ruminants",
+      "source": "THRSE TERROINE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Rowett Institute published admirable work on ruminant digestion",
+      "source": "ROWETT INSTITUTE",
+      "target": "SCOTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Synge is a worker at the Rowett Institute",
+      "source": "SYNGE",
+      "target": "ROWETT INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Food protein passes on unchanged or broken down to the abomasum",
+      "source": "ABOMASUM",
+      "target": "MICROBIAL PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Protein of mixed rumen micro-organisms is tested for rats",
+      "source": "MICROBIAL PROTEIN",
+      "target": "RATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Ruminants show no amino-acid imbalance due to microbial protein contribution",
+      "source": "RUMINANTS",
+      "target": "MICROBIAL PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_879"
+    },
+    {
+      "description": "Non-protein nitrogen entering the rumen is upgraded to microbial protein",
+      "source": "NON-PROTEIN NITROGEN",
+      "target": "MICROBIAL PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_879"
+    }
+  ]
+}

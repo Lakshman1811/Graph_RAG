@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Sugar-cane agricultural research farm located near Poona",
+      "name": "MANJRI SUGAR-CANE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "City in India associated with sugar-cane farming observations",
+      "name": "POONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Location where sugar-cane growing methods and mycorrhizal associations were observed",
+      "name": "SHAHJAHANPUR",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Crop plant that forms mycorrhizal associations with soil fungi",
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Symbiotic association between fungi living on soil humus and sugar-cane sap",
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Organic matter in the soil supporting fungal life",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Agricultural practice of mounding soil around the base of sugar-cane plants",
+      "name": "EARTHING-UP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Specific variety of sugar-cane grown at Indore",
+      "name": "POJ 213",
+      "type": "CROP",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Specific variety of sugar-cane grown at Indore",
+      "name": "COIMBATORE 213",
+      "type": "CROP",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Research location where Shahjahanpur results were successfully repeated",
+      "name": "INDORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Crude sugar product obtained from sugar-cane cultivation",
+      "name": "GUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3304"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sugar-cane was observed growing and forming mycorrhizal associations at the Manjri sugar-cane farm near Poona",
+      "source": "SUGAR-CANE",
+      "target": "MANJRI SUGAR-CANE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Sugar-cane exhibits an important symbiosis known as a mycorrhiza former",
+      "source": "SUGAR-CANE",
+      "target": "MYCORRHIZAL ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Fungi involved in the symbiosis live on the humus present in the soil",
+      "source": "MYCORRHIZAL ASSOCIATION",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "The Shahjahanpur method utilizes earthing-up to provide necessary factors for the mycorrhizal association",
+      "source": "EARTHING-UP",
+      "target": "MYCORRHIZAL ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "POJ 213 and Coimbatore 213 are suitable sugar-cane varieties intensively cultivated at Indore",
+      "source": "POJ 213",
+      "target": "INDORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "COIMBATORE 213 is a sugar-cane variety cultivated alongside POJ 213 at Indore",
+      "source": "COIMBATORE 213",
+      "target": "INDORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3304"
+    },
+    {
+      "description": "Intensive cultivation and proper techniques at Indore produced crude sugar known as gur",
+      "source": "INDORE",
+      "target": "GUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3304"
+    }
+  ]
+}

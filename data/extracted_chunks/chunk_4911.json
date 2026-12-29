@@ -1,0 +1,143 @@
+{
+  "chunk_id": "chunk_4911",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "FENCING WIRE",
+      "type": "TECHNOLOGY",
+      "description": "Material used to enclose paddocks, with requirements varying based on paddock shape and elongation.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "description": "Enclosed land area for grazing, analyzed in terms of shape, square versus rectangular configurations, and fencing requirements.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "LOCATION",
+      "description": "Location such as a river, pond, or piped installation that provides water to animals.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "description": "Grazing management system involving divided pastures and controlled animal movement.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ANIMAL",
+      "description": "Animals raised on pastures that require access to drinking water and benefit from rational grazing.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "TROUGH",
+      "type": "TECHNOLOGY",
+      "description": "Equipment used for holding water for livestock, which can be fixed or mounted on wheels.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "STAEHLER",
+      "type": "PERSON",
+      "description": "Author or source referenced in the text for data on paddocks and fencing.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "CORRIDOR",
+      "type": "CONCEPT",
+      "description": "Access pathways used to connect paddocks and watering points in rotational grazing systems.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "RIVER",
+      "type": "LOCATION",
+      "description": "Natural water source providing a watering point for animals in large pastures.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "POND",
+      "type": "LOCATION",
+      "description": "Natural or artificial body of water acting as a watering point for livestock.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "WATER-SUPPLY PIPING",
+      "type": "TECHNOLOGY",
+      "description": "Infrastructure installed to supply water to permanent pastures.",
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "name": "ARABLE LAND",
+      "type": "LOCATION",
+      "description": "Agricultural land where temporary pastures are established.",
+      "source_chunk": "chunk_4911"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PADDOCK",
+      "target": "FENCING WIRE",
+      "description": "Paddocks require varying lengths of fencing wire depending on their shape and elongation.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "LIVESTOCK",
+      "target": "WATERING POINT",
+      "description": "Livestock access watering points to drink within pastures.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "WATERING POINT",
+      "description": "Rational grazing requires maintaining or establishing permanent access from paddocks to watering points.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "TROUGH",
+      "target": "WATERING POINT",
+      "description": "Troughs serve as watering points or are used to hold water supplied from watering points.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "LIVESTOCK",
+      "target": "TROUGH",
+      "description": "Livestock drink water from troughs positioned in paddocks.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "CORRIDOR",
+      "target": "PADDOCK",
+      "description": "Corridors are used to provide requisite access between rectangular paddocks.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "RIVER",
+      "target": "WATERING POINT",
+      "description": "Rivers serve as natural watering points for animals.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "POND",
+      "target": "WATERING POINT",
+      "description": "Ponds serve as watering points for animals in pastures.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    },
+    {
+      "source": "WATER-SUPPLY PIPING",
+      "target": "WATERING POINT",
+      "description": "Water-supply piping is installed to create new watering points in permanent pastures.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4911"
+    }
+  ]
+}

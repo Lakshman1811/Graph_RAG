@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Individuals, partnerships, or corporations that cultivate, operate, or manage farms for gain or profit.",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "A term coined in 1987 to describe someone who runs an agricultural business at his or her own risk.",
+      "name": "AGRIPRENEUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "A magazine whose readership was described by the term agripreneur.",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "An enterprise focused on cultivating land, raising crops, or livestock.",
+      "name": "FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "Domesticated animals raised in an agricultural setting to produce commodities such as meat, eggs, milk, fur, leather, and wool.",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "Structures used for housing hogs.",
+      "name": "HOG HOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "Structures used for housing poultry.",
+      "name": "POULTRY HOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1811"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The term agripreneur was coined to describe the readership of the magazine Small Farm Today.",
+      "source": "AGRIPRENEUR",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "An agripreneur is defined as someone who runs an agricultural business or farm at their own financial risk.",
+      "source": "AGRIPRENEUR",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "Farmers manage and operate farms for gain or profit.",
+      "source": "FARMER",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1811"
+    },
+    {
+      "description": "Farmers and agripreneurs often work with livestock and require skills related to farm animals.",
+      "source": "FARMER",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1811"
+    }
+  ]
+}

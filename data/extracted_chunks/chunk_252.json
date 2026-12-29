@@ -1,0 +1,111 @@
+{
+  "entities": [
+    {
+      "description": "An informal community-based system for trading or bartering agricultural goods",
+      "name": "FOOD CIRCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Farmers who produce and supply goods to various markets",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Alternative agriculture venture focusing on raising catfish instead of cattle",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Traditional livestock venture providing lower returns compared to alternative agriculture like catfish",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Regulatory body providing guidelines on how fish must be arranged and sold for retail",
+      "name": "HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Retail outlets that buy products wholesale or local produce from farmers",
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Food establishments that may buy agricultural products at slightly better than wholesale prices",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Sales method where products are placed in stores, offering higher profit but requiring more display and accounting time",
+      "name": "CONSIGNMENT SALES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_252"
+    },
+    {
+      "name": "HEALTH-FOOD STORES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_252"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers participate in food circles, though they spend considerable time on organizational matters and may not set their own prices",
+      "source": "FARMER",
+      "target": "FOOD CIRCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Farmers investigate raising catfish as an alternative agriculture venture to cattle",
+      "source": "CATFISH",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "The Health Department provides regulations and specifications to farmers on how to arrange catfish for sale to grocery stores",
+      "source": "HEALTH DEPARTMENT",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Farmers market and sell catfish to grocery stores",
+      "source": "GROCERY STORES",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_252"
+    },
+    {
+      "description": "Consignment sales can be used as a method to get products into grocery stores",
+      "source": "CONSIGNMENT SALES",
+      "target": "GROCERY STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_252"
+    },
+    {
+      "source": "FARMER",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_252"
+    },
+    {
+      "source": "HEALTH-FOOD STORES",
+      "target": "GROCERY STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_252"
+    }
+  ]
+}

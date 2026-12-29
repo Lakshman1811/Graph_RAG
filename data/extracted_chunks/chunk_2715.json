@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "name": "DROUGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "name": "RAINFALL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "name": "HEINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "name": "STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2715"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HEINE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "HEINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "source": "DROUGHT",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2715"
+    },
+    {
+      "source": "RAINFALL",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2715"
+    }
+  ]
+}

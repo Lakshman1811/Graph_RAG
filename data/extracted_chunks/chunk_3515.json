@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE/PESTALITY",
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK",
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "name": "TOXIC CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "name": "MITICUR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "name": "AMITRAZ",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3515"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA DESTRUCTOR",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "source": "VARROA DESTRUCTOR",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "source": "MITICUR",
+      "target": "AMITRAZ",
+      "weight": 1.0,
+      "source_chunk": "chunk_3515"
+    },
+    {
+      "source": "TOXIC CHEMICALS",
+      "target": "VARROA DESTRUCTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3515"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "entities": [
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY\", \"description\": \"A technological tool used by graziers to divide pastures, manage grazing units, and control animal movement.",
+      "source_chunk": "chunk_4908"
+    },
+    {
+      "name": "GRAIN CROPS",
+      "type": "CROP\", \"description\": \"Agricultural crops that cows must be prevented from entering to avoid damage, especially those belonging to neighbours.",
+      "source_chunk": "chunk_4908"
+    },
+    {
+      "name": "RED CLOVER LEY",
+      "type": "CROP\", \"description\": \"A temporary pasture crop where flexible grazing systems with no immediate return are conceivable.",
+      "source_chunk": "chunk_4908"
+    },
+    {
+      "name": "CRIMSON CLOVER",
+      "type": "CROP\", \"description\": \"A temporary pasture crop similar to red clover used in grazing systems.\"}",
+      "source_chunk": "chunk_4908"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "GRAIN CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4908"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "A major grain crop planted in mid-May, harvested, and used as a cash crop",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "A cover crop plowed under before planting corn to absorb leftover nitrogen and make it available for the next crop",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "A legume used as a cover crop and green manure that fixes nitrogen into the soil",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "A legume used in rotations for animal grazing, hay, soil cover, and nitrogen fixation",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Crops grown primarily to build the soil, prevent erosion, and suppress weeds",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Crops grown for immediate sale and profit, such as corn and wheat",
+      "name": "CASH CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Crops that shade out weeds and steal nutrients and water to stunt weed growth",
+      "name": "STRAW CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "A vital nutrient added to the soil by legumes and cover crops, reducing fertilizer costs",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Chemicals whose use may be reduced by cover crops providing a haven for beneficial insects",
+      "name": "HERBICIDES AND PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "A cover crop incorporated into the soil to add organic matter and nitrogen",
+      "name": "GREEN MANURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Cultivation technique used to reduce weeds in row crops",
+      "name": "MECHANICAL CULTIVATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4347"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rye is plowed under just before planting corn to soak up leftover nitrogen and supply it to the corn",
+      "source": "RYE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Hairy vetch is a legume that puts nitrogen back into the soil for subsequent crops",
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Red clover provides nitrogen per acre through nitrogen fixation",
+      "source": "RED CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Green-manure crops are incorporated into the soil for the purpose of adding nitrogen and organic matter",
+      "source": "GREEN MANURE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4347"
+    },
+    {
+      "description": "Cover crops reduce the use of herbicides and pesticides by providing a haven for beneficial insects",
+      "source": "COVER CROPS",
+      "target": "HERBICIDES AND PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4347"
+    }
+  ]
+}

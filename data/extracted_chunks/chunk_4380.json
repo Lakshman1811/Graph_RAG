@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Cereals used as an example for calculating add-on values and gross revenues",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "A value-added product made from corn",
+      "name": "CORNMEAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "A strategic business approach focusing on direct sales to consumers",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Conventional farming methods that grow crops and livestock before searching for buyers",
+      "name": "TRADITIONAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Nontraditional farming methods that identify market demand before growing crops",
+      "name": "ALTERNATIVE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Enhancing the worth of raw farm products by turning them into retail consumer items",
+      "name": "ADDED VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Value-added product example such as jam, sausage, or a wool sweater",
+      "name": "RETAIL CONSUMER ITEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Geographical location in southwestern Vermont mentioned as an example for roadside displays and marketing",
+      "name": "U.S. ROUTE 7",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Geographical location where roadside displays attract tourists and buyers",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4380"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn is processed into cornmeal to demonstrate the financial benefits of add-on value compared to elevator sales.",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Alternative agriculture utilizes added value and direct marketing strategies to achieve greater profits.",
+      "source": "ALTERNATIVE AGRICULTURE",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Alternative agriculture focuses on creating added value products from raw farm commodities.",
+      "source": "ALTERNATIVE AGRICULTURE",
+      "target": "ADDED VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Farmers use retail consumer items to provide added value products in direct marketing.",
+      "source": "ADDED VALUE",
+      "target": "RETAIL CONSUMER ITEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "Roadside displays along U.S. Route 7 in southwestern Vermont serve as an example of direct marketing.",
+      "source": "VERMONT",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4380"
+    },
+    {
+      "description": "U.S. Route 7 is located in the region of Vermont.",
+      "source": "U.S. ROUTE 7",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4380"
+    }
+  ]
+}

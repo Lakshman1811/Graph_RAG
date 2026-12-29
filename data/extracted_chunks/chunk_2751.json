@@ -1,0 +1,159 @@
+{
+  "entities": [
+    {
+      "name": "PADDOCK 4",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Area grazed using common local methods with sheep stocking rates varying little across seasons.",
+      "name": "SHEEP",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Livestock grazed on paddocks with stocking rates managed according to different seasonal strategies.",
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Chemical inputs applied alongside grazing management methods to improve poor pastures.",
+      "name": "BENT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Main grass species constituting the poor, old pasture before management.",
+      "name": "YORKSHIRE FOG",
+      "type": "CROP",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Grass species found in high proportion in the original pasture sward.",
+      "name": "SHEEP'S FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Grass species present in the original pasture alongside bent-grass and Yorkshire fog.",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Researcher who conducted experiments on grazing management and presented findings at the Fourth International Grassland Congress.",
+      "name": "PADDOCK 1",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Paddock subject to intensive grazing which led to a reduction in weeds and an increase in white clover and rye-grass.",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Plant species that replaced weeds in Paddock 1 as a result of intensive grazing.",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Desirable grass species that developed significantly in Paddock 1 and Paddock 3.",
+      "name": "PADDOCK 2",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Paddock not grazed until late spring, showing a lower reduction in weeds and weed grasses.",
+      "name": "PADDOCK 3",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Paddock subjected to late defoliation in spring followed by close grazing and one-month rest periods, leading to great reduction in weeds and vigorous rye-grass development.",
+      "name": "FOURTH INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Event where Martin Jones presented striking illustrations and findings regarding grassland management.",
+      "name": "GRAZING MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2751"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Paddock 4 was grazed using sheep with stocking rates that hardly varied despite seasonal fluctuations.",
+      "source": "PADDOCK 4",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Improvements on the poor pasture were sought through the use of different methods of grazing combined with fertilisers.",
+      "source": "FERTILISERS",
+      "target": "GRAZING MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "The old pasture consisted mainly of bent-grass.",
+      "source": "BENT-GRASS",
+      "target": "YORKSHIRE FOG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "The pasture sward contained sheep's fescue alongside bent-grass and Yorkshire fog.",
+      "source": "SHEEP'S FESCUE",
+      "target": "BENT-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Martin Jones conducted experiments and documented the effects of grazing methods on flora.",
+      "source": "MARTIN JONES",
+      "target": "GRAZING MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Intensive grazing on Paddock 1 brought about a reduction of weeds replaced by white clover.",
+      "source": "PADDOCK 1",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Intensive grazing on Paddock 1 caused weeds to be replaced by rye-grass.",
+      "source": "PADDOCK 1",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Paddock 2 was not grazed until late spring, resulting in a lower reduction of weeds.",
+      "source": "PADDOCK 2",
+      "target": "GRAZING MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Late defoliation and close grazing on Paddock 3 led to a great reduction in weeds and vigorous development of rye-grass.",
+      "source": "PADDOCK 3",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    },
+    {
+      "description": "Martin Jones addressed the audience at the Fourth International Grassland Congress about grassland types and botanical compositions.",
+      "source": "MARTIN JONES",
+      "target": "FOURTH INTERNATIONAL GRASSLAND CONGRESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2751"
+    }
+  ]
+}

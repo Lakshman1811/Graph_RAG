@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "name": "SHB",
+      "type": "DISEASE/PEST GOODSORGANISM",
+      "source_chunk": "chunk_3736"
+    },
+    {
+      "description": "Small hive beetle larvae that infest honeybee hives and combs.",
+      "name": "BEETLE LARVAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3736"
+    },
+    {
+      "description": "Larvae of wax moths that can infest honeybee combs.",
+      "name": "WAX MOTH LARVAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3736"
+    },
+    {
+      "description": "Honeybees kept in hives for honey production and pollination.",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3736"
+    },
+    {
+      "description": "Queens bred or selected for hygienic traits to clean out diseased or infested brood and debris.",
+      "name": "HYGIENIC QUEENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3736"
+    },
+    {
+      "description": "A location where bee colonies and hives are kept.",
+      "name": "BEE YARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3736"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beetle larvae infest honeybee hives and combs.",
+      "source": "BEETLE LARVAE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3736"
+    },
+    {
+      "description": "Hygienic queens help raise bees with hygienic behavior that can clear out infestations.",
+      "source": "HYGIENIC QUEENS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3736"
+    },
+    {
+      "description": "Beetle larvae were placed in boxes on top of strong bee colonies in the bee yard.",
+      "source": "BEE YARD",
+      "target": "BEETLE LARVAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3736"
+    }
+  ]
+}

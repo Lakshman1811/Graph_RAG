@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "An immigrant group in Southeast Asia who immigrated to the United States and became involved in intensive food production and farmers' markets.",
+      "name": "HMONG",
+      "type": "PERSON",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "A farmers' market established by the Hmong to sell their produce.",
+      "name": "FARMERS' MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "A speaker or researcher referenced in the text who discusses various community garden projects and their evolution.",
+      "name": "JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "A small community garden located in Lower Roxbury built on a concrete cap.",
+      "name": "BESSIE BARNES GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "An organization or project in Detroit that started as a community garden and evolved into a comprehensive food project.",
+      "name": "THE GREENING OF DETROIT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "Leader of The Greening of Detroit project.",
+      "name": "ASHLEY ATKINSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "An organization in New York City that began with community gardens in the Bronx and led to a farmers' market.",
+      "name": "JUST FOOD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "An organization in Holyoke, Massachusetts, that started as a small community garden and transitioned into youth and women's empowerment and a small-enterprise incubator.",
+      "name": "NUESTRAS RAÍCES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "A city in Massachusetts where Nuestras Raíces is located.",
+      "name": "HOLYOKE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "A historical era from the 1890s through World War I associated with the origins of community gardens.",
+      "name": "PROGRESSIVE ERA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3959"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hmong expanded their food production and wanted to sell their produce, which led to the creation of a farmers' market.",
+      "source": "HMONG",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "Ashley Atkinson leads the organization known as The Greening of Detroit.",
+      "source": "ASHLEY ATKINSON",
+      "target": "THE GREENING OF DETROIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "Just Food began with community gardens in the Bronx, leading to the creation of a farmers' market.",
+      "source": "JUST FOOD",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3959"
+    },
+    {
+      "description": "Nuestras Raíces is located and operates in Holyoke, Massachusetts.",
+      "source": "NUESTRAS RAÍCES",
+      "target": "HOLYOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3959"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON\", \"description\": \"An individual who discusses the challenges and operations of the whole-animal system and restaurant cooperative",
+      "source_chunk": "chunk_4228"
+    },
+    {
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION\", \"description\": \"A cooperative that gravitates toward farmers raising exclusively grass-fed animals and works with member restaurants",
+      "source_chunk": "chunk_4228"
+    },
+    {
+      "name": "GRASS-FED ANIMALS",
+      "type": "CROP\", \"description\": \"Animals raised exclusively on a grass-fed diet, favored by the cooperative",
+      "source_chunk": "chunk_4228"
+    },
+    {
+      "name": "WHOLE-ANIMAL SYSTEM",
+      "type": "CONCEPT\", \"description\": \"A meat supply and culinary system where restaurants purchase whole animals rather than specific parts\"",
+      "source_chunk": "chunk_4228"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM TO TABLE D.C.",
+      "target": "GRASS-FED ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4228"
+    }
+  ]
+}

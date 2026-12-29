@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated for forage and grazing, producing high quantities of protein",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Nutrient applied to grassland to increase production and yield",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Location where specific agricultural conditions and grass production data were observed",
+      "name": "ADMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Organization that provided Table 11 illustrating starch equivalent production",
+      "name": "RUHR NITROGEN SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Chemical fertilizers containing nitrogen used on rotational grassland",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Nutritional value and energy measure derived from grassland production",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Root crop mentioned alongside grass for its efficiency in converting nitrogenous fertiliser into protein",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Fertilizers containing phosphorus and potassium necessary to support nitrogen application",
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Phosphoric acid source applied to herbage, potentially causing sulfur deficiencies if used exclusively",
+      "name": "SLAG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Source of phosphoric acid used alternatively with slag",
+      "name": "SUPERPHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Potassium source used in combination with slag and nitrates",
+      "name": "POTASSIUM CHLORIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4726"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "One unit of nitrogen produces a varying amount of grass per rotation depending on the season at Admont",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Ruhr Nitrogen Society provided Table 11 illustrating the starch equivalent production of rotational grassland",
+      "source": "RUHR NITROGEN SOCIETY",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Judicious application of nitrogenous fertiliser increases the yield of rotational grassland",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Grass converts very large quantities of nitrogenous fertiliser into protein",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Sugar beet efficiently converts large quantities of nitrogenous fertiliser into protein",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Use of large quantities of nitrogenous fertiliser is only possible if dressings of phospho-potassic fertiliser correspond",
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "NITROGENOUS FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Slag serves as a source of phosphoric acid applied to herbage",
+      "source": "SLAG",
+      "target": "PHOSPHO-POTASSIC FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    },
+    {
+      "description": "Superphosphates are alternated with slag to avoid sulfur deficiencies in herbage",
+      "source": "SUPERPHOSPHATE",
+      "target": "SLAG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4726"
+    }
+  ]
+}

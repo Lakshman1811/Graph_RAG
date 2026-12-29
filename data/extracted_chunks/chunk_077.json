@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Female bee responsible for laying eggs in a colony",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "Adult female bees that perform all the labor in the hive except reproduction",
+      "name": "WORKER BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "A manmade structure used to house a colony of bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "A natural substance secreted by bees to build comb",
+      "name": "BEESWAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "A sweet liquid secreted by flowers, collected by bees",
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "A liquid food source often fed to bees by beekeepers",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "Person who manages and cares for bee colonies",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "The foundation material made of beeswax used by bees to build comb in a new hive",
+      "name": "BEESWAX FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "The honey and pollen stored by bees in their comb",
+      "name": "HONEY AND POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "The developing offspring of bees raised in the comb",
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "The life cycle duration of approximately 3 weeks for an egg to emerge as an adult bee",
+      "name": "DEVELOPMENT CYCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_077"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The queen bee is confined in a small cage separate from the worker bees during transit",
+      "source": "QUEEN BEE",
+      "target": "WORKER BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "Worker bees secrete beeswax to build comb inside the hive",
+      "source": "WORKER BEES",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "A steady supply of nectar or syrup stimulates wax glands in bees",
+      "source": "NECTAR",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "The beekeeper installs the package bees into a hive and helps manage their population growth",
+      "source": "BEEKEEPER",
+      "target": "WORKER BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "Bees are hived on beeswax foundation by new beekeepers",
+      "source": "WORKER BEES",
+      "target": "BEESWAX FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "Syrup acts as a substitute for nectar to stimulate wax glands",
+      "source": "SYRUP",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "Bees store honey and pollen in the comb",
+      "source": "WORKER BEES",
+      "target": "HONEY AND POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    },
+    {
+      "description": "The queen bee lays eggs to raise brood in the comb",
+      "source": "QUEEN BEE",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_077"
+    }
+  ]
+}

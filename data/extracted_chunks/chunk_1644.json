@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "An American progressive Democrat and author whose agrarian and populist thought views agriculture as a bulwark for capitalist democracy.",
+      "name": "HIGHTOWER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "Historical legislation passed in 1862 that provided Americans with a way to farm and avoid wage labor.",
+      "name": "HOMESTEAD ACT OF 1862",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "The cultivation of crops and raising of animals, viewed by Hightower as a primary refuge for entrepreneurial opportunity and independence.",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "A farm-based political movement formed as part of the populist rural tradition to protect farmers from powerful corporate interests.",
+      "name": "THE GRANGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "U.S. President whose administration saw political reforms influenced by rural populist movements.",
+      "name": "THEODORE ROOSEVELT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "Agricultural production methods utilizing organic principles, explored by farmers in the late twentieth century.",
+      "name": "ORGANIC PRODUCTION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "Direct-to-consumer markets utilized by farmers as part of modern alternative agricultural practices.",
+      "name": "FARMERS MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "An agricultural model where consumers buy subscriptions from farmers and share financial risk.",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1644"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hightower views agriculture as a vital bulwark that shields capitalism from socialist critiques by preserving entrepreneurial opportunities.",
+      "source": "HIGHTOWER",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "The Homestead Act of 1862 historically provided Americans with a mechanism to farm rather than work for wages, supporting agricultural independence.",
+      "source": "HOMESTEAD ACT OF 1862",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "The Grange is identified as a farm-based political movement that emerged from populist rural philosophy.",
+      "source": "THE GRANGE",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "Farmers in the late twentieth century explored organic production, farmers' markets, and community-supported agriculture to maintain independence.",
+      "source": "AGRICULTURE",
+      "target": "ORGANIC PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "Farmers utilized farmers' markets as part of alternative economic strategies within agriculture.",
+      "source": "AGRICULTURE",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1644"
+    },
+    {
+      "description": "Community-supported agriculture represents an experimental model adopted within agriculture to share financial risk.",
+      "source": "AGRICULTURE",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1644"
+    }
+  ]
+}

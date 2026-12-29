@@ -1,0 +1,110 @@
+{
+  "entities": [
+    {
+      "name": "GEERING",
+      "type": "PERSON\", \"description\": \"A Swiss researcher whose cutting experiments on herbage at 1, 2, and 8 week intervals are cited in the text.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "WOODMAN",
+      "type": "PERSON\", \"description\": \"A researcher whose monumental work on pasture grass composition and feeding value is cited.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "YOUNG GRASS",
+      "type": "CROP\", \"description\": \"Grass cut every week, characterized by high crude protein, low crude fibre, and specific mineral content.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "CRUDE PROTEIN",
+      "type": "CONCEPT\", \"description\": \"Nitrogenous compounds, protein, and other substances found in grass, calculated by multiplying nitrogen by a factor.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "CRUDE FIBRE",
+      "type": "CONCEPT\", \"description\": \"The non-digestible, organic portion found in grass, present in low amounts in young grass.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "POTASSIUM",
+      "type": "CHEMICAL\", \"description\": \"A mineral nutrient found relatively rich in young grass.\" }, { \"name\": \"PHOSPHORUS\", \"type\": \"CHEMICAL\", \"description\": \"A mineral nutrient found relatively rich in young grass.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "CALCIUM",
+      "type": "CHEMICAL\", \"description\": \"A mineral nutrient found relatively poor in young grass.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "ALBRECHT",
+      "type": "PERSON\", \"description\": \"A scientist from the University of Missouri studying the relationship between soil nature and the composition of living matter.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "UNIVERSITY OF MISSOURI",
+      "type": "ORGANIZATION\", \"description\": \"An academic institution in the U.S.A. associated with scientist Albrecht.",
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL\", \"description\": \"An element found in foodstuffs and grass, whose compounds are often confused with true protein.",
+      "source_chunk": "chunk_4745"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GEERING",
+      "target": "YOUNG GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "WOODMAN",
+      "target": "YOUNG GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "YOUNG GRASS",
+      "target": "CRUDE PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "YOUNG GRASS",
+      "target": "CRUDE FIBRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "YOUNG GRASS",
+      "target": "POTASSIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "YOUNG GRASS",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "YOUNG GRASS",
+      "target": "CALCIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "ALBRECHT",
+      "target": "UNIVERSITY OF MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    },
+    {
+      "source": "ALBRECHT",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4745"
+    }
+  ]
+}

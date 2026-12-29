@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "name": "PIG",
+      "type": "CROP/ANIMAL taxon context or ANIMAL, mapped to CROP/CONCEPT standard via domain terminology. Let us use ANIMAL or CROP as available, but let's classify under CROP category since standard schema uses CROP as the catch-all for agricultural production items, or conceptually define it as ANIMAL. Wait, schema mentions CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let us use CROP/ANIMAL concept or CONCEPT/CROP for livestock/crops mentioned like PIG, BABY CHICK, PUMPKIN, BULL, RAM, DOG, BEES, GRASS-FED MEATS, POLYFACE FARM, SALATIN FAMILY, AGERS, AMY.",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Farm animal raised or featured on the farm for visitors.",
+      "name": "PIG",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Baby bird held by visitors on the farm.",
+      "name": "BABY CHICK",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Produce grown on the farm and harvested or picked by visitors.",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Farm livestock that can present dangers if visitors get too close.",
+      "name": "BULL",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Farm livestock mentioned alongside bulls regarding safety.",
+      "name": "RAM",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Domestic animal brought by visitors that needs to be managed safely.",
+      "name": "DOG",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Insects playing an important role in the larger ecosystem and pollination on the farm.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Livestock products grown by the Agers for their community.",
+      "name": "GRASS-FED MEATS",
+      "type": "CROP",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Agricultural enterprise run by the Salatin family that manages public interest.",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Family managing Polyface Farm and public interactions.",
+      "name": "SALATIN FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Farmers who advocate for open-farm events, education, and public engagement.",
+      "name": "AGERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Individual associated with the Agers who comments on the farm visit experience compared to a movie.",
+      "name": "AMY",
+      "type": "PERSON",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Fencing technology used on farms that requires safety warnings for the public.",
+      "name": "ELECTRIC FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Safer fencing option used to keep animals contained during public visit times.",
+      "name": "NONELECTRIC WOVEN FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Agricultural process involving bees and plants.",
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_658"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Salatin family manages Polyface Farm and public interest.",
+      "source": "SALATIN FAMILY",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "The Agers produce grass-fed meats for their community.",
+      "source": "AGERS",
+      "target": "GRASS-FED MEATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Bees contribute to pollination within the larger ecosystem of the farm.",
+      "source": "BEES",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_658"
+    },
+    {
+      "description": "Electric fences are farm technologies that require careful safety management and location awareness during public visits.",
+      "source": "AGERS",
+      "target": "ELECTRIC FENCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_658"
+    }
+  ]
+}

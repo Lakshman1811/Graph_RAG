@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION basePath='true' identifier='the-food-project-org-12345' region='USA' description='A structured farm and nonprofit organization that provides first jobs for youths, teaches sustainable farming, and manages thousands of volunteers.'",
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "name": "WILL ALLEN",
+      "type": "PERSON basePath='true' identifier='will-allen-person-56789' region='Milwaukee' description='An agricultural advocate and leader of Growing Power who notes the positive psychological impact of farming on hyperactive inner-city children.'",
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION basePath='true' identifier='growing-power-org-78901' region='Milwaukee' description='An organization led by Will Allen focused on sustainable agriculture and community food initiatives.'",
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "name": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+      "type": "ORGANIZATION basePath='true' identifier='cdc-org-34567' region='USA' description='A national public health agency that cited study data regarding the cost of illness for ADHD.'",
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "name": "ADHD",
+      "type": "DISEASE basePath='true' identifier='adhd-disease-99999' description='A neurological condition with significant annual societal illness costs that could potentially be addressed through preventative programs like youth farms.'",
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "name": "YOUTH COMMUNITY FOOD FARMS",
+      "type": "CONCEPT basePath='true' identifier='youth-community-food-farms-concept-11111' description='Proposed conceptual farms where every child in the United States could spend time for education, personal health, and employment.'",
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT basePath='true' identifier='sustainable-farming-concept-22222' description='Agricultural practices taught to youths at structured farms like the Food Project to promote local and healthy food production.'",
+      "source_chunk": "chunk_1244"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "THE FOOD PROJECT",
+      "target": "SUSTAINABLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "source": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+      "target": "ADHD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1244"
+    },
+    {
+      "source": "THE FOOD PROJECT",
+      "target": "YOUTH COMMUNITY FOOD FARMS",
+      "weight": 0.8,
+      "source_chunk": "chunk_1244"
+    }
+  ]
+}

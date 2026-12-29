@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "The biological and ecological systems involved in agricultural production",
+      "name": "AGRO-ECOSYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2182"
+    },
+    {
+      "description": "Global network involved in food production, distribution, and consumption",
+      "name": "GLOBAL FOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2182"
+    },
+    {
+      "description": "Thinker and author mentioned in relation to agriculture and natural resources",
+      "name": "SCHUMACHER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2182"
+    },
+    {
+      "description": "Thinker and author associated with land ethics and agriculture",
+      "name": "LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2182"
+    },
+    {
+      "description": "Historical figure whose agricultural community concepts are referenced",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2182"
+    },
+    {
+      "description": "The ultimate objective of achieving long-term ecological and agricultural balance",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2182"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Schumacher and Leopold teach that agriculture must find new ways to establish lines of feedback on natural resource use",
+      "source": "SCHUMACHER",
+      "target": "LEOPOLD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2182"
+    },
+    {
+      "description": "Leopold is associated with the modification of Jeffersonian conceptions of community",
+      "source": "LEOPOLD",
+      "target": "JEFFERSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_2182"
+    },
+    {
+      "description": "The text discusses the path toward sustainability within agricultural and food systems",
+      "source": "GLOBAL FOOD SYSTEM",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2182"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "entities": [
+    {
+      "description": "Chemical compounds found leaching from railroad ties into the soil, capable of harming immune and reproductive systems and causing cancer.",
+      "name": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "An expert or researcher who recommended removing contaminated soil and created a remediation recipe using compost.",
+      "name": "HEIGER-BERNAYS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "A community garden organization addressing soil contamination issues.",
+      "name": "SELROSLT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "A soil amendment recipe created by Heiger-Bernays consisting of two parts clean city compost and one part old soil to help break down PAHs.",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "A community garden in Boston involved in removing toxic soil and replacing bed borders.",
+      "name": "WORCESTER STREET COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "A recycled material considered as a substitute for wood for garden bed borders.",
+      "name": "TREX",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Wood treated with preservatives, considered nontoxic by some but avoided by risk-averse gardeners.",
+      "name": "PRESSURE-TREATED WOOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Stones used by the gardeners to create inert and beautiful bed borders.",
+      "name": "BLUESTONE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Another SELROSLT community garden sharing a legacy of contamination by PAHs.",
+      "name": "BESSIE BARNES GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "United States Environmental Protection Agency, which decided to cap contaminated soil with concrete at the Bessie Barnes garden.",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "CUCUMBERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "GRAPES",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "PEARS",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Crop grown in raised beds at the Bessie Barnes garden.",
+      "name": "NECTARINES",
+      "type": "CROP",
+      "source_chunk": "chunk_3957"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Heiger-Bernays created a remediation recipe using compost for SELROSLT gardens.",
+      "source": "HEIGER-BERNAYS",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Compost was used in the remediation recipe to help break down polycyclic aromatic hydrocarbons remaining in the soil.",
+      "source": "COMPOST",
+      "target": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "The Worcester Street community garden is associated with SELROSLT and underwent soil remediation to remove polycyclic aromatic hydrocarbons.",
+      "source": "WORCESTER STREET COMMUNITY GARDEN",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "The Bessie Barnes garden is another SELROSLT community garden sharing a legacy of contamination by polycyclic aromatic hydrocarbons.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "The Bessie Barnes garden suffers from contamination by polycyclic aromatic hydrocarbons.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "The EPA intervened at the Bessie Barnes garden by capping the contaminated soil with concrete.",
+      "source": "EPA",
+      "target": "BESSIE BARNES GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Tomatoes are grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Beans are grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "BEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Squash is grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Cucumbers are grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "CUCUMBERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Corn is grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Grapes are grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "GRAPES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Pears are grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "PEARS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    },
+    {
+      "description": "Nectarines are grown in raised beds filled with compost at the Bessie Barnes garden.",
+      "source": "BESSIE BARNES GARDEN",
+      "target": "NECTARINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3957"
+    }
+  ]
+}

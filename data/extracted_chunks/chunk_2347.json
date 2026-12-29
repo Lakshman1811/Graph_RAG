@@ -1,0 +1,172 @@
+{
+  "entities": [
+    {
+      "description": "Historical ancestor of John Miller, known for a forward-thinking approach to beekeeping",
+      "name": "N.E.",
+      "type": "PERSON",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Commercial beekeeper who operates using a migratory model of pollination and honey production",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Commercial beekeeper operating a large-scale migratory beekeeping model with tens of thousands of hives",
+      "name": "RICHARD ADEE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Small-scale commercial beekeeper who keeps a lower number of hives and places bees in local wild sage fields",
+      "name": "ORIN JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "State in the US utilized by beekeepers for wintering hives and pollination of crops like potatoes",
+      "name": "IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "State in the US used by migratory beekeepers for summer abundance and honey production",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "State in the US serving as a major hub for migratory beekeeping operations, wintering, and acquisitions",
+      "name": "SOUTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "State in the US where large-scale operations occur and wintering bases are established",
+      "name": "MISSISSIPPI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "State in the US where beekeepers pollinate crops like almonds and oranges",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Location in California where Orin Johnson places his bees in wild sage fields",
+      "name": "HUGHSON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Agricultural crop pollinated by migratory beekeepers in California",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Agricultural crop pollinated by migratory beekeepers in California",
+      "name": "ORANGES",
+      "type": "CROP",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Root vegetable crop associated with winter storage of bee colonies in Idaho",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Sweet food product made by bees, a primary source of income for commercial beekeepers",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Wild plant fields in California utilized by Orin Johnson for placing bee hives",
+      "name": "WILD SAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Chemical agents responsible for causing high mortality rates in bee populations",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2347"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller follows a specific operational model involving migration, hive splitting, and winter storage in Idaho",
+      "source": "JOHN MILLER",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "John Miller takes his hives to the northern plains, including North Dakota, during the summer",
+      "source": "JOHN MILLER",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Richard Adee operates a massive scale beekeeping enterprise running hives across multiple states including Mississippi and South Dakota",
+      "source": "RICHARD ADEE",
+      "target": "MISSISSIPPI",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Richard Adee operates hives in South Dakota as part of his extensive multi-state operation",
+      "source": "RICHARD ADEE",
+      "target": "SOUTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Richard Adee runs operations in California as part of his large-scale model",
+      "source": "RICHARD ADEE",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Orin Johnson places most of his bees in wild sage fields near his home in Hughson, California",
+      "source": "ORIN JOHNSON",
+      "target": "HUGHSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Orin Johnson places his bees in local wild sage fields",
+      "source": "ORIN JOHNSON",
+      "target": "WILD SAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Migratory beekeepers transport their hives to California to pollinate almonds",
+      "source": "JOHN MILLER",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Migratory beekeepers transport their hives to California to pollinate oranges",
+      "source": "JOHN MILLER",
+      "target": "ORANGES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    },
+    {
+      "description": "Commercial beekeepers are driven out of business by pesticide kills alongside other environmental and economic pressures",
+      "source": "PESTICIDES",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2347"
+    }
+  ]
+}

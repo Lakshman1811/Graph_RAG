@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "An organization based in Asheville, North Carolina, that works to build markets for local food.",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "Director of ASAP who calls 'Local Food: Thousands of Miles Fresher' the 'gateway message'.",
+      "name": "CHARLIE JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "Location in North Carolina where ASAP is headquartered.",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "Region covered by ASAP's regional food map and trip planner.",
+      "name": "SOUTHERN APPALACHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "Marketing tool and campaign by ASAP focusing on one seasonal food each month of the year.",
+      "name": "GET LOCAL CAMPAIGN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "Mantra and bumper sticker message used by ASAP to promote local food.",
+      "name": "LOCAL FOOD THOUSANDS OF MILES FRESHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1391"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Charlie Jackson serves as the director of the Appalachian Sustainable Agriculture Project.",
+      "source": "CHARLIE JACKSON",
+      "target": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "The Appalachian Sustainable Agriculture Project is located in Asheville, North Carolina.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "The Appalachian Sustainable Agriculture Project uses the 'Local Food: Thousands of Miles Fresher' mantra.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "LOCAL FOOD THOUSANDS OF MILES FRESHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "The Appalachian Sustainable Agriculture Project developed and manages the Get Local Campaign.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "GET LOCAL CAMPAIGN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1391"
+    },
+    {
+      "description": "The regional food map and trip planner distributed by ASAP covers the Southern Appalachia region.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "SOUTHERN APPALACHIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1391"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "An organization that employs youths and teaches them sustainable farming, leadership, and responsibility while producing healthy food.",
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_525"
+    },
+    {
+      "description": "Founder of Growing Power in Milwaukee who advocates for urban farming and working with youth.",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_525"
+    },
+    {
+      "description": "An organization in Milwaukee founded by Will Allen focused on urban agriculture and youth development.",
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_525"
+    },
+    {
+      "description": "A medical condition referenced regarding the annual cost of illness and potential prevention through farming and outdoor activities.",
+      "name": "ADHD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_525"
+    },
+    {
+      "description": "An agency that cited a 2007 study regarding the annual cost of illness for ADHD.",
+      "name": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_525"
+    },
+    {
+      "description": "Proposed community-based farms utilizing funds to give children the opportunity to work, learn, and improve personal health.",
+      "name": "YOUTH COMMUNITY FOOD FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_525"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Will Allen is associated with Growing Power in Milwaukee, where he runs urban farming initiatives.",
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_525"
+    },
+    {
+      "description": "The Centers for Disease Control and Prevention cited a 2007 study concerning the cost of illness for ADHD.",
+      "source": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+      "target": "ADHD",
+      "weight": 1.0,
+      "source_chunk": "chunk_525"
+    },
+    {
+      "description": "The Food Project serves as an exemplary model for structured farming and youth employment programs similar to proposed Youth Community Food Farms.",
+      "source": "THE FOOD PROJECT",
+      "target": "YOUTH COMMUNITY FOOD FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_525"
+    }
+  ]
+}

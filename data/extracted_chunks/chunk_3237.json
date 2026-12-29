@@ -1,0 +1,73 @@
+{
+  "entities": [
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "description": "Product of mixed and decayed natural wastes used to supply fields with humus",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "name": "CHINESE PEASANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "name": "AFRICAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "name": "NILE BASIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "name": "FAR EAST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "name": "AFRICAN CONTINENT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "name": "EGYPT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3237"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chinese peasants make and use compost to supply their fields with humus.",
+      "source": "CHINESE PEASANT",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "description": "Compost decays to provide humus which is then put on the soil.",
+      "source": "COMPOST",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3237"
+    },
+    {
+      "description": "Humus is added to the soil to keep it fed and maintain maximum pore space.",
+      "source": "HUMUS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3237"
+    }
+  ]
+}

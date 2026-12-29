@@ -1,0 +1,148 @@
+{
+  "entities": [
+    {
+      "description": "Foundations and charitable trusts providing financial support",
+      "name": "THE GEORGE GUND FOUNDATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Foundation supporting various causes",
+      "name": "THE WILLIAM AND FLORA HEWLETT FOUNDATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Publishing entity mentioned for publishing services and catalog",
+      "name": "ISLAND PRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Author of Grass Productivity and agronomist",
+      "name": "ANDRÉ VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Translator of the book Grass Productivity from French",
+      "name": "CATHERINE T. M. HERRIOT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Publisher of the originally published book in 1959",
+      "name": "PHILOSOPHICAL LIBRARY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Agricultural concept related to pasture and grazing management",
+      "name": "PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Agricultural practice involving the feeding of livestock on pastures",
+      "name": "GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Livestock category focused on milk production",
+      "name": "DAIRY CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Plant category managed in pastures",
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Overall productivity metric in agriculture",
+      "name": "AGRICULTURAL PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Dean of Agriculture at the University of Durham who wrote the foreword",
+      "name": "M. MCG. COOPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Academic institution where M. McG. Cooper serves as Dean of Agriculture",
+      "name": "UNIVERSITY OF DURHAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Agricultural practice focused on cultivating land for crops",
+      "name": "TILLAGE FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Farming system based on grassland and pastures",
+      "name": "GRASSLAND FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Cereal crops grown in farming systems",
+      "name": "CEREAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Root crop grown for animal feed",
+      "name": "SWEDES",
+      "type": "CROP",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Fodder crop used in agriculture",
+      "name": "MANGOLDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Fodder crop used for livestock",
+      "name": "FODDER BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_2511"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "André Voisin authored the book Grass Productivity",
+      "source": "ANDRÉ VOISIN",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "Catherine T. M. Herriot translated the work by André Voisin",
+      "source": "CATHERINE T. M. HERRIOT",
+      "target": "ANDRÉ VOISIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "M. McG. Cooper is affiliated with the University of Durham as Dean of Agriculture",
+      "source": "M. MCG. COOPER",
+      "target": "UNIVERSITY OF DURHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2511"
+    },
+    {
+      "description": "M. McG. Cooper compares grassland farming to cereal crops in terms of yield and management",
+      "source": "GRASSLAND FARMING",
+      "target": "CEREAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2511"
+    }
+  ]
+}

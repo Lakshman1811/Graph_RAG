@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON\", \"description\": \"An individual who raises and cares for bees to produce honey and other products.",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "MENTOR",
+      "type": "PERSON\", \"description\": \"An experienced beekeeper who guides and teaches a beginner.",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "BEE",
+      "type": "CROP\", \"description\": \"Insects kept by beekeepers, specifically honey bees focused on in the text.",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP\", \"description\": \"A specific species of bee within a large family, central to beekeeping operations.",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "BEEKEEPING ORGANIZATION",
+      "type": "ORGANIZATION\", \"description\": \"Local groups that welcome beginners, provide information, and host educational events.\"}",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "COUNTY EXTENSION OFFICE",
+      "type": "ORGANIZATION\", \"description\": \"An office that can provide contact information for local beekeeping associations.\"}",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "BEEKEEPING EQUIPMENT DEALER",
+      "type": "ORGANIZATION\", \"description\": \"A business providing equipment that can also guide beginners to local associations.\"}",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "BEEKEEPING MAGAZINE",
+      "type": "TECHNOLOGY\", \"description\": \"Periodical publications full of valuable instructional information for beekeepers.\"}",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP\", \"description\": \"The sweet food made by bees, which may not yield in a surplus during the first year.\"}",
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "name": "PACKAGE BEES",
+      "type": "CROP\", \"description\": \"Bees purchased in packages to start a new colony.\"}",
+      "source_chunk": "chunk_2828"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MENTOR",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "source": "BEEKEEPING ORGANIZATION",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "source": "COUNTY EXTENSION OFFICE",
+      "target": "BEEKEEPING ORGANIZATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "source": "BEEKEEPING EQUIPMENT DEALER",
+      "target": "BEEKEEPING ORGANIZATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2828"
+    },
+    {
+      "source": "BEEKEEPING MAGAZINE",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2828"
+    }
+  ]
+}

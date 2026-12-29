@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "CENTERS FOR DISEASE CONTROL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Public health organization noting that American society has become 'obesogenic'",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Author who wrote about the obesogenic lifestyle for Time magazine",
+      "name": "BRYAN WALSH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Major subsidized commodity that is mass-produced and used in highly processed foods",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "U.S. government agency that estimated the cost of cleaning nutrient-polluted waterways",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Agricultural system that contributes to environmental degradation, obesity, and other health issues",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Public health issue linked to the availability of cheap, energy-dense foods",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Unsubsidized foods that are healthy and nutrient-dense",
+      "name": "FRUITS AND VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Public policy of promoting cheap food which imposes a cost/price squeeze on food producers",
+      "name": "NATIONAL CHEAP FOOD POLICY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4135"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michael Pollan laid out concepts regarding how federal farming incentives lead to mass production of commodities like corn.",
+      "source": "MICHAEL POLLAN",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "Industrial agriculture produces by-products such as obesity, environmental degradation, and pesticide-linked illnesses.",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4135"
+    },
+    {
+      "description": "The National Cheap Food Policy imposes a cost/price squeeze on food producers, forcing out small farmers.",
+      "source": "NATIONAL CHEAP FOOD POLICY",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4135"
+    }
+  ]
+}

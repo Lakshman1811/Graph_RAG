@@ -1,0 +1,154 @@
+{
+  "entities": [
+    {
+      "name": "LOCAL APPLES",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Veget crop used as an easy product to process in school food programs.",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Seasonal fruit recommended as a starting product for school food programs.",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "A national service organization that seeks to reverse childhood obesity and expand access to healthy food through school gardens and Farm to School programs.",
+      "name": "FOODCORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "U.S. department involved in establishing dietary guidelines.",
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "U.S. department involved in establishing dietary guidelines alongside the USDA.",
+      "name": "U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Programs that connect schools with local farms to serve fresh food and provide hands-on learning.",
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Educational plots used to provide hands-on learning and engagement with food for children.",
+      "name": "SCHOOL GARDENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Facilitative partner organization based in Asheville, North Carolina, connecting children to fresh, healthy foods.",
+      "name": "GROWING MINDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Location in Asheville, North Carolina where Growing Minds operates.",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Location in Oregon mentioned in the context of Farm to School programs.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Elementary school in Portland, Oregon mentioned in the text.",
+      "name": "ABERNETHY ELEMENTARY SCHOOL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "name": "NFSN",
+      "type": "ORGANIZATION, INCORPORATED AS NATIONAL FARM TO SCHOOL NETWORK OR SIMILAR NETWORK IN TEXT CONTEXT",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "name": "CHILDHOOD OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "name": "HEALTHY FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_535"
+    },
+    {
+      "name": "OREGON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_535"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "FoodCorps expands children's access to healthy food through school gardens.",
+      "source": "FOODCORPS",
+      "target": "SCHOOL GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "FoodCorps implements and supports Farm to School programs.",
+      "source": "FOODCORPS",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Growing Minds helps schools connect children to fresh, healthy foods through school gardens.",
+      "source": "GROWING MINDS",
+      "target": "SCHOOL GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    },
+    {
+      "description": "Growing Minds operates in Asheville, North Carolina.",
+      "source": "GROWING MINDS",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    },
+    {
+      "source": "FOODCORPS",
+      "target": "CHILDHOOD OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    },
+    {
+      "source": "GROWING MINDS",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    },
+    {
+      "source": "ABERNETHY ELEMENTARY SCHOOL",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    },
+    {
+      "source": "PORTLAND",
+      "target": "OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_535"
+    }
+  ]
+}

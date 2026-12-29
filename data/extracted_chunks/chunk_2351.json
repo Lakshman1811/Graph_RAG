@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Parasitic mite that infests honeybee colonies and feeds on hemolymph",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2351"
+    },
+    {
+      "description": "Insects that are hosts to varroa mites and vital for pollination and honey production",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2351"
+    },
+    {
+      "description": "The blood-like tissue in bees that varroa mites feed upon",
+      "name": "HEMOLYMPH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2351"
+    },
+    {
+      "description": "The developing stage of bees inside capped cells where varroa mites reproduce",
+      "name": "BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2351"
+    },
+    {
+      "description": "A beekeeper mentioned in the text who manages multiple hives",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2351"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites parasitize bees and feed on their hemolymph",
+      "source": "VARROA MITE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2351"
+    },
+    {
+      "description": "Varroa mites feed on the hemolymph of bee larvae and pupae",
+      "source": "VARROA MITE",
+      "target": "HEMOLYMPH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2351"
+    },
+    {
+      "description": "Varroa mites infiltrate the brood cells to lay eggs and reproduce",
+      "source": "VARROA MITE",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2351"
+    },
+    {
+      "description": "Miller calculates and manages large populations of beehives",
+      "source": "MILLER",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2351"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "description": "Bacterial disease affecting honey bee brood",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Bacterial disease affecting honey bee brood",
+      "name": "EUROPEAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Antibiotic used in beekeeping for disease management",
+      "name": "FUMAGILLIN/FUMIDIL B",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Large honey bee species",
+      "name": "GIANT HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Standard hive type commonly used in beekeeping",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Small honey bee species",
+      "name": "LITTLE HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Chemical treatment used in beekeeping",
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Parasitic pest affecting bees",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Acaricide used to treat tracheal mites",
+      "name": "MITICUR/AMITRAZ",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Internal parasites of honey bees",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "External parasitic mites affecting honey bees",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Chemical pest control substances used in agriculture and beekeeping contexts",
+      "name": "INSECTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2959"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miticur/amitraz is used to treat tracheal mites in beekeeping management",
+      "source": "MITICUR/AMITRAZ",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Tracheal mites are a type of mite affecting bees",
+      "source": "TRACHEAL MITES",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2959"
+    },
+    {
+      "description": "Varroa mites are a type of mite affecting bees",
+      "source": "VARROA MITES",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2959"
+    }
+  ]
+}

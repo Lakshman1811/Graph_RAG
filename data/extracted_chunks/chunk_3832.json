@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Small- to medium-sized apiaries supplying honey and bee products to the local community",
+      "name": "BEEKEEPING OPERATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Product derived from bees, mentioned in the context of customer complaints",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Author of 'The Shamanic Way of the Bee' who quoted The Bee Mistress",
+      "name": "SIMON BUXTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Figure quoted in 'The Shamanic Way of the Bee'",
+      "name": "THE BEE MISTRESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Book mentioning The Bee Mistress and Simon Buxton",
+      "name": "THE SHAMANIC WAY OF THE BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Foundational sector of a sustainable economy that creates new wealth for society",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Fastest-growing segment of the US food industry, experiencing yearly gains",
+      "name": "ORGANIC FOODS",
+      "type": "CROP",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Organization tracking organic sales data in the United States",
+      "name": "ORGANIC TRADE ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Economic collapse event impacting the market and industry statistics",
+      "name": "US ECONOMIC COLLAPSE OF 2008",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3832"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Simon Buxton authored the book 'The Shamanic Way of the Bee'",
+      "source": "SIMON BUXTON",
+      "target": "THE SHAMANIC WAY OF THE BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "The book 'The Shamanic Way of the Bee' quotes The Bee Mistress",
+      "source": "THE SHAMANIC WAY OF THE BEE",
+      "target": "THE BEE MISTRESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "Beekeeping operations are involved in producing and supplying products like honey",
+      "source": "BEEKEEPING OPERATIONS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "The Organic Trade Association reports on the sales and growth of organic foods",
+      "source": "ORGANIC TRADE ASSOCIATION",
+      "target": "ORGANIC FOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3832"
+    },
+    {
+      "description": "The US economic collapse of 2008 created a timeline benchmark affecting organic sales growth reported by the Organic Trade Association",
+      "source": "US ECONOMIC COLLAPSE OF 2008",
+      "target": "ORGANIC FOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3832"
+    }
+  ]
+}

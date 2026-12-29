@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "description": "An organization that works with schools and provides garden coordination training",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "A representative of Growing Gardens quoted in the text",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "A city in Oregon where Growing Gardens operates and schools request help",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "A five-day, 35-hour certificate training program for school garden coordination created by Growing Gardens",
+      "name": "SCHOOL GARDEN COORDINATOR CERTIFICATE TRAINING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "An annual fund-raiser event organized by Growing Gardens featuring backyard chicken coops",
+      "name": "TOUR DE COOPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3899"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lippoldt speaks on behalf of Growing Gardens and discusses the demand for its services",
+      "source": "LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "Growing Gardens created and operates in Portland, servicing local schools",
+      "source": "GROWING GARDENS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "Growing Gardens developed the School Garden Coordinator Certificate Training to meet overwhelming demand",
+      "source": "GROWING GARDENS",
+      "target": "SCHOOL GARDEN COORDINATOR CERTIFICATE TRAINING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "Growing Gardens premiered and organizes the annual Tour de Coops event",
+      "source": "GROWING GARDENS",
+      "target": "TOUR DE COOPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3899"
+    },
+    {
+      "description": "The Tour de Coops event takes place in east Portland",
+      "source": "TOUR DE COOPS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3899"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON\", \"description\": \"An expert in crop husbandry in Bonn who corresponded about rotational grazing and emphasized the importance of the time factor",
+      "source_chunk": "chunk_948"
+    },
+    {
+      "name": "GEITH",
+      "type": "PERSON\", \"description\": \"A researcher who advised stocking density rules for grazing but overlooked the time factor\"",
+      "source_chunk": "chunk_948"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "CONCEPT\", \"description\": \"A system of pasture management involving the rotation of livestock among paddocks, historically lacking integration of the time factor\"",
+      "source_chunk": "chunk_948"
+    },
+    {
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT\", \"description\": \"The measure of livestock weight or number per unit of land area in grazing management\"",
+      "source_chunk": "chunk_948"
+    },
+    {
+      "name": "TIME FACTOR",
+      "type": "CONCEPT\", \"description\": \"The critical element of duration in paddock occupation that must dominate rational grazing calculations\"",
+      "source_chunk": "chunk_948"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "GEITH",
+      "weight": 1.0,
+      "source_chunk": "chunk_948"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_948"
+    },
+    {
+      "source": "GEITH",
+      "target": "STOCKING DENSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_948"
+    },
+    {
+      "source": "TIME FACTOR",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_948"
+    }
+  ]
+}

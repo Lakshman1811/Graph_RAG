@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "name": "MILLER'S",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "name": "N.E.",
+      "type": "PERSON",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "N.E.'s son who took over the beekeeping business and shifted focus towards honey packing and distribution.",
+      "name": "WOODROW",
+      "type": "PERSON",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Famous publication that featured Woodrow Miller's traveling bees in 1942.",
+      "name": "READER'S DIGEST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Innovative container invented in 1954 by Woodrow and a fellow packer for selling honey.",
+      "name": "PLASTIC HONEY BEAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Pioneering figure in beekeeping referenced in the text.",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Geographical location where N.E.'s original honey production house was located.",
+      "name": "SAN BERNARDINO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Luxury residential development built over N.E.'s former honey production house site.",
+      "name": "HONEY HILLS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Equipment introduced in the 1960s to lift and move multiple beehives onto trucks quickly.",
+      "name": "FORKLIFTS AND HARDWOOD PALLETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Sugar syrup made in galvanized tanks used to feed bees supplementary nutrition.",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Feeding devices such as drip cans and in-hive feeders used to nourish bees.",
+      "name": "IN-HIVE FEEDERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Descendant of Woodrow who prefers in-hive feeders and manages a large beekeeping outfit.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Crop grown in California requiring bees to be trucked in while waiting for the bloom.",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "State in the US where bees are hauled in early May for honey flow.",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "State in the US used as a holding yard location for bees.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2342"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "N.E. left the debt-burdened business to his son Woodrow after his death.",
+      "source": "N.E.",
+      "target": "WOODROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Woodrow and a fellow honey packer invented the plastic honey bear in 1954.",
+      "source": "WOODROW",
+      "target": "PLASTIC HONEY BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Developers destroyed N.E.'s original honey production house in San Bernardino to make room for Honey Hills.",
+      "source": "SAN BERNARDINO",
+      "target": "HONEY HILLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Beekeepers use sugar syrup inside in-hive feeders to nourish bees during transport and before forage availability.",
+      "source": "SUGAR SYRUP",
+      "target": "IN-HIVE FEEDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "John Miller prefers using deep, narrow, rectangular plastic troughs as in-hive feeders.",
+      "source": "JOHN MILLER",
+      "target": "IN-HIVE FEEDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2342"
+    },
+    {
+      "description": "Bees are trucked to California to feed on sugar syrup while waiting for almonds to bloom.",
+      "source": "CALIFORNIA",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2342"
+    }
+  ]
+}

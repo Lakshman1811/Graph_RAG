@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Author of Notes on the State of Virginia and the third US President who expressed views on farmers and democracy",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Recipient of a 1785 letter from Jefferson regarding farmers as valuable citizens",
+      "name": "JOHN JAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Political ally of Jefferson credited with constitutional features like the bicameral legislature",
+      "name": "JAMES MADISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Political opponent of Jefferson and Madison who favored a republic with leaders from wealthier classes",
+      "name": "ALEXANDER HAMILTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Political opponent of Jefferson and Madison associated with the Federalist Party views",
+      "name": "JOHN ADAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Political party that advocated for a political structure modeled after English governance to protect against irresponsible mobs",
+      "name": "FEDERALIST PARTY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Ancient Greek philosopher who recognized democracy's potential weakness regarding personal benefit versus public interest",
+      "name": "PLATO",
+      "type": "PERSON",
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Independent small landowners in the United States whom Jefferson contrasted with English wealthy landowners",
+      "name": "YEOMEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1639"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson wrote a 1785 letter to John Jay describing farmers as valuable citizens",
+      "source": "THOMAS JEFFERSON",
+      "target": "JOHN JAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "James Madison was a political ally of Thomas Jefferson",
+      "source": "THOMAS JEFFERSON",
+      "target": "JAMES MADISON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Alexander Hamilton and John Adams were political opponents of Thomas Jefferson and James Madison",
+      "source": "THOMAS JEFFERSON",
+      "target": "ALEXANDER HAMILTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "John Adams was a political opponent of Thomas Jefferson and shared similar views with Alexander Hamilton",
+      "source": "THOMAS JEFFERSON",
+      "target": "JOHN ADAMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "Alexander Hamilton and John Adams were political opponents of James Madison",
+      "source": "JAMES MADISON",
+      "target": "ALEXANDER HAMILTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1639"
+    },
+    {
+      "description": "The Federalist Party promulgated views associated with Alexander Hamilton and John Adams",
+      "source": "ALEXANDER HAMILTON",
+      "target": "FEDERALIST PARTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1639"
+    }
+  ]
+}

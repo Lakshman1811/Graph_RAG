@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "A phenomenon where honeybee colonies lose all or most of their adult bees.",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "An insect critical for honey bee pollination and honey production, heavily affected by CCD.",
+      "name": "HONEYBEE",
+      "type": "CROP",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "An association that reported on commercial migratory beekeeping operations in the United States.",
+      "name": "BRITISH COLUMBIA HONEY PRODUCERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "An organization that reports on heavy losses associated with CCD among beekeepers.",
+      "name": "MID-ATLANTIC APICULTURE RESEARCH AND EXTENSION CONSORTIUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "A suggested contributor to colony collapse disorder.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "A suggested contributor to colony collapse disorder affecting bee health.",
+      "name": "PATHOGEN",
+      "type": "DISEASE",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "A parasitic mite whose infection is suggested as a contributor to colony collapse disorder.",
+      "name": "PARASITIC VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "An organization providing statistics on the decline of managed honey bee colonies.",
+      "name": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "name": "MIGRATORY STRESS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "name": "POOR NUTRITION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "name": "GRASSROOTS APIARY MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_390"
+    },
+    {
+      "name": "COMMUNITY FOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_390"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colony collapse disorder devastates honeybee colonies around the world.",
+      "source": "COLONY COLLAPSE DISORDER",
+      "target": "HONEYBEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "Pesticides are suggested as a potential contributor to colony collapse disorder.",
+      "source": "PESTICIDES",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "Pathogens are suggested as a potential contributor to colony collapse disorder.",
+      "source": "PATHOGEN",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "Infection by the parasitic varroa mite is suggested as a potential contributor to colony collapse disorder.",
+      "source": "PARASITIC VARROA MITE",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    },
+    {
+      "description": "The USDA Agricultural Research Service provides statistics on the decline of managed honey bee colonies.",
+      "source": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "target": "HONEYBEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    },
+    {
+      "source": "MIGRATORY STRESS",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    },
+    {
+      "source": "POOR NUTRITION",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    },
+    {
+      "source": "GRASSROOTS APIARY MOVEMENT",
+      "target": "HONEYBEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_390"
+    }
+  ]
+}

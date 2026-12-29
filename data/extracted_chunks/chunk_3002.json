@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "description": "An organization for direct marketing farmers that provides resources, conferences, and networking opportunities for farm market owners.",
+      "name": "NORTH AMERICAN FARMERS DIRECT MARKETING ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3002"
+    },
+    {
+      "description": "The website domain for the North American Farmers Direct Marketing Association.",
+      "name": "WWW.NAFDMA.COM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3002"
+    },
+    {
+      "description": "Activities and business ventures that bring visitors to farms, such as U-pick operations and farm stays.",
+      "name": "AGRITOURISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3002"
+    },
+    {
+      "description": "A term often used interchangeably with agritourism to describe farm-related entertainment activities.",
+      "name": "AGRITAINMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3002"
+    },
+    {
+      "description": "Farms that allow customers to harvest their own crops directly from the field.",
+      "name": "U-PICK FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3002"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "North American Farmers Direct Marketing Association maintains the website WWW.NAFDMA.COM as contact information.",
+      "source": "NORTH AMERICAN FARMERS DIRECT MARKETING ASSOCIATION",
+      "target": "WWW.NAFDMA.COM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3002"
+    },
+    {
+      "description": "U-pick farms are cited as a primary example and natural extension of agritourism activities.",
+      "source": "AGRITOURISM",
+      "target": "U-PICK FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3002"
+    }
+  ]
+}

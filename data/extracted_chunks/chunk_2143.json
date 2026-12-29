@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Philosophical concept linking food practices to community structures and human dietary habits",
+      "name": "METAPHYSICS OF FOOD AND COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Daily material practices and consumption habits that imply or deny community",
+      "name": "FOOD HABITS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Environmental community emerging as the implicit meaning of food consumption and human interaction with the earth",
+      "name": "ENVIRONMENTAL COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Historical figure known for agrarian ideals and the farmer-citizen concept",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Idealized local community centered around food practices and shared hopes",
+      "name": "LOCAL FOOD COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Philosopher referenced regarding intrinsic value and community",
+      "name": "SAGOFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Agrarian ideals associated with Jefferson's time and self-governing republic stability",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2143"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Food habits serve as the material practices in which conceptualizations of community reside",
+      "source": "FOOD HABITS",
+      "target": "METAPHYSICS OF FOOD AND COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Environmental community emerges as the implicit meaning of food consumption",
+      "source": "FOOD HABITS",
+      "target": "ENVIRONMENTAL COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Jefferson represents the historical figure whose farmer-citizen and agrarian ideals parallel the local food community concept",
+      "source": "JEFFERSON",
+      "target": "LOCAL FOOD COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Jefferson expressed hopes for a self-governing republic through agrarian ideals",
+      "source": "JEFFERSON",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2143"
+    },
+    {
+      "description": "Sagoff is mentioned in the context of underwrite an understanding of community that gives rise to intrinsic value",
+      "source": "SAGOFF",
+      "target": "ENVIRONMENTAL COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2143"
+    }
+  ]
+}

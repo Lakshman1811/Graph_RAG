@@ -1,0 +1,166 @@
+{
+  "entities": [
+    {
+      "description": "Farming system relying on pastures for dairy production, reducing labor requirements",
+      "name": "GRASS-BASED DAIRY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Livestock used for clearing land, providing manure, and preparing soil for crops",
+      "name": "HOG",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Tough pasture grass used initially in the hog lot before being plowed up",
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Organic fertilizer source produced by hogs containing nitrogen, phosphorus, and potassium",
+      "name": "HOG MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Reference guide detailing housing, equipment, and manure production data for swine",
+      "name": "SWINE HANDBOOK OF HOUSING AND EQUIPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Macro-nutrient found in hog manure utilized for vegetable crop growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Macro-nutrient found in hog manure utilized for vegetable crop growth",
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Macro-nutrient found in hog manure utilized for vegetable crop growth",
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Cover crop sown in the lot to enhance fertility as green-manure",
+      "name": "ANNUAL RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Legume cover crop sown with annual ryegrass to contribute organic matter and fertility",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Crops grown after clearing the lot with pigs",
+      "name": "VEGETABLE CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Livestock option that can be integrated into the nutrient cycle alongside hogs",
+      "name": "POULTRY",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Livestock option that can be integrated into the nutrient cycle alongside hogs",
+      "name": "SHEEP",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Crop that can be harvested and fed to livestock to recycle nutrients back into the field",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Livestock used for feeding on hay and recycling nutrients via manure",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_302"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hogs plow up fescue pasture, eat grubs and weeds, and prepare the land for vegetable crops",
+      "source": "HOG",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Hogs produce hog manure which contains nitrogen, phosphorus, and potassium",
+      "source": "HOG",
+      "target": "HOG MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Swine Handbook of Housing and Equipment provides data regarding the amount of manure produced by hogs",
+      "source": "SWINE HANDBOOK OF HOUSING AND EQUIPMENT",
+      "target": "HOG MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Hog manure contains nitrogen which contributes to the fertility of the vegetable crop",
+      "source": "HOG MANURE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Hog manure contains phosphorus which contributes to the fertility of the vegetable crop",
+      "source": "HOG MANURE",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Hog manure contains potassium which contributes to the fertility of the vegetable crop",
+      "source": "HOG MANURE",
+      "target": "POTASSIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Annual ryegrass is sown in the lot to help with the fertility program for the vegetable crop",
+      "source": "ANNUAL RYEGRASS",
+      "target": "VEGETABLE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Hairy vetch is sown in the lot as a green-manure crop to support vegetable crop growth",
+      "source": "HAIRY VETCH",
+      "target": "VEGETABLE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Hay is fed to sheep and cattle on the hay field to let them recycle nutrients via manure",
+      "source": "HAY",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    },
+    {
+      "description": "Hay is fed to sheep and cattle on the hay field to let them recycle nutrients via manure",
+      "source": "HAY",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_302"
+    }
+  ]
+}

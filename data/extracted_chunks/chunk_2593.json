@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL PARADIGM (LIVESTOCK/ANIMAL CONCEPT IN CONTEXT CROP/LIVESTOCK/ANIMAL CATEGORY IS LIVESTOCK/ANIMAL OR CONCEPT/LIVESTOCK. LET'S USE LIVESTOCK OR ANIMAL OR CONCEPT OR CROP-RELATED. LET'S USE LIVESTOCK OR ANIMAL. WAIT, TYPE LIST HAS CONCEPT, CROP, ETC. LET'S USE 'LIVESTOCK' OR 'ANIMAL' OR 'CONCEPT'. LET'S USE 'LIVESTOCK'.)",
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "Bovine animal used for grazing and milk production",
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "The grass and vegetation harvested by livestock on pasture",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "A grazing method where animals have continuous access to the pasture without rotational intervals",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "An advanced grazing method utilizing rest periods and paddock divisions to increase productivity and efficiency",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "Milk produced by cows during lactation",
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2593"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows consume grass and other nutritive elements while grazing on pastures",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "Rational grazing improves the efficiency and milk production of the cow compared to continuous grazing",
+      "source": "RATIONAL GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "Continuous grazing represents a traditional pasture management method contrasted with rational grazing",
+      "source": "CONTINUOUS GRAZING",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2593"
+    },
+    {
+      "description": "Cows produce milk based on their grazing intake and management groups",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2593"
+    }
+  ]
+}

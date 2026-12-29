@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A publication embodying facts and opinions on compost, appearing three times a year",
+      "name": "NEWS-LETTER ON COMPOST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "Committees under whose aegis the News-Letter on Compost appears",
+      "name": "CHESHIRE LOCAL MEDICAL AND PANEL COMMITTEES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "Conference of Christian Churches that adopted fundamental principles regarding earth's resources",
+      "name": "MALVERN CONFERENCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "Archbishop of Canterbury who supported the Malvern Conference",
+      "name": "DR. TEMPLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "Organic matter in the soil critical for producing food of good quality",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "The capacity of soil to sustain plant growth and agricultural productivity",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "The chief necessity of life whose security depends on soil fertility",
+      "name": "FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3214"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Cheshire Local Medical and Panel Committees sponsor or oversee the News-Letter on Compost.",
+      "source": "CHESHIRE LOCAL MEDICAL AND PANEL COMMITTEES",
+      "target": "NEWS-LETTER ON COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "Dr. Temple supported the Malvern Conference of the Christian Churches.",
+      "source": "DR. TEMPLE",
+      "target": "MALVERN CONFERENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "Humus plays a vital role in producing food of good quality.",
+      "source": "HUMUS",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3214"
+    },
+    {
+      "description": "Soil fertility is prioritized as the first place in post-war plans of reconstruction to ensure proper food production.",
+      "source": "SOIL FERTILITY",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3214"
+    }
+  ]
+}

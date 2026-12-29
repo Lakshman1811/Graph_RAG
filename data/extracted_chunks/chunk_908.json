@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "JAMES ANDERSON",
+      "type": "PERSON\", \"description\": \"A Scottish farmer of the eighteenth century who advocated dividing cattle into two groups for better pasture management.",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP\", \"description\": \"Livestock divided into groups of fattening beasts and young or lean beasts for efficient grazing.",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "TESSIER",
+      "type": "PERSON\", \"description\": \"A French agronomist concerned with the rearing and acclimatisation of Merino sheep and Director of the Établissement Rural de Rambouillet.",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "THOUIN",
+      "type": "PERSON\", \"description\": \"A French botanist and chief gardener at the Jardin des Plantes.\"}",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "BOSC",
+      "type": "PERSON\", \"description\": \"A French naturalist and author of various works on agriculture, including a 'Rational Dictionary of Agriculture'.",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "MERINO SHEEP",
+      "type": "CROP\", \"description\": \"A breed of sheep that Tessier was concerned with rearing and acclimatising.",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "ACADÉMIE DES SCIENCES",
+      "type": "ORGANIZATION\", \"description\": \"An esteemed academic institution of which both Tessier and Thouin were members.",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "ÉTABLISSEMENT RURAL DE RAMBOUILLET",
+      "type": "LOCATION\", \"description\": \"An agricultural establishment directed by Tessier.",
+      "source_chunk": "chunk_908"
+    },
+    {
+      "name": "JARDIN DES PLANTES",
+      "type": "LOCATION\", \"description\": \"A botanical garden in Paris where Thouin served as chief gardener.",
+      "source_chunk": "chunk_908"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JAMES ANDERSON",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_908"
+    },
+    {
+      "source": "TESSIER",
+      "target": "MERINO SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_908"
+    },
+    {
+      "source": "TESSIER",
+      "target": "ACADÉMIE DES SCIENCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_908"
+    },
+    {
+      "source": "TESSIER",
+      "target": "ÉTABLISSEMENT RURAL DE RAMBOUILLET",
+      "weight": 1.0,
+      "source_chunk": "chunk_908"
+    },
+    {
+      "source": "THOUIN",
+      "target": "ACADÉMIE DES SCIENCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_908"
+    },
+    {
+      "source": "THOUIN",
+      "target": "JARDIN DES PLANTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_908"
+    }
+  ]
+}

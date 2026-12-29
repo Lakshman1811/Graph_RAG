@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Human resource required for farm operations and management",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4456"
+    },
+    {
+      "description": "Crops grown for sale, often requiring peak harvest labor",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4456"
+    },
+    {
+      "description": "Domesticated animals raised on the farm, requiring care and chores",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4456"
+    },
+    {
+      "description": "Farm equipment used in agricultural operations",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4456"
+    },
+    {
+      "description": "Poultry raised for egg production",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4456"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Raising vegetables can require hired help during peak harvest times",
+      "source": "VEGETABLES",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4456"
+    },
+    {
+      "description": "Livestock care involves chores and labor allocation on the farm",
+      "source": "LIVESTOCK",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4456"
+    },
+    {
+      "description": "Machinery usage requires safety training and proper maintenance by farm workers",
+      "source": "MACHINERY",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4456"
+    },
+    {
+      "description": "Collecting chicken eggs is a simple chore suitable for young children",
+      "source": "CHICKENS",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4456"
+    }
+  ]
+}

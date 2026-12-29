@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element and component of proteins discussed in dietary analysis",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Complex organic compounds evaluated in foodstuffs and nutrition",
+      "name": "PROTEIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Standard laboratory technique used to determine nitrogen content in foodstuff",
+      "name": "KJELDAHL METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Strong chemical used in standard foodstuff burning procedures",
+      "name": "SULPHURIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Scientist and Nobel Prize winner who invented paper chromatography and studies digestion",
+      "name": "SYNGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Analytical technique invented by Synge used in chemical separation",
+      "name": "PAPER CHROMATOGRAPHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Research institution in Scotland focusing on animal digestion",
+      "name": "ROWETT RESEARCH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Director of the Grassland Research Station in New Zealand",
+      "name": "MELVILLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Research station located in Palmerston North, New Zealand",
+      "name": "GRASSLAND RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Plant material consumed by livestock, evaluated for protein content",
+      "name": "HERBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Nitrogen in plants that is not part of the protein fraction",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_824"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Kjeldahl method uses sulphuric acid to burn foodstuff and collect nitrogen.",
+      "source": "KJELDAHL METHOD",
+      "target": "SULPHURIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "The Kjeldahl method is used to measure nitrogen to estimate crude protein in foodstuffs.",
+      "source": "KJELDAHL METHOD",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Synge is a member of the staff at the Rowett Research Institute.",
+      "source": "SYNGE",
+      "target": "ROWETT RESEARCH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Synge is noted as the inventor of paper chromatography.",
+      "source": "SYNGE",
+      "target": "PAPER CHROMATOGRAPHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Melville serves as the Director of the Grassland Research Station.",
+      "source": "MELVILLE",
+      "target": "GRASSLAND RESEARCH STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Herbage contains a protein fraction as well as a non-protein nitrogen fraction.",
+      "source": "HERBAGE",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_824"
+    },
+    {
+      "description": "Herbage contains a non-protein nitrogen fraction that influences animal health.",
+      "source": "HERBAGE",
+      "target": "NON-PROTEIN NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_824"
+    }
+  ]
+}

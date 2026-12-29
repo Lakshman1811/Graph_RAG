@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Farming practices employed in the Brittany region, contrasted with American methods.",
+      "name": "BRETON FARMERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "Fuel required for agricultural mechanisation, mentioned in the context of Breton farmers.",
+      "name": "PETROL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "Author of the quoted definition regarding palatability in herbage.",
+      "name": "IVINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "The animal studied in relation to palatability, herbage selection, and dietary preferences.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "Plant material serving as food for grazing animals.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "Plant studied for its nutritive value though generally avoided by cattle.",
+      "name": "NETTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "Agricultural researcher who replied on the appetite instinct of cows.",
+      "name": "SIR R. G. STAPLEDON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "Researcher mentioned at the end of the text.",
+      "name": "J. W. GREGOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2600"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ivins provided a precise and original definition concerning palatability between grass and the grazing animal.",
+      "source": "IVINS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "The cow interacts with grass and selects it based on palatability and appetite instincts.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2600"
+    },
+    {
+      "description": "Sir R. G. Stapledon commented on the appetite instinct of the cow and its ability to satisfy physiological requirements.",
+      "source": "SIR R. G. STAPLEDON",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2600"
+    }
+  ]
+}

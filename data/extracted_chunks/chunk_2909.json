@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP or PRODUCT / CONCEPT depending on context, using CROP for agricultural produce context here representing honey surpluses and honey storage capacity produced by bees for harvest or storage purposes",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "DANDELIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "SPRING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "NECTAR FLOW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "name": "BURR COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2909"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "source": "DANDELIONS",
+      "target": "SPRING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2909"
+    },
+    {
+      "source": "BEES",
+      "target": "BURR COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2909"
+    }
+  ]
+}

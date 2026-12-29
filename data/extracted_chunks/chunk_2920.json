@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP, FOOD PRODUCT",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "COMB",
+      "type": "TECHNOLOGY, EQUIPMENT",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "SUPERS",
+      "type": "TECHNOLOGY, EQUIPMENT",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "STRAINERS",
+      "type": "TECHNOLOGY, EQUIPMENT",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "BOTTLING TANK",
+      "type": "TECHNOLOGY, EQUIPMENT",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "GRANULATION",
+      "type": "CONCEPT, PROCESS",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "HEAT",
+      "type": "TECHNOLOGY, CONCEPT",
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "name": "COMMERCIAL HONEY PRODUCERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2920"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEES",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "source": "SUPERS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "source": "HEAT",
+      "target": "GRANULATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "source": "COMMERCIAL HONEY PRODUCERS",
+      "target": "HEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2920"
+    },
+    {
+      "source": "COMMERCIAL HONEY PRODUCERS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2920"
+    }
+  ]
+}

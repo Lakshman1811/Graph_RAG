@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "AHB",
+      "type": "CROP/ANIMAL/ORGANISM",
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "name": "BEE VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "name": "RUBBING ALCOHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "name": "ALLERGIC REACTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "name": "PROTECTIVE CLOTHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3558"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AHB",
+      "target": "BEE VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "source": "BEE VENOM",
+      "target": "ALLERGIC REACTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "source": "RUBBING ALCOHOL",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3558"
+    },
+    {
+      "source": "PROTECTIVE CLOTHING",
+      "target": "BEE VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3558"
+    }
+  ]
+}

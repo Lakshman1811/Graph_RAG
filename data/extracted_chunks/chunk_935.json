@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Plant matter consumed by grazing livestock, which regrows more rapidly under rotational systems.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "Livestock that consumes grass and utilizes rotational grazing systems.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "Eminent agronomist and botanist who published the Complete Course in Agriculture.",
+      "name": "JEAN-FRANCOIS ROZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "Multi-volume work published starting in 1785 covering various agricultural topics.",
+      "name": "COMPLETE COURSE IN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "An agricultural practice involving dividing acreage into sections for animals to graze in succession.",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "Livestock mentioned in the context of pasture division needs.",
+      "name": "FOALS AND HORSES",
+      "type": "CROP",
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "Scottish agriculturalist and inventor of the Scottish plough in the eighteenth century.",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "A plough invented by James Anderson.",
+      "name": "SCOTTISH PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_935"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jean-Francois Rozier authored the Complete Course in Agriculture.",
+      "source": "JEAN-FRANCOIS ROZIER",
+      "target": "COMPLETE COURSE IN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "The Complete Course in Agriculture contains descriptions and principles of rotational grazing.",
+      "source": "COMPLETE COURSE IN AGRICULTURE",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "James Anderson is a prominent Scottish agriculturalist associated with agricultural developments in the 18th century.",
+      "source": "JAMES ANDERSON",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_935"
+    },
+    {
+      "description": "James Anderson invented the Scottish plough.",
+      "source": "JAMES ANDERSON",
+      "target": "SCOTTISH PLOUGH",
+      "weight": 1.0,
+      "source_chunk": "chunk_935"
+    }
+  ]
+}

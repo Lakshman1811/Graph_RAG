@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Refers generally to the insect family comprising approximately 20,000 species worldwide.",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "A specific group of six species within the bee family, including the Western honey bee.",
+      "name": "HONEY BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "The only honey bee species in the Western Hemisphere, scientifically known as Apis mellifera.",
+      "name": "WESTERN HONEY BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "A related group of stinging insects often confused with bees.",
+      "name": "WASPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "A specific type of wasp known for summer presence and repeated stings, often blamed for honey bee misdeeds.",
+      "name": "YELLOW JACKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "A type of bee that is a closer relative to the honey bee and often confused with it.",
+      "name": "BUMBLEBEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "The scientific name for the Western or European honey bee.",
+      "name": "APIS MELLIFERA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "The suspected geographical origin of the honey bee species Apis mellifera.",
+      "name": "NEAR EAST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_020"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees are a very specific category within the broader family of bees, comprising no more than six species worldwide.",
+      "source": "HONEY BEES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "The Western honey bee is the sole honey bee species found in the Western Hemisphere.",
+      "source": "WESTERN HONEY BEE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "Bees and wasps are related insect groups sharing many similarities despite being decidedly different.",
+      "source": "WASPS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "The yellow jacket is classified as a wasp that is related to the honey bee at the suborder level.",
+      "source": "YELLOW JACKET",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "The bumblebee is noted as a closer relative of the honey bee and often mistaken for one.",
+      "source": "BUMBLEBEE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "Apis mellifera is the scientific designation for the Western or European honey bee.",
+      "source": "APIS MELLIFERA",
+      "target": "WESTERN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_020"
+    },
+    {
+      "description": "The honey bee species Apis mellifera is thought to have originated in the Near East.",
+      "source": "APIS MELLIFERA",
+      "target": "NEAR EAST",
+      "weight": 1.0,
+      "source_chunk": "chunk_020"
+    }
+  ]
+}

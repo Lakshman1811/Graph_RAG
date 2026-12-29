@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "name": "MILCH COWS",
+      "type": "CROPETIC_ANIMAL_GROUP",
+      "source_chunk": "chunk_855"
+    },
+    {
+      "name": "ISÈRE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_855"
+    },
+    {
+      "name": "FRENCH ALPS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_855"
+    },
+    {
+      "name": "RUMEN",
+      "type": "BIOLOGICAL_SYSTEM",
+      "source_chunk": "chunk_855"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_855"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILCH COWS",
+      "target": "ISÈRE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_855"
+    },
+    {
+      "source": "ISÈRE FARM",
+      "target": "FRENCH ALPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_855"
+    }
+  ]
+}

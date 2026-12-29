@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "The reproductive female bee responsible for egg laying in a colony",
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "Female bees that develop the ability to lay unfertilized eggs when a colony remains queenless for too long",
+      "name": "LAYING WORKERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "Special cells built by worker bees to raise new queens during supersedure or swarming",
+      "name": "QUEEN CELLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "Initial vertical cups built in hives that serve as the foundation for queen cells",
+      "name": "QUEEN CUPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "A honey bee colony or home",
+      "name": "HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "The natural reproductive behavior where a colony splits and the old queen leaves with a large group of workers",
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "Photographer credited for Figure 3-36 capturing honey bee swarms",
+      "name": "ALICE ECKLES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3619"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Queen cups serve as the physical foundation in which queen cells are built",
+      "source": "QUEEN CUPS",
+      "target": "QUEEN CELLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "A hive can experience a queenless condition that may lead to the presence of laying workers",
+      "source": "HIVE",
+      "target": "LAYING WORKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "Swarming activity involves the queen and workers leaving the hive to establish a new home",
+      "source": "SWARMING",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3619"
+    },
+    {
+      "description": "During swarming season, queen cups are frequently found vertically oriented inside hives",
+      "source": "SWARMING",
+      "target": "QUEEN CUPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3619"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "Farming focused on raising elk, with different skill requirements compared to cattle farming",
+      "name": "ELK FARMING",
+      "type": "CROP",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Product of elk antlers mentioned as part of elk farming knowledge",
+      "name": "VELVET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Livestock farming requiring specific knowledge of movement and handling",
+      "name": "CATTLE FARMING",
+      "type": "CROP",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Skills associated with growing field crops such as soils, plowing, and pest control",
+      "name": "FIELD-CROP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Skills associated with growing vegetables including vertical growing and raised-bed growing",
+      "name": "VEGETABLE-CROP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Crop type mentioned in the context of vertical growing and trellises",
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Crop type mentioned in the context of cages for vegetable-crop skills",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Skills associated with vine and bramble crops including pruning and adding value",
+      "name": "VINE- AND BRAMBLE-CROP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Skills required for managing cattle such as castration, dehorning, and milking",
+      "name": "CATTLE SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Skills required for managing hogs such as flushing, ringing, and birthing",
+      "name": "HOG SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Skills required for managing sheep such as tagging, docking, and worming",
+      "name": "SHEEP SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4320"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elk farming requires specific knowledge of collecting velvet from antlers",
+      "source": "ELK FARMING",
+      "target": "VELVET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Elk farming is noted as being similar to cattle farming while having different requirements",
+      "source": "ELK FARMING",
+      "target": "CATTLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Peas are given as an example for vertical growing and trellises within vegetable-crop skills",
+      "source": "VEGETABLE-CROP SKILLS",
+      "target": "PEAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4320"
+    },
+    {
+      "description": "Tomatoes are given as an example for using cages within vegetable-crop skills",
+      "source": "VEGETABLE-CROP SKILLS",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4320"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Intensive farming system focused on capital returns and high productivity",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Chemical substances sold by input companies to enhance agricultural production",
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Chemical agents used in industrial farming to control pests",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Author of 'Silent Spring' who launched the environmental movement and exposed pesticide hazards",
+      "name": "RACHEL CARSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Book by Rachel Carson that exposed the dangers of pesticides and launched the environmental movement",
+      "name": "SILENT SPRING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Alternative agricultural products and foods grown without synthetic chemicals",
+      "name": "ORGANIC PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Cultural critic and author who championed small-farm values and critiqued industrialization",
+      "name": "WENDELL BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Large-scale agricultural firms and corporations involved in the food system",
+      "name": "AGRIBUSINESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2046"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rachel Carson authored the book Silent Spring which exposed the dangers of pesticides",
+      "source": "RACHEL CARSON",
+      "target": "SILENT SPRING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Silent Spring raised awareness of the consequences of pesticides used in industrial agriculture",
+      "source": "SILENT SPRING",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Agribusiness increasingly supplies organic products to meet growing market demand",
+      "source": "AGRIBUSINESS",
+      "target": "ORGANIC PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Industrial agriculture utilizes fertilizers and pesticides as key input methods",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2046"
+    },
+    {
+      "description": "Industrial agriculture utilizes pesticides within its operational model",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2046"
+    }
+  ]
+}

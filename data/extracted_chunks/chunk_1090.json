@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "COLIN MCCRATE",
+      "type": "PERSONSISED_AS_COLLEGE_STUDENT_AND_CO-FOUNDER_OF_SEATTLE_URBAN_FARM_COMPANY",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "BRAD HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "DENISON UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "HOMESTEAD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "name": "GOATS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1090"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "source": "BRAD HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "BRAD HALM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "source": "COLIN MCCRATE",
+      "target": "HOMESTEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "source": "BRAD HALM",
+      "target": "HOMESTEAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "source": "HOMESTEAD",
+      "target": "DENISON UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1090"
+    },
+    {
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1090"
+    }
+  ]
+}

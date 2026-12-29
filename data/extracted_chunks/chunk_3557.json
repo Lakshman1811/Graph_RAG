@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees managed and worked with for employee benefits and honey production",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Geographical region in the United States where Africanized honey bees are prevalent",
+      "name": "SOUTHERN UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "An aggressive strain of honey bee resulting from imported African queen bees",
+      "name": "AFRICANIZED HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Country in South America where African queen bees were imported in 1956",
+      "name": "BRAZIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Geographical continent where numerous natural honey bee predators exist",
+      "name": "AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Sensationalistic moniker attached by the media to the Africanized honey bee strain",
+      "name": "KILLER BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Western state in the United States reached by migrating Africanized honey bees",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Southeastern state in the United States reached by migrating Africanized honey bees",
+      "name": "FLORIDA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "General climate change pattern affecting northward expansion of bee strains",
+      "name": "GLOBAL CLIMATE CHANGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Beekeepers operating in cooler northern latitudes",
+      "name": "NORTHERN BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Beekeepers who move between southern and northern areas, posing a risk of spreading AHB traits",
+      "name": "MIGRATORY BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3557"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Africanized honey bees arose from the 1956 importation of African queen bees into Brazil.",
+      "source": "BRAZIL",
+      "target": "AFRICANIZED HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Africa has a large number of natural honey bee predators that influenced the defensive nature of African bees.",
+      "source": "AFRICA",
+      "target": "AFRICANIZED HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "The media attached the sensationalistic moniker 'killer bee' to the Africanized honey bee.",
+      "source": "AFRICANIZED HONEY BEE",
+      "target": "KILLER BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Africanized honey bees have migrated northward to southern states like California and Florida.",
+      "source": "AFRICANIZED HONEY BEE",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Africanized honey bees have migrated northward to southern states like California and Florida.",
+      "source": "AFRICANIZED HONEY BEE",
+      "target": "FLORIDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Maximum northward expansion of Africanized honey bees will likely be augmented by global climate change.",
+      "source": "GLOBAL CLIMATE CHANGE",
+      "target": "AFRICANIZED HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3557"
+    },
+    {
+      "description": "Migratory beekeepers move between southern areas and northern latitudes, presenting the risk of shipping AHB genetic traits.",
+      "source": "MIGRATORY BEEKEEPER",
+      "target": "NORTHERN BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3557"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "entities": [
+    {
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION”, ",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "A popular restaurant chain that developed a relationship with Polyface Farm to source food products",
+      "name": "CHIPOTLE MEXICAN GRILL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Northeast regional operations director for Chipotle, discussing the challenges of working with multiple small-scale farmers",
+      "name": "PHIL PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "An agricultural cooperative model mentioned as a successful example of small farmers aggregating products",
+      "name": "NIMAN RANCH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "A natural meat model operating as a cooperative for independent farmers and ranchers",
+      "name": "COLEMAN NATURAL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "A cooperative aggregating products from small-scale suppliers",
+      "name": "COUNTRY NATURAL BEEF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "A nonprofit organization in southwestern Virginia that works with supermarkets and small farmers",
+      "name": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Founder and former director of Appalachian Sustainable Development",
+      "name": "ANTHONY FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Agricultural livestock raised for meat production",
+      "name": "CHICKEN",
+      "type": "CROP",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Agricultural livestock raised for meat production",
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Fresh produce grown by farmers and used by restaurants",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Agricultural produce supplied to supermarkets in limited amounts",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_642"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chipotle Mexican Grill developed a business relationship with Polyface Farm to source products",
+      "source": "CHIPOTLE MEXICAN GRILL",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Phil Petrilli works as the Northeast regional operations director for Chipotle Mexican Grill",
+      "source": "PHIL PETRILLI",
+      "target": "CHIPOTLE MEXICAN GRILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Anthony Flaccovento is the founder and former director of Appalachian Sustainable Development",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Polyface Farm produces chicken and beef with increasing production capacity over the years",
+      "source": "POLYFACE FARM",
+      "target": "CHICKEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Polyface Farm raises and produces beef alongside its chicken production",
+      "source": "POLYFACE FARM",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_642"
+    },
+    {
+      "description": "Appalachian Sustainable Development works with supermarkets to provide limited quantities of products such as peppers",
+      "source": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "target": "PEPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_642"
+    }
+  ]
+}

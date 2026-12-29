@@ -1,0 +1,164 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated extensively for wine production across various regions mentioned in the text",
+      "name": "VINE",
+      "type": "CROP",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Organic fertilizer used to improve soil health and support vine growth",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Geographical region in South Africa experiencing changes in agricultural practices",
+      "name": "WESTERN PROVINCE OF SOUTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Composting method adopted by vine growers in South Africa",
+      "name": "INDORE PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Author of the article in the South African Farmer's Weekly referencing vineyard management",
+      "name": "NICHOLSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Agricultural publication that featured an article about vineyard manure management",
+      "name": "FARMER'S WEEKLY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Animal utilized in the manure production process by consuming grape skins",
+      "name": "PIG",
+      "type": "CROP",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Byproduct of wine-pressing fed to pigs",
+      "name": "GRAPE SKIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Stable organic matter derived from decomposed vegetable and animal wastes",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Geographical region in North Africa with extensive vine plantations",
+      "name": "ALGERIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Geographical region in North Africa with extensive vine plantations",
+      "name": "MOROCCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Geographical region in France known for grape raising and wine manufacturing",
+      "name": "MIDI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Former colleague of the author who toured vineyards in the Midi",
+      "name": "GEORGE CLARKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Synthetic fertilizers used as a substitute for farmyard manure in vineyards",
+      "name": "ARTIFICIAL MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Chemical treatments used to control fungous diseases in vineyards",
+      "name": "POISON SPRAY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Pathological conditions affecting vines that require poison sprays",
+      "name": "FUNGOUS DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Agricultural machinery that replaced horses in some large vineyards",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3335"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Vine growers in the Western Province of South Africa began adopting the Indore Process to improve manure and soil",
+      "source": "WESTERN PROVINCE OF SOUTH AFRICA",
+      "target": "INDORE PROCESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Pigs are fed grape skins during the wine-pressing season and later contribute to manure production for vineyards",
+      "source": "PIG",
+      "target": "GRAPE SKIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Pigs return to the vineyards in the form of manure after processing grape skins",
+      "source": "PIG",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "South Africa shifted towards paying more attention to livestock and converting wastes into humus for grape growing",
+      "source": "WESTERN PROVINCE OF SOUTH AFRICA",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "George Clarke accompanied the author on tours to observe how the vine crop is cultivated in the Midi",
+      "source": "GEORGE CLARKE",
+      "target": "VINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Artificial manures were used extensively to grow vine crops in the south of France due to a shortage of farmyard manure",
+      "source": "ARTIFICIAL MANURE",
+      "target": "VINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Poison sprays were applied to keep various fungous diseases at bay in vineyards",
+      "source": "POISON SPRAY",
+      "target": "FUNGOUS DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    },
+    {
+      "description": "Tractors replaced horses in large groups of vineyards near the mouth of the Rhône",
+      "source": "TRACTOR",
+      "target": "VINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3335"
+    }
+  ]
+}

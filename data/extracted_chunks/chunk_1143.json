@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "A land trust managing multiple community gardens in the South End and Lower Roxbury",
+      "name": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "An individual involved in community gardens who advocates for community-devised standards",
+      "name": "CAROL BONNAR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "A toxic chemical element found in railroad ties used in community gardens",
+      "name": "ARSENIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "An organization that was involved in the Jamaica Plain project and studied soil contamination",
+      "name": "BOSTON NATURAL AREAS NETWORK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "An academic institution whose School of Public Health tested soil samples at community gardens",
+      "name": "BOSTON UNIVERSITY SCHOOL OF PUBLIC HEALTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "A community garden located in Boston where soil samples were tested",
+      "name": "WORCESTER STREET GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "A chemical substance once used to preserve railroad ties that was later found to be a carcinogen and leach into soil",
+      "name": "CREOSOTE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "An associate professor of environmental health at Boston University School of Public Health who investigated toxins associated with creosote",
+      "name": "WENDY HEIGER-BERNAYS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "Toxic chemicals found leaching from railroad ties into garden soil that can harm immune and reproductive systems and cause cancer",
+      "name": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1143"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Carol Bonnar contacted the groups involved in the Jamaica Plain project regarding soil contamination issues",
+      "source": "CAROL BONNAR",
+      "target": "BOSTON NATURAL AREAS NETWORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "Boston University School of Public Health took soil samples at the Worcester Street Garden",
+      "source": "BOSTON UNIVERSITY SCHOOL OF PUBLIC HEALTH",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "Wendy Heiger-Bernays is an associate professor at Boston University School of Public Health",
+      "source": "WENDY HEIGER-BERNAYS",
+      "target": "BOSTON UNIVERSITY SCHOOL OF PUBLIC HEALTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "Wendy Heiger-Bernays investigated the toxins such as polycyclic aromatic hydrocarbons associated with creosote",
+      "source": "WENDY HEIGER-BERNAYS",
+      "target": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1143"
+    },
+    {
+      "description": "Creosote was used to preserve railroad ties and was found to leach toxic substances into surrounding soil",
+      "source": "CREOSOTE",
+      "target": "POLYCYCLIC AROMATIC HYDROCARBONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1143"
+    }
+  ]
+}

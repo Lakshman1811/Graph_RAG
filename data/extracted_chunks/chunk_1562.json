@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances applied in farming that can have harmful off-farm effects",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1562"
+    },
+    {
+      "description": "Substances used in agriculture known to cause harmful environmental impacts off-farm",
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1562"
+    },
+    {
+      "description": "An organized approach to farming modeled after industrial processes and efficiency",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1562"
+    },
+    {
+      "description": "Costs and benefits not reflected in standard market decision making",
+      "name": "EXTERNALITIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1562"
+    },
+    {
+      "description": "The ability to maintain ecological balance in agricultural systems over the long term",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1562"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Production technologies such as pesticides are associated with causing harmful off-farm effects in industrial agriculture",
+      "source": "PESTICIDES",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1562"
+    },
+    {
+      "description": "Fertilizers are production technologies used within agricultural systems that lead to environmental impacts",
+      "source": "FERTILIZERS",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1562"
+    },
+    {
+      "description": "Externalities represent uncalculated costs in agricultural production systems that industrial agriculture must address for sustainability",
+      "source": "EXTERNALITIES",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1562"
+    }
+  ]
+}

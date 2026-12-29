@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "US DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "name": "MARKET NEWS SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "name": "NATIONAL FRUIT AND VEGETABLE RETAIL REPORT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "name": "NATIONAL FRUIT AND VEGETABLE ORGANIC SUMMARY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "name": "PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "name": "SALES TAX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3122"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "US DEPARTMENT OF AGRICULTURE",
+      "target": "MARKET NEWS SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "source": "MARKET NEWS SERVICE",
+      "target": "NATIONAL FRUIT AND VEGETABLE RETAIL REPORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "source": "MARKET NEWS SERVICE",
+      "target": "NATIONAL FRUIT AND VEGETABLE ORGANIC SUMMARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3122"
+    },
+    {
+      "source": "US DEPARTMENT OF AGRICULTURE",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3122"
+    }
+  ]
+}

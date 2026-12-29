@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL', 'description': 'Rapidly acting fertilisers such as nitrate of lime used to speed up grass re-growth and re-introduction of mown paddocks.",
+      "source_chunk": "chunk_2658"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL', 'description': 'A specific nitrogenous fertiliser applied before and after cutting to accelerate the recovery of mown paddocks.",
+      "source_chunk": "chunk_2658"
+    },
+    {
+      "name": "VOISIN'S QUADRIPOD",
+      "type": "TECHNOLOGY', 'description': 'A device or structure referenced in relation to grassland management and sketching in the text.",
+      "source_chunk": "chunk_2658"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT', 'description': 'A grazing management system that involves complex arts like re-introducing disengaged paddocks at the required time.",
+      "source_chunk": "chunk_2658"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP', 'description': 'The primary forage crop being managed, mown, dried, or allowed to dry in situ across paddocks and meadows.",
+      "source_chunk": "chunk_2658"
+    },
+    {
+      "name": "FOGGAGE",
+      "type": "CONCEPT', 'description': 'An English term corresponding to half-dry meadow left as a reserve for winter herbage.",
+      "source_chunk": "chunk_2658"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2658"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "NITROGENOUS FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2658"
+    }
+  ]
+}

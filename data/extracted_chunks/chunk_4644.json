@@ -1,0 +1,132 @@
+{
+  "entities": [
+    {
+      "description": "Farm animals such as sheep and cattle used to recycle nutrients through manure",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Organic fertilizer produced by animals to restore soil fertility",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "State in the United States mentioned as a geographical location for farming",
+      "name": "NEW MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "State in the United States mentioned as a geographical location for farming",
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "State in the United States mentioned as a geographical location for farming",
+      "name": "ALASKA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Farming approach that is site-specific and depends on local soil types and management techniques",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Crops grown to conserve soil and improve fertility",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Cover crop option suitable for north-central sections of the United States",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Cover crop option suitable for north-central sections of the United States",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Cover crop option suitable for the southern United States",
+      "name": "COWPEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Geographical region in the United States where specific cover crops like rye and hairy vetch are used",
+      "name": "NORTH-CENTRAL UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Geographical region in the United States where cowpeas might be a better choice for cover crops",
+      "name": "SOUTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Historical program by the Missouri Extension Service focused on whole-farm resource management",
+      "name": "BALANCED FARMING",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Organization that ran the Balanced Farming program in the early 1940s",
+      "name": "MISSOURI EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4644"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Livestock such as sheep and cattle produce manure which is used to recycle nutrients back into the soil",
+      "source": "LIVESTOCK",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Rye and hairy vetch are examples of cover crops used in the north-central sections of the United States",
+      "source": "RYE",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Hairy vetch is used as a cover crop along with rye in certain regions",
+      "source": "HAIRY VETCH",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Cowpeas are recommended as cover crops in the South",
+      "source": "COWPEAS",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "The Missouri Extension Service operated the Balanced Farming program",
+      "source": "MISSOURI EXTENSION SERVICE",
+      "target": "BALANCED FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4644"
+    },
+    {
+      "description": "Balanced farming represents the core principles of sustainable farm management",
+      "source": "BALANCED FARMING",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4644"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An urban farm and nonprofit organization that manages a CSA, provides community produce, and supports disabled and at-risk individuals.",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1220"
+    },
+    {
+      "description": "An established producer partnering with Lynchburg Grows to ensure a reliable source of quality produce.",
+      "name": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1220"
+    },
+    {
+      "description": "An agricultural subscription model operated by Lynchburg Grows providing shares of organic produce.",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1220"
+    },
+    {
+      "description": "Structures used by Lynchburg Grows for growing plants, studying crops, and housing historic roses.",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1220"
+    },
+    {
+      "description": "Historic rose varieties cultivated in Greenhouse 3 by Lynchburg Grows.",
+      "name": "SCHENKEL HISTORIC ROSES",
+      "type": "CROP",
+      "source_chunk": "chunk_1220"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lynchburg Grows formed a partnership with Appalachian Sustainable Development to ensure a reliable source of quality produce for its CSA.",
+      "source": "LYNCHBURG GROWS",
+      "target": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1220"
+    },
+    {
+      "description": "Lynchburg Grows operates a CSA to provide organic food to the local community and generate a steady revenue stream.",
+      "source": "LYNCHBURG GROWS",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1220"
+    },
+    {
+      "description": "Lynchburg Grows utilizes nine greenhouses for growing food, studying crops, and housing historic roses.",
+      "source": "LYNCHBURG GROWS",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1220"
+    },
+    {
+      "description": "Greenhouse 3 features twelve varieties of Schenkel historic roses cultivated by Lynchburg Grows.",
+      "source": "GREENHOUSES",
+      "target": "SCHENKEL HISTORIC ROSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1220"
+    }
+  ]
+}

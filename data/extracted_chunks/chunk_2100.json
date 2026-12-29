@@ -1,0 +1,117 @@
+{
+  "entities": [
+    {
+      "description": "Literary work depicting economic events, political philosophy dialogue, and social groups during the Dust Bowl.",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Historical ecological disaster and period of severe dust storms causing agricultural damage in the American plains.",
+      "name": "DUST BOWL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Ecosystem and geographical region affected by the Dust Bowl and contended over land use.",
+      "name": "GREAT PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Interest group portrayed in the novel that views land primarily as property.",
+      "name": "BANKERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Interest group that views land as an opportunity to work and prosper.",
+      "name": "SOCIAL REFORMERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Group caught between bankers and reformers, possessing wage labor status and agrarian moral sentiments.",
+      "name": "OKIES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Interest group representing an interest in maintaining the integrity of the Great Plains ecosystem.",
+      "name": "ENVIRONMENTALISTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "The contested good that sits at the top level of the philosophical depth chart, interpreted differently by each interest group.",
+      "name": "LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2100"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The novel The Grapes of Wrath portrays bankers as one of the key interest groups.",
+      "source": "THE GRAPES OF WRATH",
+      "target": "BANKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "The novel The Grapes of Wrath portrays social reformers as one of the key interest groups.",
+      "source": "THE GRAPES OF WRATH",
+      "target": "SOCIAL REFORMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "The novel The Grapes of Wrath portrays the Okies as one of the key interest groups.",
+      "source": "THE GRAPES OF WRATH",
+      "target": "OKIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Environmentalists are interested in maintaining the integrity of the Great Plains ecosystem.",
+      "source": "ENVIRONMENTALISTS",
+      "target": "GREAT PLAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "All four interest groups, including bankers, social reformers, Okies, and environmentalists, are in contention over land use.",
+      "source": "BANKERS",
+      "target": "LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Social reformers contend over land use, interpreting it as an opportunity to work and prosper.",
+      "source": "SOCIAL REFORMERS",
+      "target": "LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Okies interact with the land based on reciprocities that are geographically based.",
+      "source": "OKIES",
+      "target": "LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "Environmentalists seek a more efficient use of resources and integrity for the land in the Great Plains.",
+      "source": "ENVIRONMENTALISTS",
+      "target": "LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    },
+    {
+      "description": "The Dust Bowl was an ecological disaster that affected the Great Plains region.",
+      "source": "DUST BOWL",
+      "target": "GREAT PLAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2100"
+    }
+  ]
+}

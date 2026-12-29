@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "State organization providing guidance on agricultural practices and tree selection",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Windbreak expert mentioned regarding windbreak length and efficiency",
+      "name": "JAMES BRANDLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Evergreen tree species known for its density and suitability for windbreaks",
+      "name": "EASTERN RED CEDAR",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Grain crop mentioned in the context of snow spreading and strip cropping",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Plant used as a windbreak in double rows across wheat fields",
+      "name": "WHEAT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Grain crop utilized in strip cropping alongside soybeans or corn",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Crop planted in alternate strips with corn",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Small grain used in strips to slow wind erosion",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Small grain utilized in strip planting for wind protection and moisture conservation",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Vegetable needing wind protection, benefited by small grain windbreaks",
+      "name": "ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Vegetables requiring more wind protection provided by surrounding small grain strips",
+      "name": "COLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Method of planting trees, shrubs, or grasses in rows or strips to reduce wind speed and protect crops",
+      "name": "WINDBREAK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4363"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "James Brandle is referenced as a windbreak expert determining optimal windbreak length",
+      "source": "JAMES BRANDLE",
+      "target": "WINDBREAK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Eastern Red Cedar is identified as a suitable evergreen tree for windbreaks",
+      "source": "EASTERN RED CEDAR",
+      "target": "WINDBREAK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Wheat fields are utilized in conjunction with windbreak density for even snow spreading",
+      "source": "WINDBREAK",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Wheat grass is planted in double rows to serve as a windbreak across wheat fields",
+      "source": "WHEAT GRASS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Corn rows are planted alongside soybean fields as an agricultural wind management practice",
+      "source": "CORN",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Small grains like rye, wheat, and oats provide a suitable microclimate and wind protection for onions",
+      "source": "ONIONS",
+      "target": "RYE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4363"
+    },
+    {
+      "description": "Cole crops benefit from the wind protection provided by small grain strips",
+      "source": "COLE CROPS",
+      "target": "OATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4363"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "PÉRIGNON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "name": "FIXED FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4832"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PÉRIGNON",
+      "target": "ELECTRIC FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "source": "HERD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4832"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "LABOUR REQUIREMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4832"
+    }
+  ]
+}

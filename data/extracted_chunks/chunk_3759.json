@@ -1,0 +1,125 @@
+{
+  "entities": [
+    {
+      "description": "Genetically modified organisms released into the environment and food chain",
+      "name": "GMOS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Deoxyribonucleic acid, the carrier of genetic code and foundation of all life on Earth",
+      "name": "DNA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Crops that are not genetically modified",
+      "name": "NON-GMO CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Farming systems that do not use synthetic chemicals or GMOs",
+      "name": "ORGANIC AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Large agribusiness corporations that profit from patented agricultural technologies",
+      "name": "MULTINATIONAL AGRIBUSINESSES",
+      "type": "ORGAN ORGANIZATION",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "A bacterium whose toxin is used as a bio-pesticide and engineered into crops",
+      "name": "BACILLUS THURINGIENSIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Crops engineered with the Bacillus thuringiensis toxin",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Crops engineered with the Bacillus thuringiensis toxin",
+      "name": "SOY",
+      "type": "CROP",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Crops engineered with the Bacillus thuringiensis toxin",
+      "name": "CANOLA",
+      "type": "CROP",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Crops engineered with the Bacillus thuringiensis toxin",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Crops engineered with the Bacillus thuringiensis toxin",
+      "name": "SUGAR BEETS",
+      "type": "CROP",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Crops engineered with the Bacillus thuringiensis toxin",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Pest species targeted by the Bt toxin, such as the European corn borer",
+      "name": "EUROPEAN CORN BORER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Insects that rely on plants for nectar, resins, and pollen",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3759"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The release of GMOs threatens the viability of organic agriculture through contamination",
+      "source": "GMOS",
+      "target": "ORGANIC AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Multinational agribusinesses profit from patented technologies like GMOs while avoiding responsibility for damages",
+      "source": "MULTINATIONAL AGRIBUSINESSES",
+      "target": "GMOS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "The Bacillus thuringiensis toxin is engineered into crops such as corn, soy, canola, alfalfa, sugar beets, and cotton",
+      "source": "BACILLUS THURINGIENSIS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "The European corn borer is exposed to lethal doses of the Bt toxin expressed in genetically modified corn plants",
+      "source": "CORN",
+      "target": "EUROPEAN CORN BORER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3759"
+    },
+    {
+      "description": "Bees rely on plants for pollen, which brings potential for GMO contamination within the hive",
+      "source": "BEES",
+      "target": "GMOS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3759"
+    }
+  ]
+}

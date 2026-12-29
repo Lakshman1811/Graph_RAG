@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "name": "REST PARK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "GRAZING PADDOCKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "STOCK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "CORRIDORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "POND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "MILKING-SHED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "COWS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_991"
+    },
+    {
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_991"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "REST PARK",
+      "target": "GRAZING PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_991"
+    },
+    {
+      "source": "STOCK",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_991"
+    },
+    {
+      "source": "CORRIDORS",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_991"
+    },
+    {
+      "source": "RIVER",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_991"
+    },
+    {
+      "source": "POND",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_991"
+    },
+    {
+      "source": "MILKING-SHED",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_991"
+    },
+    {
+      "source": "VOISIN",
+      "target": "RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_991"
+    }
+  ]
+}

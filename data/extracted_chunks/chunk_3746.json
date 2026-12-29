@@ -1,0 +1,125 @@
+{
+  "entities": [
+    {
+      "description": "Wild animal known to attack beehives, knock them over, and damage equipment",
+      "name": "BEAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Professional photographer or contributor mentioned in the text",
+      "name": "CHRIS HARP",
+      "type": "PERSON",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Protective device or deterrent used around beehives to prevent bear damage",
+      "name": "BEAR BOARDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Large sheets of material used as a deterrent against bears",
+      "name": "PLYWOOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Location where beehives are kept",
+      "name": "BEE YARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Fencing method used to enclose an apiary to deter bears",
+      "name": "CHAIN-LINK FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Electric barrier used to keep bears away from beehives",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Sweet food produced by bees, desired by bears",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Company that manufactures galvanized banding straps in Minnesota",
+      "name": "MANN LAKE LTD.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "State in the United States where Mann Lake Ltd. is located",
+      "name": "MINNESOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Durable straps used to secure beehives against bears",
+      "name": "GALVANIZED BANDING STRAPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Pest that invades beehives during winter, chewing wax combs and damaging wooden parts",
+      "name": "MICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Geographic region in the United States prone to mice problems in beehives during long winters",
+      "name": "NORTHERN UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Structure housing bee colonies that attracts mice in winter",
+      "name": "BEEHIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3746"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mann Lake Ltd. manufactures galvanized banding straps in Minnesota",
+      "source": "MANN LAKE LTD.",
+      "target": "GALVANIZED BANDING STRAPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Mann Lake Ltd. is located in Minnesota",
+      "source": "MANN LAKE LTD.",
+      "target": "MINNESOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Bears cause damage to beehives in bee yards",
+      "source": "BEAR",
+      "target": "BEE YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Mice invade beehives in the northern United States during winter",
+      "source": "MICE",
+      "target": "NORTHERN UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3746"
+    },
+    {
+      "description": "Mice infiltrate beehives to build nests and chew wax combs",
+      "source": "MICE",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3746"
+    }
+  ]
+}

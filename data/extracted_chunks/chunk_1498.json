@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "The country serving as the primary geographic and political focus for the agricultural discussion",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1498"
+    },
+    {
+      "description": "Historical legislation passed in 1862 that encouraged western settlement by offering land titles for farming",
+      "name": "HOMESTEAD ACT OF 1862",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1498"
+    },
+    {
+      "description": "Historical territorial purchase by the United States in 1803 that initiated federal agricultural influence",
+      "name": "LOUISIANA PURCHASE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1498"
+    },
+    {
+      "description": "United States federal department created in 1862 to support agriculture",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1498"
+    },
+    {
+      "description": "Series of major legislative acts governing agricultural policy in the United States starting in 1933",
+      "name": "FARM BILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1498"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Louisiana Purchase marked the beginning of federal policy influence on agriculture in the United States",
+      "source": "LOUISIANA PURCHASE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1498"
+    },
+    {
+      "description": "The Homestead Act of 1862 was a federal policy that shaped western settlement and farming in the United States",
+      "source": "HOMESTEAD ACT OF 1862",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1498"
+    },
+    {
+      "description": "The Department of Agriculture was created by laws in the United States to support agricultural research and policy",
+      "source": "DEPARTMENT OF AGRICULTURE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1498"
+    },
+    {
+      "description": "Farm bills established the national dominance of federal agricultural policy in the United States",
+      "source": "FARM BILLS",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1498"
+    }
+  ]
+}

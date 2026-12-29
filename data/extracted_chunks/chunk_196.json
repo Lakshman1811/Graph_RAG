@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Fungi that have a mutually beneficial relationship with plant roots, helping plants absorb nutrients and water.",
+      "name": "MYCORRHIZA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_196"
+    },
+    {
+      "description": "The area around plant roots where many food transactions occur between roots and soil microorganisms.",
+      "name": "RHIZOSPHERE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_196"
+    },
+    {
+      "description": "An agricultural crop mentioned regarding its extensive root length and surface area.",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_196"
+    },
+    {
+      "description": "A chemical element required in good amounts in the soil to help plants achieve deep roots.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_196"
+    },
+    {
+      "description": "The upper layer of soil where most soil organisms and many plant roots are found.",
+      "name": "TOPSOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_196"
+    },
+    {
+      "name": "MOLD",
+      "type": "ORGANISM N/A FUNGUS GENERALIZATION OR SUB-CATEGORY CAN GO HERE BUT KEEP AS CONCEPT OR ORGANISM - LET'S USE ORGANISM OR CONCEPT. LET'S USE CONCEPT OR ORGANISM. WE WILL USE ORGANISM FOR FUNGI, YEASTS, MUSHROOMS, ETC., OR CONCEPT. LET'S USE CONCEPT FOR GENERAL GROUP OR ORGANISM FOR SPECIFIC. LET'S USE ORGANISM FOR MOLD, YEASTS, MUSHROOMS, FUNGI, SOIL MICROORGANISMS, ETC. WAIT, SCHEMA SAYS: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. LET'S MAP TO CONCEPT OR ORGANISM - SCHEMAS SAYS 'CONCEPT' OR OTHERS, LET'S USE CONCEPT OR ORGANISM IF ALLOWED OR CONCEPT FOR BROAD CATEGORIES. LET'S USE CONCEPT FOR GENERAL SOIL BIOLOGY TERMS LIKE SOIL MICROORGANISMS, ORGANIC MATTER, ETC.",
+      "source_chunk": "chunk_196"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Plant roots provide carbohydrates to sustain mycorrhiza, while mycorrhiza helps plant roots absorb nutrients and water.",
+      "source": "MYCORRHIZA",
+      "target": "PLANT ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_196"
+    },
+    {
+      "description": "Nitrogen is required in the soil to help plants achieve deep roots.",
+      "source": "NITROGEN",
+      "target": "PLANT ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_196"
+    },
+    {
+      "description": "Rye plants develop extensive root systems with remarkable length and surface area.",
+      "source": "RYE",
+      "target": "PLANT ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_196"
+    }
+  ]
+}

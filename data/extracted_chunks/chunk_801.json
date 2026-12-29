@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Scientific institutions responsible for regular and continuous measurement of grass growth and regional research",
+      "name": "GRASSLAND RESEARCH STATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_801"
+    },
+    {
+      "description": "A chemical fertilizer used as a dressing to sustain failing grass growth",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_801"
+    },
+    {
+      "description": "A plant disease used as an analogy for potential alarm services regarding crop conditions",
+      "name": "MILDEW",
+      "type": "DISEASE",
+      "source_chunk": "chunk_801"
+    },
+    {
+      "description": "A pest attack referenced in relation to agricultural warning systems",
+      "name": "COLORADO BEETLE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_801"
+    },
+    {
+      "description": "Nutrient element applied to plots, whose dressings can be reduced during vigorous growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_801"
+    },
+    {
+      "description": "Grassland vegetation and plants studied in terms of their dynamic ecology and flora composition",
+      "name": "HERBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_801"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grassland Research Stations could issue warnings regarding mildew and Colorado Beetle attacks or growth variations",
+      "source": "GRASSLAND RESEARCH STATIONS",
+      "target": "MILDEW",
+      "weight": 1.0,
+      "source_chunk": "chunk_801"
+    },
+    {
+      "description": "Nitrate of lime is recommended as a heavier dressing to sustain failing grass growth",
+      "source": "NITRATE OF LIME",
+      "target": "HERBAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_801"
+    },
+    {
+      "description": "Agriculturalists can reduce dressings of nitrogen when grass growth is very vigorous",
+      "source": "NITROGEN",
+      "target": "HERBAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_801"
+    }
+  ]
+}

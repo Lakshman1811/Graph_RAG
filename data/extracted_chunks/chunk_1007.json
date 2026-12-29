@@ -1,0 +1,111 @@
+{
+  "entities": [
+    {
+      "name": "EIFEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "WALES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "OPEN-CAST MINING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "MINING AGRICULTURAL POLICIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "BASIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "YORKSHIRE FOG",
+      "type": "CROP",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "MEADOW BUTTERCUP",
+      "type": "CROP",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1007"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OPEN-CAST MINING",
+      "target": "BRITAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "source": "BASIC FERTILISER",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1007"
+    },
+    {
+      "source": "MARTIN JONES",
+      "target": "WALES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1007"
+    }
+  ]
+}

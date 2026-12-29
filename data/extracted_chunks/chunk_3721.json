@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Honey bee strains bred for resistance to tracheal mites",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Parasitic mite affecting the respiratory system of honey bees",
+      "name": "ACARAPIS WOODI",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Another parasitic mite affecting honey bees, compared to Acarapis woodi",
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Optical instrument required to make tracheal mites visible",
+      "name": "MICROSCOPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Chemical component of peppermint used as a fume-based control method against mites",
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "A specific strain of bees known to possess a genetic tolerance to Acarapis woodi",
+      "name": "BUCKFAST BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Virus associated with tracheal mite infestation that causes K-wing orientation",
+      "name": "VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3721"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Acarapis woodi is a parasitic mite that infects and impacts bees.",
+      "source": "ACARAPIS WOODI",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Microscopes are used to detect and inspect Acarapis woodi due to its microscopic size.",
+      "source": "MICROSCOPE",
+      "target": "ACARAPIS WOODI",
+      "weight": 1.0,
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Buckfast bees possess a genetic tolerance to Acarapis woodi.",
+      "source": "BUCKFAST BEES",
+      "target": "ACARAPIS WOODI",
+      "weight": 1.0,
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Menthol fumes are utilized by beekeepers to control Acarapis woodi.",
+      "source": "MENTHOL",
+      "target": "ACARAPIS WOODI",
+      "weight": 1.0,
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "Acarapis woodi is thought to carry and spread a virus among bees.",
+      "source": "ACARAPIS WOODI",
+      "target": "VIRUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3721"
+    },
+    {
+      "description": "The virus spread by mites is associated with symptoms in bees such as K-wing orientation.",
+      "source": "VIRUS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3721"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "entities": [
+    {
+      "description": "A farm enterprise that leases land and manages livestock like beef cows and broilers",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Co-owner or representative of Polyface mentioned regarding farm management and practices",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Livestock managed by Polyface for beef production",
+      "name": "POLYFACE BEEF COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Process related to improving biomass efficiency and carbon sequestration",
+      "name": "CARBON SEQUESTRATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Portable chicken housing used by the farmer",
+      "name": "EGGTRANSPORT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "A portable shelter used for raising broilers",
+      "name": "BROILER SHELTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Equipment used for processing chickens",
+      "name": "CHICKEN PLUCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Equipment used for scalding chickens during processing",
+      "name": "SCALDERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Refrigeration units used by the farmer",
+      "name": "REFRIGERATORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Young chickens grown by the subcontract farmer",
+      "name": "BROILERS",
+      "type": "CROP",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Watering system used for livestock management",
+      "name": "WATERING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Electric fencing used to contain cattle",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Tractor utilized on the farm",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Four-wheeler vehicle used on the farm",
+      "name": "FOUR-WHEELER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_632"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface leases land from the farm for its beef cow herd",
+      "source": "POLYFACE",
+      "target": "POLYFACE BEEF COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Salatin notes that daily cow movement increases carbon sequestration efficiency",
+      "source": "SALATIN",
+      "target": "CARBON SEQUESTRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Polyface markets the broilers grown by the subcontract farmer",
+      "source": "POLYFACE",
+      "target": "BROILERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_632"
+    },
+    {
+      "description": "Polyface pays for the watering system, electric fence, tractor, and four-wheeler",
+      "source": "POLYFACE",
+      "target": "WATERING SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_632"
+    }
+  ]
+}

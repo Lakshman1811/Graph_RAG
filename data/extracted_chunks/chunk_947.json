@@ -1,0 +1,136 @@
+{
+  "chunk_id": "chunk_947",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "GEITH",
+      "type": "PERSON",
+      "description": "An agricultural writer and researcher whose methods on grazing management and secondary pastures are discussed in the text.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "HERD",
+      "type": "ANIMAL",
+      "description": "Livestock grazed on pastures, whose numbers and grazing impact are analyzed in relation to grass productivity.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "SECONDARY PASTURES",
+      "type": "CROP",
+      "description": "Emergency pastures including temporary leys of clover, clover grass mixtures, or mown meadows used to increase grazing areas.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "description": "Plant species used in temporary leys or clover grass mixtures for pastures.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "description": "Plant vegetation forming the sward, whose yield and reserves are affected by grazing and rest periods.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "description": "Director of the Institut fur Boden und Pflanzenbaulehre in Bonn who commented on the importance of rest periods and rotational grazing.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "INSTITUT FUR BODEN UND PFLANZENBAULEHRE IN BONN",
+      "type": "ORGANIZATION",
+      "description": "Research institute directed by Professor Klapp in Bonn.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "BULLETIN DU HERD BOOK NORMAND",
+      "type": "PUBLICATION",
+      "description": "Publication in which the author published a paper in 1950 dealing with grazing intensity and the time factor.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "CONCEPT",
+      "description": "A grazing management system based on the importance of rest periods and the time factor.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "description": "An intensive grazing system whose pioneers made serious mistakes regarding rest periods according to the text.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "CLOVER GRASS MIXTURES",
+      "type": "CROP",
+      "description": "Mixtures of clover and grass used for temporary leys as secondary pastures.",
+      "source_chunk": "chunk_947"
+    },
+    {
+      "name": "EMERGENCY PASTURES",
+      "type": "LOCATION",
+      "description": "Green areas previously dropped from the rota and re-introduced to increase grazing areas.",
+      "source_chunk": "chunk_947"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GEITH",
+      "target": "SECONDARY PASTURES",
+      "description": "Geith advocates for the incorporation of secondary pastures or emergency pastures to increase grazing areas.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    },
+    {
+      "source": "HERD",
+      "target": "SECONDARY PASTURES",
+      "description": "The herd grazes on secondary pastures when the productivity of grass falls and grazing areas need to be increased.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    },
+    {
+      "source": "HERD",
+      "target": "GRASS",
+      "description": "The herd defoliates the grass and plants in the sward, impacting their reserves and grass yield if rest periods are inadequate.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "INSTITUT FUR BODEN UND PFLANZENBAULEHRE IN BONN",
+      "description": "Professor Klapp serves as the Director of the Institut fur Boden und Pflanzenbaulehre in Bonn.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "ROTATIONAL GRAZING",
+      "description": "Professor Klapp noted that the importance of rest periods as the basic principle of rotational grazing was not widely known between 1930 and 1945.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    },
+    {
+      "source": "HOHENheim SYSTEM",
+      "target": "ROTATIONAL GRAZING",
+      "description": "The pioneers of the Hohenheim system made serious mistakes by overlooking the time factor and rest periods central to rotational grazing.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    },
+    {
+      "source": "GEITH",
+      "target": "EMERGENCY PASTURES",
+      "description": "Geith discusses the incorporation of emergency pastures in his methods.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    },
+    {
+      "source": "SECONDARY PASTURES",
+      "target": "CLOVER GRASS MIXTURES",
+      "description": "Secondary pastures may consist of temporary leys of clover grass mixtures.",
+      "weight": 1.0,
+      "source_chunk": "chunk_947"
+    }
+  ]
+}

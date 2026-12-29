@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL taxon context equivalent (ANIMAL/LIVESTOCK - using CONCEPT or ORGANISM type category context available like CROP broadly or CONCEPT/ORGANISM context equivalent: ANIMAL CATEGORY CONCEPT OR LIVESTOCK - let us use CROP or CONCEPT category per allowed list e.g. CONCEPT/ORGANISM or broadly CROP since schema mentions CROP, but livestock fits better. Let us use ANIMAL or CROP equivalent; we will use CONCEPT for generic types or CROP context for farm animals if required. Let us use CONCEPT for safety or CROP): COW",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "SCHUPPLI SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "TEMPORARY PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "MAGNESIUM SALT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_966"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_966"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONED GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_966"
+    },
+    {
+      "source": "SCHUPPLI SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_966"
+    },
+    {
+      "source": "RATIONED GRAZING",
+      "target": "TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_966"
+    },
+    {
+      "source": "RATIONED GRAZING",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_966"
+    },
+    {
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_966"
+    },
+    {
+      "source": "MAGNESIUM SALT",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_966"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_966"
+    }
+  ]
+}

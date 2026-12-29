@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element and nutrient studied in the context of ruminant digestion",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Author of a comprehensive review on nitrogen in ruminants",
+      "name": "THRSE TERROINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Simple nitrogenous substance investigated for use in feeding ruminants",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Research institution in Scotland known for its work on ruminant nutrition",
+      "name": "ROWETT INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Eminent worker at the Rowett Institute and Nobel prize-winner",
+      "name": "SYNGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Microbial protein synthesized by micro-organisms in the rumen",
+      "name": "MICROBIAL PROTEIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Chemical compound produced during the breakdown of nitrogenous substances in the rumen",
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4801"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thrse Terroine compiled an excellent review on the subject of nitrogen by ruminants",
+      "source": "THRSE TERROINE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Urea is investigated as a simple and cheap nitrogenous substance used in the feeding of ruminants",
+      "source": "UREA",
+      "target": "RUMINANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "The Rowett Institute published admirable and clarifying work on nitrogen metabolism in ruminants",
+      "source": "ROWETT INSTITUTE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Synge is identified as an eminent worker at the Rowett Institute",
+      "source": "SYNGE",
+      "target": "ROWETT INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Micro-organisms in the rumen break down food protein and build it into microbial protein",
+      "source": "MICRO-ORGANISMS",
+      "target": "MICROBIAL PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4801"
+    },
+    {
+      "description": "Part of the broken down substances is converted to ammonia in the rumen",
+      "source": "MICRO-ORGANISMS",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4801"
+    }
+  ]
+}

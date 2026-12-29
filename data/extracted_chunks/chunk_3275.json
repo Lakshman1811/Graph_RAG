@@ -1,0 +1,103 @@
+{
+  "chunk_id": "chunk_3275",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "PARASITE",
+      "type": "PEST_DISEASE",
+      "description": "Represents biological parasites mentioned in the context of fear and unsound principles in science.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "description": "The country whose fields had to grow more nourishment to avoid starvation during the war.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "description": "Chemical fertilizers used in quantities to stimulate crops during the wartime food shortage.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "description": "Government ministry whose staff and ministers supported and promoted the use of fertilizers.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "WAR AGRICULTURAL EXECUTIVE COMMITTEES",
+      "type": "ORGANIZATION",
+      "description": "Local committees that acted as salesmen for fertilizer products during the war.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "NPK",
+      "type": "CHEMICAL",
+      "description": "Nitrogen, phosphorus, and potassium representing the fertilizer-centric mentality in agricultural research.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "description": "Plants grown in fields stimulated by artificial manures to produce nourishment.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ANIMAL",
+      "description": "Farm animals whose well-being is questioned in relation to intensive farming practices.",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "MINISTER OF AGRICULTURE",
+      "type": "PERSON",
+      "description": "The official whose frequent speeches contained exhortations to use more fertilizers during the war",
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "name": "MOTHER EARTH",
+      "type": "CONCEPT",
+      "description": "Personification of the land and soil representing nature's laws and the consequences of depleting soil fertility",
+      "source_chunk": "chunk_3275"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GREAT BRITAIN",
+      "target": "CROPS",
+      "description": "Great Britain's fields were required to grow more crops to avoid starvation and supply food from overseas.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "source": "MINISTRY OF AGRICULTURE",
+      "target": "WAR AGRICULTURAL EXECUTIVE COMMITTEES",
+      "description": "The Ministry of Agriculture directed war farming alongside local committees which sold fertilizers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "source": "ARTIFICIAL MANURES",
+      "target": "CROPS",
+      "description": "Artificial manures were used in quantity to stimulate the growth of crops.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "source": "MINISTER OF AGRICULTURE",
+      "target": "ARTIFICIAL MANURES",
+      "description": "The Minister of Agriculture frequently exhorted the use of more fertilizers in his speeches",
+      "weight": 1.0,
+      "source_chunk": "chunk_3275"
+    },
+    {
+      "source": "WAR AGRICULTURAL EXECUTIVE COMMITTEES",
+      "target": "ARTIFICIAL MANURES",
+      "description": "Local War Agricultural Executive Committees acted as salesmen for the contents of the fertilizer bag",
+      "weight": 1.0,
+      "source_chunk": "chunk_3275"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "entities": [
+    {
+      "description": "A cereal grain used for producing cornmeal, animal feed, or sold by the bushel",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "A processed product made from corn, offering higher net income per acre compared to raw corn",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Decorative corn variety mentioned as an alternative marketing method",
+      "name": "INDIAN CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Soybeans specifically grown for tofu production, requiring contracting rather than direct marketing",
+      "name": "TOFU SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Specialized crop types including popcorn and white corn",
+      "name": "COMMODITY CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Crops grown for industrial uses",
+      "name": "INDUSTRIAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Traditional major crops consisting of corn, wheat, and beans",
+      "name": "TRADITIONAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Traditional livestock consisting of cattle, hogs, and sheep",
+      "name": "TRADITIONAL LIVESTOCK",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Specialized agricultural markets targeting specific consumer demands",
+      "name": "NICHE MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Chemical substances avoided by consumers seeking natural food production",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Chemical agents used to control pests, avoided in natural farming",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Medicines used in conventional livestock raising",
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Hormones used to stimulate animal growth",
+      "name": "GROWTH HORMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4384"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn can be processed and sold as cornmeal to produce a much higher net income per acre.",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Raising crops and livestock organically or naturally appeals to consumers and supports niche markets.",
+      "source": "NICHE MARKETS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4384"
+    },
+    {
+      "description": "Traditional crops like corn, wheat, and beans form the baseline against which niche markets are contrasted.",
+      "source": "TRADITIONAL CROPS",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4384"
+    }
+  ]
+}

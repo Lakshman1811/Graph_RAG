@@ -1,0 +1,154 @@
+{
+  "entities": [
+    {
+      "description": "Tomatoes grown to be fresh and deliciously flavored for restaurants.",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "One of the leading and longest-lasting pioneers in urban farming, located in Philadelphia.",
+      "name": "GREENSGROW FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Co-founder of Greensgrow Farm who helped start the venture.",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Co-founder of Greensgrow Farm who partnered with Corboy.",
+      "name": "SEREDUK",
+      "type": "PERSON",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Major city in Pennsylvania where Greensgrow Farm is ultimately established.",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Location outside Philadelphia where the founders initially began their farming venture.",
+      "name": "JACKSONVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "A neighborhood in Philadelphia where Greensgrow Farm found an abandoned city block to use as an urban farm.",
+      "name": "KENSINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "A river near Kensington.",
+      "name": "DELAWARE RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "A federal agency that declared the abandoned lot a Superfund site, removed tanks, and contained contamination.",
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Toxic heavy metal found in the abandoned open tanks at the Superfund site.",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Toxic heavy metal found in the abandoned open tanks at the Superfund site.",
+      "name": "CADMIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Toxic heavy metal found in the abandoned open tanks at the Superfund site.",
+      "name": "ZINC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Toxic chemical found in the abandoned open tanks at the Superfund site.",
+      "name": "ARSENIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3996"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy and Sereduk are the co-founders of Greensgrow Farm.",
+      "source": "CORBOY",
+      "target": "GREENSGROW FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Sereduk and Corboy are partners who started Greensgrow Farm together.",
+      "source": "SEREDUK",
+      "target": "GREENSGROW FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Greensgrow Farm is located and operates within Philadelphia.",
+      "source": "GREENSGROW FARM",
+      "target": "PHILADELPHIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Corboy and Sereduk initially began their farming venture in Jacksonville before moving to Philadelphia.",
+      "source": "CORBOY",
+      "target": "JACKSONVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Greensgrow Farm established its urban farm on an abandoned city block located in Kensington.",
+      "source": "GREENSGROW FARM",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "The Environmental Protection Agency intervened at the Kensington Superfund site to clean up and contain contamination.",
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Lead was present in the open tanks abandoned by previous industry at the Kensington site.",
+      "source": "LEAD",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Cadmium was present in the open tanks abandoned by previous industry at the Kensington site.",
+      "source": "CADMIUM",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Zinc was present in the open tanks abandoned by previous industry at the Kensington site.",
+      "source": "ZINC",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    },
+    {
+      "description": "Arsenic was present in the open tanks abandoned by previous industry at the Kensington site.",
+      "source": "ARSENIC",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3996"
+    }
+  ]
+}

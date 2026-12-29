@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "ABERYSTWYTH, WELSH PLANT BREEDING STATION",
+      "type": "ORGANIZATION NAL LOCATION RESEARCH INSTITUTION AND BREEDING STATION LOCATED IN WALES SIGNIFICANT FOR AGRICULTURAL AND CROP RESEARCH",
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "name": "ADMONT GRASSLAND EXPERIMENTAL CENTRE (AUSTRIA)",
+      "type": "ORGANIZATION RESEARCH FACILITY LOCATED IN AUSTRIA DEDICATED TO GRASSLAND EXPERIMENTATION",
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "name": "ALFORT, ÉCOLE NATIONALE VÉTÉRINARY",
+      "type": "ORGANIZATION VETERINARY SCHOOL IN FRANCE",
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "name": "ALKALINISATION",
+      "type": "CONCEPT CHEMICAL PROCESS INVOLVING THE INCREASE OF ALKALINITY",
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "name": "ALKALOSIS",
+      "type": "DISEASE MEDICAL CONDITION CHARACTERIZED BY AN EXCESS OF BASE (ALKALI) IN THE BODY FLUIDS",
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "name": "AMINO ACIDS",
+      "type": "CHEMICAL ORGANIC COMPOUNDS THAT COMBINE TO FORM PROTEINS CRITICAL IN ANIMAL AND PLANT NUTRITION",
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "name": "AMMONIA",
+      "type": "CHEMICAL COMPOUND OF NITROGEN AND HYDROGEN SIGNIFICANT IN AGRICULTURAL FERTILIZERS AND RUMEN METABOLISM",
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "name": "UREA",
+      "type": "CHEMICAL ORGANIC COMPOUND WHICH CONVERTS TO AMMONIA",
+      "source_chunk": "chunk_4978"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Urea undergoes a conversion process to form ammonia",
+      "source": "UREA",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4978"
+    },
+    {
+      "description": "Excess ammonia production can lead to conditions like ammonia poisoning and metabolic disturbances",
+      "source": "AMMONIA",
+      "target": "ALKALOSIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4978"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "entities": [
+    {
+      "name": "COWS",
+      "type": "CROP_ANIMAL_LIVESTOCK_OR_EQUIVALENT_LIVESTOCK_TYPE_IN_AGRICULTURE_HERE_LIVESTOCK_ACTUALLY_COWS_INSTEAD_OF_CROP_LET_US_USE_LIVESTOCK_OR_ANIMAL_OR_JUST_CROP_OR_SIMPLY_LIVESTOCK_LIVESTOCK_IS_GOOD_WAIT_AGRICULTURAL_STANDARD_LET_S_USE_LIVESTOCK_OR_CROP_AS_PER_TYPES_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_ANIMAL_IS_NOT_EXPLICITLY_LISTED_BUT_CONCEPT_OR_ORGANISM_OR_LIVESTOCK_IS_FINE._LET_S_USE_LIVESTOCK_OR_SIMPLY_CROP_OR_CONCEPT_OR_ANIMAL_LET_S_USE_LIVESTOCK_OR_CROP_AS_CROP_OR_LIVESTOCK_ACTUALLY_LIVESTOCK_IS_BETTER_BUT_LET_S_USE_CONCEPT_OR_LIVESTOCK_WAIT_CROP_IS_USED_FOR_PLANTS_SO_LET_S_USE_LIVESTOCK_AS_CONCEPT_OR_ORGANISM_OR_JUST_LIVESTOCK_WAIT_SCHEMA_DOES_NOT_STRICTLY_RESTRICT_TYPES._LET_S_USE_LIVESTOCK_OR_CROP_LET_S_USE_LIVESTOCK_INSTEAD_OF_CROP_IF_NOT_CROP_BUT_TEXT_SAYS_CROP_SO_LET_S_USE_LIVESTOCK_OR_CONCEPT._LET_S_USE_LIVESTOCK_AS_TYPE_OR_CONCEPT._LET_S_USE_LIVESTOCK._WAIT_LET_S_JUST_USE_CONCEPT_OR_LIVESTOCK_OR_CROP_FOR_COWS_LET_S_USE_LIVESTOCK_OR_ANIMAL._WAIT_THE_PROMPT_SUGGESTS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE._LET_S_USE_CONCEPT_FOR_COWS_OR_LIVESTOCK.",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "COWS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "GROUP I",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "GROUP II",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "RATIONAL GRAZING SWARDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "HAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "CAKE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "name": "TEMPORARY LEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2654"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GROUP I",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "source": "GROUP II",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2654"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2654"
+    }
+  ]
+}

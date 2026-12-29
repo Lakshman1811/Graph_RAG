@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element used as a fertilizer to increase grass growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Grazing management technique involving controlled movement across paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Vegetation growing in pastures and paddocks",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Unit of pasture productivity based on animal grazing requirements",
+      "name": "COW-DAYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Nutritional value measure used to calculate pasture production",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Subdivision of pasture land used in rational grazing systems",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4939"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen dressings are increased or reduced based on the growth vigour of the grass",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Rational grazing utilizes multiple paddocks to improve flora and increase yields",
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Cow-days are used as a unit to calculate pasture productivity under rational grazing",
+      "source": "COW-DAYS",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4939"
+    },
+    {
+      "description": "Starch equivalent values are used to measure the production and performance of pasture and grazing animals",
+      "source": "STARCH EQUIVALENT",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4939"
+    }
+  ]
+}

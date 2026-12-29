@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "A pure stand grass species used in the pasture sward",
+      "name": "KENTUCKY BLUE GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "A legume species grown alongside grass in the pasture",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "Location of common grazings mentioned in the text",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "Region where the wooden plateau Eifel is located",
+      "name": "RHINELAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "Wooden plateau in the Rhineland lying north of the Moselle",
+      "name": "EIFEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "River located near the Eifel plateau",
+      "name": "MOSELLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4923"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kentucky blue grass is grown in a pure stand sward together with white clover",
+      "source": "KENTUCKY BLUE GRASS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "Rengen is the location of common grazings mentioned in the text, associated with the Eifel region",
+      "source": "RENGEN",
+      "target": "EIFEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "Eifel is a plateau located in the Rhineland",
+      "source": "EIFEL",
+      "target": "RHINELAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4923"
+    },
+    {
+      "description": "Eifel is located to the north of the Moselle river",
+      "source": "EIFEL",
+      "target": "MOSELLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4923"
+    }
+  ]
+}

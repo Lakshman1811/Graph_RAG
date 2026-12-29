@@ -1,0 +1,124 @@
+{
+  "entities": [
+    {
+      "description": "Amino acids absorbed by the ruminant, discussed regarding protein utilization balance.",
+      "name": "AMINO ACIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Non-protein nitrogen poor in essential amino acids entering the rumen.",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Microbial protein upgraded from non-protein nitrogen in the rumen.",
+      "name": "MICROBIAL PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Food protein of good amino-acid composition attacked in the rumen.",
+      "name": "FOOD PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Ammonia converted from food protein in the rumen and excreted as urea.",
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Urea excreted from absorbed ammonia or used as a supplement.",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Conventional digestibility studies used in agricultural chemistry.",
+      "name": "DIGESTIBILITY STUDIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Nitrogen-balance experiments measuring urinary nitrogen, preferred for evaluating feed value.",
+      "name": "NITROGEN-BALANCE EXPERIMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Synge, an authority whose quotes and feed table critiques are discussed.",
+      "name": "SYNGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "name": "RUMEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "name": "STOMACH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Beef cattle used in experiments with urea supplements.",
+      "name": "BEEF CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Carbohydrate fed simultaneously with urea supplements affecting nitrogen utilization.",
+      "name": "CARBOHYDRATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4802"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Non-protein nitrogen entering the rumen is upgraded to microbial protein.",
+      "source": "NON-PROTEIN NITROGEN",
+      "target": "MICROBIAL PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Food protein is attacked in the rumen and converted into ammonia.",
+      "source": "FOOD PROTEIN",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Ammonia is absorbed and excreted as urea.",
+      "source": "AMMONIA",
+      "target": "UREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Supplementation of certain diets with urea can lead to good use of supplementary nitrogen in beef cattle.",
+      "source": "UREA",
+      "target": "BEEF CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "The success of urea supplementation depends very much on the type and amount of carbohydrate simultaneously fed.",
+      "source": "CARBOHYDRATE",
+      "target": "UREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4802"
+    },
+    {
+      "description": "Synge reported on his experiments with urea supplements.",
+      "source": "SYNGE",
+      "target": "UREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4802"
+    }
+  ]
+}

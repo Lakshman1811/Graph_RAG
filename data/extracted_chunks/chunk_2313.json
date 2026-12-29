@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "ALMOND ORCHARDS",
+      "type": "CROP_LOCATION",
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "name": "CALIFORNIA'S CENTRAL VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "name": "CORN SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "name": "POLLINATORS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2313"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHN MILLER",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "source": "ALMONDS",
+      "target": "CALIFORNIA'S CENTRAL VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2313"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "POLLINATORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2313"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees managed in hives, whose activity and survival are affected by seasonal weather variations",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "The person who manages and cares for bee colonies, monitoring weather and hive conditions",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "The seasonal period characterized by temperature variations that impact bee activity and food consumption",
+      "name": "WINTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "The structure housing a bee colony, requiring checks for snow, ventilation, and weight",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "Food reserves stored by bees in the hive, consumed during winter and cold periods",
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_096"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_096"
+    },
+    {
+      "name": "WEATHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_096"
+    },
+    {
+      "name": "CLEANSING FLIGHTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_096"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The beekeeper monitors and cares for the bees, paying attention to weather patterns and hive conditions",
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "Bees inhabit the hive and consume food reserves within it during winter",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "Winter weather conditions dictate the activity level and food consumption of the bees",
+      "source": "WINTER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "Bees consume honey stores within the hive as they progress through the winter season",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "description": "The beekeeper checks the hive for physical conditions such as snow blockage and weight",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "source": "WEATHER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "source": "BEES",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "WEATHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    },
+    {
+      "source": "BEES",
+      "target": "CLEANSING FLIGHTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_096"
+    }
+  ]
+}

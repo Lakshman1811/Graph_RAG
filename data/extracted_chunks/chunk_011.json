@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Tool used by beekeepers, mentioned as an instrument to scrape out bee stingers.",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "A chemical substance used with water as a folk remedy paste to relieve bee sting pain.",
+      "name": "BAKING SODA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "A natural sweet substance produced by bees, used here as a folk remedy for bee stings.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "Government programs that regulate beekeeping, inspect apiaries, and detect honey bee diseases.",
+      "name": "BEE INSPECTION PROGRAMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "Diseases affecting honey bee brood that have historically been the primary target of beehive regulations.",
+      "name": "HONEY BEE BROOD DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "Parasitic species that infect bee colonies, causing severe problems and mortality if left unchecked.",
+      "name": "PARASITIC MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "An aggressive bee species that has entered the country in recent years and poses a potentially serious threat to humans.",
+      "name": "AFRICANIZED BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "The practice of raising honey bees, subject to various state and municipal regulations.",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_011"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Baking soda is mixed with water to create a paste used as a remedy for bee stings.",
+      "source": "BAKING SODA",
+      "target": "HIVE TOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "Bee inspection programs traditionally focus on the detection and control of honey bee brood diseases.",
+      "source": "BEE INSPECTION PROGRAMS",
+      "target": "HONEY BEE BROOD DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "Bee inspection programs are also concerned with controlling the spread of parasitic mites.",
+      "source": "BEE INSPECTION PROGRAMS",
+      "target": "PARASITIC MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "Parasitic mites can and do kill honey bee colonies, creating devastating problems for beekeeping.",
+      "source": "PARASITIC MITES",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "Honey bee brood diseases are contagious among bee colonies and can cause their demise, impacting beekeeping.",
+      "source": "HONEY BEE BROOD DISEASES",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_011"
+    },
+    {
+      "description": "The Africanized bee is a newly introduced species creating severe problems and threats within the context of beekeeping regulations.",
+      "source": "AFRICANIZED BEE",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_011"
+    }
+  ]
+}

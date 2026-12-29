@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Technological devices used for recording information in the field",
+      "name": "SMARTPHONES OR TABLETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Office or desktop computing systems used for data management",
+      "name": "OFFICE COMPUTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Digital tools created by growers for keeping records",
+      "name": "DATABASES AND SPREADSHEETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Software programs designed specifically for market farms",
+      "name": "FARM SOFTWARE PROGRAMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Accounting software used to keep sales records",
+      "name": "QUICKBOOKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Accounting software used to keep sales records",
+      "name": "QUICKEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Protected structure for growing plants, mentioned in the context of calculating required space",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Farmers or agricultural producers managing crops and records",
+      "name": "GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3078"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growers use smartphones or tablets to record information in the field and electronically transfer it to the office computer",
+      "source": "GROWERS",
+      "target": "SMARTPHONES OR TABLETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Growers use office computers to manage transferred data",
+      "source": "GROWERS",
+      "target": "OFFICE COMPUTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Growers create their own databases and spreadsheets for keeping agricultural and production records",
+      "source": "GROWERS",
+      "target": "DATABASES AND SPREADSHEETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Growers purchase and use specialized farm software programs for market farms",
+      "source": "GROWERS",
+      "target": "FARM SOFTWARE PROGRAMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Growers use software such as QuickBooks to keep sales records",
+      "source": "GROWERS",
+      "target": "QUICKBOOKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3078"
+    },
+    {
+      "description": "Growers use software such as Quicken to keep sales records",
+      "source": "GROWERS",
+      "target": "QUICKEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3078"
+    }
+  ]
+}

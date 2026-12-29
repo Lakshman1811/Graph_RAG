@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "name": "VOISIN GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "name": "BASIC SLAG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "name": "POTASSIUM SLAG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "name": "GROUND MARL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "name": "POTASSIUM SULPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1020"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VOISIN GRAZING",
+      "target": "BASIC SLAG",
+      "weight": 1.0,
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "source": "VOISIN GRAZING",
+      "target": "POTASSIUM SLAG",
+      "weight": 1.0,
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "source": "VOISIN GRAZING",
+      "target": "GROUND MARL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "source": "VOISIN GRAZING",
+      "target": "POTASSIUM SULPHATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1020"
+    },
+    {
+      "source": "OATS",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1020"
+    }
+  ]
+}

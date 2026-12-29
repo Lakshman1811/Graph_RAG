@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "The practice of combining crop cultivation and livestock production, the abandonment of which is criticized in modern farming.",
+      "name": "MIXED HUSBANDRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3262"
+    },
+    {
+      "description": "Grains and other cereal crops whose yields per acre have dramatically increased in modern farming statistics.",
+      "name": "CEREALS",
+      "type": "CROP",
+      "source_chunk": "chunk_3262"
+    },
+    {
+      "description": "Dairy production sector, notably in Denmark, which was built upon the import of foreign foodstuffs.",
+      "name": "DAIRY INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3262"
+    },
+    {
+      "description": "A European country whose entire dairy industry was built on a system of imported foodstuffs and conversion.",
+      "name": "DENMARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3262"
+    },
+    {
+      "description": "Protein-rich animal feed imported from distant regions to enrich soil and support livestock.",
+      "name": "OIL-CAKES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3262"
+    },
+    {
+      "description": "Nutrient content and productive capacity of soil, often depleted through intensive and extractive farming practices.",
+      "name": "FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3262"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Denmark's dairy industry was built up on a system of imported foodstuffs like oil-cakes.",
+      "source": "DAIRY INDUSTRY",
+      "target": "DENMARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3262"
+    },
+    {
+      "description": "Imported oil-cakes were used as feed to enrich livestock dung and bolster worn-out European soil fertility.",
+      "source": "OIL-CAKES",
+      "target": "FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3262"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "entities": [
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "HOURLY REPAIR COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "HOURLY FUEL COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "HOURLY LUBE COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "HOURLY VARIABLE COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "TOTAL HOURLY COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "YEARLY VARIABLE COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "YEARLY FIXED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "COSTS PER ACRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "ANNUAL DEPRECIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "ANNUAL INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "ANNUAL HOUSING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "ANNUAL INTEREST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    },
+    {
+      "name": "HOURLY FIXED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_299"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TRACTOR",
+      "target": "ANNUAL DEPRECIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "TRACTOR",
+      "target": "HOURLY REPAIR COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "TRACTOR",
+      "target": "HOURLY FUEL COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "HOURLY FUEL COSTS",
+      "target": "HOURLY LUBE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "HOURLY REPAIR COSTS",
+      "target": "HOURLY VARIABLE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "HOURLY FUEL COSTS",
+      "target": "HOURLY VARIABLE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "HOURLY LUBE COSTS",
+      "target": "HOURLY VARIABLE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "HOURLY FIXED COSTS",
+      "target": "TOTAL HOURLY COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "HOURLY VARIABLE COSTS",
+      "target": "TOTAL HOURLY COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "HOURLY VARIABLE COSTS",
+      "target": "YEARLY VARIABLE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "ANNUAL DEPRECIATION",
+      "target": "YEARLY FIXED COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "ANNUAL INSURANCE",
+      "target": "YEARLY FIXED COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "ANNUAL HOUSING",
+      "target": "YEARLY FIXED COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "ANNUAL INTEREST",
+      "target": "YEARLY FIXED COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "YEARLY VARIABLE COSTS",
+      "target": "COSTS PER ACRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    },
+    {
+      "source": "YEARLY FIXED COSTS",
+      "target": "COSTS PER ACRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_299"
+    }
+  ]
+}

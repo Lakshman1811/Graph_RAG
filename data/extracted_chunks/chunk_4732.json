@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Literary or scientific work focusing on pasture ecosystems",
+      "name": "DYNAMIC ECOLOGY OF PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Famous naturalist who discussed plant root intelligence",
+      "name": "DARWIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Vegetation type characterized by grasses and deep or surface root systems",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Established grassland with roots concentrated near the surface",
+      "name": "OLD PERMANENT PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Mineral nutrients available for plant uptake in the soil",
+      "name": "ASSIMILABLE MINERAL ELEMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Soil analysis method used to determine nutrient availability",
+      "name": "NEUBAUER ANALYSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Small soil animals including lumbricids and enchytraeids contributing to sub-soil life",
+      "name": "MICRO-FAUNA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Earthworms representing a major species of Oligochaeta in pasture soils",
+      "name": "LUMBRICIDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Tiny white worms belonging to Oligochaeta studied in Brunswick-Völkenrode",
+      "name": "ENCHYTRAEIDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Research institution in Germany where Enchytraeids were studied",
+      "name": "RESEARCH INSTITUTE AT BRUNSWICK-VOLKENRODE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Researcher who showed results on Enchytraeids at Brunswick-Völkenrode",
+      "name": "FRAULEIN TRAPPMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Agricultural input applied to the surface of pastures",
+      "name": "FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Researcher who conducted surveys on earthworm numbers and weights in rich soils",
+      "name": "FINCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_4732"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fräulein Trappmann studied Enchytraeids at the Research Institute at Brunswick-Völkenrode",
+      "source": "FRAULEIN TRAPPMANN",
+      "target": "ENCHYTRAEIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Enchytraeids and Lumbricids are part of the micro-fauna found in pastures",
+      "source": "MICRO-FAUNA",
+      "target": "ENCHYTRAEIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Micro-fauna and root distribution harmoniously concentrate in the surface layer of permanent pastures",
+      "source": "OLD PERMANENT PASTURE",
+      "target": "MICRO-FAUNA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Assimilable mineral elements are concentrated in the upper soil layer alongside roots and micro-fauna",
+      "source": "OLD PERMANENT PASTURE",
+      "target": "ASSIMILABLE MINERAL ELEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Neubauer analyses are used to determine assimilable mineral elements in the soil",
+      "source": "NEUBAUER ANALYSES",
+      "target": "ASSIMILABLE MINERAL ELEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Surface application of fertiliser is efficacious due to the concentration of roots and micro-fauna in the upper layer",
+      "source": "FERTILISER",
+      "target": "OLD PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4732"
+    },
+    {
+      "description": "Finck conducted numerous surveys regarding earthworms in rich soils",
+      "source": "FINCK",
+      "target": "LUMBRICIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4732"
+    }
+  ]
+}

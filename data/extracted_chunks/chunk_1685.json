@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Author of 'Silent Spring' who collected evidence on the impact of agricultural pesticides on wildlife.",
+      "name": "RACHEL CARSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Book by Rachel Carson detailing the environmental impact of agricultural chemicals and pesticides.",
+      "name": "SILENT SPRING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "An agricultural pesticide whose bioaccumulation was studied by Rachel Carson.",
+      "name": "DDT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Prominent agricultural scientist who advocated for a norm of 'permanent' agriculture.",
+      "name": "LIBERTY HYDE BAILEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Farming methods advocated by Liberty Hyde Bailey that maintain fertile soils and viable crops in perpetuity.",
+      "name": "PERMANENT AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Environmental catastrophe caused by wind erosion, overcultivation, and soil depletion between 1930 and 1936.",
+      "name": "DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Soil scientist who diagnosed the cause of the Dust Bowl and created extensive soil conservation programs.",
+      "name": "HUGH HAMMOND BENNETT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Region in North America affected by overcultivation and wind erosion during the Dust Bowl.",
+      "name": "GREAT PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Popular author and screenwriter who worked with Hugh Hammond Bennett to promote sustainable farming approaches.",
+      "name": "LOUIS BROMFIELD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Author who proposed a three-way approach to agricultural sustainability.",
+      "name": "DOUGLASS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1685"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rachel Carson authored 'Silent Spring', which documented the effects of agricultural chemicals and pesticides like DDT.",
+      "source": "RACHEL CARSON",
+      "target": "SILENT SPRING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "'Silent Spring' collected evidence regarding the bioaccumulation and effects of DDT on wildlife.",
+      "source": "SILENT SPRING",
+      "target": "DDT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Liberty Hyde Bailey advocated for 'permanent' agriculture to maintain fertile soils and viable crops.",
+      "source": "LIBERTY HYDE BAILEY",
+      "target": "PERMANENT AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Hugh Hammond Bennett diagnosed overcultivation and soil depletion on the Great Plains as the source of the Dust Bowl.",
+      "source": "HUGH HAMMOND BENNETT",
+      "target": "DUST BOWL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "The Dust Bowl took place across the Great Plains as a result of wind erosion and overcultivation.",
+      "source": "DUST BOWL",
+      "target": "GREAT PLAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1685"
+    },
+    {
+      "description": "Louis Bromfield worked with Hugh Hammond Bennett to promote farming approaches that anticipated ecological approaches to sustainable agriculture.",
+      "source": "LOUIS BROMFIELD",
+      "target": "HUGH HAMMOND BENNETT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1685"
+    }
+  ]
+}

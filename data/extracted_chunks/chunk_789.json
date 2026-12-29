@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, ",
+      "source_chunk": "chunk_789"
+    },
+    {
+      "name": "LINEHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_789"
+    },
+    {
+      "name": "DRY MATTER PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_789"
+    },
+    {
+      "name": "GREEN MASS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_789"
+    },
+    {
+      "name": "GROWTH PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_789"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LINEHAN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_789"
+    },
+    {
+      "source": "GROWTH PERIOD",
+      "target": "DRY MATTER PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_789"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "entities": [
+    {
+      "name": "ROTATIONAL GRAZING PADDOCKS",
+      "type": "TECHNOLOGYISTICS AND MANAGEMENT SYSTEMS",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "MOVABLE ELECTRIC FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "GRAZING WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "REST WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "SEMI-PERMANENT ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "HEINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "YEARLINGS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LAND",
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4894"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HEINE",
+      "target": "ROTATIONAL GRAZING PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "HEINE",
+      "target": "MOVABLE ELECTRIC FENCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "ROTATIONAL GRAZING PADDOCKS",
+      "target": "MOVABLE ELECTRIC FENCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "MOVABLE ELECTRIC FENCES",
+      "target": "GRAZING WIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "MOVABLE ELECTRIC FENCES",
+      "target": "REST WIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "HEINE",
+      "target": "RENGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "RENGEN",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "PASTURE",
+      "target": "YEARLINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    },
+    {
+      "source": "HEINE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4894"
+    }
+  ]
+}

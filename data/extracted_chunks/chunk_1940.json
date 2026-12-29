@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "HOGS",
+      "type": "CROP/LIVESTOCK GROUP GENERALIZED IN CONTEXT AS LIVESTOCK HOGS FARMING REFERENCE OR SIMPLY ANIMALS MANAGED ON FARM FOR SEASONAL CONSIDERATIONS AS MENTIONED IN TEXT STARTING LINE STARTING WITH SEASON FOR MY HOGS AND CAN BE VIEWED AS ANIMAL HUSBANDRY ELEMENT WITHIN AGRICULTURAL CONTEXTS AND FARM MANAGEMENT OPERATIONS.",
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "name": "CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1940"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MACHINERY",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "source": "MACHINERY",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "source": "TRACTORS",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "source": "MACHINERY",
+      "target": "CHERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1940"
+    },
+    {
+      "source": "MACHINERY",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1940"
+    }
+  ]
+}

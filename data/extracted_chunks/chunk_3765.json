@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Natural resinous substance collected by bees to encase their hives for health benefits and self-medication",
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Honey bees that benefit from propolis and hygienic practices",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Beekeepers who use organic methods to assist bees and manage hive health",
+      "name": "ORGANIC BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Honey bee species susceptible to various diseases",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Photographer who captured Figure 9-1 showing healthy hives",
+      "name": "STEVE PARISE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Serious microbial disease affecting honey bee larvae",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Parasitic mites that have overshadowed American foulbrood in recent years",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Bacterium that causes American foulbrood by infecting bee larvae",
+      "name": "PAENIBACILLUS LARVAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3765"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees seek out propolis when infected with certain pathogens to medicate themselves",
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Organic beekeepers assist bees in keeping disease organisms in check using specific hive management practices",
+      "source": "ORGANIC BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Apis mellifera is subject to a large number of diseases including American foulbrood",
+      "source": "AMERICAN FOULBROOD",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3765"
+    },
+    {
+      "description": "Paenibacillus larvae is the bacterium that causes American foulbrood",
+      "source": "PAENIBACILLUS LARVAE",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3765"
+    }
+  ]
+}

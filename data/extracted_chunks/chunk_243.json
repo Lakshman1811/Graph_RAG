@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "description": "Tree nut with edible meat, subject to shelling and processing for value addition",
+      "name": "WALNUTS",
+      "type": "CROP",
+      "source_chunk": "chunk_243"
+    },
+    {
+      "description": "Tree nut whose shelled meats are sold for consumer convenience",
+      "name": "PECANS",
+      "type": "CROP",
+      "source_chunk": "chunk_243"
+    },
+    {
+      "description": "Poultry product mentioned as an example of meat cuts",
+      "name": "CHICKEN",
+      "type": "CROP",
+      "source_chunk": "chunk_243"
+    },
+    {
+      "description": "Livestock product referenced for storage convenience after processing",
+      "name": "PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_243"
+    },
+    {
+      "description": "Value-added action that changes the form of raw agricultural commodities",
+      "name": "PROCESSING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_243"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_243"
+    },
+    {
+      "name": "RAW COMMODITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_243"
+    },
+    {
+      "name": "SAUSAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_243"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Processing walnuts by cracking and removing shells exposes the meat and increases its market value",
+      "source": "PROCESSING",
+      "target": "WALNUTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_243"
+    },
+    {
+      "description": "Processing pecans by shelling provides convenience and higher value for consumers",
+      "source": "PROCESSING",
+      "target": "PECANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_243"
+    },
+    {
+      "description": "Processing allows meats like pork to be easily stored in packages",
+      "source": "PROCESSING",
+      "target": "PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_243"
+    },
+    {
+      "source": "PROCESSING",
+      "target": "RAW COMMODITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_243"
+    },
+    {
+      "source": "PROCESSING",
+      "target": "SAUSAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_243"
+    }
+  ]
+}

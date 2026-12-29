@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "An organization that connects retailers and farmers, provides marketing assistance, and promotes local food systems without charging fees for brokering.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "Businesses that purchase agricultural products to sell to consumers, which work with ASAP to find appropriate farm products.",
+      "name": "RETAILERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "Agricultural producers who grow food and seek access to new markets through ASAP's matching and certification programs.",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "A funding source used by ASAP to help former tobacco farmers transition to new economic viability.",
+      "name": "TOBACCO SETTLEMENT FUNDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "An annual event held by ASAP where retailers and farmers can meet and network.",
+      "name": "MARKETING CONFERENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "A proposed certification program to assure quality and define truly local agricultural products.",
+      "name": "CERTIFIED LOCAL BRAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "A geographical state mentioned as an example boundary for defining local food.",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "A neighboring geographical state mentioned in the context of defining local food proximity.",
+      "name": "TENNESSEE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4197"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP arranges meetings and brokers relationships between retailers and farmers.",
+      "source": "ASAP",
+      "target": "RETAILERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "ASAP works with farmers to help them understand market requirements and connect with retail buyers.",
+      "source": "ASAP",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "ASAP receives funding from tobacco settlement funds to support former tobacco farmers.",
+      "source": "TOBACCO SETTLEMENT FUNDS",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "ASAP holds an annual marketing conference where retailers and farmers can meet each other.",
+      "source": "ASAP",
+      "target": "MARKETING CONFERENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "Retailers and farmers meet each other at ASAP's annual marketing conference.",
+      "source": "MARKETING CONFERENCE",
+      "target": "RETAILERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "description": "ASAP explores creating a certified local brand to assure quality and provide benefits to retailers, farmers, and the public.",
+      "source": "ASAP",
+      "target": "CERTIFIED LOCAL BRAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4197"
+    },
+    {
+      "source": "NORTH CAROLINA",
+      "target": "TENNESSEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4197"
+    }
+  ]
+}

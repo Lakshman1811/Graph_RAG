@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Person involved in establishing the D.C. restaurant cooperative, visiting farms, and working with producers and processors",
+      "name": "MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_699"
+    },
+    {
+      "description": "A cooperative of restaurants in D.C. that buys whole animals and works with local farms and processors",
+      "name": "D.C. RESTAURANT COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_699"
+    },
+    {
+      "description": "State agency that helped Molovinsky find honest farmers with good reputations and products",
+      "name": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_699"
+    },
+    {
+      "description": "Location where Molovinsky visited farms to establish the cooperative network",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_699"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Molovinsky spent long days visiting farms in Virginia to establish the D.C. restaurant cooperative",
+      "source": "MOLOVINSKY",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_699"
+    },
+    {
+      "description": "Molovinsky worked to establish and manage the D.C. restaurant cooperative",
+      "source": "MOLOVINSKY",
+      "target": "D.C. RESTAURANT COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_699"
+    },
+    {
+      "description": "The Virginia Department of Agriculture and Consumer Services helped Molovinsky while he worked to establish the cooperative",
+      "source": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "target": "MOLOVINSKY",
+      "weight": 1.0,
+      "source_chunk": "chunk_699"
+    }
+  ]
+}

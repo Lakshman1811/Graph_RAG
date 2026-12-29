@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "description": "Various leafy vegetables including collards, dandelion greens, kale, mustard greens and Swiss chard",
+      "name": "GREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Various culinary and aromatic plants often packed in airtight bags",
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "United States Department of Agriculture standards for produce",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Leafy types of lettuce including romaine, big Boston, bibb, and leaf",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Melons including casaba, crenshaw, honeydew, and muskmelon",
+      "name": "MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Vegetable packed in various size containers with a standard packed weight",
+      "name": "OKRA",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Dry onions sold by weight and packed in standard weight containers",
+      "name": "ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Green onions that are bunched and packed 24 or 48 bunches per container",
+      "name": "GREEN ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Leafy and head-type Asian vegetables often bunched and packed into standard containers",
+      "name": "ORIENTAL VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "Decorative gourds sold by weight and packed in bulk bins",
+      "name": "ORNAMENTAL GOURDS",
+      "type": "CROP",
+      "source_chunk": "chunk_3173"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "HERBS lack USDA standards for most varieties according to industry guidelines",
+      "source": "HERBS",
+      "target": "USDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3173"
+    },
+    {
+      "description": "ORNAMENTAL GOURDS lack USDA grade standards and are handled based on buyer preferences",
+      "source": "ORNAMENTAL GOURDS",
+      "target": "USDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3173"
+    }
+  ]
+}

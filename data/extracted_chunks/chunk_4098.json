@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "Individual associated with Warren Wilson College who provides insights on campus agriculture and food processing.",
+      "name": "ROBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "A vegetable frequently mentioned as an example of abundant seasonal harvest.",
+      "name": "ZUCCHINI",
+      "type": "CROP",
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "Vegetables used as a pricing benchmark example from a local distributor.",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "A crop whose availability varies by season, providing 100 percent during spring.",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "Traditional or regional foods supported for biodiversity and local climate adaptation.",
+      "name": "HERITAGE FOODS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "The ability of communities to withstand and recover fully from economic, physical, or social blows, closely tied to food security.",
+      "name": "COMMUNITY RESILIENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "The foundation for food security and community resilience, supported by heritage seeds and regional adaptability.",
+      "name": "BIODIVERSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4098"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Warren Wilson College uses a local food distributor as a price guideline for its campus food service.",
+      "source": "WARREN WILSON COLLEGE",
+      "target": "PEPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "Robertson advises Warren Wilson College on campus food systems, processing, and fair market pricing.",
+      "source": "ROBERTSON",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "Heritage foods support biodiversity and are tied to achieving greater food security and community resilience.",
+      "source": "HERITAGE FOODS",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4098"
+    },
+    {
+      "description": "Supporting biodiversity involves preserving heritage seeds and breeds for local adaptability and community resilience.",
+      "source": "BIODIVERSITY",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4098"
+    }
+  ]
+}

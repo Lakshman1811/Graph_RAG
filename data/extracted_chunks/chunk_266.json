@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "description": "Method of selling agricultural products where prices are locked in through an agreement",
+      "name": "CONTRACT SELLING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Direct-to-consumer sales venue for agricultural produce",
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Agricultural sales method where customers harvest their own produce",
+      "name": "U-PICKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Direct marketing location near roads for selling farm products",
+      "name": "ROADSIDE STANDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Livestock raised for egg production",
+      "name": "LAYING HENS",
+      "type": "CROP",
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Animal product derived from laying hens",
+      "name": "EGGS",
+      "type": "CROP",
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Livestock species comparable to cattle in raising practices",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Domesticated livestock raised for meat or milk",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_266"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Laying hens produce eggs which can be delivered to businesses for sale",
+      "source": "LAYING HENS",
+      "target": "EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_266"
+    },
+    {
+      "description": "Raising elk is noted to be similar to raising cattle",
+      "source": "ELK",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_266"
+    }
+  ]
+}

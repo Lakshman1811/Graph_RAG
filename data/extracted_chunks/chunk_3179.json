@@ -1,0 +1,140 @@
+{
+  "entities": [
+    {
+      "description": "A sweet cherry fruit, sorted by size and preserved using plastic bags",
+      "name": "SWEET CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "A perishable sour cherry fruit, mostly sent to nearby processors",
+      "name": "SOUR CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Fruit typically sold by weight in 23-pound lugs",
+      "name": "GRAPES",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Eastern or American type grapes sold by volume in cartons",
+      "name": "AMERICAN GRAPES",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Stone fruit sold by count in bulk- or volume-filled lugs or tray packs",
+      "name": "NECTARINES",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Stone fruit usually sold by weight and sometimes count, packed in various containers",
+      "name": "PEACHES",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Fruit usually sold by count in bulk or volume-filled cartons or tray-packed lugs",
+      "name": "PEARS",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Stone fruits usually sold by weight in half-bushel lugs with a minimum weight of 28 pounds",
+      "name": "PLUMS AND FRESH PRUNES",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Vegetable crop specifically mentioned in relation to crates filled with 5 dozen ears",
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Corrugated fiberboard container used for packaging produce",
+      "name": "BOX OR CARTON",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Wooden, wire-bound container used for bulk-filled produce or sweet corn",
+      "name": "CRATE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Container place-packed in one or two layers depending on the crop",
+      "name": "FLAT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Container place-packed in two or three layers or bulk-filled, made of wood",
+      "name": "LUG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3179"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sweet cherries are preserved for quality using plastic bags",
+      "source": "SWEET CHERRIES",
+      "target": "PLASTIC BAGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Grapes are typically sold by weight using 23-pound lugs",
+      "source": "GRAPES",
+      "target": "LUG",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "American grapes are often sold by volume in specific cartons",
+      "source": "AMERICAN GRAPES",
+      "target": "BOX OR CARTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Nectarines are packaged and sold in bulk- or volume-filled lugs or tray packs",
+      "source": "NECTARINES",
+      "target": "LUG",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Peaches are packed in shipping containers using bulk, volume, or tray-packing methods",
+      "source": "PEACHES",
+      "target": "BOX OR CARTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Pears are sold using bulk- or volume-filled cartons or lugs",
+      "source": "PEARS",
+      "target": "BOX OR CARTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Plums and fresh prunes are sold in half-bushel lugs",
+      "source": "PLUMS AND FRESH PRUNES",
+      "target": "LUG",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    },
+    {
+      "description": "Crates are used for sweet corn to hold 5 dozen ears",
+      "source": "SWEET CORN",
+      "target": "CRATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3179"
+    }
+  ]
+}

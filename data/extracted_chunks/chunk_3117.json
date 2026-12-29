@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Government agency regulating food safety and manufacturing standards",
+      "name": "FOOD AND DRUG ADMINISTRATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Standard regulations for keeping food preparation places clean and uncontaminated",
+      "name": "GOOD MANUFACTURING PRACTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Processed food item noted for high sugar content and low hazard level",
+      "name": "JAM",
+      "type": "CROP",
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Processed food item noted for high sugar content and low hazard level",
+      "name": "JELLY",
+      "type": "CROP",
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Acidic food item that can be made without special training",
+      "name": "VINEGAR",
+      "type": "CROP",
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Low-acid food with a pH higher than 4.6",
+      "name": "CANNED GREEN BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Low-acid food with added acids to bring the pH to 4.6 or lower",
+      "name": "PICKLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Food product categorized as acidified unless held under refrigeration",
+      "name": "SALSA",
+      "type": "CROP",
+      "source_chunk": "chunk_3117"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Food and Drug Administration bases its food safety regulations on Good Manufacturing Practice guidelines.",
+      "source": "FOOD AND DRUG ADMINISTRATION",
+      "target": "GOOD MANUFACTURING PRACTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Jams and jellies are exempt from being considered hazardous foods due to their sugar content under FDA guidelines.",
+      "source": "FOOD AND DRUG ADMINISTRATION",
+      "target": "JAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Pickles are classified as acidified foods under FDA regulations.",
+      "source": "FOOD AND DRUG ADMINISTRATION",
+      "target": "PICKLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3117"
+    },
+    {
+      "description": "Salsa is regulated by the FDA as an acidified food unless kept under refrigeration.",
+      "source": "FOOD AND DRUG ADMINISTRATION",
+      "target": "SALSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3117"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "CORN SYRUP",
+      "type": "CROP PRODUCT / CHEMICAL COMPONENT', 'description': 'Genetically modified corn syrup blamed by some beekeepers for bee deaths.",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP / INSECT', 'description': 'Honeybees managed by beekeepers, central to honey production and pollination.",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE', 'description': 'Syndrome involving the mysterious disappearance or death of bee colonies, referred to as CCD.",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON', 'description': 'A prominent commercial beekeeper, partner in Honey Stinger, and frequent media interviewee.",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "PPM",
+      "type": "CONCEPT', 'description': 'Shorthand for piss-poor management, attributed by John Miller as the primary cause of bee disorders.",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "HONEY STINGER",
+      "type": "ORGANIZATION', 'description': 'A honey-based energy gel company co-owned by John Miller and Lance Armstrong.",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "LANCE ARMSTRONG",
+      "type": "PERSON', 'description': 'Tour de France champion and co-owner of Honey Stinger.",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "ALMOND ORCHARDS",
+      "type": "LOCATION', 'description': 'Agricultural orchards in California where bees are moved for pollination.'}      }    ]  },  ",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "description": "John Miller is a commercial beekeeper who manages millions of bees.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "description": "Honey Stinger is a company in which John Miller is a partner.",
+      "name": "HONEY STINGER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "description": "Lance Armstrong is a partner and co-owner of Honey Stinger alongside John Miller.",
+      "name": "LANCE ARMSTRONG",
+      "type": "PERSON",
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION', 'description': 'State where almond orchards are located and where John Miller moves his bees.",
+      "source_chunk": "chunk_2316"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller manages and owns bees that suffer from various ailments and Colony Collapse Disorder.",
+      "source": "JOHN MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "description": "John Miller blames PPM (piss-poor management) for the issues affecting bees.",
+      "source": "JOHN MILLER",
+      "target": "PPM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "description": "John Miller is a partner in the honey-based energy gel company Honey Stinger.",
+      "source": "JOHN MILLER",
+      "target": "HONEY STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "description": "Lance Armstrong is an owner of Honey Stinger, partnered with John Miller.",
+      "source": "LANCE ARMSTRONG",
+      "target": "HONEY STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2316"
+    },
+    {
+      "description": "John Miller moves bees into almond orchards in California for pollination work.",
+      "source": "JOHN MILLER",
+      "target": "ALMOND ORCHARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2316"
+    }
+  ]
+}

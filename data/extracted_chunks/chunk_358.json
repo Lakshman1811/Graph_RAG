@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Founder and director of the Home Gardening Project, dedicated to building free home gardens for people in need.",
+      "name": "BARKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "An organization that provided a small initial grant in 1983 to help build free gardens.",
+      "name": "CITY OF PORTLAND",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "A location where Barker's gardening project operates and where participants are primarily women.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "The gardening program established by Barker to install raised beds and provide seeds and mentoring to those in need.",
+      "name": "HOME GARDENING PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "Raised agricultural beds used in the project, designed to be double-high for accessibility.",
+      "name": "RAISED BEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "Vegetables and plants grown in the home gardens established by the project.",
+      "name": "VEGETABLE GARDENS",
+      "type": "CROP",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "name": "SEED CATALOGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "name": "COMMUNITY GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "name": "SUCCESSION AND INTENSIVE GARDENING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_358"
+    },
+    {
+      "name": "NEWSLETTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_358"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Barker founded and runs the Home Gardening Project.",
+      "source": "BARKER",
+      "target": "HOME GARDENING PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "The City of Portland provided a grant to Barker to support his garden-building initiative in 1983.",
+      "source": "CITY OF PORTLAND",
+      "target": "BARKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "The Home Gardening Project operates within Portland, involving local participants.",
+      "source": "HOME GARDENING PROJECT",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "Barker installs raised beds as part of his formula for free vegetable gardens.",
+      "source": "BARKER",
+      "target": "RAISED BEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "description": "Raised beds are used to cultivate vegetable gardens for families in need.",
+      "source": "RAISED BEDS",
+      "target": "VEGETABLE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "source": "BARKER",
+      "target": "SEED CATALOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "source": "BARKER",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "source": "BARKER",
+      "target": "SUCCESSION AND INTENSIVE GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    },
+    {
+      "source": "BARKER",
+      "target": "NEWSLETTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_358"
+    }
+  ]
+}

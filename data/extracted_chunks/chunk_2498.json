@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "CROP_ORGANISMINSECT",
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "name": "HONEY",
+      "type": "AGRICULTURAL PRODUCT",
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "name": "GACKLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "name": "SWEET CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "name": "MOSQUITOES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "name": "DEER TICKS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2498"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "source": "MILLER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "source": "MILLER",
+      "target": "GACKLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "source": "GACKLE",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2498"
+    },
+    {
+      "source": "SWEET CLOVER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2498"
+    }
+  ]
+}

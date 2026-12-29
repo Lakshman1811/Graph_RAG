@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CONCEPT-ANIMAL",
+      "source_chunk": "chunk_851"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_851"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_851"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_851"
+    },
+    {
+      "name": "LEADER GROUP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_851"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_851"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_851"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_851"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_851"
+    },
+    {
+      "source": "LEADER GROUP",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_851"
+    }
+  ]
+}

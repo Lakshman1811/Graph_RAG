@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "The guiding philosophy and practice of combining agriculture with entrepreneurial skills, focusing on profitability and sustainability.",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4510"
+    },
+    {
+      "description": "The practice of maintaining a farming operation that satisfies personal and family goals while remaining financially viable over the long term.",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4510"
+    },
+    {
+      "description": "The financial state where farm revenues exceed expenses, enabling the farm to improve fertility and sustain operations.",
+      "name": "PROFITABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4510"
+    },
+    {
+      "description": "An agricultural enterprise that must generate enough income to pay its bills and pay for itself without relying on off-farm subsidies.",
+      "name": "FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4510"
+    },
+    {
+      "description": "Traditional farming methods where a farmer raises a crop and relies on a middleman to sell it rather than selling directly to the consumer.",
+      "name": "CONVENTIONAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4510"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agripreneurship involves sustainability as a core component of its practice.",
+      "source": "AGRIPRENEURSHIP",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4510"
+    },
+    {
+      "description": "Sustainability requires profitability to ensure the long-term survival and improvement of the farm.",
+      "source": "SUSTAINABILITY",
+      "target": "PROFITABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4510"
+    },
+    {
+      "description": "A farm must achieve profitability to attain true sustainability.",
+      "source": "FARM",
+      "target": "PROFITABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4510"
+    },
+    {
+      "description": "Agripreneurship contrasts with conventional agriculture by requiring farmers to act as their own middleman and sell directly to consumers.",
+      "source": "AGRIPRENEURSHIP",
+      "target": "CONVENTIONAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4510"
+    }
+  ]
+}

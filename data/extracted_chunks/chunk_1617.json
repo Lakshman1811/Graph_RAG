@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Geographic location in the United States used as a reference for wilderness places in philosophical adaptation",
+      "name": "MONTANA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Specific wilderness location in Montana focused on in Strong's adaptation of Borgmann's philosophy",
+      "name": "CRAZY MOUNTAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Places defined as specific locations where the culture of the table might be practiced",
+      "name": "FARMS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Venues where food and products are exchanged and where the culture of the table is practiced",
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Specific domestic locations where the culture of the table is practiced",
+      "name": "KITCHENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Philosopher whose work on focal practice is situated within phenomenological and critical theory traditions",
+      "name": "BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Theorist who adapted Borgmann's philosophy to focus on specific wilderness places",
+      "name": "STRONG",
+      "type": "PERSON",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Concept describing the domain of life-as-lived experience distinct from spatial reality",
+      "name": "LIFEWORLD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Concept central to Borgmann's work, tied to specific places and contrasted with a world of devices",
+      "name": "FOCAL PRACTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1617"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Strong adapts the philosophical work of Borgmann to focus on specific wilderness places",
+      "source": "STRONG",
+      "target": "BORGMANN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Strong's adaptation of Borgmann's philosophy focuses on specific wilderness places such as the Crazy Mountains",
+      "source": "STRONG",
+      "target": "CRAZY MOUNTAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "The Crazy Mountains are located in Montana",
+      "source": "CRAZY MOUNTAINS",
+      "target": "MONTANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Borgmann's work on focal practice is tied to specific places like farms, farmers' markets, and kitchens",
+      "source": "BORGMANN",
+      "target": "FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Farms are identified as specific places where the culture of the table can be practiced",
+      "source": "FARMS",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1617"
+    },
+    {
+      "description": "Kitchens serve as places alongside farms and markets where the culture of the table is practiced",
+      "source": "FARMS",
+      "target": "KITCHENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1617"
+    }
+  ]
+}

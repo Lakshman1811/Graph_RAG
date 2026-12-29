@@ -1,0 +1,162 @@
+{
+  "entities": [
+    {
+      "description": "Geographic region mentioned in the context of agricultural and educational activities",
+      "name": "WESTERN MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Author and guest speaker at the 2009 Bioneers annual conference discussing the industrial food system and fossil fuel usage",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "30-acre farm located in Orange, Massachusetts, demonstrating fossil-fuel-free food cultivation",
+      "name": "SEEDS OF SOLIDARITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Co-owner of Seeds of Solidarity farm and educational center",
+      "name": "DEBORAH HABIB",
+      "type": "PERSON",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Co-owner of Seeds of Solidarity farm and educational center",
+      "name": "RICKY BARUC",
+      "type": "PERSON",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Nonprofit organization associated with the Seeds of Solidarity farm",
+      "name": "SEEDS OF SOLIDARITY EDUCATION CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Program inspiring activism and leadership among low-income teenagers through cultivating food",
+      "name": "SEEDS OF LEADERSHIP GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Chemical fertilizers used in industrial farming made from natural gas",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Pesticides used in industrial farming made from petroleum",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "name": "ORANGE, MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "name": "QUABBIN RESERVOIR",
+      "type": "LOCATION",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "name": "PRESIDENT-ELECT OBAMA",
+      "type": "PERSON",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "name": "2009 BIONEERS ANNUAL CONFERENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "name": "FOSSIL FUELS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_611"
+    },
+    {
+      "name": "GREENHOUSE GASES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_611"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michael Pollan spoke at the 2009 Bioneers annual conference about the industrial food system and energy use.",
+      "source": "MICHAEL POLLAN",
+      "target": "2009 BIONEERS ANNUAL CONFERENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Deborah Habib and Ricky Baruc own and operate the Seeds of Solidarity farm.",
+      "source": "DEBORAH HABIB",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Deborah Habib and Ricky Baruc own and operate the Seeds of Solidarity farm.",
+      "source": "RICKY BARUC",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Seeds of Solidarity Education Center runs the Seeds of Leadership Garden program.",
+      "source": "SEEDS OF SOLIDARITY EDUCATION CENTER",
+      "target": "SEEDS OF LEADERSHIP GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Michael Pollan criticized chemical fertilizers and pesticides for their heavy reliance on fossil fuels within the industrial-food system.",
+      "source": "MICHAEL POLLAN",
+      "target": "CHEMICAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "description": "Michael Pollan linked pesticides to petroleum usage in industrial agriculture.",
+      "source": "MICHAEL POLLAN",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "ORANGE, MASSACHUSETTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "source": "ORANGE, MASSACHUSETTS",
+      "target": "QUABBIN RESERVOIR",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "source": "MICHAEL POLLAN",
+      "target": "PRESIDENT-ELECT OBAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "FOSSIL FUELS",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    },
+    {
+      "source": "INDUSTRIAL-FOOD SYSTEM",
+      "target": "GREENHOUSE GASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_611"
+    }
+  ]
+}

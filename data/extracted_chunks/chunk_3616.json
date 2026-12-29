@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "WORKER BEE",
+      "type": "ORGANISM`, ",
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "description": "Worker bees that have begun laying unfertilized eggs in a queenless colony.",
+      "name": "LAYING WORKER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "name": "QUEEN BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "name": "DRONE LAYER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "name": "PARTHENOGENESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "name": "EUROPEAN HONEY BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "name": "CAPE BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "name": "SOUTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3616"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Laying workers produce unfertilized eggs which result in a drone-laying hive.",
+      "source": "LAYING WORKER",
+      "target": "DRONE LAYER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "description": "Parthenogenesis is a process where normal queens develop from unfertilized eggs, more common in Cape bees than European honey bees.",
+      "source": "CAPE BEE",
+      "target": "PARTHENOGENESIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "description": "Cape bees originate from or are located in South Africa.",
+      "source": "CAPE BEE",
+      "target": "SOUTH AFRICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3616"
+    },
+    {
+      "description": "Parthenogenesis is extremely rare in European honey bees.",
+      "source": "EUROPEAN HONEY BEE",
+      "target": "PARTHENOGENESIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3616"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Founder and spokesperson of Polyface farm, who discusses farming models and contracts",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Sustainable farm managed by Salatin that operates with various contract farmers and innovative models",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Mobile chicken coop used by Polyface for layer hens",
+      "name": "EGG MOBILE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Shelters used for raising broiler chickens",
+      "name": "BROILER SHELTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Layer hens raised for egg production",
+      "name": "LAYER HEN",
+      "type": "CROP",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Broiler chickens raised for meat",
+      "name": "BROILER",
+      "type": "CROP",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Cows raised on Polyface farm and rotated through pastures",
+      "name": "BEEF COW",
+      "type": "CROP",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Pigs raised by the contract farmer in her third year",
+      "name": "PIG",
+      "type": "CROP",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Dairy cows part of the private herd established by the new farmer",
+      "name": "DAIRY COW",
+      "type": "CROP",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Unnamed contract farmer who ran Eggmobiles, broiler shelters, and later switched to pigs",
+      "name": "CONTRACT FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "New farmer who worked as an apprentice and entered a lump-sum and royalty payment agreement with Polyface",
+      "name": "NEW FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Conventional poultry production system characterized by large investments and debt for farmers",
+      "name": "INDUSTRIAL POULTRY INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_631"
+    },
+    {
+      "name": "INDUSTRIAL POULTRY PRODUCER",
+      "type": "PERSON_GROUPIZED_ROLE_CONCEPT_INSTEAD_OF_ORGANIZATION_BECAUSE_INDUSTRIAL_SCALE_PRODUCERS_ARE_INDIVIDUALS_OR_FARMS_IN_THIS_CONTEXT_LET_S_USE_CONCEPT_OR_ORGANIZATION_OR_SIMPLY_STANDARD_ENTITY_TYPE_PERSON_OR_ORGANIZATION_HERE_ORGANIZATION_INDUSTRIAL_POULTRY_GROWERS_OR_SIMPLY_CONVENTIONAL_GROWER_ENTITY_WAIT_LET_S_JUST_USE_CONCEPT_OR_ORGANIZATION_INDUSTRY_INTEGRATOR_AS_AN_ORGANIZATION_ENTITY_INSTEAD_OF_INDUSTRIAL_POULTRY_INDUSTRY_ALREADY_EXTRACTED_LET_S_EXTRACT_INDUSTRY_INTEGRATOR_INSTEAD",
+      "source_chunk": "chunk_631"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface expanded its reach to feed thousands of families and numerous restaurants and retail outlets under Salatin",
+      "source": "POLYFACE",
+      "target": "SALATIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Polyface employs a contract farmer who manages Eggmobiles containing layer hens",
+      "source": "CONTRACT FARMER",
+      "target": "EGG MOBILE",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "The contract farmer manages broiler shelters and raises broilers for income",
+      "source": "CONTRACT FARMER",
+      "target": "BROILER SHELTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "Polyface owns the chickens including layer hens and broilers provided to the contract farmer",
+      "source": "POLYFACE",
+      "target": "LAYER HEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "The contract farmer moved Polyface cows when they were rotated through the farm",
+      "source": "CONTRACT FARMER",
+      "target": "BEEF COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "In her third year, the contract farmer traded in her broilers for pigs",
+      "source": "CONTRACT FARMER",
+      "target": "PIG",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "The new farmer established a private 10-cow dairy herd using some of the farm's land",
+      "source": "NEW FARMER",
+      "target": "DAIRY COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "The new farmer moves the Polyface beef cows every day in exchange for a lump-sum payment",
+      "source": "NEW FARMER",
+      "target": "BEEF COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    },
+    {
+      "description": "The new farmer previously worked for Polyface as an apprentice",
+      "source": "NEW FARMER",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_631"
+    }
+  ]
+}

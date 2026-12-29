@@ -1,0 +1,138 @@
+{
+  "entities": [
+    {
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A cover crop used to absorb excess nitrogen in the soil.",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A cover crop effective at retaining phosphorus in the soil.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Nutrient absorbed by rye from the soil.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Nutrient held onto by hairy vetch.",
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Plants plowed under to release nutrients back into the soil.",
+      "name": "GREEN MANURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A crop that is planted about 2 weeks after turning under green-manure crops.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A protective area shielded from the worst effects of wind, weather, and temperature.",
+      "name": "MICROCLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A tool used to test soil daily and track temperature changes.",
+      "name": "SOIL THERMOMETER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A common plant that indicates growth stages based on temperature and weather conditions.",
+      "name": "LILAC",
+      "type": "CROP",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A barrier used to control a large microclimate by blocking wind.",
+      "name": "WINDBREAK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Material used to protect the ground, create a warmer environment, hold water, and reduce weeds, breaking down into organic matter.",
+      "name": "STRAW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Material used to protect the ground, though it tends to create a mess when it breaks down.",
+      "name": "PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A planting method that keeps plants elevated above settling cold air and frost.",
+      "name": "RAISED BED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4555"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rye acts as a green manure when plowed under, releasing stored nitrogen into the soil.",
+      "source": "RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Hairy vetch hangs onto phosphorus, which is later released as green manure.",
+      "source": "HAIRY VETCH",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Green-manure crops need to be turned under about 2 weeks prior to planting corn.",
+      "source": "GREEN MANURE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A soil thermometer is used to track temperatures that correlate with growth stages of plants like lilac.",
+      "source": "SOIL THERMOMETER",
+      "target": "LILAC",
+      "weight": 1.0,
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "A windbreak is used to create and control a large microclimate.",
+      "source": "WINDBREAK",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Straw is used to keep the ground protected and create a warmer environment, later breaking down into organic matter.",
+      "source": "STRAW",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4555"
+    },
+    {
+      "description": "Raised beds help modify the local environment for plants to avoid cold air settling in low spots.",
+      "source": "RAISED BED",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4555"
+    }
+  ]
+}

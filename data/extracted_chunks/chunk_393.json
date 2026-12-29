@@ -1,0 +1,173 @@
+{
+  "entities": [
+    {
+      "description": "Fruit tree bearing blueberries, offered as part of food-production packages for homes.",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Fruit tree option for home food-production packages.",
+      "name": "APPLE TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Fruit tree option for home food-production packages.",
+      "name": "PEACH TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Exotic fruit shrub option for home food-production.",
+      "name": "CURRANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Exotic fruit option for home food production.",
+      "name": "FIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Exotic fruit option for home food production.",
+      "name": "PAWPAWS",
+      "type": "CROP",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Method of worm farming mentioned as a community class topic.",
+      "name": "VERMICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Author and commentator who discussed home food production and victory gardens.",
+      "name": "TIM BEATLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Wild-foods advocacy group based in San Francisco.",
+      "name": "FORAGESF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Location where ForageSF is based and operates.",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Region connected with wild foods by ForageSF.",
+      "name": "BAY AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "name": "ISO RABINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "A growing method using raised beds in the backyard for vegetables",
+      "name": "BACKYARD RAISED-BED PLANTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Small greenhouse structures that may become standard home features",
+      "name": "SMALL GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Storage spaces in homes for preserving food",
+      "name": "ROOT CELLARS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Built-in home storage for canned goods",
+      "name": "BUILT-IN CANNING CLOSETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Farming method focused on growing crops organically",
+      "name": "ORGANIC GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "A home garden established for food production, reminiscent of historical victory gardens",
+      "name": "HOME VICTORY GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Wild-foods advocacy group providing tours, classes, and markets",
+      "name": "THE UNDERGROUND MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "A program run by ForageSF based on pre-paying for a share of wild-harvested foods",
+      "name": "COMMUNITY-SUPPORTED FORAGING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Agricultural model based on subscribers pre-paying for a share in the season's harvest",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_393"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ForageSF is based in San Francisco.",
+      "source": "FORAGESF",
+      "target": "SAN FRANCISCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "Iso Rabins founded ForageSF in 2008.",
+      "source": "ISO RABINS",
+      "target": "FORAGESF",
+      "weight": 1.0,
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "ForageSF operates and connects dwellers with wild foods in the Bay Area.",
+      "source": "FORAGESF",
+      "target": "BAY AREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "ForageSF operates The Underground Market as a private club for foragers and food producers",
+      "source": "FORAGESF",
+      "target": "THE UNDERGROUND MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "ForageSF runs a community-supported foraging program modeled after community-supported agriculture",
+      "source": "COMMUNITY-SUPPORTED FORAGING",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_393"
+    },
+    {
+      "description": "ForageSF established and manages the community-supported foraging program",
+      "source": "FORAGESF",
+      "target": "COMMUNITY-SUPPORTED FORAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_393"
+    }
+  ]
+}

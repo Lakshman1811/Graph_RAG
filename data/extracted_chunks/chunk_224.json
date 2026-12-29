@@ -1,0 +1,162 @@
+{
+  "entities": [
+    {
+      "name": "SANDY SOILS",
+      "type": "SOIL_TYPE",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "CLAY SOILS",
+      "type": "SOIL_TYPE",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "CLAY LOAM SOILS",
+      "type": "SOIL_TYPE",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "STRIP-CROPPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "FIELD CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP/ANIMAL (LIVESTOCK/ANIMAL CATEGORY IN GENERAL IS LIVESTOCK, BUT SPECIFIC IS ANIMAL/LIVESTOCK SUBTYPE OR LIVESTOCK CATEGORY AS PREVIOUSLY USED, LET'S USE LIVESTOCK OR ANIMAL SUBTYPE, ACTUALLY ANIMAL/LIVESTOCK CATEGORY IS BEST MAPPED TO LIVESTOCK OR ANIMAL). LET'S USE 'SHEEP' AS LIVESTOCK OR ANIMAL SUB-ENTITY FOR CONTEXT ACCURACY IN AGRICULTURE EXTRACTS, TYPE: LIVESTOCK.",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "CROP ROTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL/CONCEPT",
+      "source_chunk": "chunk_224"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_224"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "STRIP-CROPPING",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "STRIP-CROPPING",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "STRIP-CROPPING",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "LIVESTOCK",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "MANURE",
+      "target": "FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "HAY",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "HAY",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "CROP ROTATIONS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    },
+    {
+      "source": "CROP ROTATIONS",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_224"
+    }
+  ]
+}

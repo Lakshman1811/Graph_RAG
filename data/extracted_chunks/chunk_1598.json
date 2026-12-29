@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure known for architecture",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Renowned architect mentioned alongside Jefferson",
+      "name": "FRANK LLOYD WRIGHT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Philosopher who discusses commodification, focal things, practices, and the device paradigm",
+      "name": "BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Author who writes about farming as a focal practice in 'At Nature's Pace'",
+      "name": "GENE LOGSDON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Master of deictic discourse on farming",
+      "name": "WENDELL BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Farming understood as a focal practice that unifies achievement and enjoyment",
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "A conversation or description that unwinds at its own time and pace and is responsive to context",
+      "name": "DEICTIC DISCOURSE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "The transformation of focal things and practices into devices by technology",
+      "name": "DEVICE PARADIGM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1598"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gene Logsdon authored the book At Nature's Pace, which exemplifies deictic discourse on farming.",
+      "source": "GENE LOGSDON",
+      "target": "DEICTIC DISCOURSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Wendell Berry is noted as a master of deictic discourse on farming.",
+      "source": "WENDELL BERRY",
+      "target": "DEICTIC DISCOURSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Borgmann conceptualizes the device paradigm and analyzes farming as a focal practice.",
+      "source": "BORGMANN",
+      "target": "DEVICE PARADIGM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1598"
+    },
+    {
+      "description": "Farming is framed by authors like Gene Logsdon and Wendell Berry as a focal practice and form of deictic discourse.",
+      "source": "FARMING",
+      "target": "DEICTIC DISCOURSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1598"
+    }
+  ]
+}

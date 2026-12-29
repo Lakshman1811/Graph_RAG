@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE/PESTCENTRICCONCEPT",
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "name": "ORGANIC BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "name": "NUCLEUS COLONIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "name": "BIOLOGICAL CONTROL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "name": "CULTURAL MANAGEMENT PRACTICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3671"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ORGANIC BEEKEEPERS",
+      "target": "NUCLEUS COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "source": "NUCLEUS COLONIES",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "source": "BIOLOGICAL CONTROL",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3671"
+    },
+    {
+      "source": "CULTURAL MANAGEMENT PRACTICES",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3671"
+    }
+  ]
+}

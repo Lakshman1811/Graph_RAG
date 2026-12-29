@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "HONEYBEES",
+      "type": "CROP/LIVESTOCK insect production system with associated income, expenses, and labor requirements",
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "name": "PHEASANT",
+      "type": "LIVESTOCK raised as flight birds, including purchase, rearing, and sale details",
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "name": "RABBITS",
+      "type": "LIVESTOCK fryer production system involving does, bucks, litters, and feed management",
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "name": "SHEEP",
+      "type": "LIVESTOCK spring lamb production system, wool, and related agricultural inputs",
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "name": "FEEDER LAMB",
+      "type": "LIVESTOCK purchased and fattened for meat production",
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "name": "FEED",
+      "type": "TECHNOLOGY/RESOURCE agricultural input used for animal nutrition across various livestock categories",
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "name": "LABOR",
+      "type": "CONCEPT time spent managing various agricultural enterprises",
+      "source_chunk": "chunk_1924"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEYBEES",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "source": "PHEASANT",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "source": "RABBITS",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "source": "SHEEP",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1924"
+    },
+    {
+      "source": "FEEDER LAMB",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1924"
+    }
+  ]
+}

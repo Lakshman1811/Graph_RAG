@@ -1,0 +1,158 @@
+{
+  "entities": [
+    {
+      "name": "CACAO",
+      "type": "CROPINGANICAPPLICATIONSORCROPITEMSIMILARLYDESIGNATEDUSEFULFORESTABLISHINGAGRONOMYCONCEPTSE.G.CACAOANDTEAANDOTHERIMPORTANTPLANTPLANTATIONSORCROPSPRODUCINGBEANSANDVALUABLECOMMODITIESINVARIOUSREGIONS.G.TRINIDADANDDOMINICA.ORCSOURCEOFIMPORTANTBEANPRODUCTSTHATFACESVARIOUSDISEASETHREATSSUCHASWITCHBROOMANDDIEBACKANDBARKDISEASESASWELLASFUNGALPROBLEMS.CACAOISFREQUENTLYCULTIVATEDONESTATESANDPLANTATIONSUSINGSPECIALIZEDFERTILIZATIONMETHODSANDORGANICCOMPARATIVELYORGANICORCHEMICALMANURINGPRACTICESSUCHASFARMYARDMANURECOMPOSTANDNPKARTIFICIALFERTILIZERS.ITEXHIBITSSYMBOTICRELATIONSHIPSANDMYCORRHIZALINFECTIONSINITSROOTSYSTEMSWHEATHERENDOTROPHICORSPORADICASEXAMINEDBYRESEARCHERSSUCHASDR.RAYNERDURINGHISTORICALAGRONOMYTOURSANDINVESTIGATIONS.IMPORTANTCACAOREGIONSCATIONEDINCLUDEWESTINDIESGRENADAKONDESALLECEYLONINDIAANDKANDY.-USEDSIMPLYCACAOFORNORMALIZEDNAME",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Fungal disease affecting cacao leaders on low-lying areas caused by poor drainage",
+      "name": "DIE-BACK",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Fungal disease affecting cacao pods",
+      "name": "POD DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Fungal disease affecting cacao bark",
+      "name": "BARK DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "New fungous pest that appeared in Surinam and later became a serious problem in the West Indies",
+      "name": "WITCH BROOM DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Organic fertilizer used on cacao plantations to achieve heavy yields of high-quality beans",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Concept of relying strictly on artificial chemical fertilizers containing nitrogen, phosphorus, and potassium",
+      "name": "NPK MENTALITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Synthetic or artificial fertilizers measured in pounds per acre",
+      "name": "ARTIFICIAL MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Freshly prepared organic material used to fertilize cacao trees",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Livestock kept on the Kondesalle estate for producing farmyard manure",
+      "name": "PIGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Livestock kept on the Kondesalle estate for producing farmyard manure",
+      "name": "HISSAR CATTLE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Scientist who examined surface roots of cacao from Kondesalle",
+      "name": "DR. RAYNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Type of fungal infection found in the surface roots of cacao trees manured with farmyard manure",
+      "name": "MYCORRHIZAL INFECTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Owner of a small plantation in Grenada known for heavy yields of high-quality cacao beans",
+      "name": "REV. G. W. BRANCH",
+      "type": "PERSON",
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Cacao estate near Kandy, Ceylon, known for producing fine cacao beans and healthy trees without diseases",
+      "name": "KONDESALLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3317"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Poor drainage causes die-back of the leaders in low-lying areas on cacao",
+      "source": "DIE-BACK",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Witch broom disease is a fungous pest affecting cacao in the West Indies and Surinam",
+      "source": "WITCH BROOM DISEASE",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Rev. G. W. Branch owned a small plantation in Grenada where cacao trees were manured with farmyard manure",
+      "source": "REV. G. W. BRANCH",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Farmyard manure was applied to cacao trees, resulting in heavy yields of high-quality beans",
+      "source": "FARMYARD MANURE",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Pigs and Hissar cattle were kept for producing the farmyard manure applied to the cacao trees at Kondesalle",
+      "source": "PIGS",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Hissar cattle were kept for producing the farmyard manure applied to the cacao trees at Kondesalle",
+      "source": "HISSAR CATTLE",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Dr. Rayner examined the surface roots of cacao sent from Kondesalle",
+      "source": "DR. RAYNER",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Cacao roots from Kondesalle manured with farmyard manure showed sporadic mycorrhizal infection",
+      "source": "MYCORRHIZAL INFECTION",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    },
+    {
+      "description": "Kondesalle estate produced fine cacao beans using farmyard manure",
+      "source": "KONDESALLE",
+      "target": "CACAO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3317"
+    }
+  ]
+}

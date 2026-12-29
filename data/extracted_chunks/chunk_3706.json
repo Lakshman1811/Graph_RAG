@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROPINSECTICIDEANIMALANIMALANDCROPETCUBIQUITOUSINSECTICIDECROPORGANIZATIONCONCEPTETCNOEQUIVALENTFOUNDJUSTBEEANDAPIARYNOTSURELETMEUSEANIMALORCROPJUSTUSECROPISFINEORCONCEPTBEEORANIMALISTOPWELLLETMEUSECROPORJUSTBEEANIMALLIKEORGANISMANIMALBEESPLEASEUSEANIMALORBEEJUSTBEEFORTHECROPINSECTICIDEANDGENERALHONEYBEEORJUSTBEEJUSTBEEISGOODUSEBEEASECOSYSTEMLIVESTOCKCROPEQUIVALENTORBEE",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Honey bee insect livestock utilized in beekeeping.",
+      "name": "BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Destructive parasitic mite affecting honey bees.",
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Traditional treatment used for introducing antibiotics into the hive.",
+      "name": "GREASE PATTIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Bacterial disease affecting bee larvae, treated historically with antibiotics.",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Internal parasitic mite of honey bees.",
+      "name": "TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Chemical substances used inside the beehive for treatments.",
+      "name": "CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Alternative chemical treatments considered milder than hard chemicals.",
+      "name": "SOFT CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Location in Vermont where Varroa destructor first appeared in the early 1990s.",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3706"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa destructor attacks and damages honey bee colonies.",
+      "source": "VARROA DESTRUCTOR",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Grease patties have been traditionally used to introduce antibiotics for American foulbrood.",
+      "source": "GREASE PATTIES",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Grease patties are applied to beehives to potentially help bees weather varroa infestations.",
+      "source": "GREASE PATTIES",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Chemicals and soft chemicals are utilized inside the beehive as treatments for pests and diseases.",
+      "source": "CHEMICALS",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3706"
+    },
+    {
+      "description": "Varroa destructor first appeared in Vermont in the early 1990s.",
+      "source": "VARROA DESTRUCTOR",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3706"
+    }
+  ]
+}

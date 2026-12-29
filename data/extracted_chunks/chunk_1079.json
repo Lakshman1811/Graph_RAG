@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "name": "BARKER",
+      "type": "PERSON\", \"description\": \"The initiator of the gardening project who built gardens, provided start-up kits, and inspired widespread community gardening efforts",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "SEEDS",
+      "type": "CROP\", \"description\": \"Part of the start-up kit provided to gardeners to help them begin growing plants",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "MANURE",
+      "type": "CHEMICAL\", \"description\": \"Organic fertilizer included in the start-up kit provided to gardeners\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "COMPOSTERS",
+      "type": "TECHNOLOGY\", \"description\": \"Equipment provided in the start-up kit to aid in organic waste management and gardening\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "FLINT URBAN GARDENING AND LAND USE CORPORATION",
+      "type": "ORGANIZATION\", \"description\": \"An organization in Flint, Michigan, that adapted Barker's model to transform abandoned yards into block gardens\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "RICHARD DOSS",
+      "type": "PERSON\", \"description\": \"A student at Evergreen College who created a successful offshoot gardening effort in Olympia, Washington\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "EVERGREEN COLLEGE",
+      "type": "ORGANIZATION\", \"description\": \"The educational institution where Richard Doss was a student\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "MULTIPLE SCLEROSIS SOCIETY",
+      "type": "ORGANIZATION\", \"description\": \"A local senior citizen and health organization suggested as a point of contact for community projects\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "SMITHSONIAN",
+      "type": "ORGANIZATION\", \"description\": \"A magazine that covered Barker's gardening work and helped spread awareness\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "FLINT, MICHIGAN",
+      "type": "LOCATION\", \"description\": \"A city featuring a project by the Flint Urban Gardening and Land Use Corporation\"",
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "name": "OLYMPIA, WASHINGTON",
+      "type": "LOCATION\", \"description\": \"A city where Richard Doss established a successful offshoot gardening effort\"",
+      "source_chunk": "chunk_1079"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BARKER",
+      "target": "SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "source": "BARKER",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "source": "BARKER",
+      "target": "COMPOSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "source": "FLINT URBAN GARDENING AND LAND USE CORPORATION",
+      "target": "FLINT, MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "source": "RICHARD DOSS",
+      "target": "OLYMPIA, WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "source": "RICHARD DOSS",
+      "target": "EVERGREEN COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1079"
+    },
+    {
+      "source": "SMITHSONIAN",
+      "target": "BARKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1079"
+    }
+  ]
+}

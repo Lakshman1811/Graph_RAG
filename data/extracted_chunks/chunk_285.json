@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "name": "DRAFT ANIMALS",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Original farm machinery used before modern motorized equipment",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Modern motorized farm equipment that replaced draft animals for many tasks",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Modern harvesting and farm equipment used alongside tractors",
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "An agrarian society known for successful farming using draft animals",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Horses specifically bred and used for heavy pulling and farm labor",
+      "name": "DRAFT HORSES",
+      "type": "CROP",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "An approach to farming that encompasses multiple successful models and practices",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "An experienced person skilled in driving and working with draft animals",
+      "name": "TEAMSTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "An experienced handler of oxen",
+      "name": "DROVER",
+      "type": "PERSON",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "A crop planted in rows that requires careful cultivation and plowing",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "name": "HORSE-DRAWN EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "name": "OXEN",
+      "type": "CROP",
+      "source_chunk": "chunk_285"
+    },
+    {
+      "name": "SMALL FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_285"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Amish society utilizes draft animals as part of their successful agrarian model",
+      "source": "AMISH",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Draft horses are a specific type of draft animal used for farm work",
+      "source": "DRAFT HORSES",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Farmers have largely replaced draft animals with tractors and combines for farm work",
+      "source": "TRACTOR",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Combines replaced draft animals alongside tractors in modern farming",
+      "source": "COMBINE",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Teamsters provide guidance and instruction on how to use draft animals",
+      "source": "TEAMSTER",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Drovers or oxen handlers help select and manage draft animals like oxen",
+      "source": "DROVER",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "description": "Draft animals are used to plow and cultivate fields containing rows of corn",
+      "source": "DRAFT ANIMALS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "source": "HORSE-DRAWN EQUIPMENT",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "source": "OXEN",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    },
+    {
+      "source": "DRAFT ANIMALS",
+      "target": "SMALL FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_285"
+    }
+  ]
+}

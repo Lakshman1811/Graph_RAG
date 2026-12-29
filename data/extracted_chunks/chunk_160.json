@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Livestock mentioned as an example of animals that can be raised on a farm",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Vegetable mentioned as an example of a crop that can be raised on a farm",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Essential agricultural resource discussed as part of whole-farm planning",
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Essential agricultural resource discussed as part of whole-farm planning",
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Essential agricultural resource discussed as part of whole-farm planning",
+      "name": "CLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Publisher of books, associated with Deborah Burns and Marie Salter",
+      "name": "STOREY BOOKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Magazine for small farm owners that requested and inspired the book",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Editor at Small Farm Today who helped the author create and complete the book",
+      "name": "PAUL BERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Wife of the author who supported the book writing process",
+      "name": "JOANNE",
+      "type": "PERSON",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Individual mentioned in acknowledgments for her work at Storey Books",
+      "name": "DEBORAH BURNS",
+      "type": "PERSON",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Individual mentioned in acknowledgments for her work at Storey Books",
+      "name": "MARIE SALTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Livestock mentioned in the context of experiencing a morning birth on the farm",
+      "name": "EWE",
+      "type": "CROP",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Agricultural crop mentioned as having an open-pollinated strain",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Agricultural equipment used for planting crops, which can experience mechanical failures",
+      "name": "PLANTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "name": "WHOLE-FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_160"
+    },
+    {
+      "name": "AGRIPRENEUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_160"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Deborah Burns is associated with Storey Books",
+      "source": "DEBORAH BURNS",
+      "target": "STOREY BOOKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Marie Salter is associated with Storey Books",
+      "source": "MARIE SALTER",
+      "target": "STOREY BOOKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_160"
+    },
+    {
+      "description": "Paul Berg works as an editor at Small Farm Today magazine",
+      "source": "PAUL BERG",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_160"
+    },
+    {
+      "source": "WHOLE-FARM PLANNING",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_160"
+    },
+    {
+      "source": "WHOLE-FARM PLANNING",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_160"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_170"
+    },
+    {
+      "name": "FARM PLANNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_170"
+    },
+    {
+      "name": "CONVENTIONAL FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_170"
+    },
+    {
+      "name": "AGRIPRENEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_170"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_170"
+    },
+    {
+      "name": "SHIITAKE MUSHROOM",
+      "type": "CROP",
+      "source_chunk": "chunk_170"
+    },
+    {
+      "name": "MONOCULTURE FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_170"
+    },
+    {
+      "name": "DIVERSIFIED FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_170"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRIPRENEUR",
+      "target": "AGRIPRENEURSHIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_170"
+    },
+    {
+      "source": "AGRIPRENEUR",
+      "target": "CONVENTIONAL FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_170"
+    },
+    {
+      "source": "AGRIPRENEURSHIP",
+      "target": "FARM PLANNING",
+      "weight": 1.0,
+      "source_chunk": "chunk_170"
+    },
+    {
+      "source": "AGRIPRENEURSHIP",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_170"
+    },
+    {
+      "source": "SHIITAKE MUSHROOM",
+      "target": "DIVERSIFIED FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_170"
+    }
+  ]
+}

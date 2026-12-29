@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Insects responsible for honey production and colony activities discussed in the text",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "The structure housing the bee colony",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "Additional hive body added to accommodate a heavy hive and increased honey storage",
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "The internal section of the hive where eggs, larvae, and pupae are raised",
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "The female bee responsible for laying eggs in the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "Protein source collected by bees and observed during hive inspections",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2894"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees reside and perform activities inside the hive",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "An exceptionally heavy hive suggests the need to add a super",
+      "source": "HIVE",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "The brood nest is located inside the hive and expands as the colony grows",
+      "source": "BROOD NEST",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "The queen lays eggs within the brood nest inside the hive",
+      "source": "QUEEN",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2894"
+    },
+    {
+      "description": "Pollen is gathered by bees and stored within the hive structure",
+      "source": "POLLEN",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2894"
+    }
+  ]
+}

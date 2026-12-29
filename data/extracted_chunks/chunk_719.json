@@ -1,0 +1,202 @@
+{
+  "entities": [
+    {
+      "name": "CHICKENS IN THE CITY",
+      "type": "ORGANIZATION or PUBLICATION AUTHORCORP or DOCUMENT SOURCE AUTHORCORP or similar, but ORGANIZATION fits best for a group/source context. Let us use ORGANIZATION for groups/sources or PUBLICATION. We will use ORGANIZATION for publishers/authors like Chickens In The City and GRAIN based on context 'sources'. Wait, GRAIN is an organization. Let us use ORGANIZATION for Chickens In The City, GRAIN, Consumer Reports, Goat Justice League, Sustainable Food Denver, AskDrSears.com, TreeHugger, Living the Country Life. Let us keep types standard: ORGANIZATION, PERSON, LOCATION, DISEASE, CROP/LIVESTOCK (LIVESTOCK can be CROP or ANIMAL). Let us use ANIMAL/LIVESTOCK if possible or general CONCEPT or LIVESTOCK type. Let us use standard types like ORGANIZATION, PERSON, LOCATION, DISEASE, LIVESTOCK, CONCEPT, PUBLICATION. Wait, instructions suggest: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. We can map livestock to CROP or CONCEPT or LIVESTOCK. Let us use CROP/LIVESTOCK or just CONCEPT or LIVESTOCK if permitted, but the instruction says 'CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE'. Let us use CROP for plants/animals generally grouped as agriculture items, or CONCEPT. Let us use CONCEPT for general agricultural practices/animals if needed, or CROP. Wait, chickens and goats are livestock. Let us categorize them as CROP or CONCEPT. Let us use CROP for agricultural commodities like poultry, eggs, goats, milk, or CONCEPT. Let us stick to the suggested types or use appropriate ones. Let us use CROP for CHICKENS, GOATS, EGGS, GOAT'S MILK, BIRD FLU, SALMONELLA as DISEASE, etc.",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Publication or source document advocating for backyard chickens in Salem",
+      "name": "CHICKENS IN THE CITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "City in Oregon discussed in the context of backyard chickens",
+      "name": "SALEM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Organization that authored the report on poultry industry and bird flu",
+      "name": "GENETIC RESOURCES ACTION INTERNATIONAL (GRAIN)",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Disease outbreak crisis involving the poultry industry",
+      "name": "BIRD FLU",
+      "type": "DISEASE",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Health blog publication discussing egg safety and home-grown eggs",
+      "name": "CONSUMER REPORTS HEALTH BLOG",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Foodborne illness associated with eggs",
+      "name": "SALMONELLA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Council President involved in legislation regarding miniature goats in Seattle",
+      "name": "RICHARD CONLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "City government and location where homeowners may keep miniature goats as pets",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Author and journalist reporting on Seattle homeowners keeping miniature goats",
+      "name": "ANGELA GALLOWAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Activist organization advocating for legalizing and keeping urban goats",
+      "name": "GOAT JUSTICE LEAGUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Author and reporter covering Seattle giving pet status to miniature goats",
+      "name": "SHARON PIAN CHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Organization promoting sustainable food and health benefits",
+      "name": "SUSTAINABLE FOOD DENVER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Online resource providing health information and discussing goat's milk for infants and toddlers",
+      "name": "ASKDRSEARS.COM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Author writing about renting goats to clear brush",
+      "name": "MICHAEL GRAHAM RICHARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Media outlet and website covering travel and nature topics",
+      "name": "TREEHUGGER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Publication and program source covering country life and livestock",
+      "name": "LIVING THE COUNTRY LIFE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Poultry raised in urban or backyard settings for eggs",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Miniature goats kept as pets or for brush clearing in urban environments",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "Milk produced by goats used for feeding infants and toddlers",
+      "name": "GOAT'S MILK",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_719"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "CHICKENS IN THE CITY published a case report regarding backyard chickens in SALEM",
+      "source": "CHICKENS IN THE CITY",
+      "target": "SALEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "GENETIC RESOURCES ACTION INTERNATIONAL (GRAIN) authored a report on BIRD FLU and the poultry industry",
+      "source": "GENETIC RESOURCES ACTION INTERNATIONAL (GRAIN)",
+      "target": "BIRD FLU",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "CONSUMER REPORTS HEALTH BLOG discussed egg safety and protection against SALMONELLA",
+      "source": "CONSUMER REPORTS HEALTH BLOG",
+      "target": "SALMONELLA",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "RICHARD CONLIN was involved in legislation and newsletters concerning goats in SEATTLE",
+      "source": "RICHARD CONLIN",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "ANGELA GALLOWAY reported on SEATTLE homeowners keeping miniature goats as pets",
+      "source": "ANGELA GALLOWAY",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "GOAT JUSTICE LEAGUE provides strategies and classes for legalizing and keeping GOATS in urban areas",
+      "source": "GOAT JUSTICE LEAGUE",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "SHARON PIAN CHAN reported on SEATTLE giving pet status to miniature goats",
+      "source": "SHARON PIAN CHAN",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "ASKDRSEARS.COM provides guidance on feeding infants and toddlers GOAT'S MILK",
+      "source": "ASKDRSEARS.COM",
+      "target": "GOAT'S MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "MICHAEL GRAHAM RICHARD wrote an article published on TREEHUGGER about using GOATS to clear brush",
+      "source": "MICHAEL GRAHAM RICHARD",
+      "target": "TREEHUGGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "TREEHUGGER published an article featuring GOATS clearing brush",
+      "source": "TREEHUGGER",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    },
+    {
+      "description": "LIVING THE COUNTRY LIFE features programs and information regarding livestock such as GOATS",
+      "source": "LIVING THE COUNTRY LIFE",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_719"
+    }
+  ]
+}

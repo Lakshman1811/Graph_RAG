@@ -1,0 +1,124 @@
+{
+  "chunk_id": "chunk_1177",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "ONIONS",
+      "type": "CROP",
+      "description": "Crops successfully grown by a farmer despite local skepticism.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "BURLINGTON, VERMONT",
+      "type": "LOCATION",
+      "description": "City limits where the Intervale agricultural haven is located.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "THE INTERVALE",
+      "type": "LOCATION",
+      "description": "An agricultural haven within Burlington, Vermont, featuring diverse farming activities, composting, and conservation.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "TIM BEATLEY",
+      "type": "PERSON",
+      "description": "Author of the text about The Intervale.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "INTERVALE CENTER",
+      "type": "ORGANIZATION",
+      "description": "Nonprofit organization that owns and manages the Intervale grounds.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "WINOOSKI RIVER",
+      "type": "LOCATION",
+      "description": "River along whose floodplain the Intervale is located.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "MISSISQUOI ABENAKI",
+      "type": "ORGANIZATION",
+      "description": "Indigenous people with a long history of agriculture dating back five thousand years in the area.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "ETHAN ALLEN",
+      "type": "PERSON",
+      "description": "Historical figure associated with the original farmstead located at the Intervale.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "INTERVALE COMMUNITY FARM",
+      "type": "ORGANIZATION",
+      "description": "Vermont's first CSA and one of its largest, located within the Intervale.",
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "name": "FLOWERS",
+      "type": "CROP",
+      "description": "Crops that shareholders can pick out in the fields each week at the Intervale Community Farm.",
+      "source_chunk": "chunk_1177"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TIM BEATLEY",
+      "target": "THE INTERVALE",
+      "description": "Tim Beatley wrote about the Intervale in his text.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "source": "INTERVALE CENTER",
+      "target": "THE INTERVALE",
+      "description": "The Intervale Center owns and manages the Intervale grounds.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "source": "THE INTERVALE",
+      "target": "BURLINGTON, VERMONT",
+      "description": "The Intervale is located within the city limits of Burlington, Vermont.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "source": "THE INTERVALE",
+      "target": "WINOOSKI RIVER",
+      "description": "The Intervale is located along the floodplain and banks of the Winooski River.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "source": "MISSISQUOI ABENAKI",
+      "target": "THE INTERVALE",
+      "description": "The Missisquoi Abenaki have a long history of agriculture dating back thousands of years in the area now known as the Intervale.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "source": "ETHAN ALLEN",
+      "target": "THE INTERVALE",
+      "description": "Ethan Allen is associated with the original heritage farmstead located at the Intervale.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "source": "INTERVALE COMMUNITY FARM",
+      "target": "THE INTERVALE",
+      "description": "Intervale Community Farm operates as one of the larger farms located within the Intervale.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    },
+    {
+      "source": "INTERVALE COMMUNITY FARM",
+      "target": "FLOWERS",
+      "description": "Intervale Community Farm allows shareholders to venture out to the fields to pick flowers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1177"
+    }
+  ]
+}

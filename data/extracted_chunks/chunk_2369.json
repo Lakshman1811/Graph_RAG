@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept by beekeepers for honey production and pollination, targeted by varroa mites",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "Parasitic mites that attack honey bees and reproduce in brood cells",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "An off-label pesticide used by beekeepers to kill mites",
+      "name": "AMITRAZ",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "Alternative name for the pesticide amitraz",
+      "name": "TAKTIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "An older chemical used previously to control mites in hives",
+      "name": "COUMAPHOS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "Another chemical used in beekeeping for pest control",
+      "name": "FLUVALINATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "United States Environmental Protection Agency, responsible for approving miticides",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "An entomologist mentioned regarding the habitat and lifestyle of mites",
+      "name": "DENIS ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "A holistic approach combining different pest control materials to prevent resistance",
+      "name": "INTEGRATED PEST MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2369"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers use amitraz off-label to kill mites on bees",
+      "source": "AMITRAZ",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "Amitraz is also known by the trade name Taktic",
+      "source": "AMITRAZ",
+      "target": "TAKTIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "Varroa mites infest and parasitize honey bees",
+      "source": "VARROA MITE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2369"
+    },
+    {
+      "description": "The EPA is responsible for the lengthy approval process for new miticides",
+      "source": "EPA",
+      "target": "AMITRAZ",
+      "weight": 1.0,
+      "source_chunk": "chunk_2369"
+    }
+  ]
+}

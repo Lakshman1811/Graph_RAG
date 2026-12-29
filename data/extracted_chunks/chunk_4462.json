@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "description": "Author of 'The Farmer and the Rest of Us' who noted statistics about American farms in 1945.",
+      "name": "ARTHUR MOORE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "United States of America, referenced in the context of farm numbers and agricultural history.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Modern agricultural ideas focusing on sustainability, derived partly from the 1940s and 1950s.",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Historical geographer who notes the critical importance of relative location on farm characteristics.",
+      "name": "PAUL B. FREDERIC",
+      "type": "PERSON",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Editor of 'Farming in the Midwest 1840-1900'.",
+      "name": "JAMES WHITAKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Livestock raised in the traditional manner in the western ranges.",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Agricultural equipment company that developed the first steel plows.",
+      "name": "JOHN DEERE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Early agricultural tool developed by John Deere.",
+      "name": "STEEL PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Machinery that eventually replaced horses on farms as the main source of power.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Draft animal used on early farms before being replaced by tractors.",
+      "name": "HORSE",
+      "type": "CROP",
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Modern agricultural harvesting machine mentioned as an evolution from early reapers, binders, and corn pickers.",
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4462"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Arthur Moore wrote 'The Farmer and the Rest of Us' discussing farm numbers in the United States.",
+      "source": "ARTHUR MOORE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "John Deere developed the first steel plows used in agriculture.",
+      "source": "JOHN DEERE",
+      "target": "STEEL PLOW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4462"
+    },
+    {
+      "description": "Tractors eventually replaced horses on farms.",
+      "source": "TRACTOR",
+      "target": "HORSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4462"
+    }
+  ]
+}

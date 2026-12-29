@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Insects that interact with hives and are preyed upon by mice and skunks",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Rodents that enter beehives, disrupt colonies, and are defended against using metal guards",
+      "name": "MICE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Resinous mixture used by bees to seal unwanted objects like dead mice",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Protective device made of metal used to keep mice out of beehives",
+      "name": "MOUSE GUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Mammals that prey on adult bees at the hive entrance and act as serious pests",
+      "name": "SKUNKS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Large mammals that consume honey and brood, presenting a major problem for beekeepers in bear country",
+      "name": "BEARS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Protective fencing or netting placed on the ground to deter skunks with uncomfortable footing",
+      "name": "POULTRY NETTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_136"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mice enter or attempt to enter beehives, causing disruptions and forcing bees to defend themselves or seal them with propolis",
+      "source": "MICE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "A metal mouse guard is recommended as the best defense against mice to protect beehives",
+      "source": "MOUSE GUARD",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Skunks prey upon adult bees by catching them alive at the hive entrance",
+      "source": "SKUNKS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Poultry netting or fencing is used as a defense on the ground to provide skunks with uncomfortable footing",
+      "source": "POULTRY NETTING",
+      "target": "SKUNKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_136"
+    },
+    {
+      "description": "Bears consume the honey and brood inside beehives, creating major problems for beekeepers",
+      "source": "BEARS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_136"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "ESSENTIAL OIL",
+      "type": "CHEMICAL / TECHNOLOGYURAL PRODUCTOOF PLANT ORIGIN USED FOR ITS ANTIMICROBIAL PROPERTIES AND PEST MANAGEMENT IN AGRICULTURE AND APICULTURE",
+      "source_chunk": "chunk_3862"
+    },
+    {
+      "name": "CITRAL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3862"
+    },
+    {
+      "name": "LEMONGRASS OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3862"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "ORGANISM / LIVESTOCK",
+      "source_chunk": "chunk_3862"
+    },
+    {
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE / PEST",
+      "source_chunk": "chunk_3862"
+    },
+    {
+      "name": "NASSAOFF PHEROMONE",
+      "type": "CHEMICAL / BIOLOGICAL MARKER",
+      "source_chunk": "chunk_3862"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LEMONGRASS OIL",
+      "target": "CITRAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3862"
+    },
+    {
+      "source": "CITRAL",
+      "target": "NASSAOFF PHEROMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3862"
+    },
+    {
+      "source": "NASSAOFF PHEROMONE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3862"
+    }
+  ]
+}

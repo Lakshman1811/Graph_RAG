@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "The queen bee responsible for laying eggs and sustaining the colony's population",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "The developing offspring of the bees, including larvae and pupae",
+      "name": "BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "Sugar water or similar solution provided to bees as a food source",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "A container used to provide feed or syrup to the bee colony",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "The structure housing the bee colony",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "Protective headgear worn by beekeepers during inspections",
+      "name": "VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_082"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees consume syrup from the feeder as a source of nourishment",
+      "source": "FEEDER",
+      "target": "SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "The supply of food from the feeder directly influences and supports brood development and rearing",
+      "source": "FEEDER",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "Beekeepers use the veil as a protective technology while managing the hive",
+      "source": "VEIL",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_082"
+    },
+    {
+      "description": "The queen lays eggs within the hive to maintain the brood nest",
+      "source": "QUEEN",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_082"
+    }
+  ]
+}

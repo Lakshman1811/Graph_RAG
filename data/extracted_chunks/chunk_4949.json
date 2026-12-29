@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "A forage legume crop mentioned for comparison with continuously grazed pasture and wheat",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "An arable cereal crop compared with pasture production",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "A region in France where rationally managed pastures produce high yields",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "A region with specific agricultural practices and climate compared in the text",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "An agricultural management system involving livestock grazing",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "An agricultural research station in Germany",
+      "name": "GRASSLAND RESEARCH STATION AT CLEVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "Director of the North Rhine-Westphalia Grassland Research Station at Cleves",
+      "name": "DR. SCHÜTZHOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "An arable root crop evaluated by Dr. Schützhold",
+      "name": "BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "A unit of measurement used by Dr. Schützhold to calculate agricultural yields",
+      "name": "CEREAL UNIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "Grazing method resulting in lower cereal units compared to semi-rational grazing",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "Grazing method resulting in higher cereal units than continuous grazing",
+      "name": "SEMI-RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4949"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dr. Schützhold serves as the Director of the Grassland Research Station at Cleves",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "GRASSLAND RESEARCH STATION AT CLEVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "Dr. Schützhold calculated the cereal units and yields for wheat",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "Dr. Schützhold calculated the cereal units and yields for beet",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "Continuous grazing yields are measured in cereal units based on research data",
+      "source": "CONTINUOUS GRAZING",
+      "target": "CEREAL UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4949"
+    },
+    {
+      "description": "Semi-rational grazing yields are measured in cereal units based on research data",
+      "source": "SEMI-RATIONAL GRAZING",
+      "target": "CEREAL UNIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4949"
+    }
+  ]
+}

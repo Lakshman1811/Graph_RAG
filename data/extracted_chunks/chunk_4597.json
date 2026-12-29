@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Venues where agricultural products and crops are sold directly to consumers",
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "Retail locations where various food products including produce and meat are sold",
+      "name": "GROCERY STORES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "Small outdoor retail locations near roads for selling farm products",
+      "name": "ROADSIDE STANDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "A specific heirloom variety of stuffing tomato sold at a premium price",
+      "name": "RED CUP",
+      "type": "CROP",
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "Domestic fowl raised on farms that can consume leftover produce",
+      "name": "CHICKENS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "Farm animals that can consume leftover produce at the end of the day",
+      "name": "HOGS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "Community Supported Agriculture, a model of farm product distribution and subscription",
+      "name": "GARDEN CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "A method of promoting farm products and helping customers find the farm",
+      "name": "ADVERTISING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4597"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Red Cup is an heirloom stuffing tomato variety that was sold to a small deli at a premium price",
+      "source": "RED CUP",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "Chickens are fed extra produce at the end of the day on the farm",
+      "source": "CHICKENS",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4597"
+    },
+    {
+      "description": "Advertising is used as a necessary tool to help customers find the farm and gather clientele",
+      "source": "ADVERTISING",
+      "target": "GARDEN CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4597"
+    }
+  ]
+}

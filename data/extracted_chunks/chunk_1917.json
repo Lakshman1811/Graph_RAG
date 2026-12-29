@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Earthworms sold for bait, farm fields, and compost kits",
+      "name": "VERMICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1917"
+    },
+    {
+      "description": "Insects including bees and butterflies raised for pollination, honey, wax, and events",
+      "name": "BEES AND BUTTERFLIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1917"
+    },
+    {
+      "description": "Canines raised for pets, breeding, livestock guarding, herding, and hunting",
+      "name": "DOGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1917"
+    },
+    {
+      "description": "Horses, donkeys, and mules used for riding, drafting, and livestock guarding",
+      "name": "EQUINES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1917"
+    },
+    {
+      "description": "Agricultural plants grown for livestock feed, soil health, and farm integration",
+      "name": "PASTURE, HAY, AND COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1917"
+    },
+    {
+      "description": "Staple crops like field corn, wheat, and soybeans, often requiring value-addition",
+      "name": "TRADITIONAL GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_1917"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Vermiculture involves selling worms and compost kits for city dwellers and farm fields",
+      "source": "VERMICULTURE",
+      "target": "PASTURE, HAY, AND COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1917"
+    },
+    {
+      "description": "Bees are rented for pollinating crops and producing value-added products",
+      "source": "BEES AND BUTTERFLIES",
+      "target": "PASTURE, HAY, AND COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1917"
+    },
+    {
+      "description": "Donkeys and dogs are used as livestock guardians on farms",
+      "source": "DOGS",
+      "target": "EQUINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1917"
+    }
+  ]
+}

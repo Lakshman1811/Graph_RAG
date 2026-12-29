@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Project designer or contributor who emphasized utilizing the natural layout of the land",
+      "name": "ROSENBERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Large community garden featuring more than three hundred plots and cohousing options",
+      "name": "TROY GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Organization that manages community gardens, promotes organic methods, and runs children's programs",
+      "name": "COMMUNITY GROUNDWORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Education director at Community GroundWorks discussing children's engagement with food",
+      "name": "NATHAN LARSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Garden area occupying about 10 plots where children learn to plant, taste, and cook food",
+      "name": "KIDS' GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Technology used in the children curriculum to promote energy conservation during cooking",
+      "name": "SOLAR OVEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Technology used by kids in the curriculum for food preparation",
+      "name": "HAND-CRANKED BLENDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Gardening methods encouraged by Community GroundWorks",
+      "name": "ORGANIC GARDENING METHODS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Fertilizers permitted in the separate tilled section of Troy Gardens",
+      "name": "SYNTHETIC FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3931"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Community GroundWorks manages and supports the operations at Troy Gardens",
+      "source": "COMMUNITY GROUNDWORKS",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Nathan Larson serves as the education director for Community GroundWorks",
+      "source": "NATHAN LARSON",
+      "target": "COMMUNITY GROUNDWORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Community GroundWorks operates the Kids' Garden within the community garden space",
+      "source": "COMMUNITY GROUNDWORKS",
+      "target": "KIDS' GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Children utilize the solar oven during cooking and educational activities",
+      "source": "SOLAR OVEN",
+      "target": "KIDS' GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3931"
+    },
+    {
+      "description": "Community GroundWorks encourages organic gardening methods among its gardeners",
+      "source": "COMMUNITY GROUNDWORKS",
+      "target": "ORGANIC GARDENING METHODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3931"
+    }
+  ]
+}

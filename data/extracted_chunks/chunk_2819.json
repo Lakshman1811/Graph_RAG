@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/LIVESTOCK insect keeping context or ORGANISM context, or simply ORGANISM or ANIMAL. Let's use ANIMAL or INSECT. The prompt mentions CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE, etc. Let's use ORGANISM or LIVESTOCK/ANIMAL. Let's use ANIMAL or LIVESTOCK or CROP-equivalent category like ORGANISM. Let's use LIVESTOCK for bees as livestock animals, or ANIMAL. Let's use ANIMAL or INSECT. Let's use ANIMAL for bee.",
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "Honeybee venom containing particles and proteins that can cause allergic reactions and intolerance in humans",
+      "name": "VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "The defensive organ of a honeybee consisting of barbs, lancets, and attached venom delivery anatomy",
+      "name": "STINGER",
+      "type": "TECHNOLOGY/ANATOMY",
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "Chemical scent released by a stinging bee that stimulates other bees to attack and sting",
+      "name": "ALARM ODOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "Substance used by beekeepers to mask alarm odors and calm bees during stings",
+      "name": "SMOKE",
+      "type": "CHEMICAL/TECHNOLOGY",
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "Tool used by beekeepers to scrape out stingers",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2819"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The bee possesses a stinger used for defense which causes its death upon stinging",
+      "source": "BEE",
+      "target": "STINGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "The stinger delivers venom into the wound during a sting incident",
+      "source": "STINGER",
+      "target": "VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "The stinging bee releases an alarm odor that stimulates other bees to attack",
+      "source": "BEE",
+      "target": "ALARM ODOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2819"
+    },
+    {
+      "description": "A puff of smoke is used to mask the alarm odor left by a stinging bee",
+      "source": "SMOKE",
+      "target": "ALARM ODOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2819"
+    }
+  ]
+}

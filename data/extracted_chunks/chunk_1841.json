@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "COVER CROP",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "WORMS",
+      "type": "ORGANISM”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "BACTERIA",
+      "type": "ORGANISM”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "SULFUR",
+      "type": "CHEMICAL”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "AZOTOBACTER",
+      "type": "ORGANISM”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "RHIZOBIUM",
+      "type": "ORGANISM”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "LEGUMINOUS PLANTS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "ACTINOMYCETE",
+      "type": "ORGANISM”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "FUNGI",
+      "type": "ORGANISM”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "MYCORRHIZA",
+      "type": "ORGANISM”, ",
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "name": "PLANT ROOTS",
+      "type": "PLANT PART",
+      "source_chunk": "chunk_1841"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COVER CROP",
+      "target": "WORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "source": "BACTERIA",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "source": "AZOTOBACTER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "source": "RHIZOBIUM",
+      "target": "LEGUMINOUS PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "source": "RHIZOBIUM",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "source": "ACTINOMYCETE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1841"
+    },
+    {
+      "source": "MYCORRHIZA",
+      "target": "PLANT ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1841"
+    }
+  ]
+}

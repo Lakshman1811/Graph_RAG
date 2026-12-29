@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "name": "HOOPHOUSE",
+      "type": "TECHNOLOGYING STRUCTURES USED FOR CROP PRODUCTION, ALSO KNOWN AS HIGH TUNNELS, COLD FRAMES, OR UNHEATED GREENHOUSES.",
+      "source_chunk": "chunk_3061"
+    },
+    {
+      "name": "DRIPPING SPRINGS GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3061"
+    },
+    {
+      "name": "ARKANSAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3061"
+    },
+    {
+      "name": "COLD-TOLERANT CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3061"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DRIPPING SPRINGS GARDEN",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3061"
+    },
+    {
+      "source": "DRIPPING SPRINGS GARDEN",
+      "target": "ARKANSAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3061"
+    },
+    {
+      "source": "HOOPHOUSE",
+      "target": "COLD-TOLERANT CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3061"
+    }
+  ]
+}

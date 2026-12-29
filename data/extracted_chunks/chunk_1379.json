@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "An entrepreneurial woman who founded the Local Food Hub to connect farmers with local institutions.",
+      "name": "KATE COLLIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "A community-supported nonprofit founded by Kate Collier that collects and delivers farmer produce to local institutions.",
+      "name": "LOCAL FOOD HUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "A nonprofit founded in 1995 centered in Asheville, helping local farms thrive and linking farmers to markets.",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "A city in western North Carolina and the center for the Appalachian Sustainable Agriculture Project.",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "A state in the United States where the Appalachian Sustainable Agriculture Project operates and transforms agriculture.",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "Researcher who contributed to the work of the Appalachian Sustainable Agriculture Project.",
+      "name": "ROBIN PROEBSTING",
+      "type": "PERSON",
+      "source_chunk": "chunk_1379"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kate Collier founded the Local Food Hub to streamline produce delivery and connect farmers with institutions.",
+      "source": "KATE COLLIER",
+      "target": "LOCAL FOOD HUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "ASAP is centered in Asheville, transforming the agriculture of western North Carolina.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "The Appalachian Sustainable Agriculture Project operates in North Carolina to transform the agricultural region.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1379"
+    },
+    {
+      "description": "Robin Proebsting conducted research with the Appalachian Sustainable Agriculture Project.",
+      "source": "ROBIN PROEBSTING",
+      "target": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1379"
+    }
+  ]
+}

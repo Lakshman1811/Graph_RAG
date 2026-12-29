@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "EARTHWORMS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "PONDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "FRESHWATER SHRIMP",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "CRAYFISH",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "CATFISH",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "WINTER RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "name": "GREEN MANURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4554"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "EARTHWORMS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "SOIL",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "COVER CROPS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "PONDS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "FRESHWATER SHRIMP",
+      "target": "PONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "CRAYFISH",
+      "target": "PONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "CATFISH",
+      "target": "PONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "WINTER RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "HAIRY VETCH",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    },
+    {
+      "source": "COVER CROPS",
+      "target": "GREEN MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4554"
+    }
+  ]
+}

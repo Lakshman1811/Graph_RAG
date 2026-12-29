@@ -1,0 +1,166 @@
+{
+  "entities": [
+    {
+      "description": "Undesirable wild plants that compete with crops and resisted mowing in the trials",
+      "name": "WEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Chemical inputs applied to the soil to improve crop and flora quality",
+      "name": "FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "A desirable grass species found in the flora",
+      "name": "RED FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "A desirable grass species found in the flora",
+      "name": "COMMON BENT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "A desirable grass species found in the flora",
+      "name": "SHEEP'S FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Agricultural equipment used for cutting grass and hay",
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Experimental location where meadow trials were conducted",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Agricultural practice of feeding livestock on pastures, leading to quality swards",
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Fertiliser containing lime used in pasture improvement experiments",
+      "name": "LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Fertiliser containing phosphorus and potassium used in pasture improvement",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "A resilient weed or mat-forming grass resistant to mowing",
+      "name": "MAT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Tilling the land, considered a solution when meadows are only mown and lack fertiliser",
+      "name": "PLOUGHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Historical agronomist who discussed the management and reconversion of meadows",
+      "name": "OLIVIER DE SERRES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Traditional organic fertiliser recommended historically",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Traditional amendment recommended historically for meadows",
+      "name": "WASHED ASHES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4926"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Application of fertiliser significantly reduces the percentage of weeds",
+      "source": "FERTILISER",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Fertiliser application increases the proportion of desirable grasses such as red fescue, common bent-grass, and sheep's fescue",
+      "source": "FERTILISER",
+      "target": "RED FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Fertiliser application supports the mower in achieving meadow improvement",
+      "source": "FERTILISER",
+      "target": "MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Trials at Rengen demonstrated the effects of fertilizers and mowers on pastures",
+      "source": "RENGEN",
+      "target": "MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Rational grazing acts as an efficient method for improving deteriorated flora",
+      "source": "GRAZING",
+      "target": "RENGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Lime and phospho-potassic fertilisers were studied for their influence on weeds in deteriorated pastures",
+      "source": "LIME",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Phospho-potassic fertilisers were used alongside lime in pasture improvement trials",
+      "source": "PHOSPHO-POTASSIC FERTILISERS",
+      "target": "LIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Mat-grass showed resistance to mowing when necessary fertilisers were not applied",
+      "source": "MAT-GRASS",
+      "target": "MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Olivier de Serres recommended farmyard manure and washed ashes to prevent the deterioration of hay meadows",
+      "source": "OLIVIER DE SERRES",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    },
+    {
+      "description": "Olivier de Serres recommended washed ashes as a fertiliser for hay meadows",
+      "source": "OLIVIER DE SERRES",
+      "target": "WASHED ASHES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4926"
+    }
+  ]
+}

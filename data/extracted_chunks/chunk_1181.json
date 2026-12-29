@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "INTERVALE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Unique location and agricultural center in Burlington featuring diverse activities, farming initiatives, and enterprises",
+      "name": "INTERVALE COMPOST PRODUCTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "City where the Intervale and its composting facility are located",
+      "name": "BURLINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "State agency for the county that owns and operates the composting facility",
+      "name": "CHITTENDEN SOLID WASTE DISTRICT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Nursery owned by the Intervale Center growing native riparian species of trees and shrubs",
+      "name": "INTERVALE CONSERVATION NURSERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Organization that owns the Intervale Conservation Nursery",
+      "name": "INTERVALE CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Anchor business at the Intervale with retail store, offices, and research plots",
+      "name": "GARDENER'S SUPPLY COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Founder of Gardener's Supply Company and the Intervale",
+      "name": "WILL RAAP",
+      "type": "PERSON",
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Community garden where residents lease small plots to grow vegetables",
+      "name": "TOMMY THOMPSON COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1181"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Intervale Compost Products accepts organic waste originating from Burlington",
+      "source": "INTERVALE COMPOST PRODUCTS",
+      "target": "BURLINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Chittenden Solid Waste District owns and operates the composting facility",
+      "source": "CHITTENDEN SOLID WASTE DISTRICT",
+      "target": "INTERVALE COMPOST PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Intervale Center owns the Intervale Conservation Nursery",
+      "source": "INTERVALE CENTER",
+      "target": "INTERVALE CONSERVATION NURSERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Will Raap founded Gardener's Supply Company",
+      "source": "WILL RAAP",
+      "target": "GARDENER'S SUPPLY COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Will Raap founded the Intervale",
+      "source": "WILL RAAP",
+      "target": "INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1181"
+    },
+    {
+      "description": "Intervale Compost Products is located within the Intervale",
+      "source": "INTERVALe COMPOST PRODUCTS",
+      "target": "INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1181"
+    }
+  ]
+}

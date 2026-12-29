@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "description": "British agronomist whose views became the basis of organic approaches.",
+      "name": "HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "An organization in the United Kingdom promoting organic approaches.",
+      "name": "SOIL ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "An institute in the United States promoting organic approaches.",
+      "name": "RODALE INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "A German chemist whose views contrasted with vitalistic concepts.",
+      "name": "LIEBIG",
+      "type": "PERSON",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "A researcher whose reliance by Howard did little to win friends for organic farming.",
+      "name": "MCDONAGH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "An agricultural practice focusing on natural methods, composting, and avoiding synthetic chemicals.",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Underground stems that engage in unique associations with soil microorganisms.",
+      "name": "RHIZOMES",
+      "type": "CROP",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Microorganisms in the soil associated with plant health.",
+      "name": "SOIL MICROORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Artificial chemicals that tend to destroy microorganisms and weaken tilth.",
+      "name": "SYNTHETIC CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Person who brought Howard's ideas to the United States.",
+      "name": "J. I. RODALE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Austrian philosopher who developed an approach to soil and plant growth emphasizing intuition and imagination.",
+      "name": "RUDOLF STEINER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "German writer and scientist whose scientific writings influenced Steiner.",
+      "name": "JOHANN WOLFGANG GOETHE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1688"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Howard's views became the basis of organic approaches promoted by the Soil Association.",
+      "source": "HOWARD",
+      "target": "SOIL ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Howard's views became the basis of organic approaches promoted by the Rodale Institute.",
+      "source": "HOWARD",
+      "target": "RODALE INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "J. I. Rodale brought Howard's ideas to the United States and worked at the Rodale Institute.",
+      "source": "J. I. RODALE",
+      "target": "RODALE INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Rudolf Steiner was a scholar of Johann Wolfgang Goethe and had a strong interest in his scientific writings.",
+      "source": "RUDOLF STEINER",
+      "target": "JOHANN WOLFGANG GOETHE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1688"
+    },
+    {
+      "description": "Synthetic chemicals tend to destroy soil microorganisms and weaken tilth.",
+      "source": "SYNTHETIC CHEMICALS",
+      "target": "SOIL MICROORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1688"
+    }
+  ]
+}

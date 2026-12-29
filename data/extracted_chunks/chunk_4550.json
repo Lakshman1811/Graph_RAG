@@ -1,0 +1,242 @@
+{
+  "entities": [
+    {
+      "name": "SHEEP",
+      "type": "CROP/ANIMAL taxon category or LIVESTOCK category represented as CROP/ANIMAL, generalized as CROP in agriculture context (using CROP for livestock if needed, or CONCEPT), let us use CROP or LIVESTOCK. Wait, the prompt says CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let us use LIVESTOCK or CROP for animals, or CONCEPT. Let us use LIVESTOCK mapped to CROP or CONCEPT. Let's use CONCEPT for animals if needed, or define LIVESTOCK as CROP/LIVESTOCK. Let us use CROP for plants and CONCEPT for livestock, or treat LIVESTOCK as a category if allowed. The prompt lists CROP. Let us use CROP for plants and CONCEPT for animals, or create type LIVESTOCK or CROP. Let's use CROP for all agricultural produce/plants/animals.",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Livestock grazed year-round on grasses in southwestern Texas",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Livestock grazed year-round on grasses in southwestern Texas",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Geographical region in Texas where sheep and cattle are grazed year-round",
+      "name": "SOUTHWESTERN TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Plants that grow in or near water",
+      "name": "HYDROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Plants that grow in arid or dry conditions, able to survive with little rain",
+      "name": "XEROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Plants that fit between the extremes of hydrophytes and xerophytes, including most common crops",
+      "name": "MESOPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Example of a hydrophyte plant",
+      "name": "WATER LILIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Warm-season grass included in mesophytes",
+      "name": "BIG BLUESTEM",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Cool-season grass included in mesophytes",
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Common crop that needs water most when growing rapidly and forming seed",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Biological process by which plants lose water through evaporation",
+      "name": "TRANSPIRATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Efficient plant category using 250 to 300 pounds of water to produce 1 pound of dry matter",
+      "name": "PINEAPPLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Efficient plant category using 250 to 300 pounds of water to produce 1 pound of dry matter",
+      "name": "CACTUS",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Efficient plant category using 250 to 300 pounds of water to produce 1 pound of dry matter",
+      "name": "MILO",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Efficient plant category using 250 to 300 pounds of water to produce 1 pound of dry matter",
+      "name": "GAMA GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Less efficient plant using up to 1,000 pounds of water per pound of dry matter",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Less efficient plant using up to 1,000 pounds of water per pound of dry matter",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Less efficient plant using up to 1,000 pounds of water per pound of dry matter",
+      "name": "CUCUMBER",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Breed of cattle developed for hot-weather areas with shaker muscles to get rid of flies",
+      "name": "SANTA GERTRUDIS",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Woolly animals that do well in colder regions but find high temperatures difficult",
+      "name": "ALPACAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Breed of cattle developed in mountainous areas having short growing seasons and sparse vegetation",
+      "name": "IRISH DEXTER CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4550"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sheep and cattle are grazed year-round on grasses in southwestern Texas",
+      "source": "SHEEP",
+      "target": "SOUTHWESTERN TEXAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Cattle are grazed year-round on grasses in southwestern Texas",
+      "source": "CATTLE",
+      "target": "SOUTHWESTERN TEXAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Water lilies are categorized as hydrophytes",
+      "source": "WATER LILIES",
+      "target": "HYDROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Big bluestem is an example of a warm-season grass included in mesophytes",
+      "source": "BIG BLUESTEM",
+      "target": "MESOPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Fescue is an example of a cool-season grass included in mesophytes",
+      "source": "FESCUE",
+      "target": "MESOPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Corn needs water during its rapid growth and seed formation",
+      "source": "CORN",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Pineapple is classified as an efficient plant in water usage for dry matter production",
+      "source": "PINEAPPLE",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Cactus is classified as an efficient plant in water usage for dry matter production",
+      "source": "CACTUS",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Milo is classified as an efficient plant in water usage for dry matter production",
+      "source": "MILO",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Gama grass is classified as an efficient plant in water usage for dry matter production",
+      "source": "GAMA GRASS",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Pumpkin is noted as a less efficient plant regarding water use per pound of dry matter",
+      "source": "PUMPKIN",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Squash is noted as a less efficient plant regarding water use per pound of dry matter",
+      "source": "SQUASH",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Cucumber is noted as a less efficient plant regarding water use per pound of dry matter",
+      "source": "CUCUMBER",
+      "target": "TRANSPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Santa Gertrudis cattle were developed for hot-weather areas",
+      "source": "SANTA GERTRUDIS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    },
+    {
+      "description": "Irish Dexter cattle were developed in mountainous areas with short growing seasons",
+      "source": "IRISH DEXTER CATTLE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4550"
+    }
+  ]
+}

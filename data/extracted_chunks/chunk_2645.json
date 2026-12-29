@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "name": "PADDOCKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "name": "RATIONAL GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "name": "GROUPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2645"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PERIOD OF STAY",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "source": "PADDOCKS",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "source": "GROUPS",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "source": "CATTLE",
+      "target": "GROUPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2645"
+    },
+    {
+      "source": "PERIOD OF OCCUPATION",
+      "target": "PERIOD OF STAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2645"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Natural farming system following Buddhist philosophy representing the perfection of nature.",
+      "name": "MAHAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Natural farming method used by Fukuoka that removes excessive human knowledge while allowing necessary human actions like planting.",
+      "name": "HINAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Developer and practitioner of natural farming methods and philosophy.",
+      "name": "FUKUOKA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Country where typical applications of hinayana natural farming like overseeding red clover in winter wheat occur.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Cover crop used in overseeding applications within hinayana natural farming.",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Main crop grown in winter and harvested in July, interacting with red clover.",
+      "name": "WINTER WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Farming approach that uses human knowledge and action to establish superior farming ways, criticized for focusing on short-term goals.",
+      "name": "SCIENTIFIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Type of farming described by Fukuoka as just another form of scientific farming.",
+      "name": "AMERICAN ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Basic grain crop used to illustrate the economic impact of value-added products like cornmeal.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Value-added product derived from corn used to demonstrate add-on value and revenue protection.",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_1879"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fukuoka utilizes the hinayana natural farming method where man works with nature.",
+      "source": "FUKUOKA",
+      "target": "HINAYANA NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "A typical application of hinayana natural farming in the United States involves overseeding red clover in winter wheat.",
+      "source": "HINAYANA NATURAL FARMING",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Red clover is overseeding into winter wheat as part of hinayana natural farming applications.",
+      "source": "RED CLOVER",
+      "target": "WINTER WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Fukuoka holds beliefs regarding scientific farming and its limitations compared to natural farming.",
+      "source": "FUKUOKA",
+      "target": "SCIENTIFIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Fukuoka views American organic farming as a subset or type of scientific farming.",
+      "source": "AMERICAN ORGANIC FARMING",
+      "target": "SCIENTIFIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1879"
+    },
+    {
+      "description": "Corn can be processed into cornmeal to create a value-added product with higher revenue per bushel.",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1879"
+    }
+  ]
+}

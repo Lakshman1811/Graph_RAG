@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Insects known for honey production and pollination, central to the text and facing various survival challenges.",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2440"
+    },
+    {
+      "description": "A beekeeper mentioned in the text who manages hives and deals with the challenges of bee colonies.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2440"
+    },
+    {
+      "description": "The central female bee of a colony responsible for laying thousands of eggs daily to repopulate and regenerate the hive.",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2440"
+    },
+    {
+      "description": "Male bees in a colony, possessing a different body shape compared to queens.",
+      "name": "DRONES",
+      "type": "CROP",
+      "source_chunk": "chunk_2440"
+    },
+    {
+      "description": "Worker bees in a colony responsible for various tasks, with shorter wings than queens.",
+      "name": "WORKER BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2440"
+    },
+    {
+      "description": "Historical figure referenced in relation to the description of the queen bee.",
+      "name": "LORENZO LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2440"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller is a beekeeper who introduces new queens each spring to recoup lost hives and maintain bee populations.",
+      "source": "JOHN MILLER",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2440"
+    },
+    {
+      "description": "John Miller manages and works with honey bees, experiencing the difficulties and violent springtime rituals associated with beekeeping.",
+      "source": "JOHN MILLER",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2440"
+    },
+    {
+      "description": "Queens lay thousands of eggs a day to repopulate and regenerate the honey bee colony.",
+      "source": "QUEEN",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2440"
+    }
+  ]
+}

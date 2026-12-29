@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "An organization advocating for humic compost and soil fertility restoration in New Zealand",
+      "name": "NEW ZEALAND HUMIC COMPOST CLUB INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Country located in the southwestern Pacific Ocean, mentioned as the base for the Compost Club",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Sovereign state in Europe, noted for agricultural advancements and pioneering efforts in farming and gardening",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Agricultural practice focused on organic methods and humus restoration",
+      "name": "COMPOST CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Agricultural implement used to prepare the soil for additional humus",
+      "name": "SUBSOILER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Improved agricultural machine used for spreading muck",
+      "name": "MUCK SPREADER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Agricultural residue left from cereal production, used in compost manufacture",
+      "name": "STRAW",
+      "type": "CROP",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Organic fertilizer derived from decomposed plant and animal residue",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Animal waste and washings used alongside sewage to activate straw for compost",
+      "name": "ANIMAL WASTES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Publication featuring agricultural and composting updates",
+      "name": "NEWS-LETTER ON COMPOST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3434"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The New Zealand Humic Compost Club Inc. operates within New Zealand and directs its communications from an Auckland address.",
+      "source": "NEW ZEALAND HUMIC COMPOST CLUB INC.",
+      "target": "NEW ZEALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Farming practices in Great Britain involve preparing the soil for humus using the subsoiler.",
+      "source": "GREAT BRITAIN",
+      "target": "SUBSOILER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Farming practices in Great Britain have led to the introduction of an improved muck spreader.",
+      "source": "GREAT BRITAIN",
+      "target": "MUCK SPREADER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Unused straw is combined with animal wastes and crude sewage to manufacture compost.",
+      "source": "STRAW",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3434"
+    },
+    {
+      "description": "Animal wastes such as washings from shippons and piggeries are used to activate straw to create compost.",
+      "source": "ANIMAL WASTES",
+      "target": "STRAW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3434"
+    }
+  ]
+}

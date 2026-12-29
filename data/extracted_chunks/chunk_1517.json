@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1517"
+    },
+    {
+      "name": "HANSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1517"
+    },
+    {
+      "name": "ANCIENT ATHENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1517"
+    },
+    {
+      "name": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1517"
+    },
+    {
+      "name": "AGRARIAN PHILOSOPHY OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1517"
+    },
+    {
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1517"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HANSON",
+      "target": "ANCIENT ATHENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1517"
+    },
+    {
+      "source": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1517"
+    },
+    {
+      "source": "AGRARIAN PHILOSOPHY OF AGRICULTURE",
+      "target": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1517"
+    }
+  ]
+}

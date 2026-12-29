@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Fish species initially raised by the farmer before switching to catfish",
+      "name": "TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Fish species raised by the farmer after dropping trout",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Retail groups of farmers who agree to refer sales and promote each other's businesses",
+      "name": "MARKET POOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Regional or national associations that connect buyers and farmers, especially in herb and flower businesses",
+      "name": "MARKET GROUPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Organizations formed by small producers pooling their produce to meet volume requirements of major buyers",
+      "name": "COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Plant grown and marketed through specialized market groups",
+      "name": "HERB",
+      "type": "CROP",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Plant grown and marketed through specialized market groups",
+      "name": "FLOWER",
+      "type": "CROP",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Specialized crop grown by some farmers in cooperatives for delis",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Crop grown by farmers in regional sugar beet cooperatives with strict production contracts",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_4595"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers in market groups often specialize in herb and flower businesses",
+      "source": "MARKET GROUPS",
+      "target": "HERB",
+      "weight": 1.0,
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Farmers in market groups often specialize in herb and flower businesses",
+      "source": "MARKET GROUPS",
+      "target": "FLOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Cooperatives can be formed by farmers specializing in heirloom tomatoes for delis",
+      "source": "COOPERATIVES",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4595"
+    },
+    {
+      "description": "Sugar beet cooperatives operate in regions like the Dakotas with strict production contracts",
+      "source": "COOPERATIVES",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4595"
+    }
+  ]
+}

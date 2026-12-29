@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "FARMERS",
+      "type": "PERSON/GROUP CORNERSTONE IN SOCIETY AND AGRICULTURE",
+      "source_chunk": "chunk_1805"
+    },
+    {
+      "name": "LENDERS",
+      "type": "ORGANIZATION/GROUP PROVIDING CAPITAL",
+      "source_chunk": "chunk_1805"
+    },
+    {
+      "name": "CONSUMERS",
+      "type": "PERSON/GROUP PURCHASING AGRICULTURAL PRODUCTS",
+      "source_chunk": "chunk_1805"
+    },
+    {
+      "name": "INSTITUTIONS",
+      "type": "ORGANIZATION/GROUP INCLUDING UNIVERSITIES, GOVERNMENT, AND BUSINESSES",
+      "source_chunk": "chunk_1805"
+    },
+    {
+      "name": "MAKING YOUR SMALL FARM PROFITABLE",
+      "type": "CONCEPT/BOOK",
+      "source_chunk": "chunk_1805"
+    },
+    {
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION/MAGAZINE",
+      "source_chunk": "chunk_1805"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMERS",
+      "target": "CONSUMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1805"
+    },
+    {
+      "source": "LENDERS",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1805"
+    }
+  ]
+}

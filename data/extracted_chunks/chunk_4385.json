@@ -1,0 +1,142 @@
+{
+  "entities": [
+    {
+      "description": "Traditional grain crop mentioned as part of the traditional triumvirate",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Traditional grain crop mentioned alongside corn and beans",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Traditional grain crop",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Traditional livestock mentioned as part of the traditional trio",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Traditional livestock raised by farmers",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Traditional livestock raised by farmers",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Specialty crop representing a different type of crop grown for niche markets",
+      "name": "CUT FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Alternative sales venue for niche market produce",
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Alternative direct-marketing farm type where customers pick their own produce",
+      "name": "U-PICK FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Intensive growing method focused on square feet rather than large acreage",
+      "name": "FARMING BY THE SQUARE FOOT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Value-added product made from beef",
+      "name": "FREEZER BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Value-added product made from hogs",
+      "name": "WHOLE HOG SAUSAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Value-added product derived from berries",
+      "name": "JAMS AND JELLIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Person who runs a U-pick blueberry operation",
+      "name": "EARNIE BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Location of Earnie Bohner's blueberry operation",
+      "name": "LAMPE MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Wife of Earnie Bohner involved in the farm operation",
+      "name": "MARTHA BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Specialty fruit crop grown by Earnie Bohner",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Specialty mushroom crop mentioned in product development",
+      "name": "SHIITAKE MUSHROOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_4385"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Earnie Bohner owns and operates a U-pick blueberry operation located in Lampe, Missouri.",
+      "source": "EARNIE BOHNER",
+      "target": "LAMPE MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Earnie Bohner and his wife Martha Bohner work together on the blueberry farm and product development.",
+      "source": "EARNIE BOHNER",
+      "target": "MARTHA BOHNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Earnie Bohner grows and sells blueberries at his U-pick operation.",
+      "source": "EARNIE BOHNER",
+      "target": "BLUEBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4385"
+    },
+    {
+      "description": "Blueberries grown on the farm are processed into jams and jellies.",
+      "source": "BLUEBERRIES",
+      "target": "JAMS AND JELLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4385"
+    }
+  ]
+}

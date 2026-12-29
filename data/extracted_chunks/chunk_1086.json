@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "description": "An organization that works with schools and developed a certificate training program for school garden coordination.",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "A representative of Growing Gardens who discusses the demand for school garden services and the certificate training program.",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "A city in Oregon where Growing Gardens operates and schools request gardening assistance.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "A five-day, 35-hour training program created by Growing Gardens to teach individuals how to coordinate school gardens.",
+      "name": "SCHOOL GARDEN COORDINATOR CERTIFICATE TRAINING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "An educational fund-raiser event organized by Growing Gardens featuring backyard chicken coops in east Portland.",
+      "name": "TOUR DE COOPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1086"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lippoldt speaks on behalf of Growing Gardens regarding the high demand for school garden services.",
+      "source": "LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "Growing Gardens developed and offers the School Garden Coordinator Certificate Training program to meet school demands.",
+      "source": "GROWING GARDENS",
+      "target": "SCHOOL GARDEN COORDINATOR CERTIFICATE TRAINING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "Growing Gardens is located and operates within Portland, helping local schools.",
+      "source": "GROWING GARDENS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "Growing Gardens organizes the Tour de Coops event as a fund-raiser and community builder.",
+      "source": "GROWING GARDENS",
+      "target": "TOUR DE COOPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1086"
+    },
+    {
+      "description": "The Tour de Coops event takes place in east Portland, showcasing backyard chicken coops.",
+      "source": "TOUR DE COOPS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1086"
+    }
+  ]
+}

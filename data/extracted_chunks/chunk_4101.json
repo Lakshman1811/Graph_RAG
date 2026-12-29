@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "An international organization providing estimates and assessments on agriculture and food heritage losses",
+      "name": "UNITED NATIONS FOOD AND AGRICULTURE ORGANIZATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "A United Nations report assessing global ecosystems and biodiversity loss",
+      "name": "MILLENNIUM ECOSYSTEM ASSESSMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "A biodiversity warrior and advocate for crop diversity preservation",
+      "name": "CARY FOWLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "A respected scientist whose work on crop diversity inspired Cary Fowler",
+      "name": "JACK HARLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "The biological foundation of agriculture and raw material for evolution in agricultural crops",
+      "name": "CROP DIVERSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "The ongoing reduction of plant and animal varieties in farm fields",
+      "name": "BIODIVERSITY LOSS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "Environmental pressures including resource consumption, invasive alien species, and climate-change impacts",
+      "name": "BIODIVERSITY PRESSURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "Nitrogen-related pollution contributing to biodiversity loss",
+      "name": "NITROGEN POLLUTION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4101"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The United Nations Food and Agriculture Organization estimated animal breed and crop variety losses over time",
+      "source": "UNITED NATIONS FOOD AND AGRICULTURE ORGANIZATION",
+      "target": "BIODIVERSITY LOSS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "Cary Fowler was inspired by Jack Harlan's claim regarding the importance of crop diversity",
+      "source": "CARY FOWLER",
+      "target": "JACK HARLAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "Cary Fowler focused his efforts on crop diversity after reading Jack Harlan's work",
+      "source": "CARY FOWLER",
+      "target": "CROP DIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "Jack Harlan asserted that crop diversity stands between humanity and catastrophic starvation",
+      "source": "JACK HARLAN",
+      "target": "CROP DIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "The Millennium Ecosystem Assessment explains how biodiversity contributes to human well-being and resilience",
+      "source": "MILLENNIUM ECOSYSTEM ASSESSMENT",
+      "target": "CROP DIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4101"
+    },
+    {
+      "description": "Nitrogen pollution is cited as one of the world's pressures leading to biodiversity loss",
+      "source": "NITROGEN POLLUTION",
+      "target": "BIODIVERSITY LOSS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4101"
+    }
+  ]
+}

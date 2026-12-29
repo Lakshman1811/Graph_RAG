@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "Apples are a fruit packed in cartons or boxes and categorized by count, pack, size, and layers.",
+      "name": "APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Apricots are a fruit sold by count and weight, often bulk- or volume-filled into 24-pound lugs.",
+      "name": "APRICOTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Berries include blackberries, blueberries, raspberries, and strawberries, sold by volume and packed in various crates or boxes.",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Blackberries are a type of berry sold by volume in half-pints, pints, and quarts.",
+      "name": "BLACKBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Blueberries are a type of berry sold by volume and can be labeled by size based on the number of fruit per pint.",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Raspberries are a type of berry sold by volume in half-pints, pints, and quarts.",
+      "name": "RASPBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Strawberries are a type of berry sold by volume in half-pints, pints, and quarts.",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Cherries, including sweet and sour varieties, are sold in lugs or to processors near production areas.",
+      "name": "CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Sweet cherries are bulk- or volume-filled into lugs holding 18 to 20 pounds, often lined with polyethylene bags.",
+      "name": "SWEET CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Fresh sour cherries are perishable and mostly go to processors close to production areas.",
+      "name": "SOUR CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Polyethylene bags used to line lugs for preserving sweet cherries quality.",
+      "name": "POLYETHYLENE BAGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Grapes are typically sold by weight in 23-pound lugs or by volume in cartons.",
+      "name": "GRAPES",
+      "type": "CROP",
+      "source_chunk": "chunk_3178"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Blackberries are categorized under berries.",
+      "source": "BLACKBERRIES",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Blueberries are categorized under berries and can be labeled by size.",
+      "source": "BLUEBERRIES",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Raspberries are categorized under berries.",
+      "source": "RASPBERRIES",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Strawberries are categorized under berries.",
+      "source": "STRAWBERRIES",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Sweet cherries are a specific type of cherries that are bulk- or volume-filled into lugs.",
+      "source": "SWEET CHERRIES",
+      "target": "CHERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Sour cherries are a perishable type of cherries sold to processors.",
+      "source": "SOUR CHERRIES",
+      "target": "CHERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3178"
+    },
+    {
+      "description": "Sweet cherries lugs are often lined with polyethylene bags to preserve quality.",
+      "source": "POLYETHYLENE BAGS",
+      "target": "SWEET CHERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3178"
+    }
+  ]
+}

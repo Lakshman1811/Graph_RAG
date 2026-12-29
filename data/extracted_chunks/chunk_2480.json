@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "A romantic and persistent farmer who keeps bee hives and prefers overgrown meadows for honey production",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "A location where John Miller farms and where storms and agricultural events take place",
+      "name": "GACKLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "A geographic and climatic region characterized by unpredictability, storms, and semi-arid conditions",
+      "name": "NORTHERN PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "A US state where John Miller operates and where the prairie landscape is discussed",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "An agricultural crop grown for forage, hay, and nectar, often cut late by sloppy farmers to support bees",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "An agricultural crop often plowed under by meticulous farmers in favor of corn",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "A major agricultural crop planted in acres upon acres that carries no nectar and provides little sustenance for foraging bees",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "Insect raised by John Miller in hives placed in flowering meadows to produce honey",
+      "name": "FORAGING BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "The sweet product harvested from hives placed in overgrown meadows",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2480"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller resides and operates in Gackle",
+      "source": "JOHN MILLER",
+      "target": "GACKLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "John Miller manages hives and desires an overgrown landscape across the North Dakota prairie",
+      "source": "JOHN MILLER",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "John Miller harvests honey from hives placed in meadows containing flowering plants",
+      "source": "JOHN MILLER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "Foraging bees rely on flowering crops like alfalfa and clover for nectar rather than corn",
+      "source": "FORAGING BEE",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2480"
+    },
+    {
+      "description": "Corn is planted in large acreage by corporate farmers instead of allowing diverse weeds and clover to grow",
+      "source": "CORN",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2480"
+    }
+  ]
+}

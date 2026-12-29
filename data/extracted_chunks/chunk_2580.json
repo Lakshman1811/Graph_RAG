@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL PARADIGM (ANIMALANIMALISETC.)",
+      "source_chunk": "chunk_2580"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2580"
+    },
+    {
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2580"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION/CONCEPT",
+      "source_chunk": "chunk_2580"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2580"
+    },
+    {
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2580"
+    },
+    {
+      "source": "COW",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2580"
+    }
+  ]
+}

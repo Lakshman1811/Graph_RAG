@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Insects known for their cooperative hive behavior and honey production",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "Scientific theory by Charles Darwin discussing the survival of the strongest individuals",
+      "name": "SURVIVAL OF THE FITTEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "Naturalist and biologist who developed evolutionary theory",
+      "name": "CHARLES DARWIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "The practice of raising and caring for bees",
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "Protective gear used by beekeepers to prevent stings",
+      "name": "PROTECTIVE EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "A location where bee hives are kept",
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "A shortage or lack of nectar affecting honey production",
+      "name": "DEARTH OF NECTAR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "Predators that feed regularly at apiaries",
+      "name": "SKUNKS",
+      "type": "CROP",
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "An infertile queen or worker laying infertile eggs within a hive",
+      "name": "DRONE LAYER",
+      "type": "CROP",
+      "source_chunk": "chunk_3555"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Charles Darwin formulated the survival of the fittest theory",
+      "source": "CHARLES DARWIN",
+      "target": "SURVIVAL OF THE FITTEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "Beekeeping involves keeping and managing honey bees",
+      "source": "BEEKEEPING",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "Protective equipment is used by beekeepers in the apiary",
+      "source": "PROTECTIVE EQUIPMENT",
+      "target": "APIARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "Skunks feed regularly at apiaries, disturbing the bees",
+      "source": "SKUNKS",
+      "target": "APIARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3555"
+    },
+    {
+      "description": "A dearth of nectar causes stress and defensive behavior in honey bees",
+      "source": "DEARTH OF NECTAR",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3555"
+    }
+  ]
+}

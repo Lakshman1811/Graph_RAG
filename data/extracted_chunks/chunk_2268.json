@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure known for his political philosophy and views on agrarianism and democracy",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Political figure with an approach to politics emphasizing rural autochthony",
+      "name": "INGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Author or literary figure who wrote 'The Grapes of Wrath'",
+      "name": "STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Literary work by Steinbeck that touches on harvest gypsies and the soil",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Literary or philosophical work discussing the spirit of the soil and efficiency",
+      "name": "THE SPIRIT OF THE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Political ideology combining liberal political ideals with agrarian values and sustainability",
+      "name": "JEFFERSONIAN DEMOCRACY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Central agrarian idea that farmers make the best citizens",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2268"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jefferson's political thought and views are contrasted with Inge's emphasis on rural autochthony",
+      "source": "JEFFERSON",
+      "target": "INGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Steinbeck wrote 'The Grapes of Wrath' where themes of place and the soil are explored",
+      "source": "STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Jeffersonian democracy integrates agrarian ideals into liberal political frameworks",
+      "source": "JEFFERSONIAN DEMOCRACY",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2268"
+    },
+    {
+      "description": "Jefferson's bequest and philosophical approach form the foundation of Jeffersonian democracy",
+      "source": "JEFFERSON",
+      "target": "JEFFERSONIAN DEMOCRACY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2268"
+    }
+  ]
+}

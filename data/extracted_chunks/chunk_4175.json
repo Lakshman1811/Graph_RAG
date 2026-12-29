@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "ASD",
+      "type": "ORGANIZATION NORMALISED AS APPALACHIAN SUSTAINABLE DEVELOPMENT FOR CLARITY IN ENTITY MAPPING. WAIT LET ME KEEP ASD AS TEXT SAYS ASD AND ALSO APPALACHIAN SUSTAINABLE DEVELOPMENT. LET'S USE APPALACHIAN SUSTAINABLE DEVELOPMENT OR ASD. LET US USE ASD AS A SEPARATE OR COMBINED ENTITY.",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Founder and former director of ASD, discussing small farmer challenges and relationships with supermarkets.",
+      "name": "ANTHONY FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Farmer from Polyface Farm who discusses the challenges of scaling up livestock production.",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Farm owned by Joel Salatin, producing meat such as pork.",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Restaurant chain working with Polyface Farm to source pork.",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Representative from Chipotle who collaborated with Joel Salatin to develop a timetable for meat supply.",
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Vegetable crop mentioned in the context of small initial supply quantities.",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Livestock product supplied by Polyface Farm to Chipotle.",
+      "name": "PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Location where the restaurant and Polyface Farm coordinated their meat supply.",
+      "name": "CHARLOTTESVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4175"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anthony Flaccovento is the founder and former director of ASD.",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "ASD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Joel Salatin is associated with Polyface Farm as noted by his quotes and farm operations.",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Petrilli represents Chipotle and collaborates on sourcing strategies.",
+      "source": "PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Joel Salatin and Petrilli worked together to introduce Polyface meat into the Charlottesville restaurant.",
+      "source": "JOEL SALATIN",
+      "target": "PETRILLI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Polyface Farm supplies pork to Chipotle.",
+      "source": "POLYFACE FARM",
+      "target": "PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "Chipotle sources pork from Polyface Farm for its restaurant located in Charlottesville.",
+      "source": "CHIPOTLE",
+      "target": "CHARLOTTESVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4175"
+    },
+    {
+      "description": "ASD acts as a distributor for small farmers, helping them sell products like peppers to grocery stores.",
+      "source": "ASD",
+      "target": "PEPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4175"
+    }
+  ]
+}

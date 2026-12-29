@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination, sensitive to environmental conditions and animal odors.",
+      "name": "BEES",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Structures used to house bees, vulnerable to wind, snow, and livestock interference.",
+      "name": "HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Mammals known to have difficulty coexisting with bees due to odor sensitivity and violent reactions to stings.",
+      "name": "HORSES",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Predators that pose a special problem to beehives.",
+      "name": "SKUNKS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Large predators known to damage beehives.",
+      "name": "BEARS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Farm animals that may use beehives as scratching posts and knock them over.",
+      "name": "LIVESTOCK",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "A structure constructed to protect hives from excessive winds.",
+      "name": "WINDBREAK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2860"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hives provide the housing and environment where bees are kept and managed.",
+      "source": "HIVES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Horses have difficulty coexisting with bees, as their odor offends bees and can trigger stinging incidents.",
+      "source": "HORSES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Livestock such as horses and other animals can interact negatively with beehives, sometimes knocking them over.",
+      "source": "LIVESTOCK",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "A windbreak is constructed to protect hives from excessive winds.",
+      "source": "WINDBREAK",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Skunks and bears are predators that pose specific problems to hives.",
+      "source": "SKUNKS",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2860"
+    },
+    {
+      "description": "Bears are predators that pose specific problems to hives.",
+      "source": "BEARS",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2860"
+    }
+  ]
+}

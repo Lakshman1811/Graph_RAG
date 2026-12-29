@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "name": "FINISHED COMPOST",
+      "type": "CROP_INPUT",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "MEGASSE",
+      "type": "CROP_RESIDUE",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "CANE TRASH",
+      "type": "CROP_RESIDUE",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "CANE TOPS",
+      "type": "CROP_RESIDUE",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "FILTER PRESS CAKE",
+      "type": "ORGANIC_WASTE",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "NIGHT-SOIL",
+      "type": "ORGANIC_WASTE",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "STABLE LITTER",
+      "type": "ORGANIC_WASTE",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "AGRICULTURAL LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "MOLASSES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "name": "SPRINGFIELD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3422"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRICULTURAL LIME",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "source": "MOLASSES",
+      "target": "FINISHED COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3422"
+    },
+    {
+      "source": "AGRICULTURAL LIME",
+      "target": "FINISHED COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3422"
+    }
+  ]
+}

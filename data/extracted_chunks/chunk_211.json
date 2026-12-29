@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Feedstuffs that are purchased rather than grown or foraged, the need for which can be reduced by cooperating with seasonal weather cycles.",
+      "name": "PURCHASED FEEDSTUFFS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Young cattle, planned to birth in April and May when weather is settling and grass is growing.",
+      "name": "CALVES",
+      "type": "CROP",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Materials used for bedding in animal shelters, such as straw or fallen cedar needles.",
+      "name": "BEDDING",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Portable, three-sided structures open to the south used to protect livestock from rough weather.",
+      "name": "ANIMAL SHELTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Small livestock including sheep, hogs, and poultry.",
+      "name": "SMALL LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Barns that house multiple livestock types, which should be avoided to decrease disease problems.",
+      "name": "MULTIUSE BARNS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "A natural shelter excellent for calving or lambing, providing fallen needles and shedding rain and snow.",
+      "name": "CEDAR GROVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Fenced-in shelters used at night to protect poultry from predators.",
+      "name": "PREDATOR-PROOF POULTRY SHELTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "name": "STRAW",
+      "type": "CHEMICAL/MATERIAL",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "name": "HAY BALES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "name": "GRASS PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_211"
+    },
+    {
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_211"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cooperating with seasonal weather cycles helps to reduce the need for purchased feedstuffs.",
+      "source": "PURCHASED FEEDSTUFFS",
+      "target": "CALVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Animal shelters for small livestock should be under 40 inches high to prevent rain and snow blow-in.",
+      "source": "ANIMAL SHELTERS",
+      "target": "SMALL LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Cedar groves serve as excellent natural shelters for calving or lambing.",
+      "source": "CEDAR GROVE",
+      "target": "CALVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_211"
+    },
+    {
+      "description": "Poultry require predator-proof poultry shelters at night when facing predator problems.",
+      "source": "PREDATOR-PROOF POULTRY SHELTERS",
+      "target": "SMALL LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_211"
+    },
+    {
+      "source": "STRAW",
+      "target": "ANIMAL SHELTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_211"
+    },
+    {
+      "source": "HAY BALES",
+      "target": "ANIMAL SHELTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_211"
+    },
+    {
+      "source": "GRASS PASTURES",
+      "target": "CALVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_211"
+    }
+  ]
+}

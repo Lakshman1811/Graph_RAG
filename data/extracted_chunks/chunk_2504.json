@@ -1,0 +1,123 @@
+{
+  "entities": [
+    {
+      "description": "Commercial beekeeper mentioned in the text who manages large numbers of hives and participates in industry organizations.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Commercial beekeeper who discusses the economic realities and challenges of running a large-scale beekeeping business.",
+      "name": "PAT HEITKAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Prominent commercial beekeeper who relocated his bees to Georgia to avoid industrial crop pesticides.",
+      "name": "DAVE HACKENBERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "An organization focused on bee research, education, and habitat improvement, with John Miller on its board.",
+      "name": "PROJECT APIS MELLIFERA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Pollination crop mentioned as disease-vectoring and heavily reliant on migratory bees.",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Fruit crop visited by migratory beekeepers.",
+      "name": "CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Fruit crop visited by migratory beekeepers.",
+      "name": "CRANBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Fruit crop visited by migratory beekeepers.",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Citrus crop from which John Miller removed his bees in 2008.",
+      "name": "CALIFORNIA ORANGES",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Standard modern beehive used predominantly by commercial beekeepers.",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Bee subspecies used by beekeepers.",
+      "name": "ITALIAN BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Bee subspecies used by beekeepers.",
+      "name": "CARNIOLANS",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Bee subspecies used by beekeepers.",
+      "name": "BUCKFASTS",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Bee strain bred for improved hygiene and resistance.",
+      "name": "MINNESOTA HYGIENICS",
+      "type": "CROP",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Pesticides used in industrial farming that beekeepers try to avoid.",
+      "name": "INDUSTRIAL CROP PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Treatments used by beekeepers to control mites, which are increasingly met with skepticism.",
+      "name": "CHEMICAL MITE MEDICATIONS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2504"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller serves on the board of Project Apis mellifera.",
+      "source": "JOHN MILLER",
+      "target": "PROJECT APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "Dave Hackenberg relocated his bees to Georgia to protect them from industrial crop pesticides.",
+      "source": "DAVE HACKENBERG",
+      "target": "INDUSTRIAL CROP PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2504"
+    },
+    {
+      "description": "John Miller removed his bees from California oranges in 2008.",
+      "source": "JOHN MILLER",
+      "target": "CALIFORNIA ORANGES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2504"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "name": "COTTON",
+      "type": "CROPIZED",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "AMERICAN COTTON VARIETIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "INDIGENOUS COTTONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "PUNJAB",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "POOR SOIL AERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "ALKALI CONDITION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "BACTERIAL POPULATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "INSECTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "FUNGI",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "BOLL DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "BOLL WORMS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3322"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AMERICAN COTTON VARIETIES",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "INDIGENOUS COTTONS",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "POOR SOIL AERATION",
+      "target": "ALKALI CONDITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "ALKALI CONDITION",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "HUMUS",
+      "target": "BACTERIAL POPULATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "BACTERIAL POPULATION",
+      "target": "POOR SOIL AERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "INSECTS",
+      "target": "BOLL DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "BOLL WORMS",
+      "target": "BOLL DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "HUMUS",
+      "target": "BOLL WORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    },
+    {
+      "source": "LIVESTOCK",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3322"
+    }
+  ]
+}

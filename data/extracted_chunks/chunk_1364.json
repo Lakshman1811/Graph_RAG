@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION/FARM brand associated with Joel Salatin providing pasture-raised meats to restaurants and buying clubs.",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "name": "POLYFACE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Restaurant chain that experimented with serving Polyface meat at its Charlottesville location.",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Representative or manager associated with Chipotle discussing the partnership with Polyface.",
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Farmer and co-owner of Polyface Farm.",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Buying Club manager at Polyface Farm.",
+      "name": "SHERI SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Direct-to-consumer delivery service run by Polyface Farm.",
+      "name": "BUYING CLUB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Location in Virginia where a Chipotle restaurant was located.",
+      "name": "CHARLOTTESVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "State where Polyface Farm is located.",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Pork product sourced from Polyface Farm and served at Chipotle.",
+      "name": "POLYFACE MEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1364"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chipotle sourced and served Polyface meat at its Charlottesville restaurant.",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE MEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Petrilli is a manager discussing the relationship between Chipotle and Polyface.",
+      "source": "PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Salatin represents Polyface and speaks about institutional food partnerships.",
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Sheri Salatin manages the Buying Club operations at Polyface Farm.",
+      "source": "SHERI SALATIN",
+      "target": "BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Polyface Farm is located in Virginia.",
+      "source": "POLYFACE FARM",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Polyface Farm operates the Buying Club to deliver products locally.",
+      "source": "POLYFACE FARM",
+      "target": "BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1364"
+    },
+    {
+      "description": "Chipotle in Charlottesville served Polyface pork to its customers.",
+      "source": "CHIPOTLE",
+      "target": "CHARLOTTESVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1364"
+    }
+  ]
+}

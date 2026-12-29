@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "A seeding tool recommended for the first year of farming",
+      "name": "EARTHWAY SEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3057"
+    },
+    {
+      "description": "An important production tool used for insect and disease control, foliar feeding, and deer repellents",
+      "name": "SPRAYER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3057"
+    },
+    {
+      "description": "A specific battery-powered sprayer model that rolls on wheels or can be worn as a backpack",
+      "name": "ROCKET SPRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3057"
+    },
+    {
+      "description": "Organization that manufactures or provides the Rocket Spray",
+      "name": "TARACO ENTERPRISES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3057"
+    },
+    {
+      "description": "A structure used for plant propagation, warmth, and various other activities",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3057"
+    },
+    {
+      "description": "A flower variety that needs to be started early, prompting growers to buy plugs",
+      "name": "LISIANTHUS",
+      "type": "CROP",
+      "source_chunk": "chunk_3057"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Taraco Enterprises is the contact organization associated with the Rocket Spray",
+      "source": "TARACO ENTERPRISES",
+      "target": "ROCKET SPRAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3057"
+    },
+    {
+      "description": "Rocket Spray is a specific type of sprayer suitable for small-scale market gardens",
+      "source": "ROCKET SPRAY",
+      "target": "SPRAYER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3057"
+    },
+    {
+      "description": "Greenhouses are utilized by growers for starting crops such as lisianthus early",
+      "source": "GREENHOUSE",
+      "target": "LISIANTHUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3057"
+    }
+  ]
+}

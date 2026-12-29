@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Farm animals raised on pastures or fed hay",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "Cattle raised for meat or milk that recycle nutrients through manure",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "Organic fertilizer produced by livestock",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "An approach to farming that is site-specific and relies on principles rather than a rigid recipe",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "Plants grown to cover the soil and improve its fertility and conservation",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "A cover crop often used in the north-central sections of the United States",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "A cover crop option for north-central regions",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "A cover crop option better suited for the South",
+      "name": "COWPEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "An extension service program from the early 1940s focused on balanced farming and resource management",
+      "name": "MISSOURI EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "A planning process combining measures for optimum net farm income and soil conservation",
+      "name": "BALANCED FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4449"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sheep and cattle feed on hay and produce manure used to recycle nutrients back into the soil",
+      "source": "SHEEP",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "Cattle consume feed and produce manure which acts as a nutrient source for fields",
+      "source": "CATTLE",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "Cover crops like rye and hairy vetch are utilized in north-central United States agriculture",
+      "source": "RYE",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "Hairy vetch is a type of cover crop recommended for northern regions",
+      "source": "HAIRY VETCH",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "Cowpeas serve as a cover crop choice in southern regions",
+      "source": "COWPEAS",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4449"
+    },
+    {
+      "description": "The Missouri Extension Service historically ran the Balanced Farming program",
+      "source": "MISSOURI EXTENSION SERVICE",
+      "target": "BALANCED FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4449"
+    }
+  ]
+}

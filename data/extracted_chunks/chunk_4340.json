@@ -1,0 +1,194 @@
+{
+  "entities": [
+    {
+      "description": "Machinery used for working the ground and plowing",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "The upper layer of soil where most soil organisms inhabit",
+      "name": "TOPSOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Living organisms including bacteria, fungi, insects, and earthworms that inhabit the soil",
+      "name": "SOIL ORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Large soil creatures that burrow, aerate soil, and produce nutrient-rich castings",
+      "name": "EARTHWORM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Worm manure resulting from eaten organic matter, rich in nutrients",
+      "name": "WORM CASTINGS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Nutrient found in high concentrations in worm castings",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Nutrient found in high concentrations in worm castings",
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Nutrient found in high concentrations in worm castings",
+      "name": "MAGNESIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Nutrient found in high concentrations in worm castings",
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Nutrient found in high concentrations in worm castings",
+      "name": "CALCIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "A specific type of earthworm not native to the United States",
+      "name": "NIGHT CRAWLERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "United States Department of Agriculture researcher who conducted studies on worms",
+      "name": "HENRY HOPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Protective ground cover used to maintain earthworm populations",
+      "name": "MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Crop grown to protect the soil and help earthworms survive cold temperatures",
+      "name": "COVER CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Microscopic organisms existing in billions per gram of healthy topsoil",
+      "name": "BACTERIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4340"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tractors are used for working the ground and plowing",
+      "source": "TRACTOR",
+      "target": "TOPSOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Most soil organisms inhabit the topsoil",
+      "source": "SOIL ORGANISMS",
+      "target": "TOPSOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Earthworms are soil organisms that perform tasks like burrowing and fertilizing",
+      "source": "EARTHWORM",
+      "target": "SOIL ORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Earthworms produce worm castings when they eat and process organic matter",
+      "source": "EARTHWORM",
+      "target": "WORM CASTINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Worm castings contain high levels of nitrogen",
+      "source": "WORM CASTINGS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Worm castings contain high levels of phosphorus",
+      "source": "WORM CASTINGS",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Worm castings contain high levels of magnesium",
+      "source": "WORM CASTINGS",
+      "target": "MAGNESIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Worm castings contain high levels of potassium",
+      "source": "WORM CASTINGS",
+      "target": "POTASSIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Worm castings contain high levels of calcium",
+      "source": "WORM CASTINGS",
+      "target": "CALCIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Night crawlers are a type of earthworm",
+      "source": "NIGHT CRAWLERS",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Henry Hopp conducted extensive studies on worms",
+      "source": "HENRY HOPP",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Mulch helps maintain a high adult worm population",
+      "source": "MULCH",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Cover crops help maintain a high adult worm population by keeping ground temperatures stable in fall",
+      "source": "COVER CROP",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    },
+    {
+      "description": "Bacteria are organisms that exist in the topsoil alongside earthworms",
+      "source": "BACTERIA",
+      "target": "TOPSOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4340"
+    }
+  ]
+}

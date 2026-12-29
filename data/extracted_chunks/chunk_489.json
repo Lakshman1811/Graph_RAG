@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "TERA WICK",
+      "type": "PERSONING_PERSON_OR_LEADER_ETC_WAIT_PERSON_IS_CORRECT_OR_SIMPLY_PERSON_AND_DESCRIPTION_DETAILS_IT_ALL_WELL_WHICH_IS_FINE_JUST_KEEP_IT_SIMPLE_PERSON_HERE_IS_GOOD_ENOUGH_OR_ORGANIZATION_ETC_LET_S_USE_PERSON_FOR_INDIVIDUALS_AND_ORGANIZATION_FOR_GROUPS_ETC_SO_PERSON_FOR_TERA_WICK_AND_DENNIS_MORROW_AND_ROSALIE_KARP_AND_ORGANIZATION_FOR_JANUS_YOUTH_AND_LOCATION_FOR_ST_JOHNS_WOODS_AND_VILLAGE_GARDENS_AND_CONCEPT_FOR_FOOD_WORKS_PROGRAM_CASHIERING_SKILL_BUILDING_PROGRAM_COMMUNITY_OWNERSHIP_COLLABORATIVE_DECISION_MAKING_ETC_LET_S_MAKE_THE_TYPE_FIELD_CLEAN_AND_STANDARDIZED_LIKE_PERSON_ORGANIZATION_LOCATION_CONCEPT_PROGRAM_ETC_WAIT_SCHEMA_SAYS_STRING_SO_ANY_OF_THOSE_WORKS_FINE_LET_S_JUST_USE_STANDARD_TYPES_LIKE_PERSON_ORGANIZATION_LOCATION_CONCEPT_PROGRAM_ETC_OKAY_LET_S_PROCEED_WITH_VALID_JSON_NO_EXTRA_SPACES_OR_NEWLINES_OUTSIDE_JSON_BLOCK_JUST_THE_RAW_VALID_JSON_THAT_S_CRITICAL_REMEMBER_NO_NEWLINES_OR_TABS_AT_ALL_WELL_THE_PROMPT_SAYS_DO_NOT_GENERATE_ANY_CONTROL_TOKEN_SUCH_AS_N_AND_T_AT_ANY_PLACES_MEANING_WE_SHOULD_FORMAT_JSON_COMPACTLY_WITHOUT_UNNECESSARY_WHITESPACE_OR_NEWLINES_OR_JUST_STANDARD_PRETTY_PRINT_WITHOUT_LITERAL_BACKSLASH_N_IF_THEY_MEAN_ACTUAL_CONTROL_CHARACTERS_STANDARD_JSON_INDENTATION_IS_GENERALLY_FINE_AS_LONG_AS_PARSEABLE_BUT_TO_BE_100_PERCENT_SAFE_LET_S_OUTPUT_IT_COMPACTLY_OR_STANDARD_JSON_PARSABLE_FORMAT_WITHOUT_ANY_CONTROL_CHARACTERS_OUTSIDE_THE_JSON_STRING_AND_NO_COMMENTS_INSIDE_JSON_BLOCK_LET_S_DO_A_COMPACT_VALID_JSON_OR_PROPERLY_ESCAPED_ONE_TO_AVOID_ANY_ISSUE_EXACTLY_AS_REQUESTED",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Individual involved in community projects who emphasizes asking rather than telling.",
+      "name": "TERA WICK",
+      "type": "PERSON",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Commentator on community engagement and methods used by Janus Youth.",
+      "name": "DENNIS MORROW",
+      "type": "PERSON",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Organization involved in community gardening and collaborative decision making projects.",
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "A youth program focusing on food and community engagement.",
+      "name": "FOOD WORKS PROGRAM",
+      "type": "PROGRAM",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Skill-building program developed by youths to learn cashiering.",
+      "name": "CASHIERING SKILL-BUILDING PROGRAM",
+      "type": "PROGRAM",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Location of a community effort involving collaborative practices.",
+      "name": "ST JOHNS WOODS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Community garden project that applies collaborative decision making and community ownership.",
+      "name": "VILLAGE GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Individual explaining practices related to grant proposals and community approvals at Village Gardens.",
+      "name": "ROSALIE KARP",
+      "type": "PERSON",
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Concept of achieving true involvement and ownership through humility and asking rather than telling.",
+      "name": "COMMUNITY OWNERSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_489"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tera Wick is associated with Janus Youth and explains approaches to community empowerment.",
+      "source": "TERA WICK",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Dennis Morrow comments on the approaches and work done by Janus Youth.",
+      "source": "DENNIS MORROW",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Janus Youth is involved in the St Johns Woods effort.",
+      "source": "JANUS YOUTH",
+      "target": "ST JOHNS WOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "The Food Works program involves youth crew leaders and adults designing yearly activities.",
+      "source": "FOOD WORKS PROGRAM",
+      "target": "CASHIERING SKILL-BUILDING PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Village Gardens applies collaborative decision making with Janus Youth.",
+      "source": "VILLAGE GARDENS",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_489"
+    },
+    {
+      "description": "Rosalie Karp explains community approval processes at Village Gardens.",
+      "source": "ROSALIE KARP",
+      "target": "VILLAGE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_489"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "SEED GERMINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "TILLAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "STEAM ENGINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "INTERNAL COMBUSTION ENGINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "NITRIFICATION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "SOLUBLE NITRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "name": "MONOCULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3233"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRICULTURE",
+      "target": "SEED GERMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "source": "TILLAGE",
+      "target": "SOLUBLE NITRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3233"
+    },
+    {
+      "source": "PLOUGH",
+      "target": "TILLAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3233"
+    }
+  ]
+}

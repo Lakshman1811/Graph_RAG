@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Indicators that measure the economic viability of a farm in livestock production systems",
+      "name": "FARM VIABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "Measures used to assess the environmental footprint of farming",
+      "name": "ECOLOGICAL IMPACT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "Indicator concerning the well-being of farm animals",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "The overarching goal of maintaining ecological, economic, and welfare standards in agriculture",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "A group of researchers from the Netherlands studying agricultural sustainability indicators",
+      "name": "DUTCH RESEARCH TEAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "Agricultural production focused on milk, studied by the Dutch researchers",
+      "name": "MILK PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "Agricultural production focused on eggs, studied by the Dutch researchers",
+      "name": "EGG PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "A country where recent events may have created a national consensus on sustainability",
+      "name": "NETHERLANDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "A country where sustainability continues to be a highly contested concept in agriculture",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1738"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Dutch research team evaluated indicators for milk production as part of their sustainability project",
+      "source": "DUTCH RESEARCH TEAM",
+      "target": "MILK PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "The Dutch research team evaluated indicators for egg production as part of their sustainability project",
+      "source": "DUTCH RESEARCH TEAM",
+      "target": "EGG PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "Farm viability is treated as one of the key indicator categories for sustainability",
+      "source": "FARM VIABILITY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "Ecological impact is treated as one of the key indicator categories for sustainability",
+      "source": "ECOLOGICAL IMPACT",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "Animal welfare is treated as one of the key indicator categories for sustainability",
+      "source": "ANIMAL WELFARE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1738"
+    },
+    {
+      "description": "The Netherlands is contrasted with the United States regarding the public consensus on sustainability",
+      "source": "NETHERLANDS",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1738"
+    }
+  ]
+}

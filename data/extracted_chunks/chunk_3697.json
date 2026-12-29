@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Insects that parasitize honey bees and can be controlled using heat treatment",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Beneficial insects managed in hives and subjected to heat treatment for mite control",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Researcher or beekeeper who studied and utilized heat treatment methods for mite control",
+      "name": "JEFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Apparatus used to warm honey bees and cause mites to drop off",
+      "name": "HEATING UNIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Electric heater used as the heat source in the heating unit",
+      "name": "ELECTRIC HEATER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Method of applying thermal energy to honey bees to eliminate mites without chemical contamination",
+      "name": "HEAT TREATMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Parasitic mite affecting honey bees that needs control",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3697"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jeff studied and implemented the heat treatment method using a heating unit for honey bees",
+      "source": "JEFF",
+      "target": "HEAT TREATMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Heat treatment is applied to honey bees to control mites and varroa",
+      "source": "HEAT TREATMENT",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Heat treatment causes mites to drop off honey bees during the process",
+      "source": "HEAT TREATMENT",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "The heating unit utilizes an electric heater as a heat source",
+      "source": "HEATING UNIT",
+      "target": "ELECTRIC HEATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3697"
+    },
+    {
+      "description": "Varroa mites are the target pests controlled by heat treatments in honey bee hives",
+      "source": "VARROA",
+      "target": "HEAT TREATMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3697"
+    }
+  ]
+}

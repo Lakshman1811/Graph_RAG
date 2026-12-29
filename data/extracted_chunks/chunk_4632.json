@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised on specialized farms requiring tall fencing",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Farm animals often kept using wood or vinyl fencing",
+      "name": "HORSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Poultry that may require chicken wire for containment",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Machinery used for harvesting hay",
+      "name": "HAY BALERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Machinery used for wrapping hay",
+      "name": "HAY WRAPPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Large agricultural machinery used for harvesting grain crops",
+      "name": "COMBINES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Specialized tool used in processing operations",
+      "name": "SAWMILLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Tool used for harvesting tree crops",
+      "name": "TREE SHAKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Specialized machinery for processing cotton",
+      "name": "COTTON GINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Material used for perimeter and interior fencing",
+      "name": "BARBED WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Protective structure used around farm perimeters",
+      "name": "FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4632"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elk farms require tall fences for containment",
+      "source": "ELK",
+      "target": "FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Horse farms commonly utilize wood or vinyl fencing",
+      "source": "HORSES",
+      "target": "FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4632"
+    },
+    {
+      "description": "Chicken wire is used to contain poultry such as chickens",
+      "source": "CHICKENS",
+      "target": "FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4632"
+    }
+  ]
+}

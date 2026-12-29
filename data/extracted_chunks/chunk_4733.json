@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Areas of land covered with grass or other herbaceous plants used for grazing livestock",
+      "name": "PERMANENT PASTURES",
+      "type": "LAND USE",
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Beneficial soil organisms that act as ploughmen and significantly contribute to soil tillage and organic matter processing",
+      "name": "EARTHWORMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Researcher who conducted numerous surveys on earthworms in rich soils",
+      "name": "FINCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Micro-fauna playing an important role in pastures, contributing to annual wormcast production",
+      "name": "ENCHYTRAEIDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Organic fertilizer applied to ploughed land",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "English worker who studied the weight of wormcasts as a function of the age of the pasture",
+      "name": "EVANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Temporary grasslands whose earthworm population varies according to age",
+      "name": "LEYS",
+      "type": "LAND USE",
+      "source_chunk": "chunk_4733"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Finck conducted surveys measuring the number and average weight of earthworms on rich soils of pastures",
+      "source": "FINCK",
+      "target": "EARTHWORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Permanent pastures support a subterranean stocking of earthworms that is twice as heavy as the livestock stocking",
+      "source": "PERMANENT PASTURES",
+      "target": "EARTHWORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Enchytraeids play an important role in permanent pastures alongside earthworms in producing wormcasts",
+      "source": "PERMANENT PASTURES",
+      "target": "ENCHYTRAEIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Evans studied the weight of wormcasts and earthworm populations as a function of the age of the pasture",
+      "source": "EVANS",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4733"
+    },
+    {
+      "description": "Leys were found to carry varying amounts of earthworms per acre according to their age",
+      "source": "LEYS",
+      "target": "EARTHWORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4733"
+    }
+  ]
+}

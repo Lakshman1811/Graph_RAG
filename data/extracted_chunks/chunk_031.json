@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Insects known for learning capabilities, pheromone-based communication, and hive-based social structures",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "Chemical substances used by bees for communication and governing their lives",
+      "name": "PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "Person responsible for managing and maintaining beehives",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "Structure housing a colony of bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "Female worker bee that makes up the primary focus of daily life in the hive",
+      "name": "WORKER BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "Male bee whose role is critical in the overall colony scheme",
+      "name": "DRONE",
+      "type": "CROP",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "name": "INTELLIGENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "name": "LEARNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "name": "COLONY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_031"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_031"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees use pheromones, which act as odors that govern their lives and react to human scents",
+      "source": "BEES",
+      "target": "PHEROMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "The beekeeper visits and manages the hive and interacts with the bees",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "The beekeeper's behavior, attitude, and actions directly affect how bees react to them",
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "Worker bees reside and perform daily activities within the hive",
+      "source": "WORKER BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_031"
+    },
+    {
+      "description": "Drones are part of the colony along with worker bees within the hive system",
+      "source": "DRONE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_031"
+    },
+    {
+      "source": "BEES",
+      "target": "LEARNING",
+      "weight": 1.0,
+      "source_chunk": "chunk_031"
+    }
+  ]
+}

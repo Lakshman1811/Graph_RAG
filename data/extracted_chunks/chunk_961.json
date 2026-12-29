@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "System of movable barriers used to enclose livestock for grazing management",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_961"
+    },
+    {
+      "description": "Agricultural practice of moving animals periodically to fresh pasture",
+      "name": "TETHER GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_961"
+    },
+    {
+      "description": "Vegetation consumed by livestock, varying in height and density",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_961"
+    },
+    {
+      "description": "A group of farm animals grazing together",
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_961"
+    },
+    {
+      "description": "Grazing method involving a variable area allocated to livestock",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_961"
+    },
+    {
+      "description": "Land area used for livestock grazing and grass production",
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_961"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Electric fencing is used to manage herd movement and implement grazing practices",
+      "source": "ELECTRIC FENCING",
+      "target": "HERD",
+      "weight": 1.0,
+      "source_chunk": "chunk_961"
+    },
+    {
+      "description": "Rational grazing utilizes variable areas of pasture to feed herds",
+      "source": "RATIONAL GRAZING",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_961"
+    },
+    {
+      "description": "The herd consumes grass available in the pasture during grazing",
+      "source": "HERD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_961"
+    }
+  ]
+}

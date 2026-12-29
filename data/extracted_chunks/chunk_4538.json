@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Loose material covering the earth's surface, consisting of rock and mineral particles mixed with organic matter, essential for plant growth",
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Farming practice of growing a series of dissimilar or different types of crops in the same area in sequenced seasons",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Plant belonging to the legume family, known for fixing nitrogen in the soil",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Deep-rooted perennial forage legume, often used in crop rotation to improve soil drainage and fertility",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Major cereal grain crop that consumes high amounts of nitrogen from the soil",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Legume crop that replaces nitrogen in the soil, often rotated with corn",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Essential chemical element used by corn and supplied by legumes and fertilizers",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Cereal grain crop classified as a small grain, similar to barley",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Cereal grain crop classified as a small grain, can be substituted for wheat",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Plant classification including legumes used for pasture and hay that fix nitrogen",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4538"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Alfalfa and clover are alternated in crop rotation to provide better drainage and bring up minerals",
+      "source": "CROP ROTATION",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Crop rotation utilizes soybeans following corn to avoid nitrogen depletion because soybeans replace nitrogen",
+      "source": "CROP ROTATION",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Corn uses significant amounts of nitrogen from the soil during its growth",
+      "source": "CORN",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Soybeans replace nitrogen in the soil, which helps prevent nutrient depletion when rotated with corn",
+      "source": "SOYBEANS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4538"
+    },
+    {
+      "description": "Legumes fix nitrogen in the soil, contributing to soil fertility and organic matter maintenance during crop rotation",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4538"
+    }
+  ]
+}

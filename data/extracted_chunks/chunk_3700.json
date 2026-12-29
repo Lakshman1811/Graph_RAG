@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE_VECTOR",
+      "source_chunk": "chunk_3700"
+    },
+    {
+      "name": "EASTERN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3700"
+    },
+    {
+      "name": "AFRICANIZED HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3700"
+    },
+    {
+      "name": "EUROPEAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3700"
+    },
+    {
+      "name": "DEE LUSBY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3700"
+    },
+    {
+      "name": "SMALL-CELL FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3700"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA DESTRUCTOR",
+      "target": "EASTERN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3700"
+    },
+    {
+      "source": "VARROA DESTRUCTOR",
+      "target": "AFRICANIZED HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3700"
+    },
+    {
+      "source": "SMALL-CELL FOUNDATION",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3700"
+    }
+  ]
+}

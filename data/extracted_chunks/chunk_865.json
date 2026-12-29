@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_865"
+    },
+    {
+      "description": "General category for plants consumed by livestock",
+      "name": "FORAGE PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_865"
+    },
+    {
+      "description": "Measure of how acceptable or agreeable a food is to the animal",
+      "name": "PALATABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_865"
+    },
+    {
+      "description": "Process of feeding livestock indoors in stalls",
+      "name": "STALL FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_865"
+    },
+    {
+      "description": "The act of livestock feeding directly on growing herbage in a pasture",
+      "name": "GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_865"
+    },
+    {
+      "description": "Physical structure and characteristics of the plant sward, specifically height and density",
+      "name": "HERBAGE STRUCTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_865"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The quantity of grass harvested by an animal is often considered a measure of its palatability",
+      "source": "GRASS",
+      "target": "PALATABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_865"
+    },
+    {
+      "description": "Forage plants are consumed by animals during feeding trials",
+      "source": "FORAGE PLANTS",
+      "target": "STALL FEEDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_865"
+    },
+    {
+      "description": "Height and density of herbage significantly affect the amount of grass harvested by a grazing cow",
+      "source": "HERBAGE STRUCTURE",
+      "target": "GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_865"
+    }
+  ]
+}

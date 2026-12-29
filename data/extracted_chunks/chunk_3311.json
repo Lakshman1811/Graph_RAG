@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Agricultural crop grown extensively in the studied estates",
+      "name": "TEA",
+      "type": "CROP",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Composting method used to produce manure from vegetable and animal wastes",
+      "name": "INDORE PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Location of tea gardens where the Indore Process was initially adopted",
+      "name": "KANAN DEVAN TEA GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Pioneering work location where the Indore Process was completed in 1934",
+      "name": "NULLATANNI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Individual who conducted successful estate-scale trials at Nullatanni",
+      "name": "DR. HARLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Managing Director of Messrs. Walter Duncan & Company who facilitated trials",
+      "name": "MR. JAMES INSCH",
+      "type": "PERSON",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Company involved in the distribution and trials of the Indore Process across multiple regions",
+      "name": "WALTER DUNCAN & COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Organic fertilizer produced from vegetable wastes and cattle manure",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Region mentioned as having tea estates adopting the composting methods",
+      "name": "ASSAM VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Region mentioned as having tea estates adopting the composting methods",
+      "name": "DARJEELING DISTRICT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3311"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dr. Harler conducted successful estate-scale trials of the Indore Process at Nullatanni",
+      "source": "DR. HARLER",
+      "target": "NULLATANNI",
+      "weight": 1.0,
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "The Indore Process was applied to tea gardens at Kanan Devan",
+      "source": "INDORE PROCESS",
+      "target": "KANAN DEVAN TEA GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Mr. James Insch was a Managing Director at Walter Duncan & Company",
+      "source": "MR. JAMES INSCH",
+      "target": "WALTER DUNCAN & COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Walter Duncan & Company carried out small-scale trials of the Indore Process on their estates",
+      "source": "WALTER DUNCAN & COMPANY",
+      "target": "INDORE PROCESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "The Indore Process utilizes vegetable and animal wastes to produce compost for tea",
+      "source": "INDORE PROCESS",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3311"
+    },
+    {
+      "description": "Compost produced via the Indore Process was applied to tea crops to improve yield and quality",
+      "source": "COMPOST",
+      "target": "TEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3311"
+    }
+  ]
+}

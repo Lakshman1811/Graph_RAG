@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE/PEST TYPE: Parasitic mite affecting honey bees, central to the trapping and culling techniques discussed in the text.",
+      "source_chunk": "chunk_3684"
+    },
+    {
+      "name": "DRONE COMB",
+      "type": "TECHNOLOGY/EQUIPMENT: Comb featuring larger cells specifically used to raise drone bees and attract varroa mites for population control.",
+      "source_chunk": "chunk_3684"
+    },
+    {
+      "name": "BROOD FRAME",
+      "type": "TECHNOLOGY/EQUIPMENT: A frame fitted with foundation sheets used within the hive to manage brood and trap mites.",
+      "source_chunk": "chunk_3684"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "ORGANISM: Livestock used to feed on culled drone brood and larvae from removed frames.",
+      "source_chunk": "chunk_3684"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ORGANISM: The queen bee responsible for laying unfertilized eggs in drone comb.",
+      "source_chunk": "chunk_3684"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITE",
+      "target": "DRONE COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3684"
+    },
+    {
+      "source": "QUEEN",
+      "target": "DRONE COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3684"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "DRONE COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3684"
+    }
+  ]
+}

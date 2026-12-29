@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP Gustaf / INSECT / LIVESTOCK or ANIMAL (using CROP/LIVESTOCK standard in ag context broadly, or CONCEPT/ANIMAL. Let us use ANIMAL or CROP as general standard, but 'CROP' or 'ORGANISM' fits. The prompt says CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use CONCEPT or CROP for bees). Let us use CROP as general agricultural organism category, or CONCEPT if not fitting. Actually, honey bees are managed livestock in agriculture. Let us use 'ORGANISM' or 'CROP'. Let's use 'CROP' since bees are agricultural livestock managed for pollination and honey.",
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "name": "DRONE BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "name": "DRONE BROOD TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "name": "MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "name": "BILL MRAZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "name": "MITE TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3687"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WORKER BEE",
+      "target": "DRONE BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "source": "BILL MRAZ",
+      "target": "DRONE BROOD TRAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3687"
+    },
+    {
+      "source": "MITE TRAP",
+      "target": "MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3687"
+    }
+  ]
+}

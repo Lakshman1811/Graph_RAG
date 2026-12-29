@@ -1,0 +1,155 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination, facing numerous modern environmental threats and stresses",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Person who manages and keeps bees in hives",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Structure used to house a colony of bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Additional boxes added to a hive for honey storage",
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Pest that can cause problems in hives with inadequate worker populations",
+      "name": "WAX MOTHS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Pest affecting modern-day hives when maintenance is poor",
+      "name": "SMALL HIVE BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Agricultural system based on monocultures and toxic chemicals that threatens bee populations",
+      "name": "INDUSTRIALIZED AGRICULTURAL SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Toxic chemical used in modern agriculture posing a threat to bees",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Chemical agent used in agriculture affecting bee survival",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Fungal control chemical impacting the environment and bees",
+      "name": "FUNGICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Insect-killing chemicals that negatively impact bees",
+      "name": "INSECTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Gases contributing to rapid climate change and destabilization affecting bees",
+      "name": "GREENHOUSE GASES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3613"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers manage, inspect, and super hives to ensure colony survival",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Beekeepers add supers to hives to give bees more space for honey production",
+      "source": "BEEKEEPER",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Supers are added onto hives to expand honey storage capacity",
+      "source": "SUPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Inadequately maintained hives can suffer infestations from wax moths",
+      "source": "WAX MOTHS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Small hive beetles attack weak hives that lack sufficient worker populations",
+      "source": "SMALL HIVE BEETLES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Bees face threats and stresses from the industrialized agricultural system",
+      "source": "INDUSTRIALIZED AGRICULTURAL SYSTEM",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Pesticides used in modern agriculture are threats to bees",
+      "source": "PESTICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Herbicides impact bee health and survival within the current agricultural system",
+      "source": "HERBICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Fungicides contribute to the threats facing bees today",
+      "source": "FUNGICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Insecticides pose toxic threats to bee populations",
+      "source": "INSECTICIDES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    },
+    {
+      "description": "Greenhouse gases lead to a destabilized global climate which threatens bees",
+      "source": "GREENHOUSE GASES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3613"
+    }
+  ]
+}

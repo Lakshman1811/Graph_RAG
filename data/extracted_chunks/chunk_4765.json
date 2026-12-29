@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL taxon context equivalent in agriculture, or ANIMAL/LIVESTOCK conceptually mapped to animal category in agriculture, represented as LIVESTOCK or CONCEPT/ORGANISM. Let's use LIVESTOCK or ORGANISM context or standard category 'LIVESTOCK' or 'CONCEPT' since type choices include CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use CONCEPT or map to standard category type allowed: CONCEPT or similar. Let's use CONCEPT for broader agriculture principles, or LIVESTOCK if permitted. Wait, standard types listed: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use CONCEPT or CROP for general agricultural entities if LIVESTOCK is not explicitly listed, or just CONCEPT since animal isn't listed in the prompt's examples. Let's use CONCEPT for COW, or ORGANISM. Wait, let's use CONCEPT category strictly since it is explicitly mentioned in CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE type choices. Or wait, let's use CONCEPT for COW, PASTURE, GRASS, etc. Let's define COW as CONCEPT or ORGANISM. Let's use CONCEPT.",
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "name": "JOHNSTONE-WALLACE AND KENNEDY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "name": "MILK YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4765"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHNSTONE-WALLACE AND KENNEDY",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "source": "COW",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "source": "COW",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4765"
+    },
+    {
+      "source": "COW",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4765"
+    }
+  ]
+}

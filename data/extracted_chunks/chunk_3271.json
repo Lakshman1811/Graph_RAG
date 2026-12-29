@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Justus von Liebig, a prominent scientist whose principles of agricultural chemistry are referenced",
+      "name": "LIEBIG",
+      "type": "PERSON",
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Essential plant nutrients containing Nitrogen, Phosphorus, and Potassium used in solutions for growing plants",
+      "name": "NPK",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Charles Darwin, whose genius drew attention to the co-partnership between soil and living creatures",
+      "name": "DARWIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Renowned agricultural experimental station known for its long-term wheat trials",
+      "name": "ROTHAMSTED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Famous long-term wheat trials conducted at Rothamsted",
+      "name": "BROADBALK WHEAT TRIALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Cereal crop grown continuously in the Rothamsted trials",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Industry largely founded on the results of the Broad-balk wheat trials at Rothamsted",
+      "name": "ARTIFICIAL MANURE INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Organic fertilizer used to compare results against chemical fertilizers in the trials",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3271"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The artificial manure industry is largely founded on the results derived from the Broad-balk wheat trials at Rothamsted.",
+      "source": "BROADBALK WHEAT TRIALS",
+      "target": "ARTIFICIAL MANURE INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "The Broad-balk wheat trials are celebrated long-term trials specifically conducted at Rothamsted.",
+      "source": "ROTHAMSTED",
+      "target": "BROADBALK WHEAT TRIALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "Wheat is the primary crop cultivated and studied in the Broadbalk wheat trials at Rothamsted.",
+      "source": "BROADBALK WHEAT TRIALS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3271"
+    },
+    {
+      "description": "The Rothamsted trials aimed to compare the effectiveness of chemical fertilizers versus farmyard manure on growing wheat.",
+      "source": "FARMYARD MANURE",
+      "target": "BROADBALK WHEAT TRIALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3271"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON\", \"description\": \"An individual who spearheaded the D.C. restaurant cooperative, visited farms, and managed the supply chain logistics",
+      "source_chunk": "chunk_4231"
+    },
+    {
+      "name": "D.C. RESTAURANT COOPERATIVE",
+      "type": "ORGANIZATION\", \"description\": \"A cooperative working to connect local restaurants with farms and whole animal sourcing",
+      "source_chunk": "chunk_4231"
+    },
+    {
+      "name": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "type": "ORGANIZATION\", \"description\": \"A state agency that assisted Molovinsky in finding reputable farmers and establishing the cooperative",
+      "source_chunk": "chunk_4231"
+    },
+    {
+      "name": "FARMER COLLABORATIVES",
+      "type": "ORGANIZATION\", \"description\": \"Groups of farms that streamline communication and provide access to multiple farms through a single contact",
+      "source_chunk": "chunk_4231"
+    },
+    {
+      "name": "CULINARY SCHOOLS",
+      "type": "ORGANIZATION\", \"description\": \"Institutions that serve as a source of innovation and teach younger chefs how to work with all parts of an animal",
+      "source_chunk": "chunk_4231"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MOLOVINSKY",
+      "target": "D.C. RESTAURANT COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4231"
+    },
+    {
+      "source": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "target": "MOLOVINSKY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4231"
+    },
+    {
+      "source": "D.C. RESTAURANT COOPERATIVE",
+      "target": "FARMER COLLABORATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4231"
+    },
+    {
+      "source": "CULINARY SCHOOLS",
+      "target": "D.C. RESTAURANT COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4231"
+    }
+  ]
+}

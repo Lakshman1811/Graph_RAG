@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALIZED FERTILIZER / CHEMICAL nutrient applied to grassland to influence growth rates and seasonal yields",
+      "source_chunk": "chunk_2661"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP vegetation whose growth and productivity are measured and affected by nitrogen application and climatic conditions",
+      "source_chunk": "chunk_2661"
+    },
+    {
+      "name": "KLAPP",
+      "type": "PERSON researcher and professor of grassland science who studied nitrogen distribution and seasonal grass productivity",
+      "source_chunk": "chunk_2661"
+    },
+    {
+      "name": "SCHULZE",
+      "type": "PERSON researcher who continued the study of nitrogen distribution at Rengen under the direction of Professor Klapp",
+      "source_chunk": "chunk_2661"
+    },
+    {
+      "name": "RENGEN",
+      "type": "LOCATION site where trials on grass production and nitrogen distribution were conducted",
+      "source_chunk": "chunk_2661"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2661"
+    },
+    {
+      "source": "KLAPP",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2661"
+    },
+    {
+      "source": "SCHULZE",
+      "target": "RENGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2661"
+    },
+    {
+      "source": "KLAPP",
+      "target": "SCHULZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2661"
+    }
+  ]
+}

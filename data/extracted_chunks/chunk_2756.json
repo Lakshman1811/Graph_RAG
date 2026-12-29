@@ -1,0 +1,131 @@
+{
+  "chunk_id": "chunk_2756",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "description": "Fencing system used to manage livestock movement, requiring fixed fencing for races.",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "STOCK",
+      "type": "ANIMAL",
+      "description": "Farm animals or livestock that graze on pastures and produce excrement and farmyard manure.",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "description": "Plant vegetation grown in pastures for grazing livestock, subject to consequences of prolonged occupation and seasonal yield fluctuations.",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "description": "Grazing management method involving 1-day periods of stay, nitrogen dressings, and paddock rotation to increase stocking rates.",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "description": "Nutrient and fertilizer applied to stimulate re-growth, increase livestock carry, and balance seasonal grass yield.",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "FARMYARD MANURE",
+      "type": "PRODUCT",
+      "description": "Organic fertilizer produced from livestock excrement, serving as the foundation of soil fertility.",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "description": "Alkaline nitrogenous fertilizer with an ultra-rapid effect, used to reduce fluctuations in grass growth.",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "LOCATION",
+      "description": "A water access point for animal groups in the pasture system",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "description": "Fertilisers applied to stimulate re-growth of grass and balance seasonal fluctuations",
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "name": "ALKALINE NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "description": "Fertilisers preferred for use in periods of grass growth fluctuation, such as nitrate of lime",
+      "source_chunk": "chunk_2756"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "STOCK",
+      "target": "GRASS",
+      "description": "Stock graze on the grass, and excessively long periods of occupation can have serious consequences for the grass.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "STOCK",
+      "description": "Rational grazing allows more animals to be carried per acre compared to longer stay periods.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "STOCK",
+      "description": "Nitrogen dressings bring about an increase in livestock carry.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "STOCK",
+      "target": "FARMYARD MANURE",
+      "description": "Stock produce excrement which forms farmyard manure, contributing to soil fertility.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "description": "Nitrogenous fertilisers are applied to stimulate re-growth of grass.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "GRASS",
+      "description": "Nitrate of lime acts rapidly even during specific periods to help reduce fluctuations in grass growth.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "STOCK",
+      "description": "Electric fencing is used to manage and control the movement of stock and groups in the pasture",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "WATERING POINT",
+      "target": "STOCK",
+      "description": "Groups of stock require access to a watering point within the grazing system",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    },
+    {
+      "source": "ALKALINE NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "description": "Alkaline nitrogenous fertilisers are applied to act rapidly on grass even during difficult periods",
+      "weight": 1.0,
+      "source_chunk": "chunk_2756"
+    }
+  ]
+}

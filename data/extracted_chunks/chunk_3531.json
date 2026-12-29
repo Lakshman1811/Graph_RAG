@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Male honey bees that develop in pronounced convex, bullet-shaped brood cells",
+      "name": "DRONE BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Immature worker bees sealed within brood cells",
+      "name": "WORKER BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "The natural distance of about inch that bees leave between combs",
+      "name": "BEE SPACE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Resinous mixture that bees collect from tree buds and use to seal unwanted spaces",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Minister credited with the discovery of bee space and inventor of the removable-frame hive",
+      "name": "LORENZO LORRAINE LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Book written by Lorenzo Lorraine Langstroth describing bee space and hive management",
+      "name": "A PRACTICAL TREATISE ON THE HIVE AND THE HONEY-BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Hive invented by Lorenzo Lorraine Langstroth based on the concept of bee space",
+      "name": "REMOVABLE-FRAME HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3531"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lorenzo Lorraine Langstroth described bee space in his book A Practical Treatise on the Hive and the Honey-Bee",
+      "source": "LORENZO LORRAINE LANGSTROTH",
+      "target": "BEE SPACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Lorenzo Lorraine Langstroth invented a removable-frame hive based upon the concept of bee space",
+      "source": "LORENZO LORRAINE LANGSTROTH",
+      "target": "REMOVABLE-FRAME HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Lorenzo Lorraine Langstroth authored the book A Practical Treatise on the Hive and the Honey-Bee",
+      "source": "LORENZO LORRAINE LANGSTROTH",
+      "target": "A PRACTICAL TREATISE ON THE HIVE AND THE HONEY-BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3531"
+    },
+    {
+      "description": "Bees fill spaces smaller than the bee space with propolis",
+      "source": "BEE SPACE",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3531"
+    }
+  ]
+}

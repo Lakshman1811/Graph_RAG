@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Earthworms used for bait, farm fields, and compost kits",
+      "name": "VERMICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Insects sold for breeding, pollination, value-added products, and event releases",
+      "name": "BEES AND BUTTERFLIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Animals raised for pets, breeding, livestock guarding, herding, and hunting",
+      "name": "DOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Horses, donkeys, and mules used for riding, guarding, draft work, and racing",
+      "name": "EQUINES",
+      "type": "CROP",
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Agricultural vegetation used to combine crops and livestock, including baled hay",
+      "name": "PASTURE, HAY, AND COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Standard field crops like field corn, wheat, and soybeans, as well as open-pollinated and decorative varieties",
+      "name": "TRADITIONAL GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Alternative grain and oilseed crops like barley, oats, and sunflowers",
+      "name": "LESS TRADITIONAL GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4417"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Vermiculture involves selling worms for bait, farm fields, or compost kits at environmental shows and fairs",
+      "source": "VERMICULTURE",
+      "target": "PASTURE, HAY, AND COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Bees are rented for pollinating crops and provide value-added products like honey",
+      "source": "BEES AND BUTTERFLIES",
+      "target": "PASTURE, HAY, AND COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Donkeys, a type of equine, are used as livestock guardians",
+      "source": "EQUINES",
+      "target": "DOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4417"
+    },
+    {
+      "description": "Pasture, hay, and cover crops are combined with livestock enterprises on the farm",
+      "source": "PASTURE, HAY, AND COVER CROPS",
+      "target": "TRADITIONAL GRAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4417"
+    }
+  ]
+}

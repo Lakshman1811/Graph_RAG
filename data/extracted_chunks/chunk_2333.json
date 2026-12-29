@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "The inventor of the movable-comb hive and pioneer of modern bee-keeping",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Insects that produce honey and build hives",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "A sticky, resinous substance collected by bees from tree buds and sap to fill small gaps",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "The ideal gap of three-eighths of an inch left by bees between combs",
+      "name": "BEE SPACE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "The improved beehive designed by Langstroth featuring suspended movable frames",
+      "name": "IMPROVED HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Pests that attack beehives and combs",
+      "name": "MOTHS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Larvae of moths that threaten honeycomb viability",
+      "name": "MOTH LARVAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Sweet food made by bees, the production of which is a primary focus of beekeeping",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Substance produced by bees for building honeycomb, minimized in production by using empty combs",
+      "name": "WAX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2333"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Langstroth designed and patented the improved hive",
+      "source": "LANGSTROTH",
+      "target": "IMPROVED HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Bees utilize propolis to fill small gaps and seal hives",
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Bee space is the specific gap maintained by bees for flying and maneuvering",
+      "source": "BEES",
+      "target": "BEE SPACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "The improved hive incorporates bee space throughout its design using movable frames",
+      "source": "IMPROVED HIVE",
+      "target": "BEE SPACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "Beekeepers use the improved hive to examine combs and destroy moth larvae",
+      "source": "IMPROVED HIVE",
+      "target": "MOTH LARVAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2333"
+    },
+    {
+      "description": "The improved hive allows beekeepers to harvest surplus honey conveniently",
+      "source": "IMPROVED HIVE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2333"
+    }
+  ]
+}

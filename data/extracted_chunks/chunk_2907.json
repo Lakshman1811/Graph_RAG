@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A sweet liquid used to feed bees, typically made from sugar and water",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "The home and structure provided for keeping honey bees",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Solid food made for bees by boiling sugar and water to the hard ball candy stage",
+      "name": "CANDY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Granulated sugar used as a dry emergency food source or ingredient for bee feed",
+      "name": "DRY SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Protein source used to feed bees when natural supplies are lacking",
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Substitute product used in place of natural pollen to feed bees",
+      "name": "POLLEN SUBSTITUTE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Insect species managed for honey and pollination",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2907"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sugar syrup is fed to bees by placing it on frames inside the hive",
+      "source": "SUGAR SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Candy is made from sugar and water and fed to bees as an alternative food source",
+      "source": "CANDY",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Dry sugar is used as an emergency food source that bees can consume when reserves are low",
+      "source": "DRY SUGAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2907"
+    },
+    {
+      "description": "Pollen substitute is made into patties and fed to bees when they are short on pollen",
+      "source": "POLLEN SUBSTITUTE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2907"
+    }
+  ]
+}

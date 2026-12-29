@@ -1,0 +1,130 @@
+{
+  "entities": [
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "LIVE-WEIGHT GAIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "MILK PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "MEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "VOISIN PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "ARABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "name": "PERMANENT PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_1024"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIVE-WEIGHT GAIN",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "MILK PRODUCTION",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "GRASS",
+      "target": "MEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "GRASS",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "PHOSPHO-POTASSIC FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    },
+    {
+      "source": "ARABLE CROPS",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1024"
+    }
+  ]
+}

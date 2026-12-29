@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "BLUEGRASS SOD",
+      "type": "CROP",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "ST. LOUIS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "FIELD CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "SOUTHERN SLOPES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "NORTHERN SLOPES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "SANDY SOILS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "CLAY SOILS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "name": "CLAY LOAM SOILS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1869"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SOUTHERN SLOPES",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1869"
+    },
+    {
+      "source": "SANDY SOILS",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1869"
+    }
+  ]
+}

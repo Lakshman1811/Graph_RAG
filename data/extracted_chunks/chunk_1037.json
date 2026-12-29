@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A simple instrument used in rational grazing without introducing complex machinery",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "An agricultural practice focused on altering the rest time and movement of grass to increase productivity",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "Plant matter managed in pastures whose motion and rest time can be altered for better yield",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "A general measure of output efficiency, described as a state of mind in the context of agriculture",
+      "name": "PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "President of the French Académie d'Agriculture",
+      "name": "M. JEAN LEFEVRE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "Institution holding annual reunions related to agriculture in France",
+      "name": "FRENCH ACADEMIE D'AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "Professor whose poems sing of sylvan beauty",
+      "name": "PROFESSOR BLAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1037"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing utilizes the electric fence as a simple instrument instead of expensive machinery",
+      "source": "RATIONAL GRAZING",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "Rational grazing alters the rest time and motion of grass to increase pasture productivity",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "The productivity of grass can be doubled or trebled through methods like rational grazing",
+      "source": "RATIONAL GRAZING",
+      "target": "PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1037"
+    },
+    {
+      "description": "M. Jean Lefevre is the president of the French Academie d'Agriculture",
+      "source": "M. JEAN LEFEVRE",
+      "target": "FRENCH ACADEMIE D'AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1037"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Geographical region in the United States where the foundation is based",
+      "name": "SOUTHERN OREGON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1076"
+    },
+    {
+      "description": "Foundation that provides free raised-bed vegetable gardens to those in need",
+      "name": "THE HOME GARDENING PROJECT FOUNDATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1076"
+    },
+    {
+      "description": "Key figure, founder or leader associated with the home gardening movement and foundation",
+      "name": "DAN BARKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1076"
+    },
+    {
+      "description": "Method of gardening using elevated wooden frames filled with soil",
+      "name": "RAISED-BED VEGETABLE GARDENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1076"
+    },
+    {
+      "description": "Literary work written by Dan Barker detailing his experience with giving away home gardens",
+      "name": "QUEEN JANE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1076"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Home Gardening Project Foundation is based in southern Oregon.",
+      "source": "THE HOME GARDENING PROJECT FOUNDATION",
+      "target": "SOUTHERN OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1076"
+    },
+    {
+      "description": "The Home Gardening Project Foundation provides free raised-bed vegetable gardens to those in need.",
+      "source": "THE HOME GARDENING PROJECT FOUNDATION",
+      "target": "RAISED-BED VEGETABLE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1076"
+    },
+    {
+      "description": "Dan Barker is responsible for creating thousands of free raised-bed home gardens through his work.",
+      "source": "DAN BARKER",
+      "target": "RAISED-BED VEGETABLE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1076"
+    },
+    {
+      "description": "Dan Barker authored the winding story Queen Jane about his gardening experiences.",
+      "source": "DAN BARKER",
+      "target": "QUEEN JANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1076"
+    }
+  ]
+}

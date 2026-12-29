@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "name": "CATTLE",
+      "type": "CROP_AND_LIVESTOCK_PRODUCTION`, description: 'Livestock mentioned as an example of animals that can be raised on a farm.",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "PUMPKINS",
+      "type": "CROP`, description: 'Crop mentioned as an example of produce that can be grown on a farm.",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT`, description: 'Natural resource utilized in farming operations.'",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "WATER",
+      "type": "CONCEPT`, description: 'Natural resource utilized in farming operations.'",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "CLIMATE",
+      "type": "CONCEPT`, description: 'Environmental factor influencing farm planning and location.'",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY`, description: 'Equipment used in farming operations.",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "STOREY BOOKS",
+      "type": "ORGANIZATION`, description: 'Publisher involved in the creation of the book.",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION`, description: 'Magazine whose readership and staff contributed to the publication of the book.",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "DEBORAH BURNS",
+      "type": "PERSON`, description: 'Individual from Storey Books acknowledged for good ideas and professionalism.'",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "MARIE SALTER",
+      "type": "PERSON`, description: 'Individual from Storey Books acknowledged for her contributions.'",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "PAUL BERG",
+      "type": "PERSON`, description: 'Editor at Small Farm Today who helped the author create and complete the book.'",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "JOANNE",
+      "type": "PERSON`, description: 'Wife of the author who supported the book writing process.'",
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP`, description: 'Specific crop mentioned with open-pollinated strains in the text.",
+      "source_chunk": "chunk_1806"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DEBORAH BURNS",
+      "target": "STOREY BOOKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "source": "MARIE SALTER",
+      "target": "STOREY BOOKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1806"
+    },
+    {
+      "source": "PAUL BERG",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1806"
+    }
+  ]
+}

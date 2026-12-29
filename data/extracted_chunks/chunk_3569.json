@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "HONEY CROP",
+      "type": "CROP agricultural output or harvest yield from beekeeping operations",
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "ORGANISM biological species involved in wax production and honey creation",
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "name": "BEESWAX",
+      "type": "CHEMICAL naturally produced substance by worker bees used for building combs",
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "name": "PETROLEUM PLASTICS INDUSTRY",
+      "type": "ORGANIZATION industrial sector producing synthetic alternatives to natural hive materials",
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY structure used to house honey bee colonies",
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "name": "WOODEN SUPERS",
+      "type": "TECHNOLOGY wooden equipment components of a beehive",
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "name": "FRAME REST PROTECTOR",
+      "type": "TECHNOLOGY hardware accessory used within beehive frames",
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL resinous mixture collected by honey bees that causes buildup in hives",
+      "source_chunk": "chunk_3569"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY BEE",
+      "target": "HONEY CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "BEESWAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "source": "BEESWAX",
+      "target": "PETROLEUM PLASTICS INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "source": "PROPOLIS",
+      "target": "FRAME REST PROTECTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3569"
+    },
+    {
+      "source": "WOODEN SUPERS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3569"
+    }
+  ]
+}

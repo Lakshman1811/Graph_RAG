@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Insects that infest plants, mentioned as attacking pears and other vegetation",
+      "name": "GREEN-FLY AND PLANT LICE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "Chemical treatments or sprays that were avoided in the garden experiment",
+      "name": "FUNGICIDES OR INSECTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "A garden location where experiments on strawberries and pests were conducted",
+      "name": "BLACKHEATH GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "A common disease affecting strawberry plants linked to poor soil management and lack of humus",
+      "name": "VIRUS DISEASE OF STRAWBERRIES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "A strawberry production region near Southampton that experienced agricultural decline",
+      "name": "BOTLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "Fertilizers and soil amendments used as substitutes for animal manure",
+      "name": "ARTIFICIALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "Natural organic matter in the soil critical for texture, permeability, and plant health",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "Organic fertilizer derived from animal and vegetable wastes used to restore soil and plant health",
+      "name": "COMPOST",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "A scientist asked to examine the roots of strawberry plants",
+      "name": "DR. RAYNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "A specific variety of strawberries used in the compost experiments",
+      "name": "ROYAL SOVEREIGN STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3343"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Botley is a strawberry-growing area located near Southampton",
+      "source": "BOTLEY",
+      "target": "SOUTHAMPTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "The continuous use of artificials instead of animal manure led to a loss of soil texture and the onset of virus diseases in strawberries",
+      "source": "ARTIFICIALS",
+      "target": "VIRUS DISEASE OF STRAWBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "Dr. Rayner examined the roots of thriving strawberry plants",
+      "source": "DR. RAYNER",
+      "target": "ROYAL SOVEREIGN STRAWBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3343"
+    },
+    {
+      "description": "Royal Sovereign strawberries grown in soil manured with compost successfully recovered from virus infection and remained healthy",
+      "source": "COMPOST",
+      "target": "ROYAL SOVEREIGN STRAWBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3343"
+    }
+  ]
+}

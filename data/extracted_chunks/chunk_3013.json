@@ -1,0 +1,134 @@
+{
+  "chunk_id": "chunk_3013",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "CARROTS",
+      "type": "CROP",
+      "description": "Desirable vegetable grown by farmers in larger crops",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "FOOD BANK FARM",
+      "type": "ORGANIZATION",
+      "description": "One of the first farms to offer a free-choice CSA system",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "FOOD BANK",
+      "type": "ORGANIZATION",
+      "description": "Organization that receives excess crop donations from the farm",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "CSA",
+      "type": "CONCEPT",
+      "description": "Community Supported Agriculture system where shareholders receive portions of farm produce",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "BEETS",
+      "type": "CROP",
+      "description": "Vegetable offered as an option in either/or choice systems for CSA members",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "KALE",
+      "type": "CROP",
+      "description": "Green vegetable harvested in bunches by CSA members",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP",
+      "description": "Plants harvested in bunches by CSA members under upper limits",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "ONLINE ORDERING SYSTEM",
+      "type": "TECHNOLOGY",
+      "description": "Software platform allowing producers to give members more choice through email notifications and website selection",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "CANNING TOMATOES",
+      "type": "CROP",
+      "description": "Extra or new product offered via internet emails to regular customers",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "description": "Location where orders placed via simple internet emails can be brought by farmers",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "GREENS",
+      "type": "CROP",
+      "description": "General category of leafy vegetables harvested and packed by the farm.",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "description": "General category of edible plants grown by the farm.",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "PRODUCE",
+      "type": "CROP",
+      "description": "Harvested agricultural crops put out for members to pick up.",
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "name": "STAPLE CROPS",
+      "type": "CROP",
+      "description": "Essential crops whose production the farm had to increase.",
+      "source_chunk": "chunk_3013"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOOD BANK FARM",
+      "target": "CSA",
+      "description": "Food Bank Farm pioneered and utilized a free-choice CSA system",
+      "weight": 1.0,
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "source": "FOOD BANK FARM",
+      "target": "FOOD BANK",
+      "description": "Food Bank Farm donates excess crops to the food bank",
+      "weight": 1.0,
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "source": "ONLINE ORDERING SYSTEM",
+      "target": "CSA",
+      "description": "Online ordering systems provide an alternative for CSA producers to give members more choice when prepacking is otherwise required",
+      "weight": 1.0,
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "source": "FOOD BANK FARM",
+      "target": "CARROTS",
+      "description": "Food Bank Farm grows larger crops of desirable vegetables like carrots due to labor savings.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "source": "FOOD BANK FARM",
+      "target": "STAPLE CROPS",
+      "description": "Food Bank Farm increased the production of certain staple crops.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3013"
+    },
+    {
+      "source": "FOOD BANK FARM",
+      "target": "PRODUCE",
+      "description": "Food Bank Farm distributes produce through a free-choice CSA system.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3013"
+    }
+  ]
+}

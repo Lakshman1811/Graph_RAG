@@ -1,0 +1,156 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element essential for plant growth, added via green manure or fertilizers",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Cover crop incorporated into the soil to add organic matter and nitrogen",
+      "name": "GREEN MANURE",
+      "type": "CROP",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Plant material added to soil to improve structure and fertility",
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Class of cover crops that add both organic matter and nitrogen to the soil",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Class of cover crops that add only organic matter to the soil",
+      "name": "NON-LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "A cereal crop often used to provide volume and bulk for organic matter",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Nutrient that, along with nitrogen, activates root growth toward nutrients",
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "A legume crop used as a cover crop that fixes nitrogen",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "A legume crop that fixes nitrogen and is often planted with rye",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Bacteria connected with legumes that allows them to take nitrogen from the air",
+      "name": "RHIZOBIA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Product applied to seeds containing Rhizobia bacteria to start the nitrogen fixation process",
+      "name": "INOCULANT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_202"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Green manure crops are turned under to add organic matter and nitrogen to the soil",
+      "source": "GREEN MANURE",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Green manure is used to add nitrogen to the soil",
+      "source": "GREEN MANURE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Legumes act as green manure to add both organic matter and nitrogen",
+      "source": "LEGUMES",
+      "target": "GREEN MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Non-legumes act as green manure to add organic matter",
+      "source": "NON-LEGUMES",
+      "target": "GREEN MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Rye is a non-legume crop used to achieve volume and bulk for organic matter",
+      "source": "RYE",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Nitrogen and phosphorus activate roots to grow toward nutrients",
+      "source": "NITROGEN",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Soybeans are a type of legume crop that fixes nitrogen",
+      "source": "SOYBEANS",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Hairy vetch is a type of legume crop that fixes nitrogen",
+      "source": "HAIRY VETCH",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Legumes use a Rhizobia bacteria connection to fix nitrogen from the air",
+      "source": "LEGUMES",
+      "target": "RHIZOBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Inoculants consist of Rhizobia bacteria applied to seeds",
+      "source": "INOCULANT",
+      "target": "RHIZOBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Hairy vetch is a legume that fixes nitrogen from the air and soil",
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    },
+    {
+      "description": "Rye is a non-legume that captures soil nitrogen and produces organic matter",
+      "source": "RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_202"
+    }
+  ]
+}

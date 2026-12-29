@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/ANIMAL NATURE INSECT DIRECTLY INVOLVED IN BEEKEEPING AND HIVE MANAGEMENT.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CROP/ANIMAL NATURE INSECT, SPECIFICALLY THE QUEEN BEE ESSENTIAL FOR THE COLONY.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY/EQUIPMENT USED TO HOLD AND INTRODUCE THE QUEEN BEE INTO THE HIVE SAFELY.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "CANDY",
+      "type": "CHEMICAL/ORGANIC SUBSTANCE USED AS FOOD PLUG IN THE QUEEN CAGE TO CONTROL RELEASE TIMING.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "HIVE",
+      "type": "LOCATION/TECHNOLOGY STRUCTURE DESIGNED TO HOUSE A COLONY OF BEES.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "FRAME",
+      "type": "TECHNOLOGY/EQUIPMENT PART OF THE HIVE USED TO SUPPORT COMBS FOR BEE COLONIES.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "DRAWN COMB",
+      "type": "TECHNOLOGY/EQUIPMENT WAX STRUCTURE BUILT BY BEES ON FOUNDATION FRAMES.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "PACKAGE CONTAINER",
+      "type": "TECHNOLOGY/EQUIPMENT CONTAINER USED TO TRANSPORT AND INTRODUCE BEES INTO THE HIVE.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY/EQUIPMENT COVER PLACED ON TOP OF THE HIVE FRAMES.",
+      "source_chunk": "chunk_074"
+    },
+    {
+      "name": "FEEDER",
+      "type": "TECHNOLOGY/EQUIPMENT USED TO PROVIDE NOURISHMENT OR SYRUP TO THE BEE COLONY.",
+      "source_chunk": "chunk_074"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "QUEEN",
+      "target": "QUEEN CAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_074"
+    },
+    {
+      "source": "BEE",
+      "target": "CANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_074"
+    },
+    {
+      "source": "QUEEN CAGE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_074"
+    },
+    {
+      "source": "FRAME",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_074"
+    },
+    {
+      "source": "PACKAGE CONTAINER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_074"
+    },
+    {
+      "source": "BEE",
+      "target": "PACKAGE CONTAINER",
+      "weight": 1.0,
+      "source_chunk": "chunk_074"
+    },
+    {
+      "source": "FEEDER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_074"
+    }
+  ]
+}

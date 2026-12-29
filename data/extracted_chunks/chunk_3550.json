@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "SMOKER",
+      "type": "TECHNOLOGYISTICS_OR_EQUIPMENT",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "GREEN GRASS",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "METAL CAN",
+      "type": "EQUIPMENT",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "FIRE EXTINGUISHER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "SUGAR SPRAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3550"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GREEN GRASS",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "source": "SMOKER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3550"
+    },
+    {
+      "source": "SUGAR SPRAY",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3550"
+    }
+  ]
+}

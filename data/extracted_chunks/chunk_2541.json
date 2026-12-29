@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Plant species grown for grazing and forage, tracked across various regions and rest periods",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Geographical location in the United Kingdom mentioned for high grass growth yields",
+      "name": "BERKSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Country in Europe noted for high maximum yields of fresh grass in April-May",
+      "name": "SWITZERLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Region in France noted for favourable conditions and high fresh grass growth at the end of May",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Country in Europe where a research station is hypothesized to quote growth for short rest periods",
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Agricultural management concept referring to the duration between grazing rotations",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Agricultural management concept referring to the cyclical movement of grazing livestock across areas",
+      "name": "ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2541"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Berkshire exhibits high maximum yields of fresh grass during April-May",
+      "source": "BERKSHIRE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Switzerland exhibits high maximum yields of fresh grass during April-May",
+      "source": "SWITZERLAND",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Normandy shows favourable conditions for fresh grass growth at the end of May",
+      "source": "NORMANDY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Austria contains a research station that evaluates grass growth and rest periods",
+      "source": "AUSTRIA",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "The rest period influences the average daily growth of grass and vice versa in a reciprocal function",
+      "source": "REST PERIOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2541"
+    },
+    {
+      "description": "Rotations determine the timing and observation required for grass rest periods",
+      "source": "ROTATION",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2541"
+    }
+  ]
+}

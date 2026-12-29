@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "name": "CRIMSON CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "name": "MARROW-STEM KALE",
+      "type": "CROP",
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4892"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONED GRAZING",
+      "target": "CRIMSON CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "source": "RATIONED GRAZING",
+      "target": "MARROW-STEM KALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4892"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4892"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Manager or leader overseeing the farm crew and summer crew members",
+      "name": "HUBBARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Student crew member who drives to pasture fields, works with cattle, and discusses mob-stocking",
+      "name": "STUART",
+      "type": "PERSON",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Author of an article about mob stocking who is associated with Polyface Farm",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Farm mentioned in Joel Salatin's article regarding agricultural techniques",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "An agricultural technique involving bringing in livestock at an ultra-high density to graze",
+      "name": "MOB STOCKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Livestock managed by Stuart and moved across pastures using mob stocking",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Student on the swine crew who participates in daily chores and animal processing",
+      "name": "COLLEEN VETTI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Farm on campus where students work on various crews including swine and crops",
+      "name": "CAMPUS FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Livestock managed by Colleen Vetti on her work crew",
+      "name": "SWINE",
+      "type": "CROP",
+      "source_chunk": "chunk_4093"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin is associated with Polyface Farm and wrote an article about agricultural techniques read by the students",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Stuart and the farm crew learned about and applied the mob-stocking technique from Joel Salatin's article",
+      "source": "JOEL SALATIN",
+      "target": "MOB STOCKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Stuart implements the mob stocking technique to graze cattle across the pasture fields",
+      "source": "STUART",
+      "target": "MOB STOCKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Stuart manages and moves the cattle across the fresh pastures",
+      "source": "STUART",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Colleen Vetti is a member of the swine crew operating at the campus farm",
+      "source": "COLLEEN VETTI",
+      "target": "CAMPUS FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Colleen Vetti works directly with swine as part of her crew responsibilities",
+      "source": "COLLEEN VETTI",
+      "target": "SWINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4093"
+    },
+    {
+      "description": "Hubbard oversees the student farm crew which includes members like Stuart",
+      "source": "HUBBARD",
+      "target": "STUART",
+      "weight": 1.0,
+      "source_chunk": "chunk_4093"
+    }
+  ]
+}

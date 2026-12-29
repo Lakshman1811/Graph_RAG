@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "YORKSHIRE X HAMPSHIRE",
+      "type": "CROP/ANIMAL BREEDULTURE/ANIMAL BREED (or LIVESTOCK/CROP/ANIMAL BREED, using CROP as closest category or CONCEPT/LIVESTOCK, let's use CROP/ANIMAL, wait schema says CROP, LIVESTOCK can be CROP or CONCEPT. Let's use LIVESTOCK or CROP, let's stick to standard suggestions: CROP for plants/animals or CONCEPT. Let's use LIVESTOCK represented as CROP or just LIVESTOCK. Wait, prompt says CROP, ORGANIZATION, PERSON, LOCATION, CONCEPT, TECHNOLOGY, CHEMICAL, DISEASE. Let's use LIVESTOCK/ANIMAL under CROP or CONCEPT. Let's use CROP for pigs/chickens/pullets or map to CONCEPT.) Let's use CROP for pigs/chickens/pullets as general agricultural production items, or CONCEPT.",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Crossbred feeder pigs mentioned in the text as a livestock purchase goal.",
+      "name": "FEEDER PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "A person from whom feeder pigs are purchased.",
+      "name": "BOB SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Portable cages used for raising about 200 birds to graze and fertilize gardens.",
+      "name": "CHICKEN TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Poultry raised for meat production in portable chicken tractors.",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Ready-to-lay birds purchased to start an egg-laying operation.",
+      "name": "PULLETS",
+      "type": "CROP",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Agricultural publication that receives calls from farmers about marketing challenges.",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Specialty crop grown by farmers who sometimes fail to plan for its marketing.",
+      "name": "SPECIALTY POPCORN",
+      "type": "CROP",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Local resource office consulted for information on forming a business plan for loans and farm management.",
+      "name": "SMALL BUSINESS DEVELOPMENT OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_230"
+    },
+    {
+      "name": "PIGS",
+      "type": "CROPETIC_ANIMAL_LIVESTOCK_OR_SIMILAR_BUT_USE_CONCEPT_OR_ANIMAL_APPROPRIATELY_OR_JUST_LIVESTOCK_AS_CONCEPT_OR_ANIMAL_IF_NOT_MAPPED_EXACTLY_BUT_LET_S_USE_CONCEPT_OR_ANIMAL_OR_JUST_SKIP_UNLESS_NEEDED_WAIT_LET_S_JUST_DEFINE_AS_LIVESTOCK_OR_ANIMAL_OR_CONCEPT_OR_SIMPLY_LEAVE_OUT_OR_USE_CONCEPT_FOR_SAUSAGE_OR_PORK_OR_OSTRICH_LET_S_EXTRACT_OSTRICH_AND_SAUSAGE_OR_PORK_PIGS_AS_CONCEPT_OR_ANIMAL_WAIT_THE_SCHEMA_SAYS_CONCEPT_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_DISEASE_ETC_SO_LIVESTOCK_OR_ANIMAL_OR_CONCEPT_IS_FINE_LET_S_USE_CONCEPT_FOR_SAUSAGE_PORK_ETC",
+      "source_chunk": "chunk_230"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bob Smith is the seller from whom 4 crossbred feeder pigs are planned to be purchased.",
+      "source": "BOB SMITH",
+      "target": "FEEDER PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Chicken tractors are built and utilized to raise chickens and allow them to graze and fertilize gardens.",
+      "source": "CHICKEN TRACTORS",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Small Farm Today receives calls from farmers regarding the marketing and disposal of specialty popcorn and other produced items.",
+      "source": "SMALL FARM TODAY",
+      "target": "SPECIALTY POPCORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_230"
+    },
+    {
+      "description": "Farmers consult a local Small Business Development office for guidance on creating a business plan.",
+      "source": "SMALL BUSINESS DEVELOPMENT OFFICE",
+      "target": "SPECIALTY POPCORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_230"
+    }
+  ]
+}

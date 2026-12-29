@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Financial and performance tracking for agricultural enterprises, crucial for understanding production costs and profitability",
+      "name": "GOOD RECORDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Basic medical and healthcare tasks performed on farm animals to reduce veterinary costs",
+      "name": "VETERINARY SKILLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Maintenance and repair proficiencies including carpentry, electrical, and machinery work that help reduce farm overhead costs",
+      "name": "REPAIR SKILLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Animal handling abilities that involve keeping calm animals, understanding behavior, and reducing stress",
+      "name": "STOCKMAN SKILLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Farm animals such as sheep, cattle, and ewes raised for agricultural purposes",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Treats such as cattle cubes or an ear of corn used to encourage and keep livestock gentle",
+      "name": "TREATS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1834"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Keeping good financial and performance records allows farmers to calculate the exact cost of production for livestock enterprises like sheep and ewes",
+      "source": "GOOD RECORDS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Learning veterinary skills helps avoid expensive vet call costs for treating livestock",
+      "source": "VETERINARY SKILLS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Stockman skills and gentle handling techniques directly improve the temperament, reproduction, and growth of livestock",
+      "source": "STOCKMAN SKILLS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1834"
+    },
+    {
+      "description": "Treats are utilized during handling to reward and keep livestock gentle and cooperative",
+      "source": "TREATS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1834"
+    }
+  ]
+}

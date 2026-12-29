@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "description": "Farm animal evaluated for its water intake, fiber content preferences, and grass palatability.",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Domestic livestock studied in 1747 regarding their tastes for different grasses.",
+      "name": "SHEEP",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Domestic ruminants that ate 328 of the 515 grass species offered during Swedish botanical studies.",
+      "name": "CATTLE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Domestic animal noted for having the least exacting tastes, consuming 470 out of 545 offered plant species.",
+      "name": "GOAT",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Group of researchers who undertook the study of the tastes of domestic animals for different grasses in 1747.",
+      "name": "SWEDISH BOTANISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Author who reported the Swedish experiments and documented indices of palatability in a 1777 publication.",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Researcher of Nottingham University who carried out remarkable work on the palatability index.",
+      "name": "PROFESSOR IVINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "University in England associated with Professor Ivins's research.",
+      "name": "NOTTINGHAM UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Co-worker of Dr. Klapp who provided a comprehensive index of palatability comparable to the Swedish workers.",
+      "name": "BARBARA MOTT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Researcher whose co-worker Barbara Mott provided a complete index of palatability.",
+      "name": "DR. KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Measure reflecting how acceptable or appealing pasture plants are to animals.",
+      "name": "INDEX OF PALATABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Plant materials harvested by animals, used as a measure of palatability.",
+      "name": "FORAGE PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_2606"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "James Anderson reported on the historical Swedish experiments concerning plant palatability for domestic animals.",
+      "source": "JAMES ANDERSON",
+      "target": "SWEDISH BOTANISTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Professor Ivins carried out research and work on the palatability index at Nottingham University.",
+      "source": "PROFESSOR IVINS",
+      "target": "NOTTINGHAM UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Barbara Mott worked alongside Dr. Klapp to provide a complete index of palatability.",
+      "source": "BARBARA MOTT",
+      "target": "DR. KLAPP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "Swedish botanists studied the tastes and consumption of various grass species by animals such as sheep, cattle, and goats.",
+      "source": "SWEDISH BOTANISTS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2606"
+    },
+    {
+      "description": "The quantity of forage plants harvested by animals is considered a measure of palatability.",
+      "source": "FORAGE PLANTS",
+      "target": "INDEX OF PALATABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2606"
+    }
+  ]
+}

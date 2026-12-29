@@ -1,0 +1,151 @@
+{
+  "entities": [
+    {
+      "name": "SOLVIVA",
+      "type": "ORGANIZATION/CONCEPTURAL STRUCTURE, LOCATION, TECHNOLOGY, CROP, LIVESTOCK, ANNA EDEY, MARTHA'S VINEYARD, CAPE COD, MASSACHUSETTS, CHICKENS, SALAD GREENS, BEDDING PLANTS, FOOD CROPS, SWEET POTATO, MILK JUGS, PVC PIPE, RAISED-BED GARDENS, COLD FRAME",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Year-round solar greenhouse designed and operated by Anna Edey, located in Martha's Vineyard.",
+      "name": "SOLVIVA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Creator and operator of the Solviva greenhouse.",
+      "name": "ANNA EDEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Island off Cape Cod, Massachusetts, where Solviva is located.",
+      "name": "MARTHA'S VINEYARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "State where Martha's Vineyard is situated.",
+      "name": "MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Animals housed in the greenhouse that contribute body heat and lay eggs.",
+      "name": "CHICKENS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Produce grown in the Solviva greenhouse at a rate of 80 to 100 pounds per week.",
+      "name": "SALAD GREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Plants that can be grown in large quantities in a small greenhouse space.",
+      "name": "BEDDING PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Crops grown for consumption, produced at 3 to 4 pounds per square foot in permanent freestanding greenhouses.",
+      "name": "FOOD CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Crops whose slips can be started early in the season under milk jugs.",
+      "name": "SWEET POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Containers painted black and filled with water used to store and dispense solar heat.",
+      "name": "MILK JUGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Pipes used to create hoops over raised beds to support plastic covers for season extension.",
+      "name": "PVC PIPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Garden beds made of wood or tire rubber filled with soil, often used with hoops and plastic.",
+      "name": "RAISED-BED GARDENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Simple wood frame covered with a window pane used as a mini-greenhouse.",
+      "name": "COLD FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Natural material used to cover ends of makeshift mini-greenhouses or insulate structures.",
+      "name": "STRAW BALES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4560"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anna Edey owns and operates the Solviva solar greenhouse.",
+      "source": "ANNA EDEY",
+      "target": "SOLVIVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Solviva is located in Martha's Vineyard, Massachusetts.",
+      "source": "SOLVIVA",
+      "target": "MARTHA'S VINEYARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Solviva houses chickens which provide body heat and lay eggs.",
+      "source": "SOLVIVA",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Solviva produces salad greens at a rate of 80 to 100 pounds per week.",
+      "source": "SOLVIVA",
+      "target": "SALAD GREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Milk jugs painted black and filled with water are used to store and dispense solar heat in greenhouse systems.",
+      "source": "MILK JUGS",
+      "target": "SOLVIVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Sweet potato slips can be started early under milk jugs in the field.",
+      "source": "MILK JUGS",
+      "target": "SWEET POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Raised-bed gardens are used with PVC pipe hoops and plastic to extend the growing season.",
+      "source": "RAISED-BED GARDENS",
+      "target": "PVC PIPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    },
+    {
+      "description": "Straw bales are used to cover ends and provide insulation for makeshift mini-greenhouses.",
+      "source": "STRAW BALES",
+      "target": "SOLVIVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4560"
+    }
+  ]
+}

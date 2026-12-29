@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "EUTROPHICATION",
+      "type": "DISEASE/PHENOMENON",
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "name": "ACIDIFICATION",
+      "type": "DISEASE/PHENOMENON",
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "name": "FEEDSTUFFS",
+      "type": "CROP",
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "name": "GRAIN GROWERS",
+      "type": "PERSON/ORGANIZATION",
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "name": "ANIMAL PRODUCERS",
+      "type": "PERSON/ORGANIZATION",
+      "source_chunk": "chunk_1741"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "EUTROPHICATION",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "source": "EUTROPHICATION",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1741"
+    },
+    {
+      "source": "GRAIN GROWERS",
+      "target": "FEEDSTUFFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1741"
+    }
+  ]
+}

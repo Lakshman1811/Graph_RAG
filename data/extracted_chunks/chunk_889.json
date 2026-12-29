@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALS AND NUTRIENTS PRESENT IN GRASS AND RATION WHICH CAN CAUSE IMBALANCES IF NOT PROPERLY DIGESTED BY RUMEN FLORA.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "AMMONIA",
+      "type": "CHEMICAL TOXIC COMPOUND IN THE BLOOD CONVERTED INTO UREA BY THE LIVER IN MAMMALS.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "UREA",
+      "type": "CHEMICAL HARMLESS SUBSTANCE CONVERTED FROM AMMONIA BY THE LIVER AND CONVEYED TO THE KIDNEY.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "LIVER",
+      "type": "ORGAN RESPONSIBLE FOR THE SYNTHESIS OF UREA FROM AMMONIA AND WHOSE IMPAIRED FUNCTION PREDISPOSES ANIMALS TO TETANY.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "KIDNEY",
+      "type": "ORGAN RESPONSIBLE FOR EXCRETION OF UREA.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE CONDITION AFFECTING LIVESTOCK ASSOCIATED WITH AMMONIA TOXICITY, LIVER DISORDERS, AND NUTRIENT IMBALANCES.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "MAGNESIUM SALT",
+      "type": "TECHNOLOGY TREATMENT USED IN INJECTIONS TO HELP ANIMALS RECOVER FROM TETANY ATTACKS.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "RUMEN FLORA",
+      "type": "CONCEPT MICROORGANISMS IN THE RUMEN THAT ADAPT TO NEW FEEDING TO DIGEST NITROGEN IN GRASS.",
+      "source_chunk": "chunk_889"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY GRAZING SYSTEM INVOLVING REST PERIODS AND MANAGEMENT OF GRASS AGE FOR LIVESTOCK.",
+      "source_chunk": "chunk_889"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIVER",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_889"
+    },
+    {
+      "source": "LIVER",
+      "target": "UREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_889"
+    },
+    {
+      "source": "LIVER",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_889"
+    },
+    {
+      "source": "MAGNESIUM SALT",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_889"
+    },
+    {
+      "source": "RUMEN FLORA",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_889"
+    }
+  ]
+}

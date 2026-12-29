@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "An informal community-based system where people get together to trade or barter goods, or distribute agricultural produce.",
+      "name": "FOOD CIRCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "A business model where members pool resources or share the distribution of agricultural products.",
+      "name": "COOPERATIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "Community Supported Agriculture, a system connecting local consumers directly with farmers.",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "Retail stores that sell groceries and health-food items, serving as wholesale or retail outlets for agricultural products.",
+      "name": "GROCERY AND HEALTH-FOOD STORE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "Livestock traditionally raised for meat, often compared to alternative agriculture ventures like catfish.",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "An alternative aquaculture venture involving raising fish for market.",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "Regulatory body providing guidelines for food safety, handling, and sale arrangements.",
+      "name": "HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "Eateries that can serve as an alternative market outlet for agricultural products, offering better than wholesale prices.",
+      "name": "RESTAURANT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4593"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Food circles have advantages over cooperatives and CSAs in terms of volume requirements and upfront customer costs.",
+      "source": "FOOD CIRCLE",
+      "target": "COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "Food circles compare favorably to CSAs because customers do not need to contribute as much money upfront.",
+      "source": "FOOD CIRCLE",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "Grocery and health-food stores serve as wholesale or retail outlets where farmers can sell products like catfish or local produce.",
+      "source": "GROCERY AND HEALTH-FOOD STORE",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4593"
+    },
+    {
+      "description": "The health department provides specific regulations and packaging instructions for selling food products like catfish to stores.",
+      "source": "HEALTH DEPARTMENT",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4593"
+    }
+  ]
+}

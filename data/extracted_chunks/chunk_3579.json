@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "TOP BAR HIVE",
+      "type": "TECHNOLOGY Niche or Equipment category used for beekeeping, also referred to as TBH or KTBH, characterized by sloping sides and naturally built comb without foundation.",
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY Standard beekeeping equipment using rectangular frames with worker foundation.",
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "name": "KENYAN TOP BAR HIVE",
+      "type": "TECHNOLOGY A variation of the top bar hive featuring sloping sides and permanently mounted legs, abbreviated as KTBH.",
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "name": "DRONE COMB",
+      "type": "CONCEPT Larger cells in a honeybee comb used for raising drone bees.",
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "name": "WORKER FOUNDATION",
+      "type": "TECHNOLOGY A manufactured sheet inserted into frames to guide bees in building worker-sized comb.",
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON The human operator managing and inspecting bee colonies.",
+      "source_chunk": "chunk_3579"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TOP BAR HIVE",
+      "target": "DRONE COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "source": "LANGSTROTH HIVE",
+      "target": "WORKER FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "source": "KENYAN TOP BAR HIVE",
+      "target": "TOP BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "TOP BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3579"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3579"
+    }
+  ]
+}

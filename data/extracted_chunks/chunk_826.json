@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Plant species consumed by ruminant animals as forage",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Domesticated ruminant animal raised for milk and meat production",
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Researcher at the Pasture Research Laboratory in Pennsylvania who studied nitrogen content in grass",
+      "name": "SULLIVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Research institution focused on pasture studies located in Pennsylvania",
+      "name": "PASTURE RESEARCH LABORATORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Geographical location where the Pasture Research Laboratory is situated",
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Nitrogen present in grass that is not part of proteins, significant in young grass composition",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Medical or physiological problems in the digestive system of animals caused by improper diet",
+      "name": "DIGESTIVE DISTURBANCES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Researcher whose work is the basis for Table 25 regarding grass composition",
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_826"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sullivan is associated with the Pasture Research Laboratory located in Pennsylvania",
+      "source": "SULLIVAN",
+      "target": "PASTURE RESEARCH LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "The Pasture Research Laboratory is located in Pennsylvania",
+      "source": "PASTURE RESEARCH LABORATORY",
+      "target": "PENNSYLVANIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Sullivan researched non-protein nitrogen levels present in young grass",
+      "source": "SULLIVAN",
+      "target": "NON-PROTEIN NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Non-protein nitrogen is a chemical component found within grass",
+      "source": "NON-PROTEIN NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Consuming grass with excessive non-protein nitrogen can lead to digestive disturbances in animals",
+      "source": "GRASS",
+      "target": "DIGESTIVE DISTURBANCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Cows harvest and consume grass while grazing on pastures",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_826"
+    },
+    {
+      "description": "Geith conducted work regarding the approximate composition of grass at different stages of grazing",
+      "source": "GEITH",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_826"
+    }
+  ]
+}

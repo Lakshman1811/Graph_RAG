@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "An unharvested tree crop whose acorns are used in a finishing system for pigs",
+      "name": "TREE CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "A finishing system utilizing acorns to feed pigs, saving time and money while producing high-quality pork",
+      "name": "ACORN FINISHING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Pigs raised at Polyface Farm using the acorn finishing system",
+      "name": "POLYFACE PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "High-quality, high-nutrient pork produced by pigs fed on the forest floor",
+      "name": "PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Co-owner or prominent figure associated with Polyface Farm who discusses agricultural practices",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Agricultural farm known for sustainable practices and local distribution methods",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Buying club system launched by Polyface Farm to distribute products directly to customers",
+      "name": "POLYFACE BUYING CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Manager of the Polyface Buying Club and relative of Joel Salatin",
+      "name": "SHERI SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "State where loyal customers originated before starting the buying club delivery connection",
+      "name": "MARYLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "A cut of beef mentioned in the newsletter communication between the farm and its customers",
+      "name": "CHUCK ROAST",
+      "type": "CROP",
+      "source_chunk": "chunk_626"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface pigs are raised using the acorn finishing system which utilizes tree crops",
+      "source": "ACORN FINISHING SYSTEM",
+      "target": "POLYFACE PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Polyface pigs produce high-quality pork through the forest floor feeding system",
+      "source": "POLYFACE PIGS",
+      "target": "PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Joel Salatin is associated with and discusses the operations of Polyface Farm",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Sheri Salatin manages the Polyface Buying Club operated by Polyface Farm",
+      "source": "SHERI SALATIN",
+      "target": "POLYFACE BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "The Polyface Buying Club was inspired by loyal customers visiting from Maryland",
+      "source": "MARYLAND",
+      "target": "POLYFACE BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Polyface Farm launched and operates the Polyface Buying Club for direct local sales",
+      "source": "POLYFACE FARM",
+      "target": "POLYFACE BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_626"
+    },
+    {
+      "description": "Sheri Salatin manages the newsletter and order process which includes products like chuck roast",
+      "source": "SHERI SALATIN",
+      "target": "CHUCK ROAST",
+      "weight": 1.0,
+      "source_chunk": "chunk_626"
+    }
+  ]
+}

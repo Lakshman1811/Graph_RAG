@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "The natural capacity of soil to sustain plant growth, which can be exhausted or restored",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "A major river known for its regular annual flooding that deposits fertile silt",
+      "name": "NILE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "Fertile sediment washed down from catchment basins and deposited by floodwaters",
+      "name": "SILT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "Canals used to direct silt-laden water to embanked fields",
+      "name": "INUNDATION CANALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "Ancient civilization that developed agriculture around the Nile river valley",
+      "name": "EGYPTIANS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "Ancient agricultural method involving terraced fields constructed on mountain slopes",
+      "name": "STAIRCASE CULTIVATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "Ancient civilization known for constructing extensive terraced mountain fields and stone aqueducts",
+      "name": "ANCIENT PERUVIANS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "Stone structures used to transport water over immense distances to terraced fields",
+      "name": "STONE AQUEDUCTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3235"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The annual flooding of the Nile bears suspended fertile silt which restores soil fertility",
+      "source": "NILE",
+      "target": "SILT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "The ancient Egyptians utilized inundation canals to manage silt-laden water from the Nile for farming",
+      "source": "EGYPTIANS",
+      "target": "INUNDATION CANALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "The ancient Peruvians developed staircase cultivation as a method of agriculture on mountain slopes",
+      "source": "ANCIENT PERUVIANS",
+      "target": "STAIRCASE CULTIVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3235"
+    },
+    {
+      "description": "Stone aqueducts were used by the ancient Peruvians to bring water to their terraced fields",
+      "source": "ANCIENT PERUVIANS",
+      "target": "STONE AQUEDUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3235"
+    }
+  ]
+}

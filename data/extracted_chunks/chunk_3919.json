@@ -1,0 +1,165 @@
+{
+  "entities": [
+    {
+      "name": "GOAT",
+      "type": "CROP aus LIVESTOCK / ANIMAL (CROP equivalent in context of food/agriculture production context or livestock livestock/concept representation context - using standard livestock/crop terminology mapping or generic term concepts depending on strict definition, but CROP or LIVESTOCK fits. Let's use LIVESTOCK or CONCEPT, wait schema suggested CROP, ORGANIZATION, PERSON, LOCATION, CONCEPT, CHEMICAL, DISEASE, TECHNOLOGY. Let's use CROP or CONCEPT. Let's use CONCEPT for goat livestock, or CROP since livestock is often grouped. Wait, let's use CROP for general agricultural animals/plants or CONCEPT if abstract. Let's stick strictly to CROP or CONCEPT for goat.) Wait, let's use CROP as general production animal, or CONCEPT. Let's use CONCEPT.",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "An individual mentioned discussing the idea of raising meat goats in urban landscapes.",
+      "name": "GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "A plant identified as especially deadly and poisonous to goats.",
+      "name": "LAUREL",
+      "type": "CROP",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Coauthor of the beekeeping section.",
+      "name": "COOGAN BRENNAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Mayor of Chicago who initiated the project to install beehives on the roof of Chicago's city hall in 2003.",
+      "name": "RICHARD DALEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Local beekeeper who installed rooftop beehives on Chicago's city hall.",
+      "name": "STEPHANIE AVERILL",
+      "type": "PERSON",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Local beekeeper who installed rooftop beehives on Chicago's city hall in 2003 and founded the Chicago Honey Co-op in 2004.",
+      "name": "MICHAEL THOMPSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "A beekeeping operation founded in 2004 by Michael Thompson in Chicago, striving for sustainability, running a honey CSA, and employing underemployed people.",
+      "name": "CHICAGO HONEY CO-OP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Location in Chicago where rooftop beehives were installed in 2003.",
+      "name": "CHICAGO'S CITY HALL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "A country where rooftop gardening and apiculture are common, inspiring Richard Daley.",
+      "name": "GERMANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "City in North America that installed a demonstration hive on its city hall roof in 2010 as part of becoming a very green city.",
+      "name": "VANCOUVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Official beekeeper for Vancouver who tends hives all over the city, including at the Vancouver Convention Centre.",
+      "name": "ALLEN GARR",
+      "type": "PERSON",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Location in Vancouver home to a nearly 6-acre green roof, four hives, and about 60,000 bees.",
+      "name": "VANCOUVER CONVENTION CENTRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "A volunteer organization in Vancouver that launched a $90,000 project to increase the city's bee population by distributing bee condos.",
+      "name": "ENVIRONMENTAL YOUTH ALLIANCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Small bee frames housing small colonies distributed by the Environmental Youth Alliance.",
+      "name": "BEE CONDOS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3919"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grant warns that ornamental plants like laurel are poisonous to goats.",
+      "source": "GRANT",
+      "target": "LAUREL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Mayor Richard Daley provided the impetus for the rooftop beehives project at Chicago's city hall.",
+      "source": "RICHARD DALEY",
+      "target": "CHICAGO'S CITY HALL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Stephanie Averill and Michael Thompson installed the rooftop beehives at Chicago's city hall.",
+      "source": "MICHAEL THOMPSON",
+      "target": "CHICAGO'S CITY HALL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Stephanie Averill and Michael Thompson installed the rooftop beehives at Chicago's city hall.",
+      "source": "STEPHANIE AVERILL",
+      "target": "CHICAGO'S CITY HALL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Michael Thompson founded the Chicago Honey Co-op in 2004.",
+      "source": "MICHAEL THOMPSON",
+      "target": "CHICAGO HONEY CO-OP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Richard Daley was inspired by a trip to Germany where rooftop apiculture is common.",
+      "source": "RICHARD DALEY",
+      "target": "GERMANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Allen Garr looks after hives at the Vancouver Convention Centre.",
+      "source": "ALLEN GARR",
+      "target": "VANCOUVER CONVENTION CENTRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "The city of Vancouver installed a demonstration hive on its city hall roof.",
+      "source": "VANCOUVER",
+      "target": "VANCOUVER CONVENTION CENTRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Environmental Youth Alliance launched a project in Vancouver to increase the city's bee population.",
+      "source": "ENVIRONMENTAL YOUTH ALLIANCE",
+      "target": "VANCOUVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    },
+    {
+      "description": "Environmental Youth Alliance distributed bee condos to homeowners in Vancouver.",
+      "source": "ENVIRONMENTAL YOUTH ALLIANCE",
+      "target": "BEE CONDOS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3919"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Author and environmentalist who argues that oil is a critical factor in conventionally grown and transported food",
+      "name": "BILL MCKIBBEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Representative of the Chipotle restaurant chain who helped bring local meat from Virginia's Polyface Farm to Chipotle",
+      "name": "PHIL PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Restaurant chain that sourced meat from Polyface Farm for its local restaurants",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Farm in Virginia that supplied local meat to the Chipotle restaurant chain",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Educational institution that introduced a course called 'Food Forms: Agriculture in Urban Systems'",
+      "name": "HARVARD GRADUATE SCHOOL OF DESIGN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Educational institution that added 'Food Systems and the Environment' to its course offerings",
+      "name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY SCHOOL OF ARCHITECTURE AND PLANNING",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Educational institution offering graduate-level urban planning courses on food systems",
+      "name": "UNIVERSITY OF VIRGINIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Critical factor identified in conventionally grown and transported food whose price affects the relative cost of local food",
+      "name": "OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Food sourced and produced locally, which becomes more cost-attractive as oil prices rise",
+      "name": "LOCAL FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Food production and distribution dependent on conventional oil use and transportation",
+      "name": "CONVENTIONAL FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1274"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bill McKibben authored the work 'Deep Economy' where he discusses the role of oil in food",
+      "source": "BILL MCKIBBEN",
+      "target": "OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Phil Petrilli is associated with the Chipotle restaurant chain and worked on sourcing local meat",
+      "source": "PHIL PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Polyface Farm supplied meat to the Chipotle restaurant chain",
+      "source": "POLYFACE FARM",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Phil Petrilli helped bring local meat from Polyface Farm to Chipotle",
+      "source": "PHIL PETRILLI",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1274"
+    },
+    {
+      "description": "Oil prices influence the relative cost and attractiveness of local food versus conventional oil-based food",
+      "source": "OIL",
+      "target": "LOCAL FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1274"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "HARVEST OF THE MONTH",
+      "type": "CONCEPT/PROGRAMALLY SUPPORTED INITIATIVE INTEGRATING LOCAL PRODUCE INTO SCHOOL CURRICULA AND LUNCHES",
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "name": "OREGON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "name": "PEAR",
+      "type": "CROP",
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "name": "ABERNETHY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "name": "SARAH SULLIVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "name": "AMERICORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1260"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HARVEST OF THE MONTH",
+      "target": "OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "source": "PEAR",
+      "target": "HARVEST OF THE MONTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "source": "ABERNETHY",
+      "target": "HARVEST OF THE MONTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "source": "SARAH SULLIVAN",
+      "target": "ABERNETHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1260"
+    },
+    {
+      "source": "AMERICORPS",
+      "target": "SARAH SULLIVAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1260"
+    }
+  ]
+}

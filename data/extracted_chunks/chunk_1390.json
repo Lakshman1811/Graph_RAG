@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Appalachian Sustainable Agriculture Project, an organization working to build markets for local food and help other regions expand their local food economies",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1390"
+    },
+    {
+      "description": "Director of ASAP who discusses food systems, community assessments, and market development",
+      "name": "CHARLIE JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1390"
+    },
+    {
+      "description": "Person quoted discussing people getting excited about food system ideas and the success of ASAP",
+      "name": "MARKS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1390"
+    },
+    {
+      "description": "Naturalist referenced by Jackson regarding the interconnectedness of food systems",
+      "name": "JOHN MUIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1390"
+    },
+    {
+      "description": "Location in North Carolina where ASAP is headquartered",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1390"
+    },
+    {
+      "description": "Gateway message used by ASAP to promote a deeper understanding and commitment to local food",
+      "name": "LOCAL FOOD: THOUSANDS OF MILES FRESHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1390"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Charlie Jackson serves as the director of the Appalachian Sustainable Agriculture Project (ASAP)",
+      "source": "CHARLIE JACKSON",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1390"
+    },
+    {
+      "description": "ASAP is located and operates out of Asheville, North Carolina",
+      "source": "ASAP",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1390"
+    },
+    {
+      "description": "ASAP utilizes the mantra 'Local Food: Thousands of Miles Fresher' as a gateway message for local food commitment",
+      "source": "ASAP",
+      "target": "LOCAL FOOD: THOUSANDS OF MILES FRESHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1390"
+    }
+  ]
+}

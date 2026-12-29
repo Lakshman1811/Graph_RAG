@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "The Lansing Diocese and its bishop evaluating the sustainability of local parish churches.",
+      "name": "LANSING DIOCESE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "The book 'The Spirit of the Soil' which argues that questions of sustainability imply a systems orientation.",
+      "name": "THE SPIRIT OF THE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "The soil surrounding a plant's roots, involving the interaction of nutrients and microorganisms critical to plant growth.",
+      "name": "RHIZOSPHERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "Microorganisms and nutrients interacting in the rhizosphere to support plant growth.",
+      "name": "MICROORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "Nutrients interacting with microorganisms in the rhizosphere for plant growth.",
+      "name": "NUTRIENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "The condition of having enough food, related to the sustainability of the human population.",
+      "name": "FOOD SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "The global system responsible for agricultural production and trade, supporting human populations.",
+      "name": "AGRICULTURAL PRODUCTION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2201"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nutrients and microorganisms interact systematically within the rhizosphere to support plant growth.",
+      "source": "NUTRIENTS",
+      "target": "RHIZOSPHERE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "Microorganisms interact with nutrients in the rhizosphere, which is critical for plant growth.",
+      "source": "MICROORGANISMS",
+      "target": "RHIZOSPHERE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2201"
+    },
+    {
+      "description": "Agricultural production and trade form part of the complex system that sustains human populations.",
+      "source": "AGRICULTURAL PRODUCTION",
+      "target": "FOOD SUFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2201"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Undesirable wild plants found in pastures and meadows",
+      "name": "WEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Chemical inputs used to nourish plants and improve pasture flora",
+      "name": "FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "A specific grass species found in meadow flora",
+      "name": "RED FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "A specific grass species found in meadow flora",
+      "name": "COMMON BENT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "A specific grass species found in meadow flora",
+      "name": "SHEEP'S FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Agricultural equipment used for cutting grass and hay",
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Experimental site where agricultural trials on fertilizers and mowing were conducted",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "A tough grass species resistant to mowing without proper fertilization",
+      "name": "MAT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Tillage practice used as a solution when meadow flora cannot be improved by mowing alone",
+      "name": "PLOUGHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Historical figure who commented on the management and reconversion of unproductive meadows",
+      "name": "OLIVIER DE SERRES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Organic fertilizer recommended historically for preventing meadow deterioration",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Historical fertilizer input used to prevent the deterioration of hay meadows",
+      "name": "WASHED ASHES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Livestock management practice identified as the most efficient instrument for improving flora",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2746"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Application of fertiliser reduces weeds to a very low percentage in pastures",
+      "source": "FERTILISER",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Fertiliser application increases the proportion of desirable grasses like red fescue, common bent-grass, and sheep's fescue",
+      "source": "FERTILISER",
+      "target": "RED FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Mowers alone fail to improve meadows without the support of basic fertiliser",
+      "source": "MOWER",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Agricultural trials at Rengen demonstrated the effects of fertilizers and mowing on pasture flora",
+      "source": "RENGEN",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Mat-grass shows resistance to mowing when necessary fertilizer applications are not made",
+      "source": "MAT-GRASS",
+      "target": "MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Olivier de Serres recommended farmyard manure and washed ashes as fertilizers for hay meadows",
+      "source": "OLIVIER DE SERRES",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2746"
+    },
+    {
+      "description": "Rational grazing serves as an efficient method for improving degenerate flora in pastures",
+      "source": "RATIONAL GRAZING",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2746"
+    }
+  ]
+}

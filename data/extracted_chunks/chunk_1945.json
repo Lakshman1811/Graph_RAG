@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Machinery used for agricultural operations in the example",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "Fuel used for operating agricultural machinery",
+      "name": "FUEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "Lubricants used for maintenance of agricultural machinery",
+      "name": "LUBE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "Land area used for farming operations in the example",
+      "name": "ACRES USED",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "Costs associated with operating machinery that vary with use",
+      "name": "VARIABLE COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "Costs associated with machinery ownership that do not vary with use",
+      "name": "FIXED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1945"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The tractor incurs hourly fuel costs based on its fuel consumption and fuel price",
+      "source": "TRACTOR",
+      "target": "FUEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "The tractor incurs hourly lube costs calculated as a percentage of hourly fuel costs",
+      "source": "TRACTOR",
+      "target": "LUBE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "Total costs per acre are calculated using both variable and fixed costs applied over the acres used",
+      "source": "VARIABLE COSTS",
+      "target": "ACRES USED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1945"
+    },
+    {
+      "description": "Yearly fixed costs contribute to the total costs per acre on the farm",
+      "source": "FIXED COSTS",
+      "target": "ACRES USED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1945"
+    }
+  ]
+}

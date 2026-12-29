@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK/INSECT CATEGORY DIRECTORY ASSOCIATED WITH POLLINATION AND HIVE LIFE AND TASKS SUCH AS FORAGING AND BROOD REARING IN AGRICULTURE.",
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "name": "FIELD BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "name": "HOUSE BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2843"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FIELD BEE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "source": "FIELD BEE",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2843"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2843"
+    }
+  ]
+}

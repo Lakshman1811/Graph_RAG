@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Educational institution featuring a working farm and garden integral to campus life and student work programs",
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "Farm manager at Warren Wilson College emphasizing production for intense learning opportunities",
+      "name": "CHASE HUBBARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "Individual discussing campus farm management, production goals, and local food integration",
+      "name": "ROBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "Committee at Warren Wilson College setting standards for local food definitions",
+      "name": "LOCAL FOOD COMMITTEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "Leafy green vegetable produced seasonally by the campus garden",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "Key agricultural and educational enterprise at Warren Wilson College providing food and learning opportunities",
+      "name": "CAMPUS FARM AND GARDEN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_565"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chase Hubbard serves as the farm manager at Warren Wilson College",
+      "source": "CHASE HUBBARD",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "Warren Wilson College includes the local food committee to set standards for local food",
+      "source": "WARREN WILSON COLLEGE",
+      "target": "LOCAL FOOD COMMITTEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "The campus garden at Warren Wilson College produces lettuce during the spring",
+      "source": "CAMPUS FARM AND GARDEN",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_565"
+    },
+    {
+      "description": "Robertson discusses the management, production, and stakeholder involvement at Warren Wilson College",
+      "source": "ROBERTSON",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_565"
+    }
+  ]
+}

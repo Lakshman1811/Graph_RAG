@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASECOLLECTIONORCONDITIONALSIGNIFICANCEOFCATTLEHEALTHANDDISEASEGRASSTETANYISTHEMETABOLICDISORDERREFERREDTOINTHETEXTASSOCIATEDWITHGRAZINGONDEMANDINGORIMBALANCEDSWARDSRELATEDTOGRASSSYSTEMSANDSIDEEFFECTSOFTEMPORARYSWARDSANDLEYFARMINGPRACTICESINDETERMINEDBYFORAGECONDITIONSANDRUMINANTNUTRITIONINTHEAGRICULTURALCONTEXTFORTHISTEXT.",
+      "source_chunk": "chunk_890"
+    },
+    {
+      "name": "LEY FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_890"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_890"
+    },
+    {
+      "name": "TEMPORARY SWARDS",
+      "type": "CROP",
+      "source_chunk": "chunk_890"
+    },
+    {
+      "name": "PERMANENT GRASSLAND",
+      "type": "CROP",
+      "source_chunk": "chunk_890"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_890"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An increase in the proportion of temporary swards relative to permanent grassland increases the phenomenon of grass tetany.",
+      "source": "TEMPORARY SWARDS",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_890"
+    },
+    {
+      "description": "Ley farming involves the increase of temporary swards which can accentuate occurrences of grass tetany.",
+      "source": "LEY FARMING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_890"
+    },
+    {
+      "description": "Wheat is cited as an example of a graminaceous plant regarding root reserves and re-growth behavior similar to pasture grass.",
+      "source": "WHEAT",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_890"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "entities": [
+    {
+      "name": "SHEILA",
+      "type": "PERSON\", \"description\": \"An individual mentioned in the text context planning to plant blueberries.",
+      "source_chunk": "chunk_4372"
+    },
+    {
+      "name": "BLUEBERRIES",
+      "type": "CROP\", \"description\": \"A crop intended to be planted by Sheila in the spring.",
+      "source_chunk": "chunk_4372"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP\", \"description\": \"Farm animals utilized alongside crops to complement operations and reduce input costs.",
+      "source_chunk": "chunk_4372"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT\", \"description\": \"The health and productivity of soil, which impacts input costs.\" }, { \"name\": \"DIVERSITY\", \"type\": \"CONCEPT\", \"description\": \"A combination of crops and livestock that complement each other to reduce costs.\" }, { \"name\": \"CORN\", \"type\": \"CROP\", \"description\": \"Homegrown crop fed to hogs to reduce feed expenditures.\" }, { \"name\": \"HOGS\", \"type\": \"LIVESTOCK\", \"description\": \"Livestock fed with homegrown corn.\" }, { \"name\": \"ORGANIC MARKET\", \"type\": \"CONCEPT\", \"description\": \"A specific market niche for selling organic agricultural products.\" }, { \"name\": \"MACHINERY\", \"type\": \"TECHNOLOGY\", \"description\": \"Farm equipment that depreciates in value over time.\" }, { \"name\": \"RECORDS\", \"type\": \"CONCEPT\", \"description\": \"Documentation kept to track costs of production, projects, and farm performance.\" } ], \"relationships\": [ { \"source\": \"SHEILA\", \"target\": \"BLUEBERRIES\", \"weight\": 1.0, \"description\": \"Sheila plans to plant blueberries in the spring as a short-term goal.\" }, { \"source\": \"HOGS\", \"target\": \"CORN\", \"weight\": 1.0, \"description\": \"Hogs eat homegrown corn to help reduce feed expenditures.\" }, { \"source\": \"SOIL FERTILITY\", \"target\": \"INPUT COSTS\", \"weight\": 1.0, \"description\": \"Improving soil fertility requires fewer inputs, thereby reducing input costs.\" }, { \"source\": \"DIVERSITY\", \"target\": \"INPUT COSTS\", \"weight\": 1.0, \"description\": \"Using a diversity of crops and livestock can reduce costs with careful planning.\" } ] }'",
+      "source_chunk": "chunk_4372"
+    }
+  ],
+  "relationships": []
+}

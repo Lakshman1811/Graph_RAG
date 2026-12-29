@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees evaluated both as individuals and as a colony unit in the context of reproduction and swarming.",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "description": "The natural reproductive process of honey bees where a colony divides into two.",
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "description": "Management techniques applied by beekeepers to prevent or control honey bee swarms.",
+      "name": "SWARM CONTROL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "description": "Natural disasters, predators, and conditions that can cause colonies to perish.",
+      "name": "DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "name": "NUCLEUS HIVE",
+      "type": "TECHNOLOGYIZED EQUIPMENT",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "name": "PACKAGE",
+      "type": "TECHNOLOGYIZED EQUIPMENT",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_038"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_038"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees undergo swarming as a natural reproductive process to perpetuate the species and replace colonies.",
+      "source": "HONEY BEES",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_038"
+    },
+    {
+      "description": "Swarm control management is utilized by beekeepers to control and manage swarming behaviors in honey bee colonies.",
+      "source": "SWARM CONTROL",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_038"
+    },
+    {
+      "description": "Colonies can die as a result of disease and other natural disasters, which swarming acts to replace.",
+      "source": "DISEASE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_038"
+    },
+    {
+      "source": "SWARMING",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_038"
+    },
+    {
+      "source": "HONEY BEES",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_038"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "entities": [
+    {
+      "name": "WESSEL",
+      "type": "PERSON\", \"description\": \"An individual who caused trouble and discord in the agricultural community and villages",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON\", \"description\": \"A beekeeper who experiments with miticides and manages hives to protect bees from varroa mites",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION\", \"description\": \"Geographic location where the events and beekeeping activities take place",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "FFA BENCH",
+      "type": "CONCEPT\", \"description\": \"An organizational bench or seat reduced in number due to Wessel's departure",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP\", \"description\": \"Managed insect populations utilized for honey production and pollination, specifically winter bees\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "FRANKENSTEIN YARD",
+      "type": "LOCATION\", \"description\": \"Miller's experimental apiary yard used for testing miticides, acids, and tick killers\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "MITICIDES",
+      "type": "TECHNOLOGY\", \"description\": \"Chemical treatments tested and applied by Miller to control mite populations in beehives\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "ACIDS",
+      "type": "CHEMICAL\", \"description\": \"Chemical agents tested in the Frankenstein yard to combat bee parasites\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "TICK KILLERS",
+      "type": "CHEMICAL\", \"description\": \"Pest control materials tested by Miller to forestall mistakes in his apiary\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE\", \"description\": \"Parasitic mites that infest beehives, weaken bees, and threaten winter bee populations\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "CHALKBROOD",
+      "type": "DISEASE\", \"description\": \"Fungal infection affecting bee larvae, observed in Hive 411\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "HIVE 411",
+      "type": "TECHNOLOGY\", \"description\": \"A specific beehive infected with chalkbrood\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "HIVE 402",
+      "type": "TECHNOLOGY\", \"description\": \"A specific beehive showing telltale signs of varroa infestation\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "STICKYBOARDS",
+      "type": "TECHNOLOGY\", \"description\": \"White cardboard rectangles coated with Crisco used to monitor mite incursions under hives\"",
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "name": "CRISCO",
+      "type": "CHEMICAL\", \"description\": \"Substance used to coat stickyboards for catching fallen mites\"",
+      "source_chunk": "chunk_2476"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WESSEL",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "MILLER",
+      "target": "FRANKENSTEIN YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "FRANKENSTEIN YARD",
+      "target": "MITICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "FRANKENSTEIN YARD",
+      "target": "ACIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "FRANKENSTEIN YARD",
+      "target": "TICK KILLERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "MILLER",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "VARROA MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "CHALKBROOD",
+      "target": "HIVE 411",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "VARROA MITES",
+      "target": "HIVE 402",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "MILLER",
+      "target": "STICKYBOARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    },
+    {
+      "source": "CRISCO",
+      "target": "STICKYBOARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2476"
+    }
+  ]
+}

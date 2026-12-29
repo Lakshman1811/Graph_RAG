@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure and American president whose agrarian vision values small-scale farming and rural life.",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Former secretary of agriculture known for advocating industrial and large-scale farming practices.",
+      "name": "EARL BUTZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Traditional method of preserving forage used as an example of ecological and cultural adaptation.",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Geographical location mentioned in the context of preserving the aesthetics of distinctive local places through agricultural regulations.",
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Agricultural product category mentioned alongside cheese regarding production standards and appellations.",
+      "name": "WINE",
+      "type": "CROP",
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Agricultural product category mentioned alongside wine regarding production standards and appellations.",
+      "name": "CHEESE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Regulatory systems that verify organic farming practices, which some future farmers may drop out of in favor of direct consumer trust.",
+      "name": "ORGANIC CERTIFICATION PROGRAMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Direct sales channel used by farmers to connect with consumers without intermediaries.",
+      "name": "FARMERS' MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2058"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The text contrasts the agricultural vision of Thomas Jefferson with that of Earl Butz.",
+      "source": "THOMAS JEFFERSON",
+      "target": "EARL BUTZ",
+      "weight": 1.0,
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Austria implements specific agricultural practices regarding hay to preserve landscape aesthetics.",
+      "source": "AUSTRIA",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2058"
+    },
+    {
+      "description": "Wine and cheese production are both subject to standards like appellations.",
+      "source": "WINE",
+      "target": "CHEESE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2058"
+    }
+  ]
+}

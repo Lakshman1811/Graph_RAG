@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/ANIMAL/ORGANISM",
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "name": "ROUND DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "name": "WAG-TAIL DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CHEMICAL/SUBSTANCE",
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CHEMICAL/SUBSTANCE",
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "name": "HIVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2856"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE",
+      "target": "ROUND DANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "source": "BEE",
+      "target": "WAG-TAIL DANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "source": "ROUND DANCE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2856"
+    },
+    {
+      "source": "WAG-TAIL DANCE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2856"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Mark Sagoff's philosophical perspective on environmental ethics, value, and nature",
+      "name": "SAGOFF'S VIEW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Kant's philosophical work discussing aesthetics and judgments of quality",
+      "name": "THE CRITIQUE OF JUDGMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Philosopher who developed foundational concepts regarding duty, autonomy, and aesthetics",
+      "name": "KANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Protected natural areas that Sagoff believes we have a duty to preserve due to intrinsic value",
+      "name": "NATIONAL PARKS AND FORESTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Value that things possess in their own right, independent of the pleasure or utility they provide",
+      "name": "INTRINSIC VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Tool useful in helping us see how other people can be harmed, though it cannot supply value judgments",
+      "name": "SCIENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Philosophical argument regarding the destruction of the last person's environment and intrinsic value",
+      "name": "SYLVAN'S LAST PERSON ARGUMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1622"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sagoff believes that Kant answers the question of where the intrinsic value of nature comes from in his book",
+      "source": "SAGOFF'S VIEW",
+      "target": "THE CRITIQUE OF JUDGMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Kant authored The Critique of Judgment",
+      "source": "KANT",
+      "target": "THE CRITIQUE OF JUDGMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Sagoff thinks we have duties to preserve national parks and forests because they have intrinsic value",
+      "source": "NATIONAL PARKS AND FORESTS",
+      "target": "INTRINSIC VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Science is useful in helping us see how people can be harmed, supporting environmental ethics and policy",
+      "source": "SCIENCE",
+      "target": "SAGOFF'S VIEW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1622"
+    },
+    {
+      "description": "Sagoff's meaning of intrinsic value is fully consistent with Sylvan's argument",
+      "source": "SAGOFF'S VIEW",
+      "target": "SYLVAN'S LAST PERSON ARGUMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1622"
+    }
+  ]
+}

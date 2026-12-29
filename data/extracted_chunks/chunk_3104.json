@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "An irrigation method using tape with small emitters to deliver water directly to the plant roots.",
+      "name": "DRIP TAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "A device used to regulate water pressure in an irrigation system.",
+      "name": "PRESSURE REGULATOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "Herbivores that act as troublesome pests on small farms across North America.",
+      "name": "DEER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "Substances used to deter deer from feeding on crops through foul smells or tastes.",
+      "name": "REPELLENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "Edible plants grown on farms that are vulnerable to deer damage.",
+      "name": "FOOD CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "Farmers who follow organic practices and may have restrictions on repellent use.",
+      "name": "ORGANIC GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "A pest management category utilizing handmade or commercial concoctions to deter animals.",
+      "name": "DEER MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3104"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Repellents are used in deer management strategies to keep deer away from crops.",
+      "source": "REPELLENTS",
+      "target": "DEER MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "Deer target food crops as a food source if they discover them.",
+      "source": "DEER",
+      "target": "FOOD CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3104"
+    },
+    {
+      "description": "Organic growers face specific restrictions regarding the use of commercial repellents on food crops.",
+      "source": "ORGANIC GROWERS",
+      "target": "REPELLENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3104"
+    }
+  ]
+}

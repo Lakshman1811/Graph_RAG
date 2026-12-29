@@ -1,0 +1,167 @@
+{
+  "entities": [
+    {
+      "description": "Various leafy greens and vegetables used in salads, mentioned as part of the salad greens market",
+      "name": "SALAD GREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A specific type of lettuce blend or mix",
+      "name": "MESCLUN",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Traditional head lettuce which is always in demand by institutions and markets",
+      "name": "HEAD LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Institutions such as schools that purchase local food items",
+      "name": "SCHOOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "High-end dining establishments that create custom salad mixes and buy bulk raw materials",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Small-sized lettuce sold by the dozen or in boxes",
+      "name": "BABY LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A variety of chicory with curly leaves",
+      "name": "CURLY ENDIVE",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A chicory vegetable prized for its deep red color and white veins",
+      "name": "RADICCHIO",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A compact Asian green sold by the piece",
+      "name": "BABY BOK CHOY",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A Japanese mustard green sold by the bunch",
+      "name": "KYONA MIZUNA",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A peppery salad green sold by the bunch",
+      "name": "ARUGULA",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A pungent green sold by the bunch",
+      "name": "MUSTARD",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "An aquatic leafy green sold by the pound",
+      "name": "WATERCRESS",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A small-leaved salad green sold by the pound",
+      "name": "GARDEN CRESS",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Also known as mache, sold by the pound",
+      "name": "CORN SALAD",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Lettuce that is about 6 inches tall, preferred by some chefs",
+      "name": "TEENAGE LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Agricultural practice of starting plants from plugs rather than direct sowing",
+      "name": "TRANSPLANTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Agricultural practice of planting seeds directly into the soil",
+      "name": "DIRECT-SEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "A location where agricultural products are sold directly to consumers, specifically in Grand Rapids, Michigan",
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "City and state where a farmers market is located",
+      "name": "GRAND RAPIDS, MICHIGAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Country from which some radicchio is imported via air freight",
+      "name": "ITALY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3037"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Schools and other institutions increase their purchases of local food including head lettuce and salad greens",
+      "source": "SCHOOLS",
+      "target": "HEAD LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Top-of-the-line restaurants purchase raw materials in bulk and create their own salad mixes from salad greens",
+      "source": "RESTAURANTS",
+      "target": "SALAD GREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Growers use transplants to grow all their baby lettuces to ensure a uniform stand and avoid direct-seeding",
+      "source": "TRANSPLANTS",
+      "target": "BABY LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Some radicchio is still flown into markets from Italy",
+      "source": "ITALY",
+      "target": "RADICCHIO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3037"
+    },
+    {
+      "description": "Heads of lettuce are displayed in individual boxes at a farmers market in Grand Rapids, Michigan",
+      "source": "FARMERS MARKET",
+      "target": "GRAND RAPIDS, MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3037"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Geographic region in the United States where the White Earth Land Recovery Project operates",
+      "name": "NORTHERN MINNESOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Organization focused on land recovery, cultural preservation, and native agriculture for the Anishinabeg",
+      "name": "WHITE EARTH LAND RECOVERY PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Indigenous people of the region, also known as the Ojibwe or Chippewa",
+      "name": "ANISHINABEG",
+      "type": "PERSON",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Founder of the White Earth Land Recovery Project and prominent activist",
+      "name": "WINONA LADUKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Sacred traditional grain native to northern North America and central to Anishinabeg culture",
+      "name": "WILD RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Academic institution that bred domesticated versions of wild rice",
+      "name": "UNIVERSITY OF MINNESOTA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Cultivated version of wild rice grown in artificial paddies and harvested by machines",
+      "name": "PADDY RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Agricultural research and manufacturing company sued by the Ojibwe for false advertising",
+      "name": "BUSCH AGRICULTURAL RESOURCES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "name": "CHIPPEWA NATIONAL FOREST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "name": "WHITE EARTH INDIAN RESERVATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "name": "MANOOMIN",
+      "type": "CROP",
+      "source_chunk": "chunk_596"
+    },
+    {
+      "name": "WABIZII V. BUSCH AGRICULTURAL RESOURCES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_596"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The White Earth Land Recovery Project operates in northern Minnesota to protect native agriculture and culture",
+      "source": "WHITE EARTH LAND RECOVERY PROJECT",
+      "target": "NORTHERN MINNESOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Winona LaDuke founded the White Earth Land Recovery Project in 1989",
+      "source": "WINONA LADUKE",
+      "target": "WHITE EARTH LAND RECOVERY PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "The White Earth Land Recovery Project works to protect the agriculture, food heritage, and culture of the Anishinabeg",
+      "source": "WHITE EARTH LAND RECOVERY PROJECT",
+      "target": "ANISHINABEG",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Wild rice is central to the culture, tradition, and ecosystem of the Anishinabeg",
+      "source": "WILD RICE",
+      "target": "ANISHINABEG",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "The University of Minnesota developed domesticated versions of wild rice",
+      "source": "UNIVERSITY OF MINNESOTA",
+      "target": "PADDY RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "The Ojibwe filed a lawsuit against Busch Agricultural Resources regarding the marketing of paddy rice as wild rice",
+      "source": "ANISHINABEG",
+      "target": "BUSCH AGRICULTURAL RESOURCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "description": "Busch Agricultural Resources marketed paddy rice that competed with and threatened the market for native wild rice",
+      "source": "BUSCH AGRICULTURAL RESOURCES",
+      "target": "WILD RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "source": "WHITE EARTH LAND RECOVERY PROJECT",
+      "target": "WHITE EARTH INDIAN RESERVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "source": "WILD RICE",
+      "target": "MANOOMIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    },
+    {
+      "source": "ANISHINABEG",
+      "target": "WABIZII V. BUSCH AGRICULTURAL RESOURCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_596"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Cattle breed originating from the Pays de Caux region, noted historically for wide and long mouths and good grazing qualities",
+      "name": "CAUCHOIS BREED",
+      "type": "CROP",
+      "source_chunk": "chunk_4768"
+    },
+    {
+      "description": "Reproductive technology that multiplies the defects or qualities transmitted by a bull",
+      "name": "ARTIFICIAL INSEMINATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4768"
+    },
+    {
+      "description": "Primary foodstuff for cows, harvested directly during grazing or managed rationally to increase sward yields",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4768"
+    },
+    {
+      "description": "Researchers and agricultural workers in New Zealand studying grazing qualities and animal breeding",
+      "name": "NEW ZEALAND WORKERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4768"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "New Zealand workers conducted studies that prompt the selection of bulls with high grazing qualities",
+      "source": "NEW ZEALAND WORKERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4768"
+    },
+    {
+      "description": "Artificial insemination plays a major role in transmitting and multiplying the qualities of a bull, such as grazing efficiency",
+      "source": "ARTIFICIAL INSEMINATION",
+      "target": "CAUCHOIS BREED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4768"
+    },
+    {
+      "description": "The Cauchois breed exemplifies cows selected with traits like a wide and long mouth to harvest grass efficiently",
+      "source": "CAUCHOIS BREED",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4768"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "IAPV",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "NOSEMA CERANAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "NOSEMA APIS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "DENIS ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "ISRAEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "SPAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2426"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "IAPV",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "source": "IAPV",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "source": "NOSEMA CERANAE",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "source": "NOSEMA APIS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "source": "DENIS ANDERSON",
+      "target": "IAPV",
+      "weight": 1.0,
+      "source_chunk": "chunk_2426"
+    },
+    {
+      "source": "ANTIBIOTICS",
+      "target": "NOSEMA APIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2426"
+    }
+  ]
+}

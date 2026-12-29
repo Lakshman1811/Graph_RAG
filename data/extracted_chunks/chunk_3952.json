@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "A neighborhood in Boston where residents created community gardens in response to development pressures",
+      "name": "SOUTH END/LOWER ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3952"
+    },
+    {
+      "description": "Commentator and advocate discussing the history of community gardens and land trusts in Boston",
+      "name": "BETSY JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3952"
+    },
+    {
+      "description": "Municipal government that historically owned the garden plots and transferred them to the land trust",
+      "name": "CITY OF BOSTON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3952"
+    },
+    {
+      "description": "Organization formed to hold ownership of community garden spaces and protect them from development",
+      "name": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3952"
+    },
+    {
+      "description": "Abbreviation for the South End/Lower Roxbury Open Space Land Trust",
+      "name": "SELROSLT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3952"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Betsy Johnson provides historical context and commentary regarding the community gardens and development in South End/Lower Roxbury.",
+      "source": "BETSY JOHNSON",
+      "target": "SOUTH END/LOWER ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3952"
+    },
+    {
+      "description": "The City of Boston transferred ownership of garden plots to the South End/Lower Roxbury Open Space Land Trust.",
+      "source": "CITY OF BOSTON",
+      "target": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3952"
+    },
+    {
+      "description": "SELROSLT manages and holds deeds or leases for the community gardens in South End/Lower Roxbury to protect them from development.",
+      "source": "SELROSLT",
+      "target": "SOUTH END/LOWER ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3952"
+    }
+  ]
+}

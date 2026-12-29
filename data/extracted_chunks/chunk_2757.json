@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, PLANT, FORAGE CROP",
+      "source_chunk": "chunk_2757"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL, FERTILIZER",
+      "source_chunk": "chunk_2757"
+    },
+    {
+      "name": "ALKALINE NITROGENOUS FERTILIZERS",
+      "type": "CHEMICAL, FERTILIZER",
+      "source_chunk": "chunk_2757"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL, FERTILIZER",
+      "source_chunk": "chunk_2757"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP, PLANT",
+      "source_chunk": "chunk_2757"
+    },
+    {
+      "name": "ARABLE FORAGE CROPS",
+      "type": "CROP, PLANT",
+      "source_chunk": "chunk_2757"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ALKALINE NITROGENOUS FERTILIZERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2757"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2757"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2757"
+    }
+  ]
+}

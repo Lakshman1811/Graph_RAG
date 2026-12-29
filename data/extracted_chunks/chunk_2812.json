@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "name": "POLLINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "name": "GOVERNMENT AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "name": "UNIVERSITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "name": "BEEKEEPER ORGANIZATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2812"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "source": "BEES",
+      "target": "POLLINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "source": "POLLINATION",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "GOVERNMENT AGENCIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "UNIVERSITIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2812"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEEKEEPER ORGANIZATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2812"
+    }
+  ]
+}

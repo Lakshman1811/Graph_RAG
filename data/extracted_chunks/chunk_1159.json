@@ -1,0 +1,58 @@
+{
+  "entities": [
+    {
+      "name": "BIODIGESTER",
+      "type": "TECHNOLOGY', 'description': 'Airtight containers that use bacteria to turn organic waste into biogas.",
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "name": "ALLEN",
+      "type": "PERSON', 'description': 'A forrunner and agricultural leader in urban farming and founder of Growing Power.",
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION', 'description': 'An organization in Milwaukee focused on urban farming, education, and sustainable agriculture.",
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION', 'description': 'A dairy state where pilot projects for biodigesters are being tested.",
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION', 'description': 'A dairy state where pilot projects for biodigesters are being tested.",
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "name": "MILWAUKEE",
+      "type": "LOCATION', 'description': 'City where Growing Power is based and conducts its main operations.",
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "name": "METHANE",
+      "type": "CHEMICAL', 'description': 'A gas produced as part of the biogas mixture from anaerobic digestion.",
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL', 'description': 'A gas produced as part of the biogas mixture from anaerobic digestion.",
+      "source_chunk": "chunk_1159"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1159"
+    },
+    {
+      "source": "BIODIGESTER",
+      "target": "METHANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1159"
+    }
+  ]
+}

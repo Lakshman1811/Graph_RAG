@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "The author's philosophical work discussing agriculture, ethics, and sustainability.",
+      "name": "THE SPIRIT OF THE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "An influential ecologist and philosopher known for his land ethic.",
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "A foundational philosophical concept stressing the inclusion of land and environment in our notion of community.",
+      "name": "LAND ETHIC",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "A long-term environmental and societal goal frequently discussed in relation to agriculture and resource management.",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "Philosophical and cultural ideals relating to land stewardship, community, and farming.",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "An individual whose summary provides a sketch of key agrarian tenets.",
+      "name": "INGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1763"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Aldo Leopold formulated the land ethic which emphasizes expanding community to include the environment.",
+      "source": "ALDO LEOPOLD",
+      "target": "LAND ETHIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "Agrarian ideals are connected to and help frame the understanding of sustainability.",
+      "source": "AGRARIAN IDEALS",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "The author wrote The Spirit of the Soil, discussing themes of sustainability, justice, and agrarian ideals.",
+      "source": "THE SPIRIT OF THE SOIL",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1763"
+    },
+    {
+      "description": "Inge's summary provides a sketch of agrarian tenets that contribute to an ecological ethic.",
+      "source": "INGE",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1763"
+    }
+  ]
+}

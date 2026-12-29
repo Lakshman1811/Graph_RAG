@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "A viral disease affecting bee larvae, characterized by watery secretions and a tough larval skin forming a sac.",
+      "name": "SACBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2931"
+    },
+    {
+      "description": "An antibiotic mentioned as being ineffective against virus infections in bees.",
+      "name": "TERRAMYCIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2931"
+    },
+    {
+      "description": "A bacterial or stress-related brood disease of bees referenced in relation to treatment methods.",
+      "name": "EFB",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2931"
+    },
+    {
+      "description": "A fungal disease that infects bee larvae through spores ingested with food, turning them into chalky lumps.",
+      "name": "CHALKBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2931"
+    },
+    {
+      "description": "A protozoan infection affecting the gut of adult bees, including workers, drones, and queens.",
+      "name": "NOSEMA DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2931"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The text states that Terramycin is not effective against virus infections of bees such as sacbrood.",
+      "source": "TERRAMYCIN",
+      "target": "SACBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2931"
+    },
+    {
+      "description": "Colonies showing heavy infection of sacbrood can be treated similarly to EFB by requeening or adding frames.",
+      "source": "SACBROOD",
+      "target": "EFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2931"
+    },
+    {
+      "description": "Similar to EFB and sacbrood, treatments like requeening or infusing young bees may help with chalkbrood.",
+      "source": "CHALKBROOD",
+      "target": "EFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2931"
+    }
+  ]
+}

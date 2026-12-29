@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated in Egypt, requiring perennial irrigation and contributing to modern cultivation challenges",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "River in Egypt providing water for irrigation and agricultural systems",
+      "name": "NILE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Geographical region reliant on irrigation systems and affected by cotton cultivation",
+      "name": "EGYPT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Ancient and permanent method of watering fields in Egypt",
+      "name": "BASIN SYSTEM OF IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Modern method of watering fields periodically to allow cotton growth, replacing the basin system",
+      "name": "PERENNIAL IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Substances required through constant dressings to maintain soil particles under modern irrigation methods",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Harmful salts formed by too frequent flooding of river valley silts, leading to soil death",
+      "name": "ALKALI SALTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Agricultural practice of resting arable land to conserve fertility",
+      "name": "FALLOW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Historical period that marked the serious breakdown of traditional European farming and soil conservation principles",
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Geographical area with a history of farming practices and soil fertility management discussed in the text",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Overall capacity of soil to sustain plant growth, conserved or depleted through various agricultural practices",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3241"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Perennial irrigation was introduced to allow cotton to be grown in Egypt",
+      "source": "PERENNIAL IRRIGATION",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "The Nile has been impounded to feed canals for perennial irrigation in Egypt",
+      "source": "NILE",
+      "target": "PERENNIAL IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Too frequent flooding under modern irrigation methods in Egypt leads to the formation of alkali salts",
+      "source": "PERENNIAL IRRIGATION",
+      "target": "ALKALI SALTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "The formation of alkali salts results in the death of the soil in Egypt",
+      "source": "ALKALI SALTS",
+      "target": "EGYPT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "The basin system of irrigation in Egypt has been replaced by perennial irrigation",
+      "source": "PERENNIAL IRRIGATION",
+      "target": "BASIN SYSTEM OF IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "Constant dressings of freshly prepared humus are needed to maintain soil particles against modern irrigation methods",
+      "source": "HUMUS",
+      "target": "PERENNIAL IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3241"
+    },
+    {
+      "description": "The Industrial Revolution caused traditional farming principles and soil conservation to break down seriously in Europe",
+      "source": "INDUSTRIAL REVOLUTION",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3241"
+    }
+  ]
+}

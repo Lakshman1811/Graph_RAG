@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances applied annually to surface areas to improve pasture yields",
+      "name": "COMPLETE FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "An agricultural experimental method where fertilizer is applied to the surface without touching the herbage or soil",
+      "name": "METHOD 1",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "An agricultural experimental method where the turf layer was lifted",
+      "name": "METHOD 2",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "An agricultural experimental method where the turf layer was lifted",
+      "name": "METHOD 3",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "An agricultural experimental method where herbage was turned under",
+      "name": "METHOD 4",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "A researcher who emphasized the success of surface application of fertilizer in pastures",
+      "name": "SCHULZE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Microscopic animals in the soil that transport surface-applied fertilizer downwards into the soil",
+      "name": "MICRO-FAUNA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Grasses and vegetation grown for animal feeding in pastures",
+      "name": "FORAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Long-term established grazing lands containing roots predominantly in the upper soil layer",
+      "name": "OLD PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "A book mentioned by the author regarding the subterranean part of pastures and soil structure",
+      "name": "DYNAMIC ECOLOGY OF PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Natural scientist quoted regarding the importance of roots in plants",
+      "name": "DARWIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4731"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Schulze emphasizes that Method 1 provides the best results for pasture yields after ten years",
+      "source": "SCHULZE",
+      "target": "METHOD 1",
+      "weight": 1.0,
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Method 1 involves the surface application of complete fertiliser without disturbing the turf layer",
+      "source": "METHOD 1",
+      "target": "COMPLETE FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Micro-fauna act as workers that transport surface-applied fertiliser downwards into the soil",
+      "source": "MICRO-FAUNA",
+      "target": "COMPLETE FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Methods 2 and 3 resulted in diminished production of forage due to damage to the turf layer",
+      "source": "METHOD 2",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Methods 2 and 3 resulted in diminished production of forage due to damage to the turf layer",
+      "source": "METHOD 3",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4731"
+    },
+    {
+      "description": "Old pastures contain a majority of turf roots located in the upper soil layer",
+      "source": "OLD PASTURES",
+      "target": "COMPLETE FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4731"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALRIBUTES_OR_FERTILIZER_OR_NUTRIENT_OR_CHEMICAL",
+      "source_chunk": "chunk_917"
+    },
+    {
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_917"
+    },
+    {
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_917"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_917"
+    },
+    {
+      "name": "FRESH GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_917"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_917"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_917"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "FRESH GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_917"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "FRESH GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_917"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Farmers who grew vegetables using ecological methods from 1973 until 2010",
+      "name": "CHIP AND SUSAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2976"
+    },
+    {
+      "description": "Crops that are not susceptible to machine harvest, such as heirlooms and low-fiber beans",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_2976"
+    },
+    {
+      "description": "Markets located in the Washington, D.C., metro area where produce was sold directly",
+      "name": "FARMERS MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2976"
+    },
+    {
+      "description": "U.S. government agency providing loans for beginning farmers",
+      "name": "USDA/FSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2976"
+    },
+    {
+      "description": "Method used by Chip and Susan to subdivide their 60-acre farm",
+      "name": "CLUSTER ZONING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2976"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chip and Susan grew and sold vegetables at farmers markets",
+      "source": "CHIP AND SUSAN",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2976"
+    },
+    {
+      "description": "Chip and Susan sold their produce exclusively at farmers markets",
+      "source": "CHIP AND SUSAN",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2976"
+    },
+    {
+      "description": "Renters accumulated business records allowing them to qualify for USDA/FSA loans",
+      "source": "USDA/FSA",
+      "target": "CHIP AND SUSAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2976"
+    }
+  ]
+}

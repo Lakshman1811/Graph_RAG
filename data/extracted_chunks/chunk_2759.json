@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element used as fertilizer to boost grass growth in pastures",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Grazing management practice involving the systematic rotation of livestock through paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Sub-division of pasture land used for rotational grazing",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Vegetation growing in pastures, managed for livestock feed",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Measurement unit for pasture productivity based on animal grazing days",
+      "name": "COW-DAYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Nutritional value measurement used to calculate pasture production performance",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Preserved forage harvested from pastures",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_2759"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen dressings are increased or reduced depending on the vigour of the grass growth",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Rational grazing utilizes paddocks to manage livestock movement and improve pasture yields",
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Rational grazing is applied to grass pastures to improve flora and increase yields",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Cow-days are used as a unit to calculate the production of a pasture",
+      "source": "COW-DAYS",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Starch equivalent is used to measure the production and performance of a pasture",
+      "source": "STARCH EQUIVALENT",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2759"
+    },
+    {
+      "description": "Hay is harvested from plots located within pasture paddocks",
+      "source": "HAY",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2759"
+    }
+  ]
+}

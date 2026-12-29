@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Founder of Greensgrow, started the nursery business and farmers' market.",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "An urban agricultural organization and farm that runs a nursery, CSA, and farmers' market.",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Business partner of Corboy involved in bringing the greenhouse to Kensington.",
+      "name": "SEREDUK",
+      "type": "PERSON",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Neighborhood in Philadelphia where the greenhouse was brought.",
+      "name": "KENSINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Major city where Greensgrow operates and local gardeners and horticulture clubs are based.",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "A method of growing greens without soil, used initially by Greensgrow.",
+      "name": "HYDROPONIC GREENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Flowers grown by Greensgrow to attract the attention of serious gardeners and the horticulture community.",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Production-level lettuce grown weekly by Greensgrow using hydroponics.",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Community Supported Agriculture program started by Greensgrow.",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Farmers' market hosted by Greensgrow featuring multiple producers and vendors.",
+      "name": "CSA FARMERS' MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Nursery business started by Corboy providing a significant portion of Greensgrow's income.",
+      "name": "NURSERY BUSINESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3999"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy started the nursery business which provides income for Greensgrow.",
+      "source": "CORBOY",
+      "target": "NURSERY BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "The nursery business provides a significant percentage of Greensgrow's income.",
+      "source": "NURSERY BUSINESS",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Corboy and Sereduk brought the greenhouse back to Kensington.",
+      "source": "CORBOY",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Greensgrow hosts the CSA farmers' market.",
+      "source": "GREENSGROW",
+      "target": "CSA FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Greensgrow initially produced hydroponic greens as a season extender in the greenhouse.",
+      "source": "GREENSGROW",
+      "target": "HYDROPONIC GREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Greensgrow decided to grow flowers in the greenhouse instead of just hydroponic greens.",
+      "source": "GREENSGROW",
+      "target": "FLOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Greensgrow grew production-level lettuce weekly.",
+      "source": "GREENSGROW",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    },
+    {
+      "description": "Greensgrow began a CSA program offering shares to customers.",
+      "source": "GREENSGROW",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3999"
+    }
+  ]
+}

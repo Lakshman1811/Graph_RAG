@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "TERMINATOR SEED",
+      "type": "TECHNOLOGY PICTURED AS CROP INPUT AND SEED TECHNOLOGY USED TO INCREASE RIVALRY AND FORCE FARMERS INTO SEED MARKETS BY PREVENTING SEED SAVING.",
+      "source_chunk": "chunk_2115"
+    },
+    {
+      "name": "TERMINATOR GENE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2115"
+    },
+    {
+      "name": "COMMODITY CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_2115"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2115"
+    },
+    {
+      "name": "RECORDING TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2115"
+    },
+    {
+      "name": "BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2115"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TERMINATOR GENE",
+      "target": "TERMINATOR SEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2115"
+    },
+    {
+      "source": "TERMINATOR SEED",
+      "target": "COMMODITY CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2115"
+    },
+    {
+      "source": "TERMINATOR GENE",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2115"
+    }
+  ]
+}

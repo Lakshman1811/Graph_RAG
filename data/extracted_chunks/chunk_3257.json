@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "HEADER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "CREAM SEPARATOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "DAIRY INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "MACHINE MILKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "name": "SOILS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3257"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COMBINE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "source": "CREAM SEPARATOR",
+      "target": "DAIRY INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "source": "MACHINE MILKING",
+      "target": "DAIRY INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3257"
+    },
+    {
+      "source": "HUMUS",
+      "target": "SOILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3257"
+    }
+  ]
+}

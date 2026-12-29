@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "SWARMING",
+      "type": "CONCEPT-CROP-PROCESS-MANAGEMENT-BEEKEEPING",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ORGANISM-INSECT",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "WORKERS",
+      "type": "ORGANISM-INSECT",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "PARENT COLONY",
+      "type": "ORGANIZATION-LIVESTOCK",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "SWARM",
+      "type": "ORGANIZATION-LIVESTOCK",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "QUEEN CELLS",
+      "type": "CONCEPT-BIOLOGY",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "HONEY PRODUCTION",
+      "type": "CONCEPT-AGRICULTURE",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "SWARM CONTROL",
+      "type": "TECHNOLOGY-MANAGEMENT",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "SWARM IMPULSE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_040"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_040"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WORKERS",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_040"
+    },
+    {
+      "source": "SWARM",
+      "target": "PARENT COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_040"
+    },
+    {
+      "source": "WORKERS",
+      "target": "QUEEN CELLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_040"
+    },
+    {
+      "source": "SWARMING",
+      "target": "HONEY PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_040"
+    },
+    {
+      "source": "SWARM CONTROL",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_040"
+    },
+    {
+      "source": "SWARM IMPULSE",
+      "target": "SWARM CONTROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_040"
+    },
+    {
+      "source": "SUPERS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_040"
+    }
+  ]
+}

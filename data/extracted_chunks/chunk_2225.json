@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "The author or philosophical commentator discussing environmental ethics and sustainability.",
+      "name": "AUTHOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "An overarching framework focusing on sustainable practices, environmental quality, and social justice.",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Philosopher who traces the concept of sustainable development and critiques its philosophical content.",
+      "name": "DALE JAMIESON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Organization that produced a 1980 report regarding sustainable development.",
+      "name": "INTERNATIONAL UNION FOR THE CONSERVATION OF NATURE AND NATURAL RESOURCES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Report from 1987 contributing to the historical tracking of sustainable development.",
+      "name": "BRUNDTLAND REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Author who noted different approaches to sustainability in a 1984 essay.",
+      "name": "GORDON DOUGLASS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Researchers who defended the use of sustainable agriculture as a banner linking environment and social justice.",
+      "name": "PATRICIA ALLEN AND CAROLYN SACHS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2225"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dale Jamieson traces the concept of sustainable development from historical reports including the International Union for the Conservation of Nature and Natural Resources.",
+      "source": "DALE JAMIESON",
+      "target": "INTERNATIONAL UNION FOR THE CONSERVATION OF NATURE AND NATURAL RESOURCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Dale Jamieson also references the Brundtland Report in his analysis of sustainable development.",
+      "source": "DALE JAMIESON",
+      "target": "BRUNDTLAND REPORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Gordon Douglass wrote a 1984 essay examining different approaches to sustainability.",
+      "source": "GORDON DOUGLASS",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2225"
+    },
+    {
+      "description": "Patricia Allen and Carolyn Sachs defended the concept of sustainable agriculture in 1992.",
+      "source": "PATRICIA ALLEN AND CAROLYN SACHS",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2225"
+    }
+  ]
+}

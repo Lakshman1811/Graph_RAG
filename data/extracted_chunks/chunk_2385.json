@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "description": "Edible tree nut crop that relies heavily on insect pollination for high yields",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Pollinator insect species widely used in agriculture for reproductive work in flowering plants",
+      "name": "HONEY BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Solitary insect known for high pollination efficiency compared to honey bees",
+      "name": "BLUE ORCHARD BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Agricultural practitioner who grows almonds and utilizes managed bee populations",
+      "name": "ALMOND FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Reproductive structure of flowering plants requiring pollen transfer for seed production",
+      "name": "FLOWER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2385"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees are imported by almond farmers to significantly increase almond yields per acre",
+      "source": "HONEY BEE",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Almond trees produce millions of flowers per acre that require extensive pollination",
+      "source": "ALMOND",
+      "target": "FLOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Honey bees perform pollination services for flowers by transferring pollen between them",
+      "source": "HONEY BEE",
+      "target": "FLOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Almond farmers utilize honey bees to pollinate the vast number of blossoms in their orchards",
+      "source": "ALMOND FARMER",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2385"
+    },
+    {
+      "description": "Blue orchard bees are an alternative insect pollinator capable of pollinating many flowers efficiently",
+      "source": "BLUE ORCHARD BEE",
+      "target": "FLOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2385"
+    }
+  ]
+}

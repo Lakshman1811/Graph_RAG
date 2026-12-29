@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "A nitrogen-fixing legume that develops and flourishes in pastures after the application of fertilizers",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_815"
+    },
+    {
+      "description": "Fertilizers containing phosphorus and potassium that stimulate the growth of white clover in pastures",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_815"
+    },
+    {
+      "description": "An organization that published a brochure on the manuring of grassland",
+      "name": "POTASH SOCIETY OF ALSACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_815"
+    },
+    {
+      "description": "An essential element supplied freely by legumes or applied as a commercial fertilizer",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_815"
+    },
+    {
+      "description": "Synthetic or manufactured nitrogen fertilizers used in agriculture",
+      "name": "COMMERCIAL NITROGENOUS FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_815"
+    },
+    {
+      "description": "A form of mineral nitrogenous fertilizer used on pastures",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_815"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The application of phospho-potassic fertilisers results in the development and flourishing of white clover in pastures",
+      "source": "PHOSPHO-POTASSIC FERTILISERS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_815"
+    },
+    {
+      "description": "White clover acts as a free biological source of nitrogen for the soil",
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_815"
+    },
+    {
+      "description": "Nitrate of lime is applied annually as a source of nitrogen fertilizer on pastures",
+      "source": "NITRATE OF LIME",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_815"
+    }
+  ]
+}

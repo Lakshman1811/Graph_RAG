@@ -1,0 +1,225 @@
+{
+  "entities": [
+    {
+      "name": "VARROA",
+      "type": "DISEASE / PEST CATEGORY (MITE/PARASITE - Varroa destructor contextually treated as a pest/disease agent in beekeeping context, though biologically a mite) or PEST / MITE as per typical text usage, but let's use PEST for consistency if needed, or PEST / MITE. The prompt allows DISEASE. Let's use PEST or MITE, or just DISEASE since prompt lists DISEASE, let's use PEST or MITE, or DISEASE for varroa destructor as a pest causing harm. Let's stick to DISEASE as requested by prompt categories: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE, etc. Varroa is a parasitic mite treated as a disease/pest agent in beekeeping context. Let's use DISEASE/PEST or just PEST. Let's use PEST / DISEASE, or PEST. Let's use PEST (or DISEASE since the schema suggests DISEASE). Let's use PEST or DISEASE, let's say DISEASE because varroa is the main pathogen/parasite vector of colony loss in text.",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A synthetic pyrethroid chemical used as a mite treatment in beehives, prone to resistance development.",
+      "name": "APISTAN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Fluvalinate is the active chemical ingredient in Apistan used to treat varroa mites.",
+      "name": "FLUVALINATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "An organophosphate chemical used to treat varroa mites in hives, leading to resistance issues.",
+      "name": "CHECKMITE+",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Coumaphos is the active chemical ingredient in CheckMite+ used for mite control.",
+      "name": "COUMAPHOS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A synthetic chemical treatment used against varroa mites.",
+      "name": "APIVAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Amitraz is the active ingredient in Apivar used for treating varroa mites.",
+      "name": "AMITRAZ",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A synthetic chemical or hard chemical compound used for mite treatment that builds up in beeswax and causes resistance.",
+      "name": "HARD CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Alternative natural or gentle treatments used by beekeepers to manage mites with low risk of resistance.",
+      "name": "SOFT CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A natural ingredient-based treatment used for varroa control that works through multiple pathways.",
+      "name": "APIGUARD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A natural ingredient-based treatment used for controlling varroa mites.",
+      "name": "API LIFE VAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A natural-based treatment option utilizing hops to control varroa mites.",
+      "name": "HOPGUARD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A physical treatment method utilizing dust to manage varroa mite populations.",
+      "name": "POWDERED SUGAR DUSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A physical treatment option used to control varroa mites.",
+      "name": "SUCROCIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "An organic acid treatment used to physically or chemically control varroa mites.",
+      "name": "ORGANIC ACID TREATMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "A specific organic acid treatment strip brand used for varroa control.",
+      "name": "MITE AWAY QUICK STRIP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "The practice of checking hives for mite levels to determine treatment needs.",
+      "name": "MONITORING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "The capacity of pests to survive exposure to a pesticide or treatment after repeated use.",
+      "name": "PESTICIDE RESISTANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3665"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Apistan utilizes the chemical fluvalinate as its active ingredient to target varroa mites.",
+      "source": "APISTAN",
+      "target": "FLUVALINATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "CheckMite+ utilizes the chemical coumaphos for treating varroa mites.",
+      "source": "CHECKMITE+",
+      "target": "COUMAPHOS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Apivar utilizes the chemical amitraz to treat varroa mites.",
+      "source": "APIVAR",
+      "target": "AMITRAZ",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Apistan is a hard chemical that contributes to pesticide resistance in varroa mites due to single-mechanism action.",
+      "source": "APISTAN",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "CheckMite+ is a hard chemical that leads to pesticide resistance in varroa mites.",
+      "source": "CHECKMITE+",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Apivar contributes to pesticide resistance when used repeatedly over time against varroa.",
+      "source": "APIVAR",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Hard chemicals build up in beeswax and lead to pest resistance in varroa mites.",
+      "source": "HARD CHEMICALS",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Soft chemicals are alternative treatments that make the likelihood of pesticide resistance remote.",
+      "source": "SOFT CHEMICALS",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Apiguard is a natural treatment option categorized as a soft chemical that avoids rapid pesticide resistance.",
+      "source": "APIGUARD",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Api Life VAR functions as a natural treatment that minimizes pesticide resistance development.",
+      "source": "API LIFE VAR",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "HopGuard acts as a natural treatment that reduces the likelihood of pesticide resistance.",
+      "source": "HOPGUARD",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Powdered sugar dusting works physically to prevent varroa from developing resistance.",
+      "source": "POWDERED SUGAR DUSTING",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Sucrocide works to physically prevent varroa from developing resistance.",
+      "source": "SUCROCIDE",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Organic acid treatments work physically to prevent varroa from developing resistance of any kind.",
+      "source": "ORGANIC ACID TREATMENTS",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Mite Away Quick Strip is an organic acid treatment that prevents varroa resistance development.",
+      "source": "MITE AWAY QUICK STRIP",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    },
+    {
+      "description": "Monitoring mite populations is driven by a desire to curb the speed of pesticide resistance.",
+      "source": "MONITORING",
+      "target": "PESTICIDE RESISTANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3665"
+    }
+  ]
+}

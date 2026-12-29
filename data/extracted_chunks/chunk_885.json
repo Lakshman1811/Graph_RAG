@@ -1,0 +1,165 @@
+{
+  "entities": [
+    {
+      "description": "A researcher who made an excellent study of the problem related to magnesium and grass tetany.",
+      "name": "VERDEYEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A metabolic disorder in animals characterized by an abnormally low magnesium content in the blood.",
+      "name": "HYPOMAGNESEMIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "An animal disease synonymous with hypomagnesemia, often triggered by grazing on certain pastures.",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A chemical element and mineral essential for preventing hypomagnesemia and grass tetany.",
+      "name": "MAGNESIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A chemical element and mineral used to treat milk fever.",
+      "name": "CALCIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A metabolic disease in cows successfully treated with calcium salts.",
+      "name": "MILK FEVER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Research workers in Holland who studied grass tetany and magnesium content in grass.",
+      "name": "SJOLLEMA AND SEEKLESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A researcher who noted no correlation between soil nature and the appearance of tetany.",
+      "name": "ALLCROFT",
+      "type": "PERSON",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A researcher at the Weybridge Veterinary Research Laboratory who wrote about the increase in grass tetany linked to ley farming.",
+      "name": "RUTH ALLCROFT",
+      "type": "PERSON",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A veterinary research laboratory in England.",
+      "name": "WEYBRIDGE VETERINARY RESEARCH LABORATORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Country where the policy of ploughing up old pastures led to rapid development of grass tetany.",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Author who wrote in 1948 about physiological disorders like bloat and grass tetany being common on leys.",
+      "name": "MUIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Journal that published Muir's writings in 1948.",
+      "name": "JOURNAL OF THE BRITISH GRASSLAND SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "A British agricultural journal reporting on mortality due to grass tetany.",
+      "name": "THE FARMERS WEEKLY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "An intensive agricultural system involving temporary pastures or leys, associated with an increase in grass tetany.",
+      "name": "LEY FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Country where deficiency diseases appeared when old pasture was ploughed up during the War.",
+      "name": "SWITZERLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_885"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grass tetany corresponds to hypomagnesemia, which is characterized by a lowering in the magnesium content of the blood.",
+      "source": "GRASS TETANY",
+      "target": "HYPOMAGNESEMIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Animals attacked by grass tetany have an abnormally low magnesium content in their blood.",
+      "source": "GRASS TETANY",
+      "target": "MAGNESIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Intravenous injections of magnesium salts effect spectacular cures for animals with grass tetany.",
+      "source": "MAGNESIUM",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Calcium salts effect spectacular cures in the case of milk fever.",
+      "source": "CALCIUM",
+      "target": "MILK FEVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Ruth Allcroft works at the Weybridge Veterinary Research Laboratory.",
+      "source": "RUTH ALLCROFT",
+      "target": "WEYBRIDGE VETERINARY RESEARCH LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Ruth Allcroft associates the increase in grass tetany with the adoption of an intensive system of ley farming.",
+      "source": "RUTH ALLCROFT",
+      "target": "LEY FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Muir wrote an article in the Journal of the British Grassland Society noting that physiological disorders like grass tetany are common on leys.",
+      "source": "MUIR",
+      "target": "JOURNAL OF THE BRITISH GRASSLAND SOCIETY",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "The Farmers Weekly reported that mortality due to grass tetany had been higher than average on farms using young leys.",
+      "source": "THE FARMERS WEEKLY",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    },
+    {
+      "description": "Ley farming is linked to the increased development of grass tetany in Great Britain.",
+      "source": "LEY FARMING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_885"
+    }
+  ]
+}

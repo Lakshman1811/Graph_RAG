@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "PENNINE CHAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "Historical mountain range providing the framework for modern grassland management mentioned in the text",
+      "name": "PENNINE CHAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "Fencing system using movable elements generally powered by electricity",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "Type of gate used in paddock fencing that can be easily dismantled and shifted",
+      "name": "GUILLOTINE GATE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "German agronomist whose work on pasture division and corridors is cited in the text",
+      "name": "STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "Enclosed agricultural land area used for grazing livestock",
+      "name": "PADDOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "Pathways used to facilitate movement and access within managed pastures",
+      "name": "CORRIDOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2730"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Staehler authored plans showing how pasture divisions and corridors can improve paddock shape and number",
+      "source": "STAEHLER",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "Corridors are utilized in pasture management to improve the layout and number of paddocks",
+      "source": "CORRIDOR",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2730"
+    },
+    {
+      "description": "Electric fencing and fixed fencing are combined to create surrounding corridors and divisions",
+      "source": "ELECTRIC FENCING",
+      "target": "CORRIDOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2730"
+    }
+  ]
+}

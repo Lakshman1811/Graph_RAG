@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "A mushroom farmer in southern Missouri who started with eight logs and expanded to thousands",
+      "name": "SHIITAKE MUSHROOM FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "A region mentioned as the location of the shiitake mushroom farm",
+      "name": "SOUTHERN MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Traditional field crops including corn, soybeans, wheat, and milo",
+      "name": "TRADITIONAL CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Crops such as herbs, flowers, industrial field crops, vegetables, fruits, and berries",
+      "name": "SPECIALTY CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "An industrial field crop used as a rubber substitute",
+      "name": "GUAYULE",
+      "type": "CROP",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "An industrial field crop used as fiber by the paper industry",
+      "name": "KENAF",
+      "type": "CROP",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Insects raised or rented out for pollinating crops",
+      "name": "BEES AND INSECTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Fish raised for the aquarium trade, such as goldfish and tropical fish",
+      "name": "GOLDFISH AND TROPICAL FISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Food fish such as catfish and trout raised for sale",
+      "name": "FOOD FISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Exotic animals like elk, bison, deer, and ratites raised for meat, hides, and specialty by-products",
+      "name": "EXOTIC ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Raw commodities changed to become more convenient to market with a longer marketing life",
+      "name": "VALUE-ADDED CROPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4317"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The shiitake mushroom farmer operates her farm located in southern Missouri",
+      "source": "SHIITAKE MUSHROOM FARMER",
+      "target": "SOUTHERN MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Guayule is categorized as a specialty crop serving as a rubber substitute",
+      "source": "SPECIALTY CROP",
+      "target": "GUAYULE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Kenaf is categorized as a specialty crop used for fiber in the paper industry",
+      "source": "SPECIALTY CROP",
+      "target": "KENAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4317"
+    },
+    {
+      "description": "Value-added crops represent processed forms of raw commodities to extend marketing life",
+      "source": "VALUE-ADDED CROPS",
+      "target": "TRADITIONAL CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4317"
+    }
+  ]
+}

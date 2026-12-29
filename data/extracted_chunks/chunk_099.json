@@ -1,0 +1,176 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/ANIMAL HUSBANDRY LIVESTOCK (OR INSECT LIVESTOCK IN APIARY CONTEXT) - HERE CATEGORIZED AS INSECT/CROP EQUIVALENT IN APICULTURE OR SIMPLY ORGANISM/ANIMAL OR CONCEPT IN LIVESTOCK. LET'S USE ANIMAL/ORGANISM OR CROP EQUIVALENT, OR CROP GENERAL CATEGORY AS MENTIONED IN INSTRUCTIONS: CROP. ACTUALLY, LET'S USE CROP FOR BEES IN AGRICULTURAL CONTEXT OR LIVESTOCK (APIARY). INSTRUCTIONS SAY CROP, ORGANIZATION, PERSON, LOCATION, CONCEPT, TECHNOLOGY, CHEMICAL, DISEASE. BEE CAN BE AN ORGANISM OR CROP CATEGORY IN AGRI.",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Honeybee colonies kept by beekeepers, forming the central focus of apiary management.",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "The person managing and caring for the bee colonies.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Artificial substitute for pollen fed to bees when natural pollen is scarce.",
+      "name": "POLLEN SUBSTITUTE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Patties made from pollen substitute and sugar syrup fed to bees to support brood rearing.",
+      "name": "POLLEN PATTIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Syrup made from sugar used as a binder for pollen substitute or as direct feed for bees.",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "The internal area of the beehive where brood is raised.",
+      "name": "BROOD NEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "A feeding device placed on top of the hive to provide sugar syrup to bees.",
+      "name": "TOP FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Natural food source collected by forager bees from flowers.",
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Natural pollen gathered by bees from flowers for nutrition.",
+      "name": "NATURAL POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "name": "WINTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "name": "SPRING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "name": "BROOD FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "name": "WAX PAPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_099"
+    },
+    {
+      "name": "POLLEN DISPENSER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_099"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers feed pollen substitute or pollen patties to bees.",
+      "source": "BEEKEEPER",
+      "target": "POLLEN PATTIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Pollen patties are made using pollen substitute mixed with sugar syrup.",
+      "source": "POLLEN SUBSTITUTE",
+      "target": "POLLEN PATTIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Sugar syrup is used as an ingredient to bind pollen substitute into patties.",
+      "source": "SUGAR SYRUP",
+      "target": "POLLEN PATTIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Pollen patties are placed on top of the brood frames or close to the brood nest.",
+      "source": "POLLEN PATTIES",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Beekeepers use a top feeder to provide sugar syrup to the bees.",
+      "source": "BEEKEEPER",
+      "target": "TOP FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Top feeders hold sugar syrup which is dispensed to bees.",
+      "source": "TOP FEEDER",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Bees consume nectar and natural pollen for nutrition and energy.",
+      "source": "BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "description": "Bees collect natural pollen from the field.",
+      "source": "BEES",
+      "target": "NATURAL POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "source": "POLLEN PATTIES",
+      "target": "BROOD FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "source": "POLLEN PATTIES",
+      "target": "WAX PAPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "source": "BEES",
+      "target": "POLLEN DISPENSER",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    },
+    {
+      "source": "POLLEN SUBSTITUTE",
+      "target": "POLLEN DISPENSER",
+      "weight": 1.0,
+      "source_chunk": "chunk_099"
+    }
+  ]
+}

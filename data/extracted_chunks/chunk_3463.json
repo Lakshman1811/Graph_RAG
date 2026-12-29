@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "GRASS AND WEEDS",
+      "type": "CROP_OR_WEED', 'description': 'Vegetation that grows through mulch and is eaten by livestock.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK', 'description': 'Livestock used to graze on rank growth and weeds _in situ_.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "SHEEP",
+      "type": "LIVESTOCK', 'description': 'Livestock used alongside cattle to graze on vegetation.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "SOIL BACTERIA",
+      "type": "CONCEPT', 'description': 'Microorganisms that assimilate vegetable wastes on the surface.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "COVER CROP",
+      "type": "CROP', 'description': 'Crop planted at once after vegetable wastes and droppings are disked in.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "ORANGE TREE",
+      "type": "CROP', 'description': 'Fruit trees described as thriving on organic food but failing on chemical food alone.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "SULPHATE ION",
+      "type": "CHEMICAL', 'description': 'Ion accumulating in the chemically treated grove, potentially harming mycorrhizal connections and trees.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "MYCORRHIZA",
+      "type": "CONCEPT', 'description': 'Fungal associations crucial for tree roots, impaired by chemicals or lack of humus.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT', 'description': 'Organic matter in soil whose absence may contribute to tree decline.",
+      "source_chunk": "chunk_3463"
+    },
+    {
+      "name": "CHIPOLI",
+      "type": "LOCATION', 'description': 'Geographical location in Southern Rhodesia associated with the observations.'} ,     {       \"name\": \"SHAMVA\",       \"type\": \"LOCATION\",       \"description\": \"Location in Southern Rhodesia near Chipoli.\"     },     {       \"name\": \"SOUTHERN RHODESIA\",       \"type\": \"LOCATION\",       \"description\": \"Country or region where the observations took place.\"     },     {       \"name\": \"J. P. J. VAN VUREN\",       \"PERSON', 'description': 'Professional Officer and author of the appendix on municipal wastes.'} ,     {       \"name\": \"MUNICIPAL COMPOST SCHEME\",       \"type\": \"ORGANIZATION\",       \"description\": \"Scheme associated with J. P. J. Van Vuren concerning municipal wastes.\"     },     {       \"name\": \"FICKSBURG\",       \"type\": \"LOCATION\",       \"description\": \"Location of the experimental compost pit.\"     },     {       \"name\": \"COMPOST\",       \"type\": \"TECHNOLOGY', 'description': 'Product converted from garbage and night soil in experimental pits.'} ,     {       \"name\": \"HOWARD\",       \"type\": \"PERSON\",       \"description\": \"Pioneer whose overseas results inspired Van Vuren's work on waste conversion.\"     },     {       \"name\": \"SOUTH AFRICA\",       \"type\": \"LOCATION\",       \"description\": \"Country where municipal waste utilization methods were applied.\"     }   ],   \"relationships\": [     {       \"source\": \"CATTLE\",       \"target\": \"GRASS AND WEEDS\",       \"weight\": 1.0,       \"description\": \"Cattle eat off grass and weeds _in situ_ and drop manure onto vegetable wastes.\"     },     {       \"source\": \"SHEEP\",       \"target\": \"GRASS AND WEEDS\",       \"weight\": 1.0,       \"description\": \"Sheep graze on grass and weeds along with cattle.\"     },     {       \"source\": \"SOIL BACTERIA\",       \"target\": \"GRASS AND WEEDS\",       \"weight\": 1.0,       \"description\": \"Soil bacteria assimilate vegetable wastes remaining on the surface.\"     },     {       \"source\": \"SULPHATE ION\",       \"target\": \"MYCORRHIZA\",       \"weight\": 1.0,       \"description\": \"Accumulation of the sulphate ion is suspected of preventing the mycorrhizal connection from functioning.\"     },     {       \"source\": \"SULPHATE ION\",       \"target\": \"ORANGE TREE\",       \"weight\": 1.0,       \"description\": \"Chemical accumulation including sulphate ions is suspected of slowly killing the orange trees.\"     },     {       \"source\": \"HUMUS\",       \"target\": \"ORANGE TREE\",       \"weight\": 1.0,       \"description\": \"Lack of humus is considered as a potential cause for the decline of the trees.\"     },     {       \"source\": \"J. P. J. VAN VUREN\",       \"target\": \"MUNICIPAL COMPOST SCHEME\",       \"weight\": 1.0,       \"description\": \"J. P. J. Van Vuren serves as a professional and co-ordinating officer for the scheme.\"     },     {       \"source\": \"J. P. J. VAN VUREN\",       \"target\": \"SOUTH AFRICA\",       \"weight\": 1.0,       \"description\": \"Van Vuren applied waste conversion methods in South Africa.\"     },     {       \"source\": \"HOWARD\",       \"target\": \"J. P. J. VAN VUREN\",       \"weight\": 1.0,       \"description\": \"Howard's overseas results served as a reference and study base for Van Vuren.\"     }   ]   }  ``` </body></html>",
+      "source_chunk": "chunk_3463"
+    }
+  ],
+  "relationships": []
+}

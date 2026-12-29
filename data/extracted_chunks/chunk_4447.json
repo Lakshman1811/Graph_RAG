@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Machinery used for pulling implements and performing field operations on a farm",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4447"
+    },
+    {
+      "description": "Agricultural equipment or tools attached to or pulled by a tractor",
+      "name": "IMPLEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4447"
+    },
+    {
+      "description": "The overarching practice of running and overseeing a farm operation for profit and sustainability",
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4447"
+    },
+    {
+      "description": "Farms focused on milk production, noted as being labor intensive",
+      "name": "DAIRY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4447"
+    },
+    {
+      "description": "Dairy systems utilizing pasture, which reduce labor requirements",
+      "name": "GRASS-BASED DAIRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4447"
+    },
+    {
+      "description": "Seasonal approach to dairy farming that reduces labor requirements and provides income",
+      "name": "SEASONAL DAIRYING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4447"
+    },
+    {
+      "description": "Livestock raised in a designated lot",
+      "name": "HOG",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4447"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grass-based dairies and seasonal dairying are methods that reduce labor requirements for dairy farms",
+      "source": "GRASS-BASED DAIRY",
+      "target": "DAIRY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4447"
+    },
+    {
+      "description": "Seasonal dairying is associated with grass-based systems to help reduce labor in dairy farming",
+      "source": "SEASONAL DAIRYING",
+      "target": "DAIRY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4447"
+    }
+  ]
+}

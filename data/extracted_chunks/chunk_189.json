@@ -1,0 +1,205 @@
+{
+  "entities": [
+    {
+      "description": "Feed for cattle, mentioned as a feed type.",
+      "name": "CATTLE CUBES",
+      "type": "CROP",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "A crop mentioned as a feed source for livestock.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Farm animals raised for meat, milk, or labor.",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Equipment and machinery used on the farm.",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Water systems utilized on farms for livestock.",
+      "name": "WATER SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Organic component of soil that helps absorb water.",
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Precipitation that falls on the farm.",
+      "name": "RAIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "The top layer of earth where plants grow and water is absorbed.",
+      "name": "SOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Loss of soil due to water or wind.",
+      "name": "EROSION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Movement of water over land, prevented by high organic matter in soil.",
+      "name": "RUNOFF",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "The overall productivity and nutrient levels of the soil.",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Process of decomposing organic material to improve soil fertility.",
+      "name": "COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Organic fertilizer derived from animals.",
+      "name": "ANIMAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Crops grown specifically to improve soil fertility and cover the soil.",
+      "name": "GREEN MANURES",
+      "type": "CROP",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Machinery used to spread manure across fields.",
+      "name": "MANURE SPREADER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Grasses and forage stored for winter feeding of livestock.",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "name": "POND",
+      "type": "LOCATION / INFRASTRUCTURECTION DUE TO CONTEXT OF WATER STORAGE AND LIVESTOCK WATERING SYSTEMS IN THE TEXT",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "name": "LAKE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "name": "SUBMERSIBLE PUMP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "name": "PLASTIC PIPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "name": "HOG WATER TANK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_189"
+    },
+    {
+      "name": "BUILDINGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_189"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Organic matter in soil allows it to absorb heavy rain without causing erosion or runoff.",
+      "source": "ORGANIC MATTER",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Soil absorbs rain, and higher organic matter prevents runoff and erosion.",
+      "source": "SOIL",
+      "target": "RUNOFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Composting improves and helps maintain soil fertility.",
+      "source": "COMPOSTING",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Animal manures improve soil fertility.",
+      "source": "ANIMAL MANURES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Green manures for cover crops help improve soil fertility.",
+      "source": "GREEN MANURES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "A manure spreader is a piece of machinery used to spread animal manures.",
+      "source": "MANURE SPREADER",
+      "target": "ANIMAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "description": "Livestock can directly spread manure onto pastures while grazing, avoiding the need for a manure spreader.",
+      "source": "LIVESTOCK",
+      "target": "ANIMAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "source": "SUBMERSIBLE PUMP",
+      "target": "POND",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "source": "SUBMERSIBLE PUMP",
+      "target": "LAKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "source": "PLASTIC PIPE",
+      "target": "SUBMERSIBLE PUMP",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    },
+    {
+      "source": "POND",
+      "target": "HOG WATER TANK",
+      "weight": 1.0,
+      "source_chunk": "chunk_189"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "entities": [
+    {
+      "description": "City in Washington state mentioned in the context of plum pickers and gleaning.",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "City in California where ForageSF and the Underground Market were founded.",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Founder of ForageSF and the Underground Market.",
+      "name": "ISO RABINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Organization founded by Iso Rabins to promote wild and forgotten foods.",
+      "name": "FORAGESF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Community-supported foraging program created by Iso Rabins.",
+      "name": "CSF",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Wild edible plant provided by foragers.",
+      "name": "CURLY DOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Wild edible plant provided by foragers.",
+      "name": "MINER'S LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Wild edible plant provided by foragers.",
+      "name": "WATERCRESS",
+      "type": "CROP",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Wild edible plant provided by foragers.",
+      "name": "WILD NETTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Nuts foraged in California.",
+      "name": "CALIFORNIA BAY NUTS",
+      "type": "CROP",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Wild game animal foraged.",
+      "name": "WILD TURKEY",
+      "type": "CROP",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Plant foraged as part of wild food offerings.",
+      "name": "ENGLISH PLANTAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Private, members-only market created by Iso Rabins in San Francisco to sell uninspected home-produced and foraged foods.",
+      "name": "UNDERGROUND MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Neighborhood in San Francisco where the first Underground Market was held.",
+      "name": "MISSION DISTRICT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Media publication mentioned in relation to Iso Rabins.",
+      "name": "WASHINGTON POST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Nonprofit organization founded in 1999 to preserve organic farming and pioneer a gleaning program in Marin County.",
+      "name": "MARIN ORGANIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "County north of San Francisco where Marin Organic operates.",
+      "name": "MARIN COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_715"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Iso Rabins founded ForageSF in San Francisco in 2008.",
+      "source": "ISO RABINS",
+      "target": "FORAGESF",
+      "weight": 1.0,
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "ForageSF offers a community-supported foraging program known as CSF.",
+      "source": "FORAGESF",
+      "target": "CSF",
+      "weight": 1.0,
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Iso Rabins created the Underground Market in San Francisco.",
+      "source": "ISO RABINS",
+      "target": "UNDERGROUND MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "The first Underground Market event was held in the Mission District of San Francisco.",
+      "source": "UNDERGROUND MARKET",
+      "target": "MISSION DISTRICT",
+      "weight": 1.0,
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "Marin Organic is located and operates in Marin County just north of San Francisco.",
+      "source": "MARIN ORGANIC",
+      "target": "MARIN COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_715"
+    },
+    {
+      "description": "ForageSF provides various wild foraged foods including curly dock, miner's lettuce, and watercress.",
+      "source": "FORAGESF",
+      "target": "CURLY DOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_715"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A method of managing pastures involving dividing them into multiple paddocks and rotating livestock.",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "An enclosure or field used for grazing livestock or for cutting hay and ensilage.",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "A chemical fertilizer applied to pastures to stimulate grass growth.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "The study of relationships between climate and periodic biological phenomena, such as plant flowering.",
+      "name": "COMPARATIVE PHENOLOGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "A cereal crop sown according to phenological observations of wild primroses.",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "A root crop sown when the buds of the chestnut tree begin to burst.",
+      "name": "BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "A wild plant used as an indicator species for timing agricultural operations.",
+      "name": "WILD CHERRY-TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_2671"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen is applied to the paddocks in the rotation to accelerate the first spurt of grass growth.",
+      "source": "NITROGEN",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "Comparative phenology uses the development of wild plants like the wild cherry-tree to time the start of rational grazing.",
+      "source": "COMPARATIVE PHENOLOGY",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "Comparative phenology is used to determine the sowing dates for crops such as oats.",
+      "source": "COMPARATIVE PHENOLOGY",
+      "target": "OATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2671"
+    },
+    {
+      "description": "Comparative phenology helps determine the appropriate time for sowing beet crops.",
+      "source": "COMPARATIVE PHENOLOGY",
+      "target": "BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2671"
+    }
+  ]
+}

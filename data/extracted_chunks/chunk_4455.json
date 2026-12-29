@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Vegetable crop with a root system depth of 6 feet",
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Legume crop with a root system depth of 2 feet and lighter root biomass",
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Legume crop with a root system depth of 2 feet and lighter root biomass",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Fall cover crop with a dense root biomass",
+      "name": "RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Soil organisms preserved and fed by cover crops and root systems",
+      "name": "EARTHWORM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Livestock used in balanced rotation to maintain soil fertility and convert roughage into meat",
+      "name": "CATTLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Livestock used to convert roughage and utilize erosion-prone ground",
+      "name": "SHEEP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Livestock used to utilize rough ground and convert low-grade roughage",
+      "name": "GOATS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Specific sheep breed maintained on grass pastures for May and June lambing",
+      "name": "KATAHDIN HAIR SHEEP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Livestock utilized to consume early and surplus corn, eliminating corn marketing labor",
+      "name": "PIGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4455"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sweet corn has a root system depth of 6 feet bringing up nutrients",
+      "source": "SWEET CORN",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Different root biomasses furnish earthworms and soil organisms with living material",
+      "source": "RYEGRASS",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Cattle, sheep, and goats contribute to soil fertility and spread manure",
+      "source": "CATTLE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4455"
+    },
+    {
+      "description": "Pigs utilize early and surplus corn to eliminate the labor of marketing corn",
+      "source": "PIGS",
+      "target": "SWEET CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4455"
+    }
+  ]
+}

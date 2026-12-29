@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Aquaculture species mentioned as being raised by the author",
+      "name": "TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Aquaculture species raised exclusively by the author after dropping trout",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "A group of farmers in an area who agree to refer sales and promote each other's businesses",
+      "name": "MARKET POOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Regional or national associations that connect buyers and farmers, particularly in herb and flower businesses",
+      "name": "MARKET GROUPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Organizations formed by farmers to pool produce, manage marketing collectively, and meet volume requirements of major buyers",
+      "name": "COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Specialty crop mentioned as being produced by farmers in specific co-ops for delis",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Agricultural crop grown by cooperative farmers in the Dakotas",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Geographic region where sugar beet cooperatives operate",
+      "name": "DAKOTAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Modern type of cooperative that sets strict limits for numbers of members",
+      "name": "NEW GENERATION COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4400"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The author transitioned from raising trout to exclusively raising catfish.",
+      "source": "TROUT",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Sugar beet cooperatives operate in the Dakotas region.",
+      "source": "SUGAR BEET",
+      "target": "DAKOTAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4400"
+    },
+    {
+      "description": "Farmers specialize in heirloom tomatoes for delis through cooperative efforts.",
+      "source": "COOPERATIVES",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4400"
+    }
+  ]
+}

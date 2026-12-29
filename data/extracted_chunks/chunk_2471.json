@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "name": "MILLER",
+      "type": "PERSON\", \"description\": \"A beekeeper and employer in Gackle who owns a honey house and employs migrant workers.",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "BARRY",
+      "type": "PERSON\", \"description\": \"A South African migrant worker who worked for Tommy Wagner and lived in one of Miller's homes.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "LINDA",
+      "type": "PERSON\", \"description\": \"Barry's girlfriend who worked in Miller's honey house.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "TOMMY WAGNER",
+      "type": "PERSON\", \"description\": \"A farmer in Gackle who employed Barry.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "WESSEL",
+      "type": "PERSON\", \"description\": \"A migrant worker in Gackle prone to heavy drinking and erratic behavior.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "GACKLE",
+      "type": "LOCATION\", \"description\": \"A small, predominantly white and German-descended town in North Dakota.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION\", \"description\": \"The US state where Gackle is located.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "FUTURE FARMERS OF AMERICA",
+      "type": "ORGANIZATION\", \"description\": \"An organization that donated a bench to the city of Gackle.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "WILLIE",
+      "type": "PERSON\", \"description\": \"An individual involved in local beekeeping and associated with Miller.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "JACO",
+      "type": "PERSON\", \"description\": \"An individual participating in the bee yard tours with Miller and Willie.\"}",
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "name": "DANI",
+      "type": "PERSON\", \"description\": \"A person who kicked Wessel and Barry out of the bar.\"}",
+      "source_chunk": "chunk_2471"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BARRY",
+      "target": "TOMMY WAGNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "source": "BARRY",
+      "target": "LINDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "source": "LINDA",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "source": "FUTURE FARMERS OF AMERICA",
+      "target": "GACKLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2471"
+    },
+    {
+      "source": "WESSEL",
+      "target": "GACKLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2471"
+    }
+  ]
+}

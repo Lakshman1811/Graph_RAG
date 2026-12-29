@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "CLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "WEATHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "CORN BELT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "COTTON BELT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "SNOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4548"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CLIMATE",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "source": "CLIMATE",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "source": "TREES",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "source": "SNOW",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4548"
+    },
+    {
+      "source": "WATER",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4548"
+    }
+  ]
+}

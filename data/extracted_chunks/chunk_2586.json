@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Farm animal raised for milk production and grazing behavior studied in the text",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "The amount of milk produced by a cow",
+      "name": "MILK YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "The quantity of grass consumed or gathered by grazing animals",
+      "name": "GRASS HARVESTED",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Researchers who studied the relationship between milk yield and grass consumption",
+      "name": "JOHNSTONE-WALLACE AND KENNEDY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Researchers in Scotland who concluded that milk yield did not influence grass harvest quantity",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Innate genetic traits of the cow that dictate her grazing capacity and grass harvesting behavior",
+      "name": "HEREDITARY CHARACTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Research station where monozygotic twin experiments were conducted",
+      "name": "RUAKURA ANIMAL RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Researcher from New Zealand who conducted further twin experiments on dry matter harvesting",
+      "name": "WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2586"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The text discusses whether milk yield influences the amount of grass harvested by cows",
+      "source": "MILK YIELD",
+      "target": "GRASS HARVESTED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Johnstone-Wallace and Kennedy concluded that milk yield does not influence the quantity of grass harvested",
+      "source": "JOHNSTONE-WALLACE AND KENNEDY",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Waite reached the conclusion that milk yield and lactation stage do not affect the appetite or grass harvest of the cow",
+      "source": "WAITE",
+      "target": "MILK YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "The hereditary character of a cow determines the amount of grass she harvests daily",
+      "source": "HEREDITARY CHARACTER",
+      "target": "GRASS HARVESTED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Ruakura Animal Research Station conducted experiments with monozygotic twins on the hereditary characteristics of cows",
+      "source": "RUAKURA ANIMAL RESEARCH STATION",
+      "target": "HEREDITARY CHARACTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2586"
+    },
+    {
+      "description": "Wallace conducted further experiments observing the quantity of dry matter harvested by twin pairs",
+      "source": "WALLACE",
+      "target": "GRASS HARVESTED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2586"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "The United States government agency responsible for tax collection and tax law enforcement",
+      "name": "IRS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3133"
+    },
+    {
+      "description": "The specific tax form used by farmers to report profit or loss from farming",
+      "name": "SCHEDULE F",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3133"
+    },
+    {
+      "description": "An official examination of tax returns conducted by the IRS",
+      "name": "AUDIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3133"
+    },
+    {
+      "description": "The tax regulation standard requiring a farm to show a profit in at least three of the last five years",
+      "name": "PRESUMPTION OF PROFIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3133"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The IRS determines whether a farming operation is a business or a hobby based on specific standards.",
+      "source": "IRS",
+      "target": "PRESUMPTION OF PROFIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3133"
+    },
+    {
+      "description": "The IRS conducts audits to review tax returns and verify business compliance.",
+      "source": "IRS",
+      "target": "AUDIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3133"
+    },
+    {
+      "description": "Income and deductions reported on Schedule F are used to determine if a farm has shown a profit.",
+      "source": "SCHEDULE F",
+      "target": "PRESUMPTION OF PROFIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3133"
+    }
+  ]
+}

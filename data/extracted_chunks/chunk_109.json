@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROPIZED PRODUCT or FOOD PRODUCT / CONCEPT / CROP SUBPRODUCT or MATERIAL RELATED TO BEEKEEPING AND CROP PRODUCTION OR NATURAL PRODUCT (or generic CROP product category fallback contextually used here as HONEY or PRODUCT or MATERIAL or COMMODITY): HONEY is the primary agricultural/apiary product extracted and processed in this context, noted for its viscosity and requiring straining and bottling using specialized equipment like bottling tanks and honey gates.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "WAX",
+      "type": "MATERIAL / HIVE DEBRIS: A natural byproduct from beehives removed during the honey straining process.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "MATERIAL / HIVE DEBRIS: A bee-produced resinous mixture removed alongside coarse particles of wax during honey straining.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "PLASTIC PAILS",
+      "type": "TECHNOLOGY / EQUIPMENT: Containers, commonly in 5-gallon or 4-gallon sizes, used by beekeepers for holding, storing, and creating bottling tanks for honey.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "HONEY GATES",
+      "type": "TECHNOLOGY / EQUIPMENT: Valves or faucets attached to honey containers or bottling tanks, made of plastic or brass, used to control the flow of viscous honey cleanly.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "BOTTLING TANK",
+      "type": "TECHNOLOGY / EQUIPMENT: A tank equipped with a honey gate, often made from a plastic pail, used to facilitate the bottling of honey without spillage.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "EXTRACTOR",
+      "type": "TECHNOLOGY / EQUIPMENT: Machinery used to extract honey from frames, available in various sizes accommodating differing frame capacities.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "FILTER CLOTH",
+      "type": "TECHNOLOGY / EQUIPMENT: Material such as 70-mesh nylon used to strain honey and remove very fine particles.",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "7-MESH NYLON",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "FOOD-QUALITY CONTAINERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "BRASS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "PLASTIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_109"
+    },
+    {
+      "name": "BEEF SUPPLY DEALERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_109"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY",
+      "target": "WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "HONEY",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "PLASTIC PAILS",
+      "target": "BOTTLING TANK",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "HONEY GATES",
+      "target": "BOTTLING TANK",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "EXTRACTOR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "FILTER CLOTH",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "HONEY GATES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "7-MESH NYLON",
+      "target": "FILTER CLOTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "FOOD-QUALITY CONTAINERS",
+      "target": "PLASTIC PAILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "BRASS",
+      "target": "HONEY GATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    },
+    {
+      "source": "PLASTIC",
+      "target": "HONEY GATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_109"
+    }
+  ]
+}

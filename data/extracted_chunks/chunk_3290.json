@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "FOREST COVER",
+      "type": "CROP_COVER",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "GRASS COVER",
+      "type": "CROP_COVER",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "HUMUS",
+      "type": "ORGANIC_MATTER",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "SOIL EROSION",
+      "type": "DISEASE_OR_PROBLEM",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "WILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "TIMIRIASEV ACADEMY, MOSCOW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "SHAHJAHANPUR SUGAR EXPERIMENT STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "U.S.S.R.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "name": "SURFACE DRAINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3290"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOREST COVER",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "source": "GRASS COVER",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "source": "WILLIAMS",
+      "target": "TIMIRIASEV ACADEMY, MOSCOW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "source": "SHAHJAHANPUR SUGAR EXPERIMENT STATION",
+      "target": "INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3290"
+    },
+    {
+      "source": "SURFACE DRAINS",
+      "target": "GRASS COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3290"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "JOHN STEINBECK",
+      "type": "PERSON\", \"description\": \"Author whose voice and text are analyzed in relation to egalitarian interpretations and farm life.",
+      "source_chunk": "chunk_2094"
+    },
+    {
+      "name": "THE JOADS",
+      "type": "PERSON\", \"description\": \"A family of farm tenants who retain a self-understanding as yeoman farmers and maintain a deep connection to the land.",
+      "source_chunk": "chunk_2094"
+    },
+    {
+      "name": "YEOMAN FARMERS",
+      "type": "CONCEPT\", \"description\": \"Farmers who produce the means of their own sustenance under conditions of economic independence and personal autonomy.\"}",
+      "source_chunk": "chunk_2094"
+    },
+    {
+      "name": "AGRARIAN ETHIC",
+      "type": "CONCEPT\", \"description\": \"An ethic that entails a resolution of tensions between self-reliance and community, stewardship and exploitation of the land.\"}",
+      "source_chunk": "chunk_2094"
+    },
+    {
+      "name": "LAND",
+      "type": "LOCATION\", \"description\": \"A specific geographic place where farm people live, work, farm, and fix their social milieu.\"}",
+      "source_chunk": "chunk_2094"
+    },
+    {
+      "name": "COMMUNITY",
+      "type": "CONCEPT\", \"description\": \"A group of specific individuals pursuing life at a particular place, bound together by individual commitment to that place.\"}",
+      "source_chunk": "chunk_2094"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "THE JOADS",
+      "target": "YEOMAN FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2094"
+    },
+    {
+      "source": "THE JOADS",
+      "target": "LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2094"
+    },
+    {
+      "source": "AGRARIAN ETHIC",
+      "target": "YEOMAN FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2094"
+    }
+  ]
+}

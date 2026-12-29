@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Livestock species including fish, chickens, and rabbits that can be butchered at home",
+      "name": "HOME BUTCHERED LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4586"
+    },
+    {
+      "description": "Meat products like pork, beef, lamb, and goat that require state-inspected or USDA processing plants for direct sale",
+      "name": "REGULATED MEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4586"
+    },
+    {
+      "description": "Tools and machinery used for processing meat, fruit, wine, and grain",
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4586"
+    },
+    {
+      "description": "Raw agricultural commodity typically yielding low returns for farmers",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4586"
+    },
+    {
+      "description": "Concept of selling farm products directly to consumers as a profit equalizer for small family farms",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4586"
+    },
+    {
+      "description": "Livestock sold live or as meat, specifically referenced in the context of farm production and sales",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4586"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers selling raw products like corn make low returns compared to food processors",
+      "source": "CORN",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4586"
+    },
+    {
+      "description": "Hogs are sold by farmers using direct marketing methods to friends and neighbors",
+      "source": "HOGS",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4586"
+    }
+  ]
+}

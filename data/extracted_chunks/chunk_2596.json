@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Daily yield of milk produced by cows during lactation",
+      "name": "MILK PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Agricultural organization that made observations on milk production and grazing periods at Courcelles-Chaussy",
+      "name": "CENTRE NATIONAL D'EXPERIMENTATIONS AGRICOLES AT COURCELLES-CHAUSSY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Location in Moselle where agricultural observations were made",
+      "name": "COURCELLES-CHAUSSY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Grazing management method involving rotation across paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Grazing method where cows remain permanently on the same pasture",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Enclosed field or pasture area where livestock graze",
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Livestock raised for milk production",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Geographical region in France mentioned in the text context",
+      "name": "ISERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2596"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Centre National d'Experimentations Agricoles at Courcelles-Chaussy made observations regarding milk production decline during grazing stays.",
+      "source": "CENTRE NATIONAL D'EXPERIMENTATIONS AGRICOLES AT COURCELLES-CHAUSSY",
+      "target": "MILK PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Prolonged stays of cows on a paddock under rational grazing lead to a progressive decline in milk production.",
+      "source": "RATIONAL GRAZING",
+      "target": "MILK PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2596"
+    },
+    {
+      "description": "Cows stay in paddocks during rational or continuous grazing which directly affects their grass intake and milk yield.",
+      "source": "COWS",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2596"
+    }
+  ]
+}

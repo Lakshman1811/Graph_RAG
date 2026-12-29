@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "The country whose government and democratic experiment are discussed in the text",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1491"
+    },
+    {
+      "description": "Country where historical experiments in democracy demonstrated power abuses and failures",
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1491"
+    },
+    {
+      "description": "Historical figure who faced a political sustainability crisis regarding democracy",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1491"
+    },
+    {
+      "description": "Report also known as Our Common Future that brought sustainable development into widespread circulation",
+      "name": "BRUNDTLAND REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1491"
+    },
+    {
+      "description": "International working group that produced the Brundtland Report",
+      "name": "WORLD COMMISSION ON ENVIRONMENT AND DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1491"
+    },
+    {
+      "description": "Panel generating reports that show global growth in energy use cannot continue",
+      "name": "INTERGOVERNMENTAL PANEL ON CLIMATE CHANGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1491"
+    },
+    {
+      "description": "Former vice president who brought climate change processes and impacts to public attention",
+      "name": "AL GORE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1491"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The World Commission on Environment and Development produced the Brundtland Report",
+      "source": "WORLD COMMISSION ON ENVIRONMENT AND DEVELOPMENT",
+      "target": "BRUNDTLAND REPORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1491"
+    },
+    {
+      "description": "Al Gore brought processes and likely impacts of climate change to public attention",
+      "source": "AL GORE",
+      "target": "INTERGOVERNMENTAL PANEL ON CLIMATE CHANGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1491"
+    }
+  ]
+}

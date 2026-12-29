@@ -1,0 +1,188 @@
+{
+  "entities": [
+    {
+      "description": "An organization working to establish foraging as a viable commercial enterprise and educational endeavor.",
+      "name": "FORAGESF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "A program run by ForageSF based on the community-supported agriculture model.",
+      "name": "COMMUNITY-SUPPORTED FORAGING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "A traditional model for agricultural subscription and distribution used as inspiration for CSF.",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild food product harvested and distributed through ForageSF shares.",
+      "name": "ACORN FLOUR",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild food harvested by foragers and included in ForageSF shares.",
+      "name": "MUSHROOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild plants included in seasonal foraging shares.",
+      "name": "RAMPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild leafy green harvested for consumption.",
+      "name": "CURLY DOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild edible green found in foraging shares.",
+      "name": "MINER'S LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Aquatic wild edible plant gathered in foraging activities.",
+      "name": "WATERCRESS",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild edible plant with stinging hairs used in foraging.",
+      "name": "NETTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild plant gathered as part of wild foods.",
+      "name": "PLANTAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild nuts gathered in nature.",
+      "name": "NUTS",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Wild game animal harvested as a wild food.",
+      "name": "WILD TURKEY",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Leader of foraging walks in parks and public lands around the Bay Area and Mendocino County.",
+      "name": "KEVIN FEINSTEIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Geographic region where Kevin Feinstein leads foraging walks.",
+      "name": "BAY AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "County in California north of the Bay Area where foraging tours take place.",
+      "name": "MENDOCINO COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "State park north of San Francisco known for its wide variety of mushrooms.",
+      "name": "SALT POINT STATE PARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Major California city near Salt Point State Park.",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Native marine animal harvested during hands-on fishing classes.",
+      "name": "EELS",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Crustacean harvested as part of local maritime food harvesting.",
+      "name": "CRABS",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Marine algae harvested as part of seafood staples.",
+      "name": "SEAWEED",
+      "type": "CROP",
+      "source_chunk": "chunk_1113"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ForageSF operates a community-supported foraging program that mirrors the community-supported agriculture model.",
+      "source": "FORAGESF",
+      "target": "COMMUNITY-SUPPORTED FORAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "The community-supported foraging program is based on the community-supported agriculture model.",
+      "source": "COMMUNITY-SUPPORTED FORAGING",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "ForageSF purchases and distributes various wild foods including acorn flour, mushrooms, ramps, and more to its subscribers.",
+      "source": "FORAGESF",
+      "target": "MUSHROOMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Kevin Feinstein leads foraging walks and educational tours across the Bay Area and Mendocino County.",
+      "source": "KEVIN FEINSTEIN",
+      "target": "BAY AREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Kevin Feinstein leads foraging excursions as far north as Mendocino County.",
+      "source": "KEVIN FEINSTEIN",
+      "target": "MENDOCINO COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Salt Point State Park is located north of San Francisco and features diverse mushroom populations.",
+      "source": "SALT POINT STATE PARK",
+      "target": "SAN FRANCISCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Salt Point State Park is noted for having mushrooms that vary widely in appearance and abundance.",
+      "source": "SALT POINT STATE PARK",
+      "target": "MUSHROOMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    },
+    {
+      "description": "Kevin Feinstein emphasizes the importance of identifying all mushrooms in locations like Salt Point State Park.",
+      "source": "KEVIN FEINSTEIN",
+      "target": "MUSHROOMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1113"
+    }
+  ]
+}

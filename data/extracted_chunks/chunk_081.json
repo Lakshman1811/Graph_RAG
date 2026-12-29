@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "name": "QUEEN",
+      "type": "LIVESTOCK/INSECT ANIMAL ROLE (BEE QUEEN CATEGORY NOT AVAILABLE, SO CONCEPT/ORGANISM SUBGROUP OR CONCEPT APPLIES, LET US USE CROP OR CONCEPT, OR BETTER YET, CATCH-ALL ORGANIZATION/CONCEPT. LET US USE CROP OR CONCEPT. ACTUALLY, CONCEPT IS SAFE.) CONCEPT: QUEEN BEE IS LIKELY CONCEPT OR LIVESTOCK. LET'S USE CONCEPT OR ORGANISM. SINCE SCHEMA ALLOWS CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE, LET'S USE CONCEPT FOR QUEEN BEE AND COLONY.",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The primary egg-layer in the beehive whose presence is indicated by eggs and larvae.",
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The honeybee colony living in the hive, which needs monitoring and management.",
+      "name": "COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The structure housing the bee colony where inspections and management tasks are performed.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The individual components inside the hive where bees draw comb, rear brood, and store resources.",
+      "name": "FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The immature stage of bees found in cells, indicating the queen is laying and the colony is growing.",
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "name": "EGGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "name": "LARVAE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_081"
+    },
+    {
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_081"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The queen lays eggs within the cells of the frame, which develop into larvae and brood.",
+      "source": "QUEEN",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The colony resides and organizes its comb structures inside the hive.",
+      "source": "COLONY",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "Frames are components located inside the hive that hold the brood nest and comb.",
+      "source": "FRAME",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The colony maintains and utilizes the frames for drawing comb and raising brood.",
+      "source": "COLONY",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "description": "The presence of the queen is verified by observing brood, eggs, and larvae on the frames.",
+      "source": "QUEEN",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "source": "QUEEN",
+      "target": "EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "source": "QUEEN",
+      "target": "LARVAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "source": "FRAME",
+      "target": "EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "source": "FRAME",
+      "target": "LARVAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    },
+    {
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_081"
+    }
+  ]
+}

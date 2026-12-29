@@ -1,0 +1,244 @@
+{
+  "entities": [
+    {
+      "description": "Organic matter used as a soil amendment in agricultural production",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Technique used to create elevated growing surfaces for crops",
+      "name": "RAISED BED FORMATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Soil amendments used to provide nutrients and adjust soil pH",
+      "name": "FERTILIZER AND LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Plastic film used to cover soil for weed suppression and moisture retention",
+      "name": "PLASTIC MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Equipment used for efficient water delivery directly to plant roots",
+      "name": "IRRIGATION DRIP TAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Young plants and seeds utilized to establish crops",
+      "name": "TRANSPLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Initial nutrient solution applied to give young plants a strong start",
+      "name": "STARTER SOLUTION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Chemical agent used to control weeds in production",
+      "name": "HERBICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Chemical agent used to control insect pests",
+      "name": "INSECTICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Chemical agent used to manage fungal diseases",
+      "name": "FUNGICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Process of soil management and weed control around crops",
+      "name": "CULTIVATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Combined application of water and fertilizers to crops",
+      "name": "IRRIGATION/FERTIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Materials and labor required for training and pruning plants",
+      "name": "TWINE AND PRUNING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Energy sources used for machinery and operations",
+      "name": "FUEL AND OIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Protective materials used to cover rows of crops against weather or pests",
+      "name": "ROW COVERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Supports used to hold up plants or structures",
+      "name": "STAKES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Wire structures used to support plant growth or row covers",
+      "name": "WIRE HOOPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Practices and materials implemented to control growing temperatures",
+      "name": "TEMPERATURE MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Labor and activities involved in gathering the mature crop",
+      "name": "PICKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Packaging materials used for postharvest handling",
+      "name": "BOXES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Process of sorting harvested produce by quality and size",
+      "name": "GRADING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3072"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Compost is applied as a soil amendment during crop production",
+      "source": "COMPOST",
+      "target": "RAISED BED FORMATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Fertilizers and lime are applied alongside raised bed preparation and soil management",
+      "source": "FERTILIZER AND LIME",
+      "target": "RAISED BED FORMATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Plastic mulch is laid down over raised beds",
+      "source": "PLASTIC MULCH",
+      "target": "RAISED BED FORMATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Irrigation drip tape is installed alongside plastic mulch for watering",
+      "source": "IRRIGATION DRIP TAPE",
+      "target": "PLASTIC MULCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Transplants are planted into the prepared beds",
+      "source": "TRANSPLANTS",
+      "target": "PLASTIC MULCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Starter solution is applied to support newly planted transplants",
+      "source": "STARTER SOLUTION",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Herbicides are used for weed control in crop production",
+      "source": "HERBICIDE",
+      "target": "CULTIVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Insecticides are applied as part of production pest management",
+      "source": "INSECTICIDE",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Fungicides are applied to protect crops from diseases",
+      "source": "FUNGICIDE",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Irrigation and fertigation provide water and nutrients to the crops",
+      "source": "IRRIGATION/FERTIGATION",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Stakes, wire hoops, and row covers are used together for temperature management and plant support",
+      "source": "ROW COVERS",
+      "target": "TEMPERATURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Stakes provide structural support for growing plants",
+      "source": "STAKES",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Wire hoops support row covers and protective structures",
+      "source": "WIRE HOOPS",
+      "target": "ROW COVERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Picking is the primary harvesting activity performed on mature crops",
+      "source": "PICKING",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Boxes are used for packaging during postharvest handling",
+      "source": "BOXES",
+      "target": "PICKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    },
+    {
+      "description": "Grading is performed on the harvested produce after picking",
+      "source": "GRADING",
+      "target": "PICKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3072"
+    }
+  ]
+}

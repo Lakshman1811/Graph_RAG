@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Person quoted in the text discussing farm tours and adult education regarding food",
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1259"
+    },
+    {
+      "description": "Organization mentioned as working with local distributors to supply schools",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1259"
+    },
+    {
+      "description": "Local distributor partnering with ASAP to deliver food to schools",
+      "name": "CAROLINA PRODUCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1259"
+    },
+    {
+      "description": "School or location serving as a pilot kitchen for fresh food distribution",
+      "name": "ABERNETHY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1259"
+    },
+    {
+      "description": "Program featuring a particular fruit or vegetable grown in Oregon",
+      "name": "HARVEST OF THE MONTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1259"
+    },
+    {
+      "description": "Fruit featured in the Harvest of the Month program",
+      "name": "PEAR",
+      "type": "CROP",
+      "source_chunk": "chunk_1259"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP tapped into the network of Carolina Produce to deliver food to schools",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "CAROLINA PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1259"
+    },
+    {
+      "description": "Abernethy kitchen serves as a pilot kitchen for the school district experiment",
+      "source": "ABERNETHY",
+      "target": "HARVEST OF THE MONTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1259"
+    },
+    {
+      "description": "Pear is featured as the Harvest of the Month ingredient",
+      "source": "HARVEST OF THE MONTH",
+      "target": "PEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1259"
+    }
+  ]
+}

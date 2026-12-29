@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Livestock animal kept for milk and meat production, consuming dry matter and forage.",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Male bovine animal that fattens more quickly when fed cut grass.",
+      "name": "BULLOCK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "General term for herbage consumed by livestock, including cut grass and red clover.",
+      "name": "FORAGE CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Common pasture grass used as feed for cattle.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Legume crop used as a tender forage for cattle.",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Grazing management technique involving controlled timing and movement of animals.",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Grazing method where animals have continuous access to pasture without rotational restrictions.",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Practice of feeding livestock with cut forage brought to them in stalls or enclosures.",
+      "name": "SOILING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Geographical region in France mentioned regarding traditional soiling practices.",
+      "name": "FINISTERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Valley located in Finistère, France, known for peasant farming practices.",
+      "name": "ELORN VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Biological compounds such as hormones, oestrogens, and antibiotics found in fresh grass.",
+      "name": "BIOCHEMICAL QUALITIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_856"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows consume forage crops such as grass and red clover.",
+      "source": "COW",
+      "target": "FORAGE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Cows consume grass as part of their diet during grazing or soiling.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Bullocks eat grass, which influences their fattening speed.",
+      "source": "BULLOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Rational grazing is a technique used to harvest grass for cows.",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Continuous grazing is compared with rational grazing regarding grass harvest efficiency.",
+      "source": "CONTINUOUS GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Soiling involves bringing cut grass or forage to livestock in stalls or parks.",
+      "source": "SOILING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "Soiling practices are observed and documented in Finistère.",
+      "source": "FINISTERE",
+      "target": "SOILING",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    },
+    {
+      "description": "The Elorn valley is located in Finistère and is noted for peasant agricultural practices.",
+      "source": "ELORN VALLEY",
+      "target": "FINISTERE",
+      "weight": 1.0,
+      "source_chunk": "chunk_856"
+    }
+  ]
+}

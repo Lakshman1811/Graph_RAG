@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "An organization that employs teenagers and volunteers to produce vegetables, focusing on sustainable agriculture and youth empowerment.",
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "A neighborhood in Boston where city farm lots are located.",
+      "name": "ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "A city in Massachusetts housing farm lots and implementing farm markets.",
+      "name": "BOSTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "Fresh produce grown by the Food Project, including 186 types.",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "An initiative created in partnership with the City of Boston to double SNAP purchases for fresh produce.",
+      "name": "BOUNTY BUCKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "Federal assistance program used in conjunction with Bounty Bucks at farmers' markets.",
+      "name": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "An individual who wrote a thesis about the Food Project while studying at Harvard University.",
+      "name": "IRIS AHRONOWITZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "A prestigious university where Iris Ahronowitz studied and wrote her thesis.",
+      "name": "HARVARD UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_516"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Food Project operates city farm lots located in the Roxbury neighborhood of Boston.",
+      "source": "THE FOOD PROJECT",
+      "target": "ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "The Food Project is located and operates farmers' markets and farm lots in Boston.",
+      "source": "THE FOOD PROJECT",
+      "target": "BOSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "The Food Project employs teenagers and volunteers to produce large quantities of fresh vegetables.",
+      "source": "THE FOOD PROJECT",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "The Food Project created Bounty Bucks in partnership with the City of Boston.",
+      "source": "THE FOOD PROJECT",
+      "target": "BOUNTY BUCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "Bounty Bucks enables people to spend Supplemental Nutrition Assistance Program dollars to receive double the value in fresh produce.",
+      "source": "BOUNTY BUCKS",
+      "target": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "Iris Ahronowitz wrote a thesis studying the philosophy and youth empowerment model of the Food Project.",
+      "source": "IRIS AHRONOWITZ",
+      "target": "THE FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_516"
+    },
+    {
+      "description": "Iris Ahronowitz wrote her thesis as a student at Harvard University.",
+      "source": "IRIS AHRONOWITZ",
+      "target": "HARVARD UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_516"
+    }
+  ]
+}

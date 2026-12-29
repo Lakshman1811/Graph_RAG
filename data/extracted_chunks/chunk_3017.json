@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "AGRIBUSINESS",
+      "type": "ORGANIZATION NORMALISED CATEGORY OR CONCEPT FOR LARGE SCALE AGRICULTURE AND WHOLESALE SUPPLIERS COMPETITIVE TO LOCAL GROWERS",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "WHOLESALE MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "COST OF PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "MARKET GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "LOCAL GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "CHEFS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "SEEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "name": "FRESH-CUT HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3017"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MARKET GROWERS",
+      "target": "AGRIBUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "source": "MARKET GROWERS",
+      "target": "COST OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "source": "MARKET GROWERS",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "source": "CHEFS",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "source": "MARKET GROWERS",
+      "target": "SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3017"
+    },
+    {
+      "source": "MARKET GROWERS",
+      "target": "FRESH-CUT HERBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3017"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "entities": [
+    {
+      "description": "Essential nutrient maintained in the soil by agricultural practices",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Organic material used to supply nutrients and maintain soil fertility",
+      "name": "FARM MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Cereal crop used in short-term rotations",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Legume crop used as green manure and cover crop",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Major cereal crop involved in various rotation cycles",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Crop used as green manure when plowed under in the spring",
+      "name": "GREEN-MANURE CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Legume used in rotations to contribute to soil fertility",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Crop grown in short-term and minor rotations",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Vegetable crop followed by buckwheat in short rotations",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Crop that follows broccoli in short rotations for vegetables",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Root crop included in late summer and fall garden rotations",
+      "name": "BEETS",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Leafy vegetable included in late season crop rotations",
+      "name": "CABBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Leafy green included in late season gardens",
+      "name": "COLLARDS",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Salad green grown in late summer or fall",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Leafy green vegetable grown for late sales",
+      "name": "SPINACH",
+      "type": "CROP",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Author of 'Soils and Men' excerpt regarding soil maintenance",
+      "name": "CLYDE E. LEIGHTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Government organization publishing the yearbook of agriculture",
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Agricultural practice involving sequential planting of different crops",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Agricultural practice of growing crops to protect and enrich soil",
+      "name": "COVER CROP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Factor in the maintenance of soil fertility involving the application of fertilizers",
+      "name": "FERTILIZATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Factor in the maintenance of soil fertility involving water management",
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Factor in the maintenance of soil fertility involving soil mechanical manipulation",
+      "name": "TILLAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4540"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rye and hairy vetch are seeded in standing corn as part of a short-term rotation.",
+      "source": "RYE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Hairy vetch is seeded alongside rye in standing corn.",
+      "source": "HAIRY VETCH",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Rye and hairy vetch are plowed under to serve as a green-manure crop.",
+      "source": "RYE",
+      "target": "GREEN-MANURE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Hairy vetch contributes to green manure when plowed under.",
+      "source": "HAIRY VETCH",
+      "target": "GREEN-MANURE CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Alfalfa acts as a legume that contributes to soil fertility in minor rotations.",
+      "source": "ALFALFA",
+      "target": "FARM MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Clyde E. Leighty authored the publication in the USDA Yearbook of Agriculture.",
+      "source": "CLYDE E. LEIGHTY",
+      "target": "U.S. DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4540"
+    },
+    {
+      "description": "Crop rotation is utilized as a method to maintain soil fertility and structure.",
+      "source": "CROP ROTATION",
+      "target": "COVER CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4540"
+    }
+  ]
+}

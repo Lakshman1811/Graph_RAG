@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "BEE STING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "ANAPHYLACTIC SHOCK",
+      "type": "DISEASE",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "STING KIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "LOCAL REACTION",
+      "type": "DISEASE/CONCEPTURAL RESPONSE",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "ALLERGY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_009"
+    },
+    {
+      "name": "DESENSITIZATION SHOTS",
+      "type": "TECHNOLOGY/TREATMENT",
+      "source_chunk": "chunk_009"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE",
+      "target": "BEE STING",
+      "weight": 1.0,
+      "source_chunk": "chunk_009"
+    },
+    {
+      "source": "BEE STING",
+      "target": "ANAPHYLACTIC SHOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_009"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEE STING",
+      "weight": 1.0,
+      "source_chunk": "chunk_009"
+    },
+    {
+      "source": "VENOM",
+      "target": "ANAPHYLACTIC SHOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_009"
+    },
+    {
+      "source": "DESENSITIZATION SHOTS",
+      "target": "BEE STING",
+      "weight": 1.0,
+      "source_chunk": "chunk_009"
+    }
+  ]
+}

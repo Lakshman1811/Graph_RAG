@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "State in the United States known for wheat production",
+      "name": "KANSAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "State in the United States known for cattle and small farms",
+      "name": "TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "State in the United States known for cattle and small farms",
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "Cereal grain crop highlighted for production in Kansas",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "Livestock species highlighted for production in Texas and Missouri",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "Livestock species discussed in the context of regional availability and breeding stock",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "State agency providing information on well water flow and quantity",
+      "name": "STATE GEOLOGICAL SURVEY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "Underground layer of permeable rock or sediment where water flows freely",
+      "name": "PERMEABLE STRATUM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4523"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kansas is known for the production of wheat",
+      "source": "KANSAS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "Texas is known for cattle production",
+      "source": "TEXAS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "Missouri is known for cattle production",
+      "source": "MISSOURI",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4523"
+    },
+    {
+      "description": "The State Geological Survey provides information regarding well water flow and quantity",
+      "source": "STATE GEOLOGICAL SURVEY",
+      "target": "PERMEABLE STRATUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4523"
+    }
+  ]
+}

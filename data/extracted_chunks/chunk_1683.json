@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Renowned agricultural scientist and skeptic who has questioned the long-term viability of current agricultural science and coined the phrase sustainable development",
+      "name": "LESTER BROWN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Author who identified three paradigms of agricultural sustainability, including ecological integrity and social sustainability",
+      "name": "DOUGLASS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Researcher who studied rural communities in California's San Joaquin Valley to examine the social impacts of different farm structures",
+      "name": "WALTER GOLDSCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Agricultural inputs and treatments that accumulate in the environment with long-term effects on human and environmental health",
+      "name": "CHEMICAL FERTILIZERS AND PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Farming technologies that often draw on nonrenewable underground water supplies",
+      "name": "MECHANIZED IRRIGATION TECHNOLOGIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Region in California studied by Walter Goldschmidt regarding farm structure and community infrastructure",
+      "name": "SAN JOAQUIN VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "A paradigm emphasizing that agriculture must operate within natural limits such as the hydrological cycle and soil regeneration",
+      "name": "ECOLOGICAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "A paradigm calling attention to the need for vibrant rural communities supported by small diversified farms",
+      "name": "SOCIAL SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1683"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lester Brown is credited with coining the phrase sustainable development, which aligns with his critical perspective on agricultural science",
+      "source": "LESTER BROWN",
+      "target": "ECOLOGICAL INTEGRITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Douglass incorporates the thinking of Lester Brown as representing the paradigm of ecological integrity",
+      "source": "DOUGLASS",
+      "target": "LESTER BROWN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Douglass's paradigm of social sustainability relies heavily on the empirical work conducted by Walter Goldschmidt",
+      "source": "DOUGLASS",
+      "target": "WALTER GOLDSCHMIDT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Walter Goldschmidt studied rural towns located in the San Joaquin Valley",
+      "source": "WALTER GOLDSCHMIDT",
+      "target": "SAN JOAQUIN VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Lester Brown notes that chemical fertilizers and pesticides are resource-depleting production practices impacting the environment",
+      "source": "LESTER BROWN",
+      "target": "CHEMICAL FERTILIZERS AND PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1683"
+    },
+    {
+      "description": "Lester Brown identifies mechanized irrigation technologies as drawing on nonrenewable water supplies",
+      "source": "LESTER BROWN",
+      "target": "MECHANIZED IRRIGATION TECHNOLOGIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1683"
+    }
+  ]
+}

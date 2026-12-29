@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "L.L. Langstroth, a pioneering figure in beekeeping who invented the modern beehive and documented various bee diseases and pests.",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "A devastating bee disease caused by spores that remain inactive for long periods and attack larvae.",
+      "name": "FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Parasitic mites known for causing massive losses in bee colonies.",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Colony Collapse Disorder, a phenomenon involving the sudden loss of worker bees.",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Antibiotics derived from sulfonamide that were introduced during World War II to treat foulbrood.",
+      "name": "SULFA-BASED ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Pests that invade hives, described as a major problem for beekeepers prior to the modern hive.",
+      "name": "WAX MOTHS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "A revolutionary beehive invented by L.L. Langstroth in 1851.",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "A diarrheal disease affecting bees during winter, described by Langstroth in his 1853 treatise.",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Historical ancient authors including Virgil and Columella who documented bee pests.",
+      "name": "ANCIENT AUTHORS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2372"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Langstroth regarded foulbrood as the greatest possible calamity to beekeeping.",
+      "source": "LANGSTROTH",
+      "target": "FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Sulfa-based antibiotics were introduced during World War II to control foulbrood.",
+      "source": "SULFA-BASED ANTIBIOTICS",
+      "target": "FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Wax moths invaded beehives and prompted Langstroth to declare the years before his invention terrible for bees.",
+      "source": "WAX MOTHS",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Langstroth described nosema in his 1853 treatise as a diarrheal disease of bees.",
+      "source": "LANGSTROTH",
+      "target": "NOSEMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2372"
+    },
+    {
+      "description": "Ancient authors such as Virgil and Columella described the wax moth as a plague of their apiaries.",
+      "source": "ANCIENT AUTHORS",
+      "target": "WAX MOTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2372"
+    }
+  ]
+}

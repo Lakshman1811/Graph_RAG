@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Organization that installs household gardens, trains volunteers, and provides support for home gardeners",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Method of soil preparation used in the spring",
+      "name": "DOUBLE-DIGGING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Method of soil preparation used in the fall",
+      "name": "SHEETMULCHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Practice used in the fall to manage garden soil",
+      "name": "COVER-CROPPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Bureau that funds Growing Gardens to test garden sites",
+      "name": "PORTLAND'S WATER BUREAU",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Federal assistance program used as an income-level requirement benchmark",
+      "name": "SNAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Federal women, infants and children program used as an income-level requirement benchmark",
+      "name": "WIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Person mentioned regarding home gardening expertise levels",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3901"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growing Gardens utilizes the double-digging technique in the spring",
+      "source": "GROWING GARDENS",
+      "target": "DOUBLE-DIGGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Growing Gardens utilizes sheetmulching in the fall",
+      "source": "GROWING GARDENS",
+      "target": "SHEETMULCHING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Growing Gardens utilizes cover-cropping in the fall",
+      "source": "GROWING GARDENS",
+      "target": "COVER-CROPPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3901"
+    },
+    {
+      "description": "Portland's Water Bureau provides funding to Growing Gardens for soil testing",
+      "source": "PORTLAND'S WATER BUREAU",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3901"
+    }
+  ]
+}

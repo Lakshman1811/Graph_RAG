@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "The agricultural system developed by Schuppli featuring rapid rotations and specific rest periods",
+      "name": "SCHUPPLI SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4865"
+    },
+    {
+      "description": "A chemical fertilizer containing phosphorus and potassium used in the system",
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4865"
+    },
+    {
+      "description": "Nitrogen applied in summer in the form of nitrate of lime to support paddock growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4865"
+    },
+    {
+      "description": "Grass grown in paddocks used for grazing livestock",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4865"
+    },
+    {
+      "description": "Livestock that graze on the paddocks",
+      "name": "STOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4865"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Schuppli system utilizes phospho-potassic fertiliser and nitrogen to manage growth and compensate for seasonal fluctuations",
+      "source": "SCHUPPLI SYSTEM",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4865"
+    },
+    {
+      "description": "The Schuppli system utilizes phospho-potassic fertiliser to support paddock productivity",
+      "source": "SCHUPPLI SYSTEM",
+      "target": "PHOSPHO-POTASSIC FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4865"
+    },
+    {
+      "description": "Nitrogen is applied to the grass and paddocks in summer within the Schuppli system",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4865"
+    }
+  ]
+}

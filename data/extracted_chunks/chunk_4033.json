@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "An urban farm and non-profit organization that runs a CSA and provides opportunities for at-risk youth and people with disabilities",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4033"
+    },
+    {
+      "description": "An established producer partnering with Lynchburg Grows to ensure a reliable source of quality produce",
+      "name": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4033"
+    },
+    {
+      "description": "Community-supported agriculture program offering shares of organic food",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4033"
+    },
+    {
+      "description": "Historic roses grown and restored in Greenhouse 3 by Lynchburg Grows",
+      "name": "SCHENKEL HISTORIC ROSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4033"
+    },
+    {
+      "description": "Structures used for growing crops and housing the Schenkel historic roses",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4033"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lynchburg Grows formed a partnership with Appalachian Sustainable Development to ensure a reliable source of quality produce for its CSA",
+      "source": "LYNCHBURG GROWS",
+      "target": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4033"
+    },
+    {
+      "description": "Lynchburg Grows operates a CSA program that doubled its production to 120 full shares",
+      "source": "LYNCHBURG GROWS",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4033"
+    },
+    {
+      "description": "Greenhouse 3 at Lynchburg Grows features 12 varieties of Schenkel historic roses",
+      "source": "GREENHOUSES",
+      "target": "SCHENKEL HISTORIC ROSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4033"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "GERMAN PIONEERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "HIGH YIELDING DAIRY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "LOW YIELDING DAIRY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "DRY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "CALVES",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "FOALS",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4828"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "source": "GERMAN PIONEERS",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "source": "GERMAN PIONEERS",
+      "target": "HIGH YIELDING DAIRY COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "source": "HIGH YIELDING DAIRY COWS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "source": "LOW YIELDING DAIRY COWS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4828"
+    },
+    {
+      "source": "DRY COWS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4828"
+    }
+  ]
+}

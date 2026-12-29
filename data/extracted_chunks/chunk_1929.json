@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Free-range poultry raised in agricultural production systems",
+      "name": "FREE-RANGE POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Pasture hogs raised in agricultural production systems",
+      "name": "PASTURE HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Equipment or tools used in farming including hand tools, tillers, and tractors",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Hand tool used for farming tasks",
+      "name": "HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Farming tool used for weed control and soil preparation",
+      "name": "WHEELHOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Farming equipment used for soil tillage",
+      "name": "TWO-WHEEL TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Heavy agricultural equipment used for farming operations",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1929"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Machinery includes tools like hoes, wheelhoes, two-wheel tillers, and tractors",
+      "source": "MACHINERY",
+      "target": "HOE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Machinery includes tools like hoes, wheelhoes, two-wheel tillers, and tractors",
+      "source": "MACHINERY",
+      "target": "WHEELHOE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Machinery includes tools like hoes, wheelhoes, two-wheel tillers, and tractors",
+      "source": "MACHINERY",
+      "target": "TWO-WHEEL TILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1929"
+    },
+    {
+      "description": "Machinery includes tools like hoes, wheelhoes, two-wheel tillers, and tractors",
+      "source": "MACHINERY",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1929"
+    }
+  ]
+}

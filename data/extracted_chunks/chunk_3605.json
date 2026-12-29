@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "The physical structure used to house a bee colony, requiring winterization and spring checks",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "The top cover of a beehive that needs to be secured for the winter",
+      "name": "HIVE COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "Honeybees kept in a colony inside a hive",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "A location where beehives are kept and managed by a beekeeper",
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "Sealed honey stored in frames within the hive to feed bees",
+      "name": "SEALED HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "A method used to judge the weight and honey stores of a hive by lifting it",
+      "name": "HEFT TEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3605"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers visit the apiary in early spring to check on hives",
+      "source": "APIARY",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "Hives contain bees which require sealed honey for winter and early spring",
+      "source": "HIVE",
+      "target": "SEALED HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "The heft test is performed on the hive to estimate food stores for bees",
+      "source": "HEFT TEST",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3605"
+    },
+    {
+      "description": "Hive covers are secured on the hive using twine for winter protection",
+      "source": "HIVE COVER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3605"
+    }
+  ]
+}

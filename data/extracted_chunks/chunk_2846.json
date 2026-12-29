@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Insects responsible for honey production, pollination, and colony maintenance",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "The biological process of producing new worker bees, drones, and queens within the colony",
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "Carbohydrate source collected by bees from flowers",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "Protein source collected by bees from flowers",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "The natural process where a honey bee colony divides to form two colonies",
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "The primary female bee responsible for laying eggs in the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2846"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees collect nectar and pollen to support colony activities and brood rearing",
+      "source": "HONEY BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "Honey bees gather pollen which is heavily consumed during brood rearing",
+      "source": "HONEY BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "The queen bee lays eggs which drives the brood rearing process",
+      "source": "QUEEN",
+      "target": "BROOD REARING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2846"
+    },
+    {
+      "description": "Swarming is a natural reproductive phenomenon involving honey bee colonies",
+      "source": "HONEY BEES",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2846"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "HAROLD TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4442"
+    },
+    {
+      "description": "Lubricants technical director at Phillips 66 Company",
+      "name": "PHILLIPS 66 COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4442"
+    },
+    {
+      "description": "Division of Phillips Petroleum based in Bartlesville, Ok",
+      "name": "PHILLIPS PETROLEUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4442"
+    },
+    {
+      "description": "Organization that predicts ownership costs for tractors and agricultural machinery",
+      "name": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4442"
+    },
+    {
+      "description": "Farm crop used as an example of residual crop residue in equipment",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4442"
+    },
+    {
+      "description": "Farm crop used as an example of residual crop residue in equipment",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4442"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Harold Tucker works as the lubricants technical director at Phillips 66 Company",
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS 66 COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4442"
+    },
+    {
+      "description": "Phillips 66 Company is a division of Phillips Petroleum",
+      "source": "PHILLIPS 66 COMPANY",
+      "target": "PHILLIPS PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4442"
+    }
+  ]
+}

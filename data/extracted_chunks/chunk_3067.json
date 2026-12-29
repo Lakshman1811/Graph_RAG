@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Government or educational organizations that provide agricultural research, trial reports, and crop enterprise budgets",
+      "name": "EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Important crop frequently studied in agricultural trials and grown commercially",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Educational institution that has produced notable vegetable crop enterprise budgets",
+      "name": "NORTH CAROLINA STATE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Educational institution that provides vegetable crop enterprise budgets",
+      "name": "UNIVERSITY OF KENTUCKY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Educational institution offering agricultural enterprise budgets",
+      "name": "PENN STATE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Author of the book 'Sustainable Vegetable Production from Start-Up to Market'",
+      "name": "VERN GRUBINGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Book providing enterprise budgets for smaller-scale, direct-market farms",
+      "name": "SUSTAINABLE VEGETABLE PRODUCTION FROM START-UP TO MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Planning tool that details costs of growing a specific crop and expected returns",
+      "name": "CROP ENTERPRISE BUDGET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Substances or methods used to manage pests on crops",
+      "name": "PESTICIDE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Environment where farmers sell their produce directly to consumers at retail prices",
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3067"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Extension services provide yield information and trial reports for important crops like tomatoes",
+      "source": "EXTENSION SERVICE",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "North Carolina State produces vegetable crop enterprise budgets for planning",
+      "source": "NORTH CAROLINA STATE",
+      "target": "CROP ENTERPRISE BUDGET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "University of Kentucky creates vegetable crop enterprise budgets",
+      "source": "UNIVERSITY OF KENTUCKY",
+      "target": "CROP ENTERPRISE BUDGET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Penn State provides useful crop enterprise budgets for agricultural planning",
+      "source": "PENN STATE",
+      "target": "CROP ENTERPRISE BUDGET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Vern Grubinger authored the resource book containing enterprise budgets for smaller-scale farms",
+      "source": "VERN GRUBINGER",
+      "target": "SUSTAINABLE VEGETABLE PRODUCTION FROM START-UP TO MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Sustainable Vegetable Production from Start-Up to Market includes enterprise budgets as a resource",
+      "source": "SUSTAINABLE VEGETABLE PRODUCTION FROM START-UP TO MARKET",
+      "target": "CROP ENTERPRISE BUDGET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Crop enterprise budgets often assume routine pesticide applications that may differ from market garden practices",
+      "source": "CROP ENTERPRISE BUDGET",
+      "target": "PESTICIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    },
+    {
+      "description": "Farmers markets provide retail prices which contrast with the wholesale prices often used in crop enterprise budgets",
+      "source": "CROP ENTERPRISE BUDGET",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3067"
+    }
+  ]
+}

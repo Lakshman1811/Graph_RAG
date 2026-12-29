@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "A type of vegetable crop mentioned in the context of machinery planning.",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "A type of tree crop mentioned as secondary to tomatoes for machinery consideration.",
+      "name": "CHERRY TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Equipment used for agricultural production, whose costs and maintenance are a major focus.",
+      "name": "FARM MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Institution mentioned as the publisher of 'Used Farm Equipment' guidelines.",
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "An organization division specializing in agricultural engineering services in the Northeast region.",
+      "name": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Versatile farm equipment used frequently on diversified livestock and crop farms.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Harvesting equipment that may only be used a few months out of the year.",
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Lubricants technical director at Phillips 66 Company offering equipment storage tips.",
+      "name": "HAROLD TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Company division employing Harold Tucker, associated with petroleum and lubricants.",
+      "name": "PHILLIPS 66 COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1941"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cornell University is associated with Northeast Regional Agricultural Engineering Services, which provides guidelines on used farm equipment and machinery costs.",
+      "source": "CORNELL UNIVERSITY",
+      "target": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Harold Tucker is the lubricants technical director at Phillips 66 Company.",
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS 66 COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1941"
+    },
+    {
+      "description": "Harold Tucker provides expert tips on winterizing and storing farm machinery.",
+      "source": "HAROLD TUCKER",
+      "target": "FARM MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1941"
+    }
+  ]
+}

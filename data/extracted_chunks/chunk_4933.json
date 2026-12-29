@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "British researcher known for his work on pasture management and sward improvement",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "German research worker who emphasized the importance of pasture ecology and management",
+      "name": "WEISE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "The French Academy of Agriculture owning properties such as the Chapel of Harcourt Castle",
+      "name": "ACADEMIE D'AGRICULTURE DE FRANCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "A system of grazing that satisfies the requirements of both grass and animal through careful management",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "Technology used to divide pastures in grazing management systems",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "Location in Normandy featuring the Chapel of Harcourt Castle",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "A study of the relationships between organisms and their environment, specifically applied to pastures",
+      "name": "PASTURE ECOLOGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4933"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Martin Jones published findings on the influence of management methods on the evolution and regeneration of flora in pastures",
+      "source": "MARTIN JONES",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "Weise contributed fundamental knowledge regarding pasture ecology and the alteration of flora through management",
+      "source": "WEISE",
+      "target": "PASTURE ECOLOGY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4933"
+    },
+    {
+      "description": "Electric fences are utilized as tools within rational grazing systems for dividing pastures",
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4933"
+    }
+  ]
+}

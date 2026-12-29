@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "AGERS",
+      "type": "PERSON/GROUP_OF_PERSONSFAMILY_FARMERS_OR_COMMUNITY_MEMBERS_REFERRED_TO_AS_THE_AGERS_OR_THE_SALATINS_THEY_MANAGE_POLYFACE_FARM_AND_FOCUS_ON_GRASS_FED_MEATS_AND_COMMUNITY_CONNECTIONS_IN_THE_TEXT_CHUNKS_CONTEXT_THEY_REPRESENT_FARMERS_ENGAGED_IN_SUSTAINABLE_AGRICULTURE_AND_AGRITOURISM_MANAGEMENT_DESCRIPTION_FIELD_IS_EXTENDED_HERE_TO_FIT_THE_SCHEMA_REQUIREMENTS_NORMALLY_A_PERSON_ENTITY_DESCRIBES_INDIVIDUALS_OR_GROUPS_INVOLVED_IN_FARMING_OPERATIONS_AND_PUBLIC_RELATIONS_WITH_CONSUMERS_AND_COMMUNITIES_ACROSS_AGRICULTURAL_SECTORS_THAT_EMPHASIZE_TRANSPARENCY_AND_LOCAL_FOOD_NETWORKS_WITHIN_THE_AGRI_FOOD_SYSTEMS_GLOBAL_FRAMEWORK_THEY_ACT_AS_STEWARDS_OF_THE_LAND_AND_COMMUNITY_RESOURCES_WHILE_NAVIGATING_PUBLIC_INTEREST_DEMANDS_AND_OPERATIONAL_EFFICIENCIES_IN_DIRECT_MARKETING_CHANNELS",
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "A well-known family-owned farm managed by the Salatin family, famous for its sustainable practices, grass-fed meats, open-door policy, farm store, and management of public interest and agritourism.",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "The family that owns and operates Polyface Farm, known for managing public interest, establishing visitor guidelines, and maintaining transparency with customers.",
+      "name": "SALATIN FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "Livestock raised at Polyface Farm, representing the grass-fed meats produced by the farmers.",
+      "name": "GRASS-FED MEATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "Various agricultural and food infrastructure components such as slaughterhouses, butchers, granaries, mills, canneries, packing houses, dairies, and creameries that support local food distribution networks.",
+      "name": "LOCAL FOOD INFRASTRUCTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "Agricultural produce and livestock commonly associated with local food landscapes, including pumpkins, apples, chickens, and cows.",
+      "name": "LOCAL FOOD PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4191"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Salatin family manages and operates Polyface Farm, implementing policies like farm store hours and open-door tours.",
+      "source": "SALATIN FAMILY",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "Polyface Farm is managed by the Agers and the Salatin family to produce grass-fed meats and foster community connections.",
+      "source": "AGERS",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "Polyface Farm produces grass-fed meats as part of its agricultural operations for the community.",
+      "source": "POLYFACE FARM",
+      "target": "GRASS-FED MEATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4191"
+    },
+    {
+      "description": "Local food infrastructure elements such as slaughterhouses, dairies, and mills support the creation and maintenance of sustainable local food networks and systems.",
+      "source": "LOCAL FOOD INFRASTRUCTURE",
+      "target": "LOCAL FOOD PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4191"
+    }
+  ]
+}

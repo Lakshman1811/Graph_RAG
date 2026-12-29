@@ -1,0 +1,125 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Plant species forming pastures, whose roots constitute the most important part of the organism.",
+      "name": "TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Land covered with grass and other herbaceous plants for grazing, characterized by root mass concentration in the upper soil layer.",
+      "name": "PERMANENT PASTURE",
+      "type": "LAND USE",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "The underground part of pasture plants where 87.5% of the total root mass is concentrated.",
+      "name": "ROOT MASS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Mineral elements in the soil that can be readily taken up by herbage, concentrated in the upper soil layer.",
+      "name": "ASSIMILABLE MINERAL ELEMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Soil analysis method used to determine assimilable mineral elements.",
+      "name": "NEUBAUER ANALYSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Soil life creatures concentrated in the surface layer of pastures, including Lumbricids and Enchytræids.",
+      "name": "MICRO-FAUNA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Major species of Oligochaeta found in pasture soils.",
+      "name": "LUMBRICIDS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Tiny white worms weighing 300-400 times less than earthworms, studied in relation to pasture soils.",
+      "name": "ENCHYTRÆIDS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Research institution in Germany where Enchytræids were studied in detail.",
+      "name": "RESEARCH INSTITUTE AT BRUNSWICK-VÖLKENRODE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Researcher at Brunswick-Völkenrode who showed results regarding Enchytræids.",
+      "name": "FRÄULEIN TRAPPMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Agricultural input laid on the surface of pastures, made efficacious by the distribution of roots, assimilable elements, and micro-fauna.",
+      "name": "FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Researcher who conducted surveys on rich soils regarding the number and weight of earthworms.",
+      "name": "FINCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2552"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Permanent pastures contain root masses that are primarily concentrated in the upper soil layer.",
+      "source": "PERMANENT PASTURE",
+      "target": "ROOT MASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Assimilable mineral elements are concentrated in the upper layer of pasture soils as shown by Neubauer analyses.",
+      "source": "NEUBAUER ANALYSES",
+      "target": "ASSIMILABLE MINERAL ELEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Enchytræids were studied in detail at the Research Institute at Brunswick-Völkenrode.",
+      "source": "RESEARCH INSTITUTE AT BRUNSWICK-VÖLKENRODE",
+      "target": "ENCHYTRÆIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Fräulein Trappmann presented results on Enchytræids at her laboratory in Völkenrode.",
+      "source": "FRÄULEIN TRAPPMANN",
+      "target": "ENCHYTRÆIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "The efficacy of surface-laid fertiliser is explained by the harmonious distribution of roots, assimilable elements, and micro-fauna in the upper soil layer.",
+      "source": "FERTILISER",
+      "target": "PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2552"
+    },
+    {
+      "description": "Finck conducted numerous surveys on rich soils regarding the number and weight of earthworms.",
+      "source": "FINCK",
+      "target": "LUMBRICIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2552"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4890"
+    },
+    {
+      "name": "ELECTRIC FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4890"
+    },
+    {
+      "name": "ROTATIONAL SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4890"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4890"
+    },
+    {
+      "name": "CATTLE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4890"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCES",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4890"
+    },
+    {
+      "source": "ELECTRIC FENCES",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4890"
+    },
+    {
+      "source": "CATTLE",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4890"
+    }
+  ]
+}

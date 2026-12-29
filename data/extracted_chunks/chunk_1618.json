@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "A mountain range in Montana referenced as a specific wilderness place",
+      "name": "CRAZY MOUNTAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "A state in the United States serving as a geographic context",
+      "name": "MONTANA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "Philosopher whose ideas on focal things and practices are adapted by Strong",
+      "name": "ALBERT BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "Thinker who adapts Borgmann's philosophy focusing on specific wilderness places",
+      "name": "STRONG",
+      "type": "PERSON",
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "An ideal emphasizing community, focal practices, and a sustainable connection to land and food",
+      "name": "AGRARIAN IDEAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "A concept by Albert Borgmann involving the meal as a centering orientation and focal practice",
+      "name": "CULTURE OF THE TABLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "A technological and commoditized worldview that dominates the modern world according to the text",
+      "name": "DEVICE PARADIGM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "Activities and things that hold meaning and provide coherence and purpose to life",
+      "name": "FOCAL PRACTICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1618"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Strong adapts the philosophical views of Albert Borgmann regarding wilderness places",
+      "source": "STRONG",
+      "target": "ALBERT BORGMANN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "Albert Borgmann introduced the concept of the culture of the table",
+      "source": "ALBERT BORGMANN",
+      "target": "CULTURE OF THE TABLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "The Crazy Mountains are located in Montana and serve as an example of a specific wilderness place",
+      "source": "CRAZY MOUNTAINS",
+      "target": "MONTANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1618"
+    },
+    {
+      "description": "The agrarian ideal promotes reembedding in focal practices and focal places",
+      "source": "AGRARIAN IDEAL",
+      "target": "FOCAL PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1618"
+    }
+  ]
+}

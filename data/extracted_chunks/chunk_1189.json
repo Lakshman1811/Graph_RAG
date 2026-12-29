@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Person involved in biodiesel production and purification of glycerin",
+      "name": "RICHTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Renewable fuel produced from used restaurant oil",
+      "name": "BIODIESEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "By-product of biodiesel production used to make local soap",
+      "name": "GLYCERIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Soap produced from purified glycerin by-products",
+      "name": "SOAP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Urban farm and organization engaged in biodiesel recycling and crop production",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "City where the restaurant and Greensgrow are located",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Key quality metric for restaurant oil used in biodiesel production",
+      "name": "HYDRATION RATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Component accumulating in oil as restaurants reuse it",
+      "name": "FATTY ACIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Person discussing Greensgrow operations and restaurant oil recycling",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Popular food product associated with quality restaurant oil",
+      "name": "FRENCH FRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Vegetable variety grown at Greensgrow raised beds to educate the public",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Tall crop grown at Greensgrow for educational demonstration",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Market system involving producers associated with Greensgrow",
+      "name": "CSA MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1189"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Richter collects glycerin filtered from Greensgrow's biodiesel production for final purification",
+      "source": "RICHTER",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Purified glycerin can be made into local soap",
+      "source": "GLYCERIN",
+      "target": "SOAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Richter produces biodiesel using recycled restaurant oil",
+      "source": "RICHTER",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Hydration rate measures the level of fatty acids in restaurant oil",
+      "source": "HYDRATION RATE",
+      "target": "FATTY ACIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Greensgrow recycles cooking oil from restaurants into biodiesel",
+      "source": "GREENSGROW",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Greensgrow rotates raised beds quickly through different crops like heirloom tomatoes and corn",
+      "source": "GREENSGROW",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1189"
+    },
+    {
+      "description": "Greensgrow raises corn in raised beds to show urban people how it grows",
+      "source": "GREENSGROW",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1189"
+    }
+  ]
+}

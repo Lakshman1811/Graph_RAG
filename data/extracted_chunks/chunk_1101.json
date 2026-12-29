@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "GOATS",
+      "type": "CROP/LIVESTOCK WORKED AS CROP EQUIVALENT OR ANIMAL PRODUCTION ENTITY IN URBAN AGRICULTURE TEXTS; OR LIVESTOCK CATEGORY EXPLICITLY DISCUSSED FOR MILK AND URBAN FARMING. WE WILL USE CROP/ANIMAL ENTITY TYPE CONCEPT OR CONCEPTUAL LIVESTOCK CATEGORY CATEGORIZED AS LIVESTOCK OR ANIMAL OR CROP.",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "GOAT JUSTICE LEAGUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "SEATTLE TILTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "MILK",
+      "type": "FOOD",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "FEED",
+      "type": "TECHNOLOGY/RESOURCE",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "BLACKBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "CITY GOATS 101",
+      "type": "TECHNOLOGY/CONCEPT (WORKSHOP/EDUCATIONAL PROGRAM)",
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "name": "DIDI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1101"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GOAT JUSTICE LEAGUE",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "source": "SEATTLE TILTH",
+      "target": "CITY GOATS 101",
+      "weight": 1.0,
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "source": "CITY GOATS 101",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "source": "GOATS",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "source": "GOATS",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "source": "GOATS",
+      "target": "BLACKBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1101"
+    },
+    {
+      "source": "DIDI",
+      "target": "CITY GOATS 101",
+      "weight": 1.0,
+      "source_chunk": "chunk_1101"
+    }
+  ]
+}

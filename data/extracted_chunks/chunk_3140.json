@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Government agency providing tax guides and information for agricultural employers",
+      "name": "IRS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3140"
+    },
+    {
+      "description": "Publication providing guidance on tax requirements for agricultural employers",
+      "name": "AGRICULTURAL EMPLOYER'S TAX GUIDE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3140"
+    },
+    {
+      "description": "Center providing classes, publications, and advice on labor laws and payroll taxes for small businesses",
+      "name": "SMALL BUSINESS DEVELOPMENT CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3140"
+    },
+    {
+      "description": "Online payroll service used to calculate payroll taxes and manage paychecks",
+      "name": "QUICKBOOKS PAYROLL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3140"
+    },
+    {
+      "description": "Payroll service company used to outsource administrative work, write checks, and make tax deposits",
+      "name": "ADP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3140"
+    },
+    {
+      "description": "Specific tax reporting form for agricultural employers",
+      "name": "FORM 943",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3140"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The IRS provides the Agricultural Employer's Tax Guide in paper or online copies.",
+      "source": "IRS",
+      "target": "AGRICULTURAL EMPLOYER'S TAX GUIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3140"
+    },
+    {
+      "description": "QuickBooks Payroll is an online payroll service that calculates payroll taxes.",
+      "source": "QUICKBOOKS PAYROLL",
+      "target": "FORM 943",
+      "weight": 1.0,
+      "source_chunk": "chunk_3140"
+    },
+    {
+      "description": "ADP is a payroll service used by farmers to outsource administrative work and tax deposits.",
+      "source": "ADP",
+      "target": "FORM 943",
+      "weight": 1.0,
+      "source_chunk": "chunk_3140"
+    }
+  ]
+}

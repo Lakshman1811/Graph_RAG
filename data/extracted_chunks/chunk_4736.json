@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "A chemical fertilizer providing nitrogen.",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A plant type known for fixing nitrogen and improving soil.",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A form of nitrogen derived from organic sources such as clover.",
+      "name": "ORGANIC NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A form of nitrogen derived from mineral sources.",
+      "name": "MINERAL NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "Bacteria found in the nodules of legumes that produce Vitamin B12.",
+      "name": "RHIZOBIUM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A vitamin produced by bacteria in legume nodules.",
+      "name": "VITAMIN B12",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A family of plants that include clover and form nodules with bacteria.",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A specific type of clover frequently associated with grasses in pastures.",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A research organization mentioned for conducting pasture and plant breeding studies.",
+      "name": "WELSH PLANT BREEDING STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "A grass species frequently associated with white clover in pastures.",
+      "name": "PERENNIAL RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "Fertilizers containing phosphorus and potassium that aid the development of white clover.",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4736"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Clover provides organic nitrogen with unique qualities.",
+      "source": "CLOVER",
+      "target": "ORGANIC NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "Bacteria (Rhizobium) reside in the nodules of legumes.",
+      "source": "LEGUMES",
+      "target": "RHIZOBIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "Rhizobium bacteria in legume nodules produce Vitamin B12.",
+      "source": "RHIZOBIUM",
+      "target": "VITAMIN B12",
+      "weight": 1.0,
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "White clover is associated with grass to improve pasture yield and animal performance.",
+      "source": "WHITE CLOVER",
+      "target": "PERENNIAL RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4736"
+    },
+    {
+      "description": "Phospho-potassic fertilisers aid the development of white clover in pastures.",
+      "source": "PHOSPHO-POTASSIC FERTILISERS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4736"
+    }
+  ]
+}

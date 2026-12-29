@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "name": "WATER",
+      "type": "CHEMICAL/CONCEPTic resource required for livestock, plants, and microorganisms, serving as a vital component of biological tissues and processes.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ORGANIZATION/CONCEPTter and forage.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP/LIVESTOCKer per day and grazing on grasses in southwestern Texas.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP/LIVESTOCKout free-standing water when grazing on good pasture.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "PLANTS",
+      "type": "CROP/CONCEPTnutrient transfer, photosynthesis, and overall growth.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "TERAMYCIN",
+      "type": "CHEMICAL/TECHNOLOGYused as antibiotics in the soil.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "APPLE SCAB FUNGUS",
+      "type": "DISEASEr. spatially dispersed by raindrops.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "XEROPHYTES",
+      "type": "CROP/CONCEPTed water.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "CACTUS",
+      "type": "CROP/CONCEPTater.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "MILKWEED",
+      "type": "CROP/CONCEPTater.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "HYDROPHYTES",
+      "type": "CROP/CONCEPTn or near water.",
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "name": "WATER LILIES",
+      "type": "CROP/CONCEPT near water.",
+      "source_chunk": "chunk_4549"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIVESTOCK",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "CATTLE",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "SHEEP",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "PLANTS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "APPLE SCAB FUNGUS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "XEROPHYTES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "CACTUS",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "MILKWEED",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    },
+    {
+      "source": "WATER LILIES",
+      "target": "HYDROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4549"
+    }
+  ]
+}

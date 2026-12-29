@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "name": "QUEEN BEE",
+      "type": "CROP/LIVESTOCK (ANIMAL PRINCIPAL TO APICULTURE CONCEPTALLY IN TEXT AS LIVESTOCK/ORGANISM NOT PLANT CROP, BUT CROP CATEGORY FALLBACK INCLUDES LIVING ENTITIES HERE APICULTURE ANIMAL CROP EQUIVALENT USE CONCEPT OR ANIMAL/ORGANISM IF ALLOWED, BUT SCHEMA USES CROP/ORGANIZATION/etc. LET US CLASSIFY AS CONCEPT OR ORGANISM/CROP IF APPLICABLE, LET'S STICK TO CONCEPT OR CROP EQUIVALENT SINCE IN APICULTURE BEES ARE LIVESTOCK/CROP EQUIVALENTS. LET'S USE LIVESTOCK OR CONCEPT - WAIT, SCHEMA MENTIONS CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. LET'S USE 'LIVESTOCK' OR 'CONCEPT' OR 'ORGANISM', LET'S MAP TO 'CROP' OR 'CONCEPT'. LET'S USE CROP AS GENERIC AGRICULTURE PRODUCT/LIVESTOCK UNIT OR CONCEPT). LET'S ASSIGN 'CROP' OR 'CONCEPT'. LET'S ASSIGN 'CONCEPT' FOR HONEY BEE COLONY AND QUEEN BEE SINCE THEY REPRESENT BIOLOGICAL AGENTS IN APICULTURE HERE, OR 'CROP' FOR HONEY BEE COLONY AS APICULTURE EQUIVALENT OF LIVESTOCK CROPS. LET'S USE 'CONCEPT'. WAIT, BEE IS AN ANIMAL/LIVESTOCK. SINCE CROP/LIVESTOCK IS IMPLIED, 'CONCEPT' OR 'CROP' WORKS. LET'S USE 'CROP' FOR HONEY BEE OR 'CONCEPT'. LET'S USE 'CONCEPT'. DESCRIPTION: The central reproductive female bee in a colony, often managed, replaced, or culled by beekeepers for production or temperament reasons.",
+      "source_chunk": "chunk_3628"
+    },
+    {
+      "name": "HONEY BEE COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3628"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3628"
+    },
+    {
+      "name": "AFRICANIZED BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3628"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3628"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "HONEY BEE COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3628"
+    },
+    {
+      "source": "QUEEN BEE",
+      "target": "HONEY BEE COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3628"
+    }
+  ]
+}

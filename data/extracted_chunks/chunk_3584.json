@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey and are the subject of beekeeping practices and feeding guidelines.",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "Natural food source for honey bees made from unheated honey and bee bread.",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "Nutritious bee food created by bees filling cells with pollen and honey.",
+      "name": "BEE BREAD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "An apiary business where the author worked and fed bees using boiled honey and barrel scrapings.",
+      "name": "CHAMPLAIN VALLEY APIARIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "A harmful compound formed when fructose degrades after being exposed to heat in the presence of an acid.",
+      "name": "HYDROXYMETHYLFURFURAL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "A simple sugar naturally present in honey that degrades into HMF when exposed to heat and acid.",
+      "name": "FRUCTOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "A health issue in honey bees caused by the presence of HMF, leading to gut ulceration and premature death.",
+      "name": "DYSENTERY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3584"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey and bee bread are recommended as the best foods to feed a honey bee hive.",
+      "source": "HONEY",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "Bee bread is consumed by honey bees as a highly nutritious food source.",
+      "source": "BEE BREAD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "Fructose is a component of honey that degrades to form HMF when exposed to heat.",
+      "source": "FRUCTOSE",
+      "target": "HYDROXYMETHYLFURFURAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3584"
+    },
+    {
+      "description": "The presence of HMF in honey causes ulceration of the honey bee gut and leads to dysentery issues.",
+      "source": "HYDROXYMETHYLFURFURAL",
+      "target": "DYSENTERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3584"
+    }
+  ]
+}

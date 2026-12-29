@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Yale University's forestry division and a historical base for figures like Pinchot",
+      "name": "SCHOOL OF FORESTRY AT YALE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Agency where Pinchot served as a leader",
+      "name": "U.S. FOREST SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Historical figure and leader advocating for conservation and anthropocentric environmental ethics",
+      "name": "PINCHOT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Historical figure who represented ecocentric preservationist perspectives in contrast to Pinchot",
+      "name": "MUIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Author of 'Second Nature' discussing environmental restoration and human impact",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "A natural preserve in Cornwall, Connecticut affected by a storm in 1989",
+      "name": "CATHEDRAL PINES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Town in Connecticut where Cathedral Pines is located",
+      "name": "CORNWALL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "An endangered species mentioned in the context of environmental debates",
+      "name": "GIANT PANDA",
+      "type": "CROP",
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Book written by Michael Pollan recounting the story of Cathedral Pines",
+      "name": "SECOND NATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1509"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Pinchot was associated with the School of Forestry at Yale and the U.S. Forest Service",
+      "source": "PINCHOT",
+      "target": "SCHOOL OF FORESTRY AT YALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Pinchot held a leadership role in the U.S. Forest Service",
+      "source": "PINCHOT",
+      "target": "U.S. FOREST SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Pinchot and Muir are compared as representing two different ways of understanding environmental values",
+      "source": "PINCHOT",
+      "target": "MUIR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Michael Pollan recounts the story of Cathedral Pines in his book Second Nature",
+      "source": "MICHAEL POLLAN",
+      "target": "SECOND NATURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Cathedral Pines is a natural preserve located in Cornwall, Connecticut",
+      "source": "CATHEDRAL PINES",
+      "target": "CORNWALL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1509"
+    },
+    {
+      "description": "Michael Pollan discusses the events at Cathedral Pines in his work",
+      "source": "MICHAEL POLLAN",
+      "target": "CATHEDRAL PINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1509"
+    }
+  ]
+}

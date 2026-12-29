@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3281"
+    },
+    {
+      "name": "SOIL EROSION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3281"
+    },
+    {
+      "name": "SPRINGFIELD ESTATE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3281"
+    },
+    {
+      "name": "NATAL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3281"
+    },
+    {
+      "name": "COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3281"
+    },
+    {
+      "name": "MODERN FARMING METHODS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3281"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SPRINGFIELD ESTATE",
+      "target": "NATAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3281"
+    },
+    {
+      "source": "MODERN FARMING METHODS",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3281"
+    }
+  ]
+}

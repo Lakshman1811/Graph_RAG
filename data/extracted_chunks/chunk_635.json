@@ -1,0 +1,130 @@
+{
+  "entities": [
+    {
+      "name": "TEMPERATURE LOG",
+      "type": "TECHNOLOGY NORMALIZE TECH CONCEPT MICROCHIP THERMOMETER STRIP USED TO AUDIT TRANSPORT OF FOOD.",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "FOOD INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "COLD CHAIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "PACKAGING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "CHARLOTTESVILLE CHIPOTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "ACORN-FINISHED PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "BUYING CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "ELLS",
+      "type": "PERSON",
+      "source_chunk": "chunk_635"
+    },
+    {
+      "name": "JOEL",
+      "type": "PERSON",
+      "source_chunk": "chunk_635"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOOD INDUSTRY",
+      "target": "TEMPERATURE LOG",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "SALATIN",
+      "target": "PACKAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "ACORN-FINISHED PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "CHARLOTTESVILLE CHIPOTLE",
+      "target": "ACORN-FINISHED PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "CHIPOTLE",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    },
+    {
+      "source": "ELLS",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_635"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "entities": [
+    {
+      "description": "Heavy produce grown in the field, mentioned in the context of transport requirements",
+      "name": "WATERMELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Heavy produce grown in the field",
+      "name": "WINTER SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Machinery used to pull wagons for produce transport without needing a road",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Small-scale farming operation where garden carts are useful",
+      "name": "MARKET GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Hard plastic, ventilated crates that stack, used for harvest, washing, storage, and transport",
+      "name": "BULB CRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Ventilated harvest containers similar to bulb crates",
+      "name": "BREAD CRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Wholesale facilities where bulb crates can often be purchased cheaply",
+      "name": "WHOLESALE GREENHOUSES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Crop harvested and stored in bulb crates in the barn for curing",
+      "name": "SWEET POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Low-cost option for moving produce, purchased from restaurant supply companies and FDA-approved",
+      "name": "BUS TUBS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Perishable green crop stored in coolers using bus tubs with lids",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Sturdy containers often available free from supermarkets, subject to organic certification rules",
+      "name": "WOODEN CRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Growers who cannot use crates or boxes that previously contained conventional produce",
+      "name": "CERTIFIED-ORGANIC GROWERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Essential harvest tool on market farms, such as 5-gallon buckets",
+      "name": "BUCKETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3111"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bulb crates are utilized in the field during the harvest of sweet potatoes and subsequently stacked in the barn for curing and storage.",
+      "source": "BULB CRATES",
+      "target": "SWEET POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Bus tubs with lids are ideal for storing perishable greens such as lettuce in the cooler.",
+      "source": "BUS TUBS",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Certified-organic growers face restrictions regarding the use of wooden crates that previously contained conventional produce.",
+      "source": "CERTIFIED-ORGANIC GROWERS",
+      "target": "WOODEN CRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3111"
+    },
+    {
+      "description": "Wholesale greenhouses are identified as a primary source where bulb crates can often be purchased or obtained.",
+      "source": "WHOLESALE GREENHOUSES",
+      "target": "BULB CRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3111"
+    }
+  ]
+}

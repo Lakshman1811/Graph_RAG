@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "description": "Fertile grassland used for grazing livestock",
+      "name": "PASTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Mining and agricultural methods that negatively impact landscapes",
+      "name": "MINING AGRICULTURAL POLICIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Surface mining that destroys agricultural land",
+      "name": "OPEN-CAST MINING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Geographical region in Germany mentioned in comparison",
+      "name": "EIFEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Geographical region where open-cast mining reclamation is significant",
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "A plant species that returned spontaneously through rational grazing",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Chemical applied to pastures to aid in transformation alongside rational grazing",
+      "name": "BASIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "A grass species that developed vigorously after treatment",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Agricultural management method used to transform run-down grazings",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Researcher who conducted trials on improving abandoned hill land grazings",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Country where hill land pasture improvement experiments took place",
+      "name": "WALES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "A grass weed species found in unimproved turf",
+      "name": "YORKSHIRE FOG",
+      "type": "CROP",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "A buttercup species found in unimproved turf",
+      "name": "MEADOW BUTTERCUP",
+      "type": "CROP",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Fertiliser element applied to experimental area A",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Fertiliser element applied to experimental area A",
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Fertiliser element applied to experimental area A",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2749"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing combined with basic fertiliser application transformed old pastures and brought back white clover.",
+      "source": "BASIC FERTILISER",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Rational grazing transformed run-down grazings into good pastures.",
+      "source": "RATIONAL GRAZING",
+      "target": "PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Martin Jones conducted experiments on improving grazings on abandoned farms in Wales.",
+      "source": "MARTIN JONES",
+      "target": "WALES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Area A received nitrogen, phosphate, and potash as part of controlled, semi-rational grazing.",
+      "source": "NITROGEN",
+      "target": "PHOSPHATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2749"
+    },
+    {
+      "description": "Area A received nitrogen, phosphate, and potash as part of controlled, semi-rational grazing.",
+      "source": "PHOSPHATE",
+      "target": "POTASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2749"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Founder and director of the Home Gardening Project, dedicated to building free vegetable gardens for people in need",
+      "name": "BARKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3890"
+    },
+    {
+      "description": "An organization or project founded by Barker to provide free home vegetable gardens to vulnerable populations",
+      "name": "HOME GARDENING PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3890"
+    },
+    {
+      "description": "Location where Barker obtained his initial grant and where the Home Gardening Project operates",
+      "name": "CITY OF PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3890"
+    },
+    {
+      "description": "Raised beds constructed by the project, specifically designed as double-highs for accessibility",
+      "name": "RAISED BEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3890"
+    },
+    {
+      "description": "Agricultural practice taught to garden recipients for maximum yield in small spaces",
+      "name": "INTENSIVE GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3890"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Barker founded and operates the Home Gardening Project to build gardens for people in need",
+      "source": "BARKER",
+      "target": "HOME GARDENING PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3890"
+    },
+    {
+      "description": "The City of Portland provided a small grant to Barker to fund the initial construction of free gardens",
+      "source": "CITY OF PORTLAND",
+      "target": "HOME GARDENING PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3890"
+    },
+    {
+      "description": "Barker constructs raised beds as part of the garden installation formula for families",
+      "source": "BARKER",
+      "target": "RAISED BEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3890"
+    },
+    {
+      "description": "Barker instructs garden recipients in intensive gardening methods",
+      "source": "BARKER",
+      "target": "INTENSIVE GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3890"
+    }
+  ]
+}

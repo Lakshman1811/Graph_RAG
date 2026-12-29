@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Honey produced by Gene Brandi known for its high quality and dry texture",
+      "name": "GENE BRANDI'S SAGE HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Honey produced by Kevin Ward known for its high quality and slow-moving bubbles",
+      "name": "KEVIN WARD'S STAR THISTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "High-altitude clover honey produced by John Haefeli",
+      "name": "JOHN HAEFELI'S CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Toxic antibiotic used by Chinese beekeepers to treat foulbrood, banned in the U.S. for livestock use",
+      "name": "CHLORAMPHENICOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "U.S. government agency that banned chloramphenicol for use in livestock and bees",
+      "name": "U.S. FOOD AND DRUG ADMINISTRATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Disease affecting bees that caused an epidemic in Chinese apiaries in 1997",
+      "name": "FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Deadly blood disorder linked to small exposures of chloramphenicol in humans",
+      "name": "APLASTIC ANEMIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Powerful antibiotic used to treat foulbrood in China",
+      "name": "CIPROFLOXACIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Powerful antibiotic used to treat foulbrood in China",
+      "name": "ENROFLOXACIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2489"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chinese beekeepers used chloramphenicol as a drug to treat foulbrood in their hives",
+      "source": "CHLORAMPHENICOL",
+      "target": "FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "The U.S. Food and Drug Administration banned chloramphenicol for use in livestock including bees",
+      "source": "U.S. FOOD AND DRUG ADMINISTRATION",
+      "target": "CHLORAMPHENICOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Small exposures to chloramphenicol have been linked to aplastic anemia in humans",
+      "source": "CHLORAMPHENICOL",
+      "target": "APLASTIC ANEMIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Ciprofloxacin was used to treat foulbrood in China",
+      "source": "CIPROFLOXACIN",
+      "target": "FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2489"
+    },
+    {
+      "description": "Enrofloxacin was used to treat foulbrood in China",
+      "source": "ENROFLOXACIN",
+      "target": "FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2489"
+    }
+  ]
+}

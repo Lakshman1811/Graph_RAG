@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Physical work involved in operating a farm, considered a limiting factor in management",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "description": "Crops grown for sale, often requiring peak harvest labor",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "description": "Farm animals raised for various purposes like income and chores",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "description": "Farm equipment used in agricultural operations",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "description": "Traditional cultural group known for specific lifestyle and farming practices",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "description": "Poultry raised on the farm, young children can collect their eggs",
+      "name": "CHICKEN",
+      "type": "CROP",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "name": "FAMILY LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "name": "HIRED HELP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "name": "CHILDREN",
+      "type": "PERSON",
+      "source_chunk": "chunk_310"
+    },
+    {
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_310"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Raising vegetables may require hired help during peak harvest labor",
+      "source": "VEGETABLES",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_310"
+    },
+    {
+      "description": "Labor acts as a limiting factor in overall farm management",
+      "source": "LABOR",
+      "target": "CONCEPT",
+      "weight": 1.0,
+      "source_chunk": "chunk_310"
+    },
+    {
+      "source": "FAMILY LABOR",
+      "target": "CHILDREN",
+      "weight": 1.0,
+      "source_chunk": "chunk_310"
+    },
+    {
+      "source": "FARM MANAGEMENT",
+      "target": "FAMILY LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_310"
+    },
+    {
+      "source": "VEGETABLES",
+      "target": "HIRED HELP",
+      "weight": 1.0,
+      "source_chunk": "chunk_310"
+    }
+  ]
+}

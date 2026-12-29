@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "Indigenous crop grown in the Western Hemisphere before the arrival of Columbus",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "Indigenous crop grown alongside maize and root crops by natives of the Western Hemisphere",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "General category of crops cultivated by early inhabitants of the Western Hemisphere",
+      "name": "ROOT CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "The country and historical context in which the agricultural industry developed",
+      "name": "AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "Historical explorer referenced in the context of the history of the Western Hemisphere",
+      "name": "COLUMBUS",
+      "type": "PERSON",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "Government agencies at the state level that offer marketing advice but limited help with credit or cropping recommendations",
+      "name": "STATE DEPARTMENTS OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "Agricultural extension agents who now primarily service full-time farmers due to time constraints",
+      "name": "AGRICULTURAL COUNTY AGENTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "The most important piece of equipment in modern farming as emphasized in the text",
+      "name": "KNOWLEDGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "The agricultural industry and commercial farming sector in the United States",
+      "name": "AGRICULTURAL INDUSTRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "National farm programs and governmental policies supporting agriculture",
+      "name": "NATIONAL FARM PROGRAMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "Small-scale agricultural operations, representing a majority of farms in America",
+      "name": "SMALL FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_156"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Natives of the Western Hemisphere grew maize, squash, and root crops generations before Columbus.",
+      "source": "MAIZE",
+      "target": "AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "State departments of agriculture provide marketing advice to farmers in America.",
+      "source": "STATE DEPARTMENTS OF AGRICULTURE",
+      "target": "AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "Operators of small farms have often felt neglected by national farm programs in the agricultural industry",
+      "source": "SMALL FARMS",
+      "target": "NATIONAL FARM PROGRAMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_156"
+    },
+    {
+      "description": "The agricultural industry in America has evolved significantly over generations from subsistence to complex agribusiness",
+      "source": "AGRICULTURAL INDUSTRY",
+      "target": "AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_156"
+    }
+  ]
+}

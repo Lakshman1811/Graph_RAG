@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL/CONCEPTIZED MATTERFUL INGREDIENT IN SOIL REQUIRED TO MAINTAIN MAXIMUM PORE SPACE FOR CROPS",
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "name": "SOIL POPULATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "name": "CHINESE PEASANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "name": "ANCIENT GREEKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "name": "ROMANS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "name": "MALARIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "name": "GOAT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "name": "FOREST GROWTHS",
+      "type": "CROP/CONCEPT",
+      "source_chunk": "chunk_3238"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HUMUS",
+      "target": "SOIL POPULATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "source": "GOAT",
+      "target": "FOREST GROWTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3238"
+    },
+    {
+      "source": "MALARIA",
+      "target": "ANCIENT GREEKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3238"
+    }
+  ]
+}

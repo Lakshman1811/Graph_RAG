@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised for meat production, specifically mentioned regarding weights, pricing, and pasture-raising without antibiotics or growth hormones",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_246"
+    },
+    {
+      "description": "Meat product processed from hogs, sold as cuts or sausages",
+      "name": "PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_246"
+    },
+    {
+      "description": "Popular heirloom tomato variety mentioned as a potential crop to raise for markets",
+      "name": "BRANDYWINE",
+      "type": "CROP",
+      "source_chunk": "chunk_246"
+    },
+    {
+      "description": "Vegetable crops discussed in the context of identifying missing items at farmers' markets",
+      "name": "SNAP BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_246"
+    },
+    {
+      "description": "Direct marketing venue that aggregates customers in one place for agricultural producers",
+      "name": "FARMERS' MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_246"
+    },
+    {
+      "description": "State-level government body that should have a list of local markets",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_246"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hogs are processed to produce pork, chops, hams, and sausage.",
+      "source": "HOGS",
+      "target": "PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_246"
+    },
+    {
+      "description": "Farmers' markets serve as a direct marketing venue to sell pork and other farm produce to consumers.",
+      "source": "FARMERS' MARKETS",
+      "target": "PORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_246"
+    },
+    {
+      "description": "The state Department of Agriculture maintains lists of available farmers' markets.",
+      "source": "DEPARTMENT OF AGRICULTURE",
+      "target": "FARMERS' MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_246"
+    }
+  ]
+}

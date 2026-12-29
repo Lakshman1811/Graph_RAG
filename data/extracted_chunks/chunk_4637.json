@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Lubricants technical director providing advice on winterizing machinery",
+      "name": "HAROLD TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Company division employing Harold Tucker and providing lubricant insights",
+      "name": "PHILLIPS 66 COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Parent company located in Bartlesville, Ok",
+      "name": "PHILLIPS PETROLEUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Location of Phillips Petroleum",
+      "name": "BARTLESVILLE, OK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Agricultural crop referenced as residual material that can cause corrosion",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Agricultural crop mentioned as a residual material holding moisture",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Organization that predicts ownership costs for tractors and agricultural machinery",
+      "name": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Agricultural machine whose ownership and operating costs are analyzed",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Agricultural machine used for planting with press wheels and clutch parts",
+      "name": "PLANTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Agricultural harvesting machine requiring maintenance and grease fittings",
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Agricultural tillage tool with associated ownership costs",
+      "name": "PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Chemical compound used to clean battery contact points during storage",
+      "name": "BAKING SODA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4637"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Harold Tucker works as the lubricants technical director at Phillips 66 Company",
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS 66 COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Phillips 66 Company is a division of Phillips Petroleum",
+      "source": "PHILLIPS 66 COMPANY",
+      "target": "PHILLIPS PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Phillips Petroleum is located in Bartlesville, Ok",
+      "source": "PHILLIPS PETROLEUM",
+      "target": "BARTLESVILLE, OK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Stray pieces of corn and wheat contain moisture that can corrode metal components on farm equipment",
+      "source": "CORN",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Northeast Regional Agricultural Engineering Service predicts ownership costs for tractors",
+      "source": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICE",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4637"
+    },
+    {
+      "description": "Northeast Regional Agricultural Engineering Service provides ownership cost estimations for plows and planters",
+      "source": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICE",
+      "target": "PLOW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4637"
+    }
+  ]
+}

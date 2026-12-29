@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "An international movement focused on alternative farming techniques, contrasting with industrial agriculture",
+      "name": "ALTERNATIVE AGRICULTURE MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "An agricultural system centered on industrial methods, environmental concerns, and human health impacts",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "A book that stimulated broad reconsideration of industrial farming methods on environmental grounds",
+      "name": "SILENT SPRING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "Food produced through organic farming methods demanded by health-conscious consumers",
+      "name": "ORGANIC FOOD",
+      "type": "CROP",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "A framework involving principles present in rural America related to alternative or sustainable agriculture",
+      "name": "CAT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "A framework associated with sustainable or alternative agriculture principles in rural America",
+      "name": "PAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "A framework associated with rural America and alternative agriculture principles",
+      "name": "GAG",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "A movement focused on sustainable farming practices in North America facing dilemmas between consumer health and philosophical visions",
+      "name": "SUSTAINABLE AGRICULTURE MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "Geographic region where the health- or risk-based critique of industrial farming has been influential",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "Geographic region where the health- or risk-based critique of industrial farming has also been influential",
+      "name": "CANADA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1545"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The alternative agriculture movement is in confrontation with industrial agriculture over scientific bases for health risks.",
+      "source": "ALTERNATIVE AGRICULTURE MOVEMENT",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "Silent Spring stimulated reconsideration of industrial farming methods.",
+      "source": "SILENT SPRING",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "Consumer demand drives the market for organic food within the sustainable agriculture sector.",
+      "source": "ORGANIC FOOD",
+      "target": "SUSTAINABLE AGRICULTURE MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "The health- or risk-based critique of industrial farming has been influential in the United States and Canada.",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1545"
+    },
+    {
+      "description": "The health- or risk-based critique of industrial farming has been influential in Canada as well.",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "CANADA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1545"
+    }
+  ]
+}

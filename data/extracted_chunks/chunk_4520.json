@@ -1,0 +1,124 @@
+{
+  "entities": [
+    {
+      "name": "GRAIN CROPS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Vegetable crops that do best in deep, fertile soils and level fields",
+      "name": "VEGETABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Fruit crops that thrive where there are no extremes of temperature and need well-drained soil",
+      "name": "FRUIT CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Agricultural conservation practice involving a series of steps or ridges made from soil running at right angles to the direction of slope",
+      "name": "TERRACING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Conservation practice involving alternating strips of six to twelve rows of two different crops forming bands following contours",
+      "name": "CONTOUR STRIP-CROPPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Agricultural practice of alternating crops by year or season to provide better soil and more ground cover",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Government or institutional department that can provide maps of land capability",
+      "name": "SOIL CONSERVATION DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Educational extension office that provides agricultural resources and information",
+      "name": "UNIVERSITY EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "State-level government department dealing with agricultural matters",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "The best possible land class with a slope of 0 to 2 percent, deep fertile soil, and suitable for any use",
+      "name": "CLASS I LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Land class usually with a slope of 2 to 5 percent requiring some conservation practices",
+      "name": "CLASS II LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Land class with a 5 to 10 percent slope requiring intensive erosion control if regularly cultivated",
+      "name": "CLASS III LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Land class suitable for cultivation only for limited periods with a slope of 10 to 15 percent",
+      "name": "CLASS IV LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Land class with a slope of 15 to 20 percent not generally suitable for cultivation",
+      "name": "CLASS V LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4520"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grain crops do best in deep, fertile soils and level fields",
+      "source": "GRAIN CROPS",
+      "target": "CLASS I LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Terracing helps prevent soil erosion and makes hillsides viable for crops",
+      "source": "TERRACING",
+      "target": "CLASS III LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Contour strip-cropping is used on sloped land to control soil erosion and manage crop production",
+      "source": "CONTOUR STRIP-CROPPING",
+      "target": "CLASS III LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Crop rotation provides better soil and ground cover on sloped or cultivated land",
+      "source": "CROP ROTATION",
+      "target": "CLASS II LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4520"
+    },
+    {
+      "description": "Soil Conservation Department provides maps and capability information regarding land classes",
+      "source": "SOIL CONSERVATION DEPARTMENT",
+      "target": "CLASS I LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4520"
+    }
+  ]
+}

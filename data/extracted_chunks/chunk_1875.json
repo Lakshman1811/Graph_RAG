@@ -1,0 +1,79 @@
+{
+  "entities": [
+    {
+      "name": "GROSS MARGIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "RISK MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "GROSS REVENUE INSURANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "GOVERNMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "CATTLE OPERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "MANAGEMENT-INTENSIVE GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "HOG HOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "FEEDER PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "BOB SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "CHICKEN TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_1875"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GOVERNMENT",
+      "target": "GROSS REVENUE INSURANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "source": "CATTLE OPERATION",
+      "target": "MANAGEMENT-INTENSIVE GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1875"
+    },
+    {
+      "source": "BOB SMITH",
+      "target": "FEEDER PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1875"
+    }
+  ]
+}

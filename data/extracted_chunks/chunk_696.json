@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON, EXPERTATOR, OR COMMENTATOR IN THE TEXT WHO DISCUSSES THE FARM-TO-TABLE COOPERATIVE DYNAMICS, ANIMAL PROCESSING, AND RESTAURANT RELATIONSHIPS.",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "name": "FARM TO TABLE D.C. COOPERATIVE",
+      "type": "ORGANIZATION, A COOPERATIVE GROUP OF FARMERS AND RESTAURANTS FOCUSING ON LOCAL AND EXCLUSIVELY GRASS-FED ANIMAL PRODUCTS.",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "name": "SLAUGHTERHOUSE",
+      "type": "TECHNOLOGY, FACILITY OR ORGANIZATION WHERE ANIMALS ARE PROCESSED AND SCHEDULED FOR APPOINTMENTS WITH FARMERS.",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "name": "GRASS-FED",
+      "type": "CONCEPT, METHOD OF RAISING ANIMALS EXCLUSIVELY ON GRASS, FAVORED BY THE FARM TO TABLE D.C. COOPERATIVE.",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "name": "WHOLE-ANIMAL SYSTEM",
+      "type": "CONCEPT, A SYSTEM WHERE RESTAURANTS PURCHASE THE ENTIRE ANIMAL INSTEAD OF SPECIFIC PARTS, IMPACTING MENU PRICING AND RECIPES.",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Farming operations that supply animals to the cooperative and need to adapt to food-service payment terms",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Establishments that purchase whole animals or specific cuts from the cooperative",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Facility responsible for processing animals and keeping parts like neck, tail, and hooves",
+      "name": "PROCESSOR",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Culinary approach where every part of the animal is utilized and purchased",
+      "name": "WHOLE-ANIMAL CUISINE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_696"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM TO TABLE D.C. COOPERATIVE",
+      "target": "GRASS-FED",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    },
+    {
+      "source": "MOLOVINSKY",
+      "target": "FARM TO TABLE D.C. COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    },
+    {
+      "source": "FARM TO TABLE D.C. COOPERATIVE",
+      "target": "WHOLE-ANIMAL SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Farmers supply animals to be processed at the slaughterhouse",
+      "source": "FARMERS",
+      "target": "SLAUGHTERHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Farm to Table D.C. Cooperative works with farmers who raise grass-fed animals",
+      "source": "FARM TO TABLE D.C. COOPERATIVE",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Restaurants purchase meat products and whole animals through the cooperative",
+      "source": "FARM TO TABLE D.C. COOPERATIVE",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Molovinsky provides insights and guidance regarding farmers and the food-service industry",
+      "source": "MOLOVINSKY",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    },
+    {
+      "description": "Whole-animal cuisine directly impacts the fundamental nature and pricing of a restaurant menu",
+      "source": "WHOLE-ANIMAL CUISINE",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_696"
+    }
+  ]
+}

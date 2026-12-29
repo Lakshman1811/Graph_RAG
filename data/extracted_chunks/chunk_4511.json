@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "An innovative farmer who applies business thinking, planning, and strategy to agriculture",
+      "name": "AGRIPRENEUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4511"
+    },
+    {
+      "description": "A traditional farmer who relies heavily on physical labor rather than strategic planning",
+      "name": "CONVENTIONAL FARMER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4511"
+    },
+    {
+      "description": "A specific edible fungus cultivated on logs, mentioned as an example of farm startup",
+      "name": "SHIITAKE MUSHROOM",
+      "type": "CROP",
+      "source_chunk": "chunk_4511"
+    },
+    {
+      "description": "A region mentioned as the location for a successful shiitake mushroom farming startup",
+      "name": "SOUTHERN MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4511"
+    },
+    {
+      "description": "Large agricultural operations that focus on producing a single product",
+      "name": "MONOCULTURE FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4511"
+    },
+    {
+      "description": "Agricultural operations that raise a wide variety of different products",
+      "name": "DIVERSIFIED FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4511"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agripreneurs distinguish themselves from conventional farmers by engaging in more strategic thinking and research",
+      "source": "AGRIPRENEUR",
+      "target": "CONVENTIONAL FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4511"
+    },
+    {
+      "description": "A shiitake mushroom farmer in southern Missouri successfully started her enterprise using mushroom logs",
+      "source": "SOUTHERN MISSOURI",
+      "target": "SHIITAKE MUSHROOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4511"
+    }
+  ]
+}

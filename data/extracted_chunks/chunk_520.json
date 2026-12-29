@@ -1,0 +1,117 @@
+{
+  "chunk_id": "chunk_520",
+  "model": "gemini:gemini-3.5-flash",
+  "entities": [
+    {
+      "name": "DIRT",
+      "type": "ORGANIZATION",
+      "description": "An academic-year youth program where teens participate in volunteer work, recruit peers, and advance into leadership roles.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "JEN JAMES",
+      "type": "PERSON",
+      "description": "A representative who noted that youth programs have the highest impact when participants stay for a minimum of two years.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "DURHAM INNER-CITY GARDENERS",
+      "type": "ORGANIZATION",
+      "description": "A youth initiative started in 2000 that hires teens to work in gardens while teaching them life and job skills.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "SEEDS INC",
+      "type": "ORGANIZATION",
+      "description": "A grassroots nonprofit organization based in Durham, North Carolina, that created DIG.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "DURHAM",
+      "type": "LOCATION",
+      "description": "A city in North Carolina where DIG operates to assist teens from poor neighborhoods.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "description": "The U.S. state where the city of Durham is located.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "KAVANAH RAMSIER",
+      "type": "PERSON",
+      "description": "Co-coordinator of Durham Inner-City Gardeners (DIG).",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "description": "A youth development model used and adapted by DIG to build leadership and life skills.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "WORM",
+      "type": "ANIMAL",
+      "description": "An invertebrate mentioned as an animal in the garden that some incoming youth workers are initially uncomfortable seeing.",
+      "source_chunk": "chunk_520"
+    },
+    {
+      "name": "SPIDER",
+      "type": "ANIMAL",
+      "description": "An arachnid mentioned as an animal in the garden that some incoming youth workers are initially uncomfortable seeing.",
+      "source_chunk": "chunk_520"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SEEDS INC",
+      "target": "DURHAM INNER-CITY GARDENERS",
+      "description": "SEEDS Inc. started Durham Inner-City Gardeners in 2000.",
+      "weight": 1.0,
+      "source_chunk": "chunk_520"
+    },
+    {
+      "source": "DURHAM INNER-CITY GARDENERS",
+      "target": "DURHAM",
+      "description": "Durham Inner-City Gardeners operates in Durham, North Carolina to serve local teens.",
+      "weight": 1.0,
+      "source_chunk": "chunk_520"
+    },
+    {
+      "source": "DURHAM",
+      "target": "NORTH CAROLINA",
+      "description": "Durham is a municipality located within North Carolina.",
+      "weight": 1.0,
+      "source_chunk": "chunk_520"
+    },
+    {
+      "source": "KAVANAH RAMSIER",
+      "target": "DURHAM INNER-CITY GARDENERS",
+      "description": "Kavanah Ramsier works as a co-coordinator for Durham Inner-City Gardeners.",
+      "weight": 1.0,
+      "source_chunk": "chunk_520"
+    },
+    {
+      "source": "DURHAM INNER-CITY GARDENERS",
+      "target": "FOOD PROJECT",
+      "description": "Durham Inner-City Gardeners adopts and adapts the organizational and leadership model from the Food Project.",
+      "weight": 1.0,
+      "source_chunk": "chunk_520"
+    },
+    {
+      "source": "DURHAM INNER-CITY GARDENERS",
+      "target": "WORM",
+      "description": "Teens employed at DIG encounter worms while working in the garden.",
+      "weight": 1.0,
+      "source_chunk": "chunk_520"
+    },
+    {
+      "source": "DURHAM INNER-CITY GARDENERS",
+      "target": "SPIDER",
+      "description": "Teens employed at DIG encounter spiders while working in the garden.",
+      "weight": 1.0,
+      "source_chunk": "chunk_520"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "The main hive structure containing frames for the bees",
+      "name": "HIVE BODY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "Wooden or plastic structures inside the hive where bees build comb",
+      "name": "FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "A liquid feed used to support bee colonies",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "An external feeding device used to provide syrup to bee colonies",
+      "name": "BOARDMAN FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "Stronger bee colonies that attempt to steal resources from weaker ones",
+      "name": "ROBBER BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "A device used to narrow the hive entrance for defense",
+      "name": "ENTRANCE REDUCER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2892"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The second hive body is placed directly on the first body",
+      "source": "HIVE BODY",
+      "target": "HIVE BODY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "Frames are housed inside the hive bodies",
+      "source": "HIVE BODY",
+      "target": "FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "Syrup is provided to the bees using a Boardman feeder",
+      "source": "BOARDMAN FEEDER",
+      "target": "SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "A Boardman feeder can attract robber bees due to potential drips and leaks",
+      "source": "BOARDMAN FEEDER",
+      "target": "ROBBER BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2892"
+    },
+    {
+      "description": "An entrance reducer is fitted to help control robber bees",
+      "source": "ENTRANCE REDUCER",
+      "target": "ROBBER BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2892"
+    }
+  ]
+}

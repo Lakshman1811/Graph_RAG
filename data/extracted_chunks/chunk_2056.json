@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element and component of agricultural fertilizers",
+      "name": "SELENIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Chemical substance used as a fertilizer linked to ecological dead zones",
+      "name": "NITROGEN FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Disease associated with livestock",
+      "name": "MAD COW",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Infectious disease affecting birds and poultry",
+      "name": "BIRD FLU",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Crop heavily grown by U.S. growers and diverted to ethanol production",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Transportation fuel derived from crops such as corn",
+      "name": "ETHANOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Agricultural system focused on sustainability and local production",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Dominant contemporary agricultural system focused on large-scale production",
+      "name": "MAINSTREAM AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Food produced without synthetic fertilizers or pesticides",
+      "name": "ORGANIC FOOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Microorganisms modified through genetic engineering for processing biomass",
+      "name": "GENETICALLY ENGINEERED MICROBES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2056"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Selenium concentrations contribute to ecological dead zones",
+      "source": "SELENIUM",
+      "target": "ECOLOGICAL DEAD ZONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Nitrogen fertilizers contribute to ecological dead zones",
+      "source": "NITROGEN FERTILIZERS",
+      "target": "ECOLOGICAL DEAD ZONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "U.S. corn growers divert corn crops to ethanol production",
+      "source": "CORN",
+      "target": "ETHANOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2056"
+    },
+    {
+      "description": "Genetically engineered microbes process biomass commodities into products like transportation fuels",
+      "source": "GENETICALLY ENGINEERED MICROBES",
+      "target": "ETHANOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2056"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Enclosures used for rotational grazing and animal management",
+      "name": "PADDOCKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Method of pasture management involving rotational movement of livestock",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Fencing infrastructure used to divide pastures into paddocks",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Group of livestock animals grazing together",
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Stored winter feed produced by drying grass or forage",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Stored winter feed produced through fermentation of green forage",
+      "name": "SILAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Farms primarily focused on grassland and pasture management",
+      "name": "GRASSLAND FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Agricultural system involving the cultivation of land",
+      "name": "TILLAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Family of plants often grown in temporary swards in rotation with tillage",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_914"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing involves arranging electric fencing and determining the period of stay for each paddock.",
+      "source": "RATIONAL GRAZING",
+      "target": "ELECTRIC FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "The number of paddocks to anticipate is deduced from rest periods and occupation periods of the herd.",
+      "source": "HERD",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Grassland farming operations harvest hay and silage from swards for winter feed.",
+      "source": "GRASSLAND FARMING",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Grassland farming operations harvest silage as winter feed from their swards.",
+      "source": "GRASSLAND FARMING",
+      "target": "SILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_914"
+    },
+    {
+      "description": "Tillage systems make provision for temporary swards of legumes in rational rotation.",
+      "source": "TILLAGE",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_914"
+    }
+  ]
+}

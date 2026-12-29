@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "description": "A widely cultivated tree fruit sold by count, size, and packaging arrangements such as cartons, tray packs, and cell packs",
+      "name": "APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3177"
+    },
+    {
+      "description": "A standard container used for measuring and packing fruit like apples based on diameter and size",
+      "name": "BUSHEL CARTON",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3177"
+    },
+    {
+      "description": "A packing method utilizing inserts to reduce fruit injury during transport and storage",
+      "name": "TRAY OR CELL PACK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3177"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Apples are packed and sold using bushel cartons in bulk, volume, or place-packed arrangements",
+      "source": "APPLES",
+      "target": "BUSHEL CARTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3177"
+    },
+    {
+      "description": "Apples can be packaged using tray or cell packs within cartons to minimize fruit injury",
+      "source": "APPLES",
+      "target": "TRAY OR CELL PACK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3177"
+    }
+  ]
+}

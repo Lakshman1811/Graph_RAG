@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL,",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Chemical support used in summer to compensate for seasonal fluctuations in growth.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Livestock species evaluated in the grazing and rotational systems.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Vegetation layer or pasture forage grazed by the livestock.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Author and researcher mentioned regarding grazing procedures.",
+      "name": "SCHUPPLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Author cited for tables regarding rest periods located in Austria.",
+      "name": "ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Geographical location where Zürn's tables originate.",
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Medical condition that cows may fail to escape under improper grazing systems.",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Metabolic disorder affecting grazing livestock, associated with certain grass conditions.",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Dry plant material sometimes eaten by cows to aid rumination.",
+      "name": "STRAW",
+      "type": "CROP",
+      "source_chunk": "chunk_4866"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen is used with paddocks in summer to compensate for seasonal fluctuations in growth.",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Zürn is located in Austria and provides reference tables for rest periods.",
+      "source": "ZÜRN",
+      "target": "AUSTRIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Cows consume grass in the rotational grazing system.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Cows consume straw to satisfy their need for fibrous feed and enable rumination.",
+      "source": "COW",
+      "target": "STRAW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Inadequate grazing systems and swards can potentially lead to bloat and grass tetany in cows.",
+      "source": "COW",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4866"
+    },
+    {
+      "description": "Inadequate grazing systems and swards can potentially lead to grass tetany in cows.",
+      "source": "COW",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4866"
+    }
+  ]
+}

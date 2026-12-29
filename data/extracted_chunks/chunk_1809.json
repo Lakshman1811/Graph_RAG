@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Government organization that has no official definition of farm sizes and has changed the definition of a farm nine times",
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1809"
+    },
+    {
+      "description": "Commission stating that a small farm is any farm grossing $250,000 per year or less",
+      "name": "NATIONAL SMALL FARM COMMISSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1809"
+    },
+    {
+      "description": "Concept representing any farm comprising 179 acres or less, or grossing $50,000 or less per year",
+      "name": "SMALL FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1809"
+    },
+    {
+      "description": "Concept representing any size farm in which family members supply the majority of needed farm labor",
+      "name": "FAMILY FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1809"
+    },
+    {
+      "description": "Concept representing an economically viable, environmentally sound, and socially acceptable system of agriculture",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1809"
+    },
+    {
+      "description": "Bureau that proposed changing the farmer definition figure to $10,000 in 1996",
+      "name": "U.S. BUREAU OF THE CENSUS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1809"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The National Small Farm Commission provides a definition for what constitutes a small farm.",
+      "source": "NATIONAL SMALL FARM COMMISSION",
+      "target": "SMALL FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1809"
+    },
+    {
+      "description": "The U.S. Department of Agriculture has changed the definition of a farm multiple times, reflecting differing criteria over the decades.",
+      "source": "U.S. DEPARTMENT OF AGRICULTURE",
+      "target": "SMALL FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1809"
+    },
+    {
+      "description": "The U.S. Bureau of the Census proposed changing the sales figure requirement for defining a farmer.",
+      "source": "U.S. BUREAU OF THE CENSUS",
+      "target": "U.S. DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1809"
+    }
+  ]
+}

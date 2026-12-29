@@ -1,0 +1,186 @@
+{
+  "entities": [
+    {
+      "description": "A parasitic plant genus that attacks grasses and crops like sugar-cane and maize",
+      "name": "STRIGA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "An important agricultural crop whose roots can be parasitized by Striga",
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Organic fertilizer used by cultivators in India to get rid of Striga pests",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Country where cultivators use farmyard manure to control Striga",
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Symbiotic association between fungi and plant roots known to occur in sugar-cane and maize",
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Country in Southern Africa where the humus campaign took place",
+      "name": "SOUTHERN RHODESIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Also known as Striga lutea, a pest of maize controlled by humus",
+      "name": "WITCH-WEED",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "An agricultural crop that forms mycorrhizae and is affected by witch-weed",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Researcher who discovered the control of witch-weed by humus",
+      "name": "TIMSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Publication where Timson's results on witch-weed control were published",
+      "name": "RHODESIA AGRICULTURAL JOURNAL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Organic matter made from cattle kraal bedding used to control witch-weed",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Publisher of Problems in Tree Nutrition in London",
+      "name": "FABER AND FABER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Book published in 1944 about tree nutrition",
+      "name": "PROBLEMS IN TREE NUTRITION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Journal that published an article on 15th September 1944",
+      "name": "THE FERTILIZER, FEEDING STUFFS AND FARM SUPPLIES JOURNAL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "An infectious viral disease affecting livestock such as cattle",
+      "name": "FOOT-AND-MOUTH DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Location in India associated with an experiment station and work cattle pool",
+      "name": "PUSA ESTATE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3356"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Striga is observed as a parasitic pest on the roots of sugar-cane",
+      "source": "STRIGA",
+      "target": "SUGAR-CANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Cultivators in India use farmyard manure to get rid of Striga pests",
+      "source": "FARMYARD MANURE",
+      "target": "STRIGA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Cultivators in India apply farmyard manure to affected crops",
+      "source": "INDIA",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Mycorrhizal association occurs in sugar-cane and may be involved in the matter of pest resistance",
+      "source": "MYCORRHIZAL ASSOCIATION",
+      "target": "SUGAR-CANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Witch-weed is a pest of maize",
+      "source": "WITCH-WEED",
+      "target": "MAIZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Maize is noted as a mycorrhiza former",
+      "source": "MAIZE",
+      "target": "MYCORRHIZAL ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Timson made the discovery regarding the control of witch-weed by humus",
+      "source": "TIMSON",
+      "target": "WITCH-WEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Timson's results were published in the Rhodesia Agricultural Journal",
+      "source": "TIMSON",
+      "target": "RHODESIA AGRICULTURAL JOURNAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Humus controls the infestation of witch-weed in maize crops",
+      "source": "HUMUS",
+      "target": "WITCH-WEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Humus was applied to land used for growing maize",
+      "source": "HUMUS",
+      "target": "MAIZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "The humus campaign took place in Southern Rhodesia",
+      "source": "SOUTHERN RHODESIA",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    },
+    {
+      "description": "Faber and Faber published the book Problems in Tree Nutrition in London",
+      "source": "FABER AND FABER",
+      "target": "PROBLEMS IN TREE NUTRITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3356"
+    }
+  ]
+}

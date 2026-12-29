@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "An organization that works to create financial incentives for sustainable fisheries management and certifies sustainable fisheries globally",
+      "name": "MSC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Author of the text section discussing sustainability",
+      "name": "TIM BEATLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "A third-generation family-owned fish farm known for aquaculture sustainability in Canton, North Carolina",
+      "name": "SUNBURST TROUT FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Location in North Carolina where Sunburst Trout Farm is located",
+      "name": "CANTON, NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "National forest in western North Carolina providing a pristine watershed for the trout farm",
+      "name": "PISGAH NATIONAL FOREST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Person who runs Sunburst Trout Farm and inherited it from her father",
+      "name": "SALLY EASON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Wilderness area whose watershed filters water for the trout farm",
+      "name": "SHINING ROCK WILDERNESS AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Fish species raised sustainably at Sunburst Trout Farm",
+      "name": "TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_4151"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sally Eason runs and manages Sunburst Trout Farm, maintaining its family-owned status and high product standards",
+      "source": "SALLY EASON",
+      "target": "SUNBURST TROUT FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Sunburst Trout Farm is physically located in Canton, North Carolina",
+      "source": "SUNBURST TROUT FARM",
+      "target": "CANTON, NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Sunburst Trout Farm raises trout using pristine water filtered through the Pisgah National Forest",
+      "source": "SUNBURST TROUT FARM",
+      "target": "PISGAH NATIONAL FOREST",
+      "weight": 1.0,
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Sunburst Trout Farm specializes in raising trout species ecologically and humanely",
+      "source": "SUNBURST TROUT FARM",
+      "target": "TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "The water supplying Sunburst Trout Farm is filtered through the watershed of the Shining Rock Wilderness Area within the Pisgah National Forest",
+      "source": "SHINING ROCK WILDERNESS AREA",
+      "target": "PISGAH NATIONAL FOREST",
+      "weight": 1.0,
+      "source_chunk": "chunk_4151"
+    },
+    {
+      "description": "Tim Beatley wrote the text discussing forestry, sustainability, and fisheries management",
+      "source": "TIM BEATLEY",
+      "target": "MSC",
+      "weight": 1.0,
+      "source_chunk": "chunk_4151"
+    }
+  ]
+}

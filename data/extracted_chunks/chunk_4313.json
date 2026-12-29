@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "name": "NEW FARMERS",
+      "type": "PERSON_GROUP",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "OFF-FARM JOB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "GRADE C MILK",
+      "type": "ANIMAL_PRODUCT",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "AGRIPRENEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "BEEF COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "FEEDER CALF",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "name": "FIELD CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4313"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OFF-FARM JOB",
+      "target": "NEW FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4313"
+    },
+    {
+      "source": "BEEF COW",
+      "target": "FEEDER CALF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4313"
+    }
+  ]
+}

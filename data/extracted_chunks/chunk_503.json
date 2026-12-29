@@ -1,0 +1,173 @@
+{
+  "entities": [
+    {
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "An urban farm serving as a central pivot point for community programs, job training, and partnerships",
+      "name": "URBAN FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "A program helping youth from the juvenile detention center develop business skills and grow crops",
+      "name": "POST-D PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Crops planted by youth in Greenhouse 6",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Crops planted by youth in Greenhouse 6",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Crops planted by youth in Greenhouse 6",
+      "name": "RED AND YELLOW ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Crops planted by youth in Greenhouse 6",
+      "name": "CILANTRO",
+      "type": "CROP",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "A greenhouse where at-risk youth plant various vegetables",
+      "name": "GREENHOUSE 6",
+      "type": "LOCATION",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "A blogger for Lynchburg Grows who writes about the Post-D program",
+      "name": "AARON LEE",
+      "type": "PERSON",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "One of the oldest indoor farmers' markets in the country where a partnership with Lynchburg Grows is occurring",
+      "name": "LYNCHBURG FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Department that helped Lynchburg Grows develop a business plan and market anchor role",
+      "name": "LYNCHBURG PARKS AND RECREATION DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Director of stewardship and one of the founders of Lynchburg Grows",
+      "name": "SCOTT LOWMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Executive director and one of the founders of Lynchburg Grows",
+      "name": "MICHAEL VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Location where Lynchburg Grows operates",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_503"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lynchburg Grows operates the urban farm program that engages at-risk youth and disabled individuals",
+      "source": "LYNCHBURG GROWS",
+      "target": "URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "The Post-D program utilizes Greenhouse 6 for planting crops",
+      "source": "POST-D PROGRAM",
+      "target": "GREENHOUSE 6",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "At-risk youth in Greenhouse 6 plant tomatoes",
+      "source": "GREENHOUSE 6",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "At-risk youth in Greenhouse 6 plant peppers",
+      "source": "GREENHOUSE 6",
+      "target": "PEPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "At-risk youth in Greenhouse 6 plant red and yellow onions",
+      "source": "GREENHOUSE 6",
+      "target": "RED AND YELLOW ONIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "At-risk youth in Greenhouse 6 plant cilantro",
+      "source": "GREENHOUSE 6",
+      "target": "CILANTRO",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Aaron Lee writes a blog about Lynchburg Grows and its programs",
+      "source": "AARON LEE",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Lynchburg Parks and Recreation Department has partnered with Lynchburg Grows at the Lynchburg farmers' market",
+      "source": "LYNCHBURG PARKS AND RECREATION DEPARTMENT",
+      "target": "LYNCHBURG FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Lynchburg Parks and Recreation Department assisted Lynchburg Grows with a business plan for the farmers' market",
+      "source": "LYNCHBURG PARKS AND RECREATION DEPARTMENT",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Scott Lowman serves as the director of stewardship and founder of Lynchburg Grows",
+      "source": "SCOTT LOWMAN",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Michael Van Ness serves as the executive director and founder of Lynchburg Grows",
+      "source": "MICHAEL VAN NESS",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    },
+    {
+      "description": "Lynchburg Grows is located and operates within Virginia",
+      "source": "LYNCHBURG GROWS",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_503"
+    }
+  ]
+}

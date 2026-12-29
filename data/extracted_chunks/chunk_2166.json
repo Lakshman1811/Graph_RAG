@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "ENVIRONMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "AIKEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "NATURAL RESOURCES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "AGRICULTURAL ECOLOGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "SOIL RENEWAL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2166"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AIKEN",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "source": "FARMER",
+      "target": "CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "source": "AIKEN",
+      "target": "ENVIRONMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "source": "AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "source": "SUSTAINABILITY",
+      "target": "NATURAL RESOURCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "source": "AGRICULTURAL ECOLOGY",
+      "target": "SOIL RENEWAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2166"
+    },
+    {
+      "source": "AGRICULTURAL ECOLOGY",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2166"
+    }
+  ]
+}

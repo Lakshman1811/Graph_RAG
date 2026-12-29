@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "description": "A major retail corporation used as a price comparison point for farmers market produce",
+      "name": "WAL-MART",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "Retail stores that sell produce and set baseline pricing for food items",
+      "name": "SUPERMARKETS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "Direct-to-consumer markets where farmers sell produce directly to the public",
+      "name": "FARMERS MARKETS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "A starchy root vegetable often sold in supermarkets and farmers markets",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "A green vegetable that can be mechanically harvested or freshly picked",
+      "name": "GREEN BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "Salad greens grown in various varieties, sensitive to shipping distances",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "Tomato varieties known for superior flavor compared to standard supermarket varieties",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "A specialty potato variety commanding higher prices",
+      "name": "PURPLE POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "A flavorful bulb vegetable offered as a specialty item",
+      "name": "FENNEL BULBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "A leafy green specialty item",
+      "name": "ARUGULA",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "Unique melon varieties sold at farmers markets",
+      "name": "SPECIALTY MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "A pricing strategy where items are sold at or below cost to attract customers",
+      "name": "LOSS LEADER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3120"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Supermarkets use produce as a loss leader to attract shoppers",
+      "source": "SUPERMARKETS",
+      "target": "LOSS LEADER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "Wal-Mart is compared against certified-organic produce pricing by growers",
+      "source": "WAL-MART",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3120"
+    },
+    {
+      "description": "Supermarket produce prices serve as a starting point and comparison for farmers market items like potatoes",
+      "source": "SUPERMARKETS",
+      "target": "POTATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3120"
+    }
+  ]
+}

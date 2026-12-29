@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Technical director providing advice on machinery winterization",
+      "name": "HAROLD TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "description": "Company division where Harold Tucker works",
+      "name": "PHILLIPS 66 COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "description": "Organization predicting ownership costs for agricultural equipment",
+      "name": "NORTHEAST REGIONAL AGRICULTURAL ENGINEERING SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "description": "Common crop whose residual pieces can cause corrosion on farm equipment",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "description": "Common crop whose residual pieces contain moisture and can corrode metal components",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "PHILLIPS PETROLEUM",
+      "type": "ORGANIZATIONFULCORRECTEDORGNAMEORGZATIONCORRECTEDPHILLIPS PETROLEUMCOMPANYDIVISION",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "BARTLESVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "BAKING SODA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "PLANTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_296"
+    },
+    {
+      "name": "PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_296"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Harold Tucker works as the lubricants technical director at Phillips 66 Company",
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS 66 COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_296"
+    },
+    {
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_296"
+    },
+    {
+      "source": "PHILLIPS 66 COMPANY",
+      "target": "PHILLIPS PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_296"
+    },
+    {
+      "source": "PHILLIPS PETROLEUM",
+      "target": "BARTLESVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_296"
+    }
+  ]
+}

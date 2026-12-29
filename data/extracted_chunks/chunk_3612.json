@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Immature bees developing in the hive, including worker and drone brood",
+      "name": "BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "The reproductive female bee responsible for laying eggs in the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "A condition where worker bees store nectar in birthing cells, prompting the colony to swarm",
+      "name": "HONEY BOUND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "A region mentioned as an observation site for rapid honey production in a hive",
+      "name": "CHAMPLAIN VALLEY OF VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "A specific type of beehive widely used by beekeepers",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "A type of beehive utilizing top bars instead of full frames",
+      "name": "TOP BAR HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "An additional box added to a hive for bees to store surplus honey",
+      "name": "HONEY SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3612"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A healthy fertile queen lays a vast number of eggs which develop into the colony population",
+      "source": "QUEEN",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "Rapid population growth and nectar collection can lead to hives becoming honey bound if not managed with proper supers",
+      "source": "HONEY BOUND",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3612"
+    },
+    {
+      "description": "Beekeepers add honey supers to Langstroth hives to provide expansion space for the colony",
+      "source": "LANGSTROTH HIVE",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3612"
+    }
+  ]
+}

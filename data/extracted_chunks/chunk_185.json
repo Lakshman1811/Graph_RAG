@@ -1,0 +1,132 @@
+{
+  "entities": [
+    {
+      "name": "LEGUMES",
+      "type": "CROPCTION_CROP_OR_PLANT_FAMILY_OR_FORAGE_TYPE_EG_CLOVER_LESPEDEZA_ALFALFA_HAVE_A_HIGHER_PROTEIN_CONTENT_AND_RELATIVE_FEED_VALUE_THAN_GRASSES_AND_PROVIDE_NUTRITION_FOR_GRAZING_ANIMALS_SUCH_AS_EWES_TO_INCREASE_OVULATION_AND_MEET_THE_HIGH_NUTRITIONAL_DEMANDS_OF_PRODUCTION_AND_REPRODUCTION_N_DESCRIPTION_A_BROAD_CATEGORY_OF_CROPS_INCLUDING_CLOVER_LESPEDEZA_AND_ALFALFA_KNOWN_FOR_HIGH_PROTEIN_CONTENT_AND_NUTRITIONAL_VALUE_FOR_LIVESTOCK_GRAZING",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROPCTION_LEGUME_USED_AS_FORAGE_FOR_LIVESTOCK_PROVDING_HIGH_PROTEIN_CONTENT_AND_NUTRITIONAL_VALUE_N_DESCRIPTION_A_LEGUME_CROP_OFFERING_HIGH_PROTEIN_AND_FEED_VALUE_FOR_GRAZING_ANIMALS",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "LESPEDEZA",
+      "type": "CROPCTION_LEGUME_USED_AS_PASTURE_TO_FLUSH_EWES_AND_INCREASE_OVULATION_THROUGH_HIGH_NUTRITION_N_DESCRIPTION_A_LEGUME_PASTURE_OPTION_THAT_SUPPORTS_LIVESTOCK_NUTRITION_AND_REPRODUCTION",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROPCTION_HIGH_QUALITY_LEGUME_PASTURE_USED_TO_MEET_DEMANDING_NUTRITIONAL_NEEDS_OF_LIVESTOCK_SUCH_AS_NURSING_OR_BREEDING_ANIMALS_N_DESCRIPTION_A_VALUABLE_LEGUME_CROP_USED_FOR_FORAGE_AND_IMPROVED_FEED_VALUE",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "GRASSES",
+      "type": "CROPCTION_FORAGE_PLANTS_GENERALLY_HAVING_LOWER_RELATIVE_FEED_VALUE_COMPARED_TO_LEGUMES_BUT_CAN_BALANCE_QUALITY_WITH_QUANTITY_WHEN_SUFFICIENTLY_TALL_N_DESCRIPTION_GRASS_PASTURE_USED_FOR_GRAZING_LIVESTOCK",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "SHEEP",
+      "type": "LIVESTOCK_MULTIPLE_BIRTH_ANIMALS_INCLUDING_EWES_THAT_REQUIRE_PROPER_NUTRITION_SUCH_AS_GRAZING_ON_HIGH_QUALITY_FORAGE_TO_SUPPORT_PREGNANCY_LACTATION_AND_WEIGHT_GAIN_FOR_INCREASED_OFFSPRING_N_DESCRIPTION_FARM_ANIMALS_RAISED_FOR_MEAT_OR_WOOL_THAT_BENEFIT_FROM_STRATEGIC_NUTRITION_AND_PASTURE_MANAGEMENT",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "HOGS",
+      "type": "LIVESTOCK_MULTIPLE_BIRTH_ANIMALS_THAT_BENEFIT_FROM_WEIGHT_GAIN_AND_INCREASED_NUTRITION_DURING_PRODUCTION_PHASES_N_DESCRIPTION_LIVESTOCK_RAISED_ON_FARMS_SUCH_AS_PIGS_OR_SWINE",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "CATTLE",
+      "type": "LIVESTOCK_INCLUDING_NURSING_COWS_WHICH_REQUIRE_HIGHER_LEVELS_OF_NUTRITION_DURING_PRODUCTION_AND_REPRODUCTION_PHASES_N_DESCRIPTION_DOMESTICATED_BOVINE_ANIMALS_KEPT_FOR_MEAT_OR_MILK_PRODUCTION",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "FENCING",
+      "type": "TECHNOLOGY_EQUIPMENT_USED_TO_CONTAIN_AND_EASILY_MOVE_ANIMALS_TO_APPROPRIATE_PASTURES_ACCORDING_TO_THEIR_NUTRITIONAL_NEEDS_N_DESCRIPTION_AGRICULTURAL_BARRIER_SYSTEMS_FOR_ANIMAL_MANAGEMENT",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY_FARM_EQUIPMENT_WHOSE_NEED_AND_COSTS_ARE_DETERMINED_BY_ANALYZING_CROP_AND_LIVESTOCK_REQUIREMENTS_N_DESCRIPTION_MECHANICAL_EQUIPMENT_USED_IN_FARMING_OPERATIONS",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "UNIVERSITY EXTENSION OFFICE",
+      "type": "ORGANIZATION_LOCAL_INSTITUTION_OFFERING_ADVICE_AND_CONSULTATIONS_ON_CROPS_LIVESTOCK_DIRECT_MARKETING_AND_ADDING_VALUE_FOR_FARMERS_N_DESCRIPTION_EDUCATIONAL_AND_ADVISORY_AGENCY_SUPPORTING_LOCAL_AGRICULTURE",
+      "source_chunk": "chunk_185"
+    },
+    {
+      "name": "FARMERS MARKET",
+      "type": "LOCATION_PUBLIC_VENUE_WHERE_FARMERS_AND_VENDORS_SELL_PRODUCE_AND_DISCUSS_WHAT_GROWS_WELL_IN_THE_LOCAL_AREA_N_DESCRIPTION_MARKETPLACE_FOR_LOCAL_AGRICULTURAL_GOODS_AND_COMMUNITY_NETWORKING",
+      "source_chunk": "chunk_185"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CLOVER",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "LESPEDEZA",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "ALFALFA",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "LESPEDEZA",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "ALFALFA",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "FENCING",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "FENCING",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "MACHINERY",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "UNIVERSITY EXTENSION OFFICE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "UNIVERSITY EXTENSION OFFICE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    },
+    {
+      "source": "FARMERS MARKET",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_185"
+    }
+  ]
+}

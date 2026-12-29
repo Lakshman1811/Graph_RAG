@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Insects responsible for collecting nectar and producing honey",
+      "name": "WORKER BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Sweet fluid collected by bees from flowers, which is processed into honey",
+      "name": "NECTAR",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "The final matured bee product stored in hives",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "A honey producer mentioned for North Dakota honey",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Pioneer of American beekeeping who noted the wholesomeness of old honey",
+      "name": "LORENZO LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "A specific variety of honey that never crystallizes",
+      "name": "TUPELO HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Honey varieties that rarely crystallize",
+      "name": "ACACIA, SAGE, AND STAR THISTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Honey derived from many types of flowers, also known as wildflower honey",
+      "name": "POLYFLORAL HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Honey derived from the nectar of one floral source",
+      "name": "MONOFLORAL HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "A floral source for monofloral honey",
+      "name": " ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "A floral source for honey mentioned by Miller",
+      "name": "ORANGE-BLOSSOM",
+      "type": "CROP",
+      "source_chunk": "chunk_2485"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Worker bees fan with their wings to evaporate water from nectar to make honey",
+      "source": "WORKER BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Worker bees process nectar to create honey",
+      "source": "WORKER BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Miller produces North Dakota honey with specific moisture content",
+      "source": "MILLER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Polyfloral honey is also known as wildflower honey",
+      "source": "POLYFLORAL HONEY",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2485"
+    },
+    {
+      "description": "Monofloral honey comes from the nectar of one floral source such as alfalfa",
+      "source": "MONOFLORAL HONEY",
+      "target": " ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2485"
+    }
+  ]
+}

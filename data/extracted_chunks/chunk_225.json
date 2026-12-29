@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "name": "FEE-HUNTING RANCH",
+      "type": "ORGANIZATION/CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "An enterprise focused on hunting activities, used as an example of having different goals than standard farms",
+      "name": "FEE-HUNTING RANCH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Broad objective covering a span of 10 years or more that guides agricultural planning",
+      "name": "LONG-TERM GOALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "An agricultural system that is sustainable, diversified, and profitable",
+      "name": "PROFITABLE FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "An agricultural system utilizing pastures for production",
+      "name": "PASTURE-BASED FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "A farm that produces both crops and livestock",
+      "name": "DIVERSIFIED CROP AND LIVESTOCK FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Animals raised for breeding purposes with documented lineages",
+      "name": "PUREBRED ANIMALS",
+      "type": "CROP/LIVESTOCK",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "An ongoing process of discovery and learning in farming practices",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "A specific berry crop mentioned as an example for planting and labor division",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Actionable, near-term objective such as planting blueberries in the spring",
+      "name": "SHORT-TERM GOAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Strategy to minimize expenses and maximize profit and soil health",
+      "name": "REDUCE INPUT COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_225"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Long-term goals encompass broad objectives such as establishing a pasture-based farm or a diversified crop and livestock farm",
+      "source": "LONG-TERM GOALS",
+      "target": "PASTURE-BASED FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Long-term goals can involve planning for a diversified crop and livestock farm",
+      "source": "LONG-TERM GOALS",
+      "target": "DIVERSIFIED CROP AND LIVESTOCK FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Raising purebred animals is considered as a potential direction within long-term agricultural goals",
+      "source": "LONG-TERM GOALS",
+      "target": "PUREBRED ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Sustainable agriculture is described as an ongoing process of discovery tied to lifelong learning in farming",
+      "source": "LONG-TERM GOALS",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Blueberries are used as an example crop in discussions surrounding labor allocation and short-term goal setting",
+      "source": "LONG-TERM GOALS",
+      "target": "BLUEBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Planting blueberries in the spring is contrasted as a short-term goal supporting the broad long-term framework",
+      "source": "LONG-TERM GOALS",
+      "target": "SHORT-TERM GOAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_225"
+    },
+    {
+      "description": "Reducing input costs is a long-term goal aimed at improving profitability, soil, and quality of life",
+      "source": "LONG-TERM GOALS",
+      "target": "REDUCE INPUT COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_225"
+    }
+  ]
+}

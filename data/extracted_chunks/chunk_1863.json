@@ -1,0 +1,124 @@
+{
+  "entities": [
+    {
+      "description": "Government department providing agricultural consultation and guidance",
+      "name": "STATE DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Local academic extension office offering agricultural advice",
+      "name": "UNIVERSITY EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Windbreak expert mentioned in the context regarding windbreak length",
+      "name": "JAMES BRANDLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Evergreen tree commonly used for windbreaks due to its density",
+      "name": "EASTERN RED CEDAR",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Cereal crop mentioned in relation to windbreaks and snow spreading",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Broadleaf trees that lose their leaves in winter",
+      "name": "DECIDUOUS TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Perennial grasses used in strips for wind protection",
+      "name": "PERENNIAL GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Legumes planted in strips as alternative windbreak materials",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Small grain used in strips to slow wind erosion and conserve moisture",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Small grain utilized for wind protection and microclimate creation",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Vegetable needing more wind protection, benefited by small grain windbreaks",
+      "name": "ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Cole crops requiring wind protection",
+      "name": "EARLY-PLANTED COLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Crop whose rows are planted in a field of soybeans for wind management",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Crop planted in alternate strips with corn rows",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Grass planted in double rows across wheat fields for wind protection",
+      "name": "WHEAT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1863"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "James Brandle is identified as a windbreak expert who determines that maximum efficiency for windbreaks requires length to be 10 times the height.",
+      "source": "JAMES BRANDLE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Eastern Red Cedar is noted as an evergreen tree that is fairly dense and serves as a good choice for windbreaks.",
+      "source": "EASTERN RED CEDAR",
+      "target": "DECIDUOUS TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Wheat grass is planted in double rows across the wheat field to provide wind protection.",
+      "source": "WHEAT GRASS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1863"
+    },
+    {
+      "description": "Corn rows are planted in fields of soybeans in alternate strips for agricultural benefits.",
+      "source": "CORN",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1863"
+    }
+  ]
+}

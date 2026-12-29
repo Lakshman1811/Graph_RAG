@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "Plant species used for forage and grazing, mentioned in the context of yield and cutting frequency",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2754"
+    },
+    {
+      "description": "A specific legume crop whose yields and vitality suffer if cut too frequently",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_2754"
+    },
+    {
+      "description": "Livestock animals that graze on pastures and require proper herbage management",
+      "name": "STOCK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2754"
+    },
+    {
+      "description": "A geographical region mentioned as a reference point for summer rest periods",
+      "name": "NORTH-WEST OF EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2754"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lucerne yields and vitality deteriorate if it is cut too frequently in the course of a year, similar to over-sheared pasture grass",
+      "source": "LUCERNE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2754"
+    },
+    {
+      "description": "Stock graze on grass and shear it during grazing rotations",
+      "source": "STOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2754"
+    }
+  ]
+}

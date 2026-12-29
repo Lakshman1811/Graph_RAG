@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "An organization or farm providing educational programs and agricultural activities",
+      "name": "JVUF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "Co-founder or worker involved with JVUF who helped develop educational programs",
+      "name": "MARTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "A public school for grades 7 through 12 partnering with JVUF",
+      "name": "ALABAMA SCHOOL OF FINE ARTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "Location where the Alabama School of Fine Arts is situated",
+      "name": "BIRMINGHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "A state-accredited experiential hands-on science course developed jointly by JVUF and ASFA",
+      "name": "THE ARTS AND SCIENCE OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "JVUF program director who taught ASAP classes",
+      "name": "RACHEL REINHART",
+      "type": "PERSON",
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "A JVUF board member commenting on the ASAP course students",
+      "name": "BRYDING ADAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_547"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Marty worked with a friend at the Alabama School of Fine Arts to develop outdoor educational activities",
+      "source": "MARTY",
+      "target": "ALABAMA SCHOOL OF FINE ARTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "JVUF and ASFA collaborated to create the state-accredited science course ASAP",
+      "source": "JVUF",
+      "target": "THE ARTS AND SCIENCE OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "Rachel Reinhart serves as the program director at JVUF",
+      "source": "RACHEL REINHART",
+      "target": "JVUF",
+      "weight": 1.0,
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "Bryding Adams serves as a board member for JVUF",
+      "source": "BRYDING ADAMS",
+      "target": "JVUF",
+      "weight": 1.0,
+      "source_chunk": "chunk_547"
+    },
+    {
+      "description": "The Alabama School of Fine Arts is located in Birmingham",
+      "source": "ALABAMA SCHOOL OF FINE ARTS",
+      "target": "BIRMINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_547"
+    }
+  ]
+}

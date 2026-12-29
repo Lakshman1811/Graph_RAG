@@ -1,0 +1,139 @@
+{
+  "entities": [
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "The ability of soil to sustain agricultural plant growth, maintained through organic matter and mineral circulation",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Plant life including trees and hedges that act as natural ploughs, aerate soil, and contribute to humus production",
+      "name": "TREES AND HEDGES",
+      "type": "CROP",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Organic matter in soil formed by the decomposition of plant and animal matter",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "An agricultural rotation system consisting of turnips, barley, seeds, and wheat",
+      "name": "NORFOLK FOUR-COURSE SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "A prominent agricultural pioneer and landlord who popularized the Norfolk four-course system and improved vast acreage",
+      "name": "COKE OF HOLKHAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Root crop used as the first step in the Norfolk four-course system",
+      "name": "TURNIPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Cereal crop used in the second step of the Norfolk four-course system",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Clover and rye grass used as the third step in the Norfolk four-course system",
+      "name": "SEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Cereal crop used as the fourth step in the Norfolk four-course system",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Country where Coke of Holkham prevented famine and where the English landscape was shaped",
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Geographical region mentioned in relation to livestock and compost making",
+      "name": "AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "A tropical fruit-bearing plant known scientifically as Psidium Guyava",
+      "name": "GUAVA",
+      "type": "CROP",
+      "source_chunk": "chunk_3251"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Trees and hedges help maintain soil fertility through mineral circulation and humus production.",
+      "source": "TREES AND HEDGES",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Trees and hedges contribute organic material that forms humus in the soil.",
+      "source": "TREES AND HEDGES",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Coke of Holkham introduced and championed the Norfolk four-course system into general practice.",
+      "source": "COKE OF HOLKHAM",
+      "target": "NORFOLK FOUR-COURSE SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Turnips are the first crop in the Norfolk four-course system.",
+      "source": "NORFOLK FOUR-COURSE SYSTEM",
+      "target": "TURNIPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Barley is the second crop in the Norfolk four-course system.",
+      "source": "NORFOLK FOUR-COURSE SYSTEM",
+      "target": "BARLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Seeds are the third component in the Norfolk four-course system.",
+      "source": "NORFOLK FOUR-COURSE SYSTEM",
+      "target": "SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Wheat is the fourth crop in the Norfolk four-course system.",
+      "source": "NORFOLK FOUR-COURSE SYSTEM",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    },
+    {
+      "description": "Coke of Holkham helped prevent famine in England during the Napoleonic Wars.",
+      "source": "COKE OF HOLKHAM",
+      "target": "ENGLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3251"
+    }
+  ]
+}

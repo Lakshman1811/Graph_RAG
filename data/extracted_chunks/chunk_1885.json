@@ -1,0 +1,141 @@
+{
+  "entities": [
+    {
+      "description": "Traditional grain crop mentioned as part of the traditional triumvirate",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Traditional grain crop mentioned alongside corn and beans",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Traditional grain crop mentioned alongside corn and wheat",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Traditional livestock mentioned as part of the traditional triumvirate",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Traditional livestock mentioned alongside cattle and sheep",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Traditional livestock mentioned alongside cattle and hogs",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Specialty crop that can net high returns per acre as part of a niche market",
+      "name": "CUT FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Location type for direct marketing of produce",
+      "name": "FARMERS' MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Farm model where customers pick their own produce directly",
+      "name": "U-PICK FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Agricultural concept focused on high-yield growing in limited areas for direct marketing",
+      "name": "INTENSIVE GROWING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Value-added product created from beef for niche marketing",
+      "name": "FREEZER BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Value-added product created from hogs for niche marketing",
+      "name": "WHOLE HOG SAUSAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Berry operation involving surplus berries used for jams and jellies",
+      "name": "U-PICK BERRY OPERATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Person who operates a U-pick blueberry operation in Lampe, Missouri",
+      "name": "EARNIE BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Location in Missouri where Earnie Bohner operates his blueberry farm",
+      "name": "LAMPE, MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Wife of Earnie Bohner involved in the farm and product development",
+      "name": "MARTHA BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Value-added product developed from blueberries",
+      "name": "BLUEBERRY BARBECUE SAUCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Value-added product developed from shiitake mushrooms",
+      "name": "SHIITAKE MUSHROOM SAUCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Dried mushroom product developed as a niche item",
+      "name": "DRIED SHIITAKES",
+      "type": "CROP",
+      "source_chunk": "chunk_1885"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Earnie Bohner owns and operates a U-pick blueberry operation located in Lampe, Missouri.",
+      "source": "EARNIE BOHNER",
+      "target": "LAMPE, MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Earnie Bohner and Martha Bohner joined forces to develop new products from their farm yield.",
+      "source": "EARNIE BOHNER",
+      "target": "MARTHA BOHNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1885"
+    },
+    {
+      "description": "Earnie Bohner yields blueberries from his U-pick blueberry operation.",
+      "source": "EARNIE BOHNER",
+      "target": "LAMPE, MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1885"
+    }
+  ]
+}

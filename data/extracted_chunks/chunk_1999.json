@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "The country whose democratic experiment and potential political failure is discussed in the text",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Country where historical experiments in democracy demonstrated abuses of power and failure",
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Historical political figure whose crisis was primarily political rather than environmental",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Report also known as 'Our Common Future' that brought 'sustainable development' into widespread circulation in 1987",
+      "name": "BRUNDTLAND REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "International working group that produced the Brundtland Report to define a consensus on global environmental issues",
+      "name": "WORLD COMMISSION ON ENVIRONMENT AND DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Panel that has shown global growth in energy use cannot continue through its reports on climate change",
+      "name": "INTERGOVERNMENTAL PANEL ON CLIMATE CHANGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Former vice president whose efforts brought the processes and impacts of climate change to broad public attention",
+      "name": "AL GORE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Global environmental challenge involving rising sea levels, flooding, and climate shifts",
+      "name": "CLIMATE CHANGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "The central concept and theme of contemporary politics, environmentalism, and development, initially popularized by the Brundtland Report",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1999"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The World Commission on Environment and Development produced the Brundtland Report in 1987",
+      "source": "WORLD COMMISSION ON ENVIRONMENT AND DEVELOPMENT",
+      "target": "BRUNDTLAND REPORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "The Brundtland Report brought the phrase sustainable development into widespread circulation",
+      "source": "BRUNDTLAND REPORT",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Al Gore brought the processes and impacts of climate change to the attention of a broad public",
+      "source": "AL GORE",
+      "target": "CLIMATE CHANGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1999"
+    },
+    {
+      "description": "Reports from the Intergovernmental Panel on Climate Change analyze the trajectory of global growth in energy use and climate change",
+      "source": "INTERGOVERNMENTAL PANEL ON CLIMATE CHANGE",
+      "target": "CLIMATE CHANGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1999"
+    }
+  ]
+}

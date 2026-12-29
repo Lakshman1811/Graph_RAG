@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "A specific agricultural crop mentioned in the text for recipes and growing contexts",
+      "name": "OKRA",
+      "type": "CROP",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "Electronic devices used on farms for managing word processors and income programs",
+      "name": "COMPUTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "Farmer mentioned who offers guidelines for tool and equipment usage",
+      "name": "STEVE SALT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "Inexpensive and reliable tools used for up to about a half acre of crops",
+      "name": "HUMAN-POWERED TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "Small-scale tractors capable of handling from half an acre to 2 acres",
+      "name": "TWO-WHEEL WALK-BEHIND TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "Larger tractors that can be justified for operations ranging from 10 to 80 acres",
+      "name": "FOUR-WHEEL RIDE-ON TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "An 8-horsepower tiller used on the author's farm",
+      "name": "BCS TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "A 23.5-horsepower tractor used on the author's farm",
+      "name": "FORD TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "Livestock raised on the farm, fed with early-season corn",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4439"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Steve Salt offers guidelines regarding the usage of various farm tools and equipment",
+      "source": "STEVE SALT",
+      "target": "HUMAN-POWERED TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "Steve Salt provides recommendations on utilizing two-wheel walk-behind tractors",
+      "source": "STEVE SALT",
+      "target": "TWO-WHEEL WALK-BEHIND TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4439"
+    },
+    {
+      "description": "The author uses a BCS tiller as part of their farm equipment combination",
+      "source": "BCS TILLER",
+      "target": "FORD TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4439"
+    }
+  ]
+}

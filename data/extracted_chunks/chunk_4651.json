@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Physical work required on the farm, identified as a limiting factor in farm management",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Crops grown on the farm where peak harvest labor may require hired help",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Family members integrated into farm chores to learn responsibility and work ethic",
+      "name": "CHILDREN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Farm animals that require feeding, watering, milking, and proper handling",
+      "name": "ANIMALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Equipment used in farming that requires safety and maintenance",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "A cultural group referenced for their living arrangements and family dynamics",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Poultry raised on the farm whose eggs are collected by young children",
+      "name": "CHICKENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4651"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Raising vegetables requires peak harvest labor which may necessitate hired help",
+      "source": "VEGETABLES",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Children are integrated into farm chores involving animals, teaching them responsibility",
+      "source": "CHILDREN",
+      "target": "ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Children must be taught safety when working with machinery on the farm",
+      "source": "CHILDREN",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4651"
+    },
+    {
+      "description": "Young children can perform simple chores such as collecting eggs from chickens",
+      "source": "CHILDREN",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4651"
+    }
+  ]
+}

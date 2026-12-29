@@ -1,0 +1,145 @@
+{
+  "entities": [
+    {
+      "description": "Person involved in beekeeping and managing hives",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Plant cultivated for forage and second crop potential",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Plant used by bees to produce honey",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Plant that produces darker honey",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Plant that produces darker honey after clover and alfalfa",
+      "name": "GUMWEED",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Plant blooming later in the season for honey production",
+      "name": "GOLDENROD",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "State where bee hives are transported for holding and wintering",
+      "name": "IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "State from which hives are loaded into trucks for migration",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Location where a smaller batch of bees is sent for feeding before dormancy",
+      "name": "NEWCASTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Crop that begins to bud on January 25, restarting the agricultural year",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Insects providing critical pollination services for numerous crops",
+      "name": "HONEY BEE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Fruit crop pollinated by honey bees",
+      "name": "CRANBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Fruit crop pollinated by honey bees",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Vegetable crop pollinated by honey bees",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Oilseed crop pollinated by honey bees",
+      "name": "CANOLA",
+      "type": "CROP",
+      "source_chunk": "chunk_2325"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller manages hives that produce honey from alfalfa blooms",
+      "source": "MILLER",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Hives are transported from North Dakota to Idaho for the winter",
+      "source": "NORTH DAKOTA",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Honey bees pollinate almonds, marking the restart of the agricultural year",
+      "source": "HONEY BEE",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Honey bees provide essential pollination services for cranberries",
+      "source": "HONEY BEE",
+      "target": "CRANBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Honey bees provide essential pollination services for blueberries",
+      "source": "HONEY BEE",
+      "target": "BLUEBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Honey bees provide essential pollination services for lettuce",
+      "source": "HONEY BEE",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2325"
+    },
+    {
+      "description": "Honey bees provide essential pollination services for canola",
+      "source": "HONEY BEE",
+      "target": "CANOLA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2325"
+    }
+  ]
+}

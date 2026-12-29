@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "An expert mentioned regarding the necessity of the time factor in rotation calculations",
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_2691"
+    },
+    {
+      "description": "A fundamental factor in rational grazing management involving the duration of rest and grazing periods",
+      "name": "TIME FACTOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2691"
+    },
+    {
+      "description": "A fault in rational pasture management where the progress of the herd across paddocks is incorrectly sped up",
+      "name": "UNTOWARD ACCELERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2691"
+    },
+    {
+      "description": "A system of grazing where livestock are left in a pasture continuously from spring until the end of the season",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2691"
+    },
+    {
+      "description": "A managed grazing method involving moving livestock through different paddocks with rest periods",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2691"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Klapp emphasizes that the time factor must be considered in calculating the basic elements of a rotation",
+      "source": "PROFESSOR KLAPP",
+      "target": "TIME FACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2691"
+    },
+    {
+      "description": "Failing to recognize the time factor and incorrectly reducing rest periods leads to the pitfall of untoward acceleration",
+      "source": "TIME FACTOR",
+      "target": "UNTOWARD ACCELERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2691"
+    },
+    {
+      "description": "Rotational grazing can lead to untoward acceleration if the farmer mistakenly speeds up the rotation instead of slowing it down during periods of slowed grass growth",
+      "source": "ROTATIONAL GRAZING",
+      "target": "UNTOWARD ACCELERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2691"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "entities": [
+    {
+      "description": "Company that provides seeds and horticultural equipment including soil blockers",
+      "name": "JOHNNY'S SELECTED SEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Metal molds with plungers used to form soil blocks for seed starting and transplanting",
+      "name": "SOIL BLOCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Handheld tool variant used for making small blocks for tiny plants or germination",
+      "name": "HANDHELD BLOCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Crop type mentioned as an example of a small plant suited for miniblock starting",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Larger, more efficient models of soil blockers used for transplant production",
+      "name": "STANDUP SOIL BLOCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Automated machinery developed by the Dutch for larger-scale transplant production",
+      "name": "AUTOMATIC SOIL BLOCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Used-equipment dealer that sells Flier soil blockers",
+      "name": "DUIJNDAM MACHINES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Brand of soil blockers sold by Duijndam Machines",
+      "name": "FLIER SOIL BLOCKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Common component of commercial growing mixes, helps with moisture retention",
+      "name": "PEAT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Volcanic glass component used in commercial growing mixes for aeration",
+      "name": "PERLITE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Hydrated silicate mineral used in growing mixes and as a seed covering for moisture retention",
+      "name": "VERMICULITE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Soluble fertilizers included in commercial mixes to provide initial nutrition",
+      "name": "SOLUBLE FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Fine textured growing mix specifically designed for starting seeds",
+      "name": "FINE SEED-STARTING MIX",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Resource organization providing recipes for farm-made growing mixes",
+      "name": "ATTRA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Ohio Ecological Food and Farm Association, an organization providing recipes for farm-made growing mixes",
+      "name": "OEFFA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3083"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Johnny's Selected Seeds provides soil blockers and related equipment",
+      "source": "JOHNNY'S SELECTED SEEDS",
+      "target": "SOIL BLOCKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Handheld blockers are a type of soil blocker used for smaller plants like lettuce",
+      "source": "HANDHELD BLOCKERS",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Duijndam Machines sells Flier soil blockers for automated transplant production",
+      "source": "DUIJNDAM MACHINES",
+      "target": "FLIER SOIL BLOCKERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Commercial mixes commonly contain peat as a major component",
+      "source": "PEAT",
+      "target": "SOLUBLE FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "Vermiculite is recommended as a dusting layer over seeds to retain moisture without blocking light",
+      "source": "VERMICULITE",
+      "target": "FINE SEED-STARTING MIX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3083"
+    },
+    {
+      "description": "ATTRA provides recipes and resources for creating farm-made growing mixes",
+      "source": "ATTRA",
+      "target": "OEFFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3083"
+    }
+  ]
+}

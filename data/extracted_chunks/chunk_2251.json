@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "The ability of an agricultural or environmental system to maintain its structural and operational qualities over time",
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "The practice of raising animals for food, fiber, or other products",
+      "name": "LIVESTOCK FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "The well-being and quality of life of animals involved in farming systems",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "Moral and legal standing attributed to animals, often including protection from exploitation and cruelty",
+      "name": "ANIMAL RIGHTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "The quality of air within an agricultural or livestock environment, often used as an indicator",
+      "name": "AIR QUALITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "The rate at which individuals in a population die, used as an indicator of welfare and health",
+      "name": "MORTALITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "The rate of disease or illness within a population",
+      "name": "MORBIDITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "Specific metrics or parameters used to evaluate human or animal well-being and system performance",
+      "name": "INDICATORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2251"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Animal welfare is discussed in terms of its difficulty to be modeled as a dimension or indicator within livestock farming and system cycles",
+      "source": "LIVESTOCK FARMING",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "Mortality and morbidity are components used to measure and understand animal welfare and its experiential quality of life",
+      "source": "ANIMAL WELFARE",
+      "target": "MORTALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "Mortality is utilized alongside air quality as a specific indicator in agricultural system evaluations",
+      "source": "AIR QUALITY",
+      "target": "MORTALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "Animal welfare is contrasted with functional integrity, often seen as an ethical priority that may conflict with or precede system integrity",
+      "source": "ANIMAL WELFARE",
+      "target": "FUNCTIONAL INTEGRITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "Animal rights and animal welfare are grouped together as fundamental ethical priorities in sustainability discussions",
+      "source": "ANIMAL RIGHTS",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2251"
+    },
+    {
+      "description": "Indicators are developed and used to measure aspects of animal welfare such as mortality",
+      "source": "INDICATORS",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2251"
+    }
+  ]
+}

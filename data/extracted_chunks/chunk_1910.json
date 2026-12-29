@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "description": "Plants grown for fresh produce and customer appeal",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Vegetable crop with specific local travel distances for customers",
+      "name": "SNAP BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Crops providing seasonal income that act as heavy feeders depleting soil nutrients",
+      "name": "PUMPKINS AND INDIAN CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Technology used as season extenders for early and late crops",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Inexpensive alternative to greenhouses that may require more labor and management",
+      "name": "TUNNELS OR CLOCHES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Livestock used in partnership with corn production",
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Crop paired with hogs to graze stalks and provide feed",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "High-volume farming method with low margin of profit using any means to increase yields",
+      "name": "CONVENTIONAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Low-input farming aimed at direct markets, environmentally sound and economically viable",
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Farming method that avoids artificial inputs like antibiotics and chemical pesticides",
+      "name": "NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Farming method avoiding synthetic pesticides and additives for premium prices",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1910"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hogs graze cornstalks during late growth and after harvest, while corn feeds hogs and hogs fertilize the pasture",
+      "source": "HOGS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1910"
+    },
+    {
+      "description": "Greenhouses serve as season extenders to enable early and late crop production",
+      "source": "GREENHOUSES",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1910"
+    }
+  ]
+}

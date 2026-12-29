@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "A farmer who provides sustainably raised grass-fed beef to Hickory Nut Gap Farm and is transitioning his dairy operation toward organic milk",
+      "name": "DOBSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "An agricultural enterprise that partners with Dobson and markets grass-fed beef through Asheville outlets",
+      "name": "HICKORY NUT GAP FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "A region in North Carolina where Dobson's farm is located",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "An Asheville market outlet where Hickory Nut Gap markets Dobson's meat",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "Key figures and leaders at Hickory Nut Gap Farm who discuss agricultural systems and post-industrial farming",
+      "name": "THE AGERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "Co-owner of Hickory Nut Gap Farm who comments on the quality and demand for their beef",
+      "name": "AMY AGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "Co-owner of Hickory Nut Gap Farm who discusses the flaws of the industrial agricultural system and the vision for post-industrial agriculture",
+      "name": "JAMIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "A country noted for ultralarge agricultural production and 70,000- to 80,000-acre farms",
+      "name": "BRAZIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "A country noted for entering ultralarge agricultural production",
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "A plant mentioned as an example in a personal anecdote about growing food",
+      "name": "SUNFLOWER SEED",
+      "type": "CROP",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "An agricultural model characterized by cheap food, high efficiency, and dependence on oil and nonrenewable resources",
+      "name": "INDUSTRIAL AGRICULTURAL SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "An emerging movement and system aimed at local markets, land stewardship, and reconnecting people with food and farmers",
+      "name": "POST-INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_652"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dobson supplies sustainably raised grass-fed beef to Hickory Nut Gap Farm",
+      "source": "DOBSON",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "Dobson operates his farm in a rural part of North Carolina, located two hours away from Hickory Nut Gap Farm",
+      "source": "DOBSON",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "Hickory Nut Gap markets Dobson's meat through outlets located in Asheville",
+      "source": "HICKORY NUT GAP FARM",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "Amy Ager is one of the Agers managing Hickory Nut Gap Farm and discussing beef quality and market demand",
+      "source": "AMY AGER",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "Jamie views the industrial agricultural system as flawed and is a leader at Hickory Nut Gap Farm",
+      "source": "JAMIE",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "The Agers observe that Brazil is developing ultralarge production and massive farms",
+      "source": "BRAZIL",
+      "target": "INDUSTRIAL AGRICULTURAL SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_652"
+    },
+    {
+      "description": "The Agers position themselves as part of a movement preparing for the era of post-industrial agriculture",
+      "source": "THE AGERS",
+      "target": "POST-INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_652"
+    }
+  ]
+}

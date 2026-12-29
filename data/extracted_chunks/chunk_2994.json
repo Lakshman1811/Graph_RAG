@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Plant referenced in farm naming conventions across multiple states",
+      "name": "CEDAR TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Specialty lettuce farm located in Florida utilizing a pun for its name",
+      "name": "LET US ALONE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Specialty lettuce farm located in California",
+      "name": "LET US FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Herb farm named using a pun involving the word thyme",
+      "name": "WILD THYME FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Farmer with a knack for wordplay who owns a market garden",
+      "name": "DAVID WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Market garden business owned by David Wallace near Kalispell",
+      "name": "MR. GREENBEAN'S MARKET GARDEN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Location in Montana near David Wallace's market garden",
+      "name": "KALISPELL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Owner of Fae Ridge Farm in Iowa City",
+      "name": "JANETTE RYAN-BUSCH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Location in Iowa where Janette Ryan-Busch resides and names her farm",
+      "name": "IOWA CITY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Farm named by Janette Ryan-Busch based on an archaic English word for wood sprites",
+      "name": "FAE RIDGE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2994"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "David Wallace owns and operates Mr. Greenbean's Market Garden",
+      "source": "DAVID WALLACE",
+      "target": "MR. GREENBEAN'S MARKET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Mr. Greenbean's Market Garden is located near Kalispell",
+      "source": "MR. GREENBEAN'S MARKET GARDEN",
+      "target": "KALISPELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Janette Ryan-Busch is located in Iowa City",
+      "source": "JANETTE RYAN-BUSCH",
+      "target": "IOWA CITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2994"
+    },
+    {
+      "description": "Janette Ryan-Busch named and owns Fae Ridge Farm",
+      "source": "JANETTE RYAN-BUSCH",
+      "target": "FAE RIDGE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2994"
+    }
+  ]
+}

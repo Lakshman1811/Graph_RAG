@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Farmers and young leaders developing sustainable farming systems for local markets",
+      "name": "AGERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Farmer who discusses sustainable food systems and organic farming",
+      "name": "JAMIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Beef produced from grass-fed and pastured livestock, noted for its healthy nutritional content",
+      "name": "GRASS-FED BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Beef produced from grain-fed livestock, compared unfavorably in nutritional content to grass-fed beef",
+      "name": "GRAIN-FED BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Farmer from Hickory Nut Gap Farm who advocates for a diverse marketing strategy",
+      "name": "AMY AGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Farm located in western North Carolina that utilizes a diversified 'three-legged stool' business plan",
+      "name": "HICKORY NUT GAP FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Geographical region where Hickory Nut Gap Farm is located",
+      "name": "WESTERN NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Essential fatty acid found in significantly higher amounts in grass-fed beef",
+      "name": "CONJUGATED LINOLEIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1372"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Amy Ager is associated with Hickory Nut Gap Farm in western North Carolina",
+      "source": "AMY AGER",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Hickory Nut Gap Farm is located in western North Carolina",
+      "source": "HICKORY NUT GAP FARM",
+      "target": "WESTERN NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1372"
+    },
+    {
+      "description": "Grass-fed beef contains significantly more conjugated linoleic acid compared to grain-fed beef",
+      "source": "GRASS-FED BEEF",
+      "target": "CONJUGATED LINOLEIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_1372"
+    }
+  ]
+}

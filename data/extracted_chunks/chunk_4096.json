@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Speaker and source providing insights on farm mentorship and education",
+      "name": "ROBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "Expert discussing practical farming experience and manager qualifications",
+      "name": "JOSLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "College noted for its history of using the outdoors as a living outdoor laboratory and student work programs",
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "Agricultural technology and machinery mentioned as required technical experience for farm candidates",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "Agricultural infrastructure technology required for farm management",
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "Concept of using agricultural and outdoor settings for student education and experimentation",
+      "name": "OUTDOOR LABORATORY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4096"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Robertson discusses the educational approach and history of Warren Wilson College",
+      "source": "ROBERTSON",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "Joslin specifies tractors as part of the technical experience required for farm candidates",
+      "source": "JOSLIN",
+      "target": "TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "Joslin specifies irrigation as part of the technical experience required for farm candidates",
+      "source": "JOSLIN",
+      "target": "IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4096"
+    },
+    {
+      "description": "Warren Wilson College utilizes the outdoor laboratory concept to prepare students for a life of work",
+      "source": "WARREN WILSON COLLEGE",
+      "target": "OUTDOOR LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4096"
+    }
+  ]
+}

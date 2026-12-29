@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Plant used as a natural repellent against ants around beehives",
+      "name": "TANSY",
+      "type": "CROP",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Insects that can invade and damage beehives",
+      "name": "ANTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Aggressive pest known to invade and destroy bee colonies in southern regions",
+      "name": "FIRE ANTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Physical structure used to support and elevate beehives off the ground",
+      "name": "HIVE STAND",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Organic deterrent method utilizing oil or grease on hive stand legs to block pests",
+      "name": "OIL BARRIER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Beneficial insect raised in colonies for honey production and pollination",
+      "name": "HONEY BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Stingless insect that mimics bee coloration to evade predators",
+      "name": "DRONE FLY",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Stingless insect that mimics bee coloration for defense",
+      "name": "BUMBLEBEE MOTH",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Mammal known to scratch hive entrances and prey on honey bees",
+      "name": "SKUNK",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Author quoted regarding living and honey",
+      "name": "LOUIS ADAMIC",
+      "type": "PERSON",
+      "source_chunk": "chunk_3739"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tansy stems act as a repellent against ants when placed around the hive",
+      "source": "TANSY",
+      "target": "ANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Oil barriers protect hives by preventing pests like fire ants from climbing the hive stands",
+      "source": "OIL BARRIER",
+      "target": "FIRE ANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Hive stands elevate colonies to protect them from dampness and pests such as fire ants",
+      "source": "HIVE STAND",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Drone flies use coloration similar to bees to evade predators",
+      "source": "DRONE FLY",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Bumblebee moths share similar coloration with bees to deter predators",
+      "source": "BUMBLEBEE MOTH",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3739"
+    },
+    {
+      "description": "Skunks prey on honey bees by scratching hive entrances and eating the bees",
+      "source": "SKUNK",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3739"
+    }
+  ]
+}

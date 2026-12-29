@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON\", \"description\": \"Key figure leading the restaurant cooperative and advocating for local, grass-fed meat and supply chain transparency",
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "name": "SHENANDOAH VALLEY",
+      "type": "LOCATION\", \"description\": \"Local region where cooperative farms are located, contrasted with international sources like Australia, Argentina, and the UK",
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "name": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "type": "ORGANIZATION\", \"description\": \"State department whose staff member Catherine Cash worked with Molovinsky to develop animal welfare rules and labeling criteria",
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "name": "CATHERINE CASH",
+      "type": "PERSON\", \"description\": \"Staff member of the Virginia Department of Agriculture and Consumer Services who assisted in developing animal welfare criteria",
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "name": "GRASS-FED MEAT",
+      "type": "CROP\", \"description\": \"Locally produced meat that is stabilized in cost and made affordable relative to conventionally grown all-natural meat",
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL\", \"description\": \"Substances restricted by cooperative rules; animals treated with them cannot be labeled 'all natural'",
+      "source_chunk": "chunk_1412"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MOLOVINSKY",
+      "target": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "source": "CATHERINE CASH",
+      "target": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "source": "MOLOVINSKY",
+      "target": "CATHERINE CASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1412"
+    },
+    {
+      "source": "MOLOVINSKY",
+      "target": "SHENANDOAH VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1412"
+    }
+  ]
+}

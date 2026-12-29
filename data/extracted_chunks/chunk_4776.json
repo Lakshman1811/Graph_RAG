@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”,  ",
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Feed for cows providing nutrition for milk production",
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Livestock that graze on grass and produce milk",
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Research center that made observations on milk production during grazing",
+      "name": "CENTRE NATIONAL D'EXPERIMENTATIONS AGRICOLES AT COURCELLES-CHAUSSY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Location in Moselle associated with agricultural experiments",
+      "name": "COURCELLES-CHAUSSY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Grazing management system involving movement between paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Grazing system where cows remain permanently on the same pasture",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Geographical location mentioned in the context of milk production rhythms",
+      "name": "ISERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4776"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows consume grass daily which allows them to produce milk and exhibit performance",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Consumption of grass by cows directly influences milk production levels",
+      "source": "GRASS",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Centre National d'Experimentations Agricoles at Courcelles-Chaussy observed milk production fluctuations during grazing",
+      "source": "CENTRE NATIONAL D'EXPERIMENTATIONS AGRICOLES AT COURCELLES-CHAUSSY",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4776"
+    },
+    {
+      "description": "Rational grazing duration affects milk production and causes a progressive decline if cows stay too long on a paddock",
+      "source": "RATIONAL GRAZING",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4776"
+    }
+  ]
+}

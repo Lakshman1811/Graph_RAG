@@ -1,0 +1,174 @@
+{
+  "entities": [
+    {
+      "description": "A crop commonly grown for hay, seed, grain, or green manure",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A cover crop used to absorb and hold residual nitrogen",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A legume crop that furnishes nitrogen for subsequent crops",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable crop planted in mulch following corn, rye, and vetch",
+      "name": "TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable identified as a big feeder of nitrogen",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable identified as a big feeder of nitrogen",
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable identified as a big feeder of nitrogen",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A fruit identified as a big feeder of nitrogen",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable identified as a low user of nitrogen and a nitrogen fixer",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable identified as a low user of nitrogen and a nitrogen fixer",
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable identified as a low user of nitrogen",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "A vegetable identified as a low user of nitrogen",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Book providing complete lists of vegetables",
+      "name": "THE KNOTTS HANDBOOK FOR VEGETABLE GROWERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Author of The Knotts Handbook for Vegetable Growers",
+      "name": "OSCAR LORENZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Author of The Knotts Handbook for Vegetable Growers",
+      "name": "DONALD MAYNARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Cover crop that protects soil and provides organic matter",
+      "name": "RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Author of Joy of Gardening",
+      "name": "DICK RAYMOND",
+      "type": "PERSON",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Book featuring a 2-year rotation method",
+      "name": "JOY OF GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Annual ryegrass used as a cover crop and winter cover",
+      "name": "ANNUAL RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_308"
+    },
+    {
+      "name": "WINTER RYE",
+      "type": "CROPNOWLEDGE/CROP",
+      "source_chunk": "chunk_308"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The rye plant absorbs and holds residual nitrogen left from the corn crop",
+      "source": "RYE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Hairy vetch provides nitrogen useful for a tomato crop following corn",
+      "source": "HAIRY VETCH",
+      "target": "TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Oscar Lorenz and Donald Maynard authored The Knotts Handbook for Vegetable Growers",
+      "source": "OSCAR LORENZ",
+      "target": "THE KNOTTS HANDBOOK FOR VEGETABLE GROWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Donald Maynard co-authored The Knotts Handbook for Vegetable Growers with Oscar Lorenz",
+      "source": "DONALD MAYNARD",
+      "target": "THE KNOTTS HANDBOOK FOR VEGETABLE GROWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Peas and beans provide nitrogen for the following year's sweet corn",
+      "source": "PEAS",
+      "target": "SWEET CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Peas and beans provide nitrogen for the following year's sweet corn",
+      "source": "BEANS",
+      "target": "SWEET CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_308"
+    },
+    {
+      "description": "Dick Raymond authored the book Joy of Gardening",
+      "source": "DICK RAYMOND",
+      "target": "JOY OF GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_308"
+    }
+  ]
+}

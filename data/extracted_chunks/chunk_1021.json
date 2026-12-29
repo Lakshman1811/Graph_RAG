@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_1021"
+    },
+    {
+      "description": "Feed supplement given to high-yielding cows in the stall",
+      "name": "CONCENTRATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1021"
+    },
+    {
+      "description": "Crop sown under oats and used for tethering young stock",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1021"
+    },
+    {
+      "description": "Companion crop under which red clover was sown",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1021"
+    },
+    {
+      "description": "System of grazing management used in the 1954 season",
+      "name": "VOISIN RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1021"
+    },
+    {
+      "description": "Wet pulp fed to cows starting August 1 in the 1954 rotation",
+      "name": "ENSILED PULP",
+      "type": "CROP",
+      "source_chunk": "chunk_1021"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Red clover was sown under oats during that year and harvested at the beginning of August",
+      "source": "RED CLOVER",
+      "target": "OATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1021"
+    }
+  ]
+}

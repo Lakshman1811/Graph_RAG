@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Livestock category comprising dairy cows kept for milk production",
+      "name": "MILCH COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "Technology used to control and partition grazing areas for livestock",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "Agricultural system involving sequential grazing of partitioned land areas",
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "Person managing the agricultural land and livestock grazing practices",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "Vegetation and pasture plants covering the land used for grazing",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "Natural water body located near the pastures influencing soil and vegetation",
+      "name": "RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4898"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Milch cows are used as the first group in the rationed grazing system",
+      "source": "MILCH COWS",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "The electric fence is used to divide and control the portions of land in rationed grazing",
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "The farmer operates the rationed grazing method and manages the electric fence and livestock",
+      "source": "FARMER",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "The farmer experiences a shortage of grass during the summer under this grazing system",
+      "source": "FARMER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4898"
+    },
+    {
+      "description": "Portions of pasture situated next to the river experience damage due to prolonged occupation",
+      "source": "RIVER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4898"
+    }
+  ]
+}

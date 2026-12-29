@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "CROP/LIVESTOCK insect managed for honey and pollination in agriculture",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CHEMICAL/NUTRIENT feed provided to bees",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "POLLEN DISPENSER",
+      "type": "TECHNOLOGY equipment used to feed pollen to bees",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP product produced by bees",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "DANDELIONS",
+      "type": "CROP indicator plant signaling the start of the nectar flow",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "NECTAR FLOW",
+      "type": "CONCEPT seasonal event when plants secrete nectar for bees",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "WINTER INSULATION",
+      "type": "TECHNOLOGY protective covering used to keep hives warm",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "MOUSE GUARD",
+      "type": "TECHNOLOGY device used to prevent mice from entering the hive",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "BOTTOM BOARD",
+      "type": "TECHNOLOGY base component of a beehive",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL resinous mixture used by bees to seal cracks",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "BURR COMB",
+      "type": "TECHNOLOGY excess wax comb built by bees",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "SPRING CHORES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "HIVE BODIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_100"
+    },
+    {
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_100"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "POLLEN",
+      "target": "POLLEN DISPENSER",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "DANDELIONS",
+      "target": "NECTAR FLOW",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "WINTER INSULATION",
+      "target": "BOTTOM BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "BEES",
+      "target": "BURR COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "SPRING CHORES",
+      "target": "WINTER INSULATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "SPRING CHORES",
+      "target": "BOTTOM BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "SPRING CHORES",
+      "target": "HIVE BODIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    },
+    {
+      "source": "BEES",
+      "target": "BROOD REARING",
+      "weight": 1.0,
+      "source_chunk": "chunk_100"
+    }
+  ]
+}

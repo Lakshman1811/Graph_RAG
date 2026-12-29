@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Historical ecological disaster in the United States that highlighted the environmental costs of farming",
+      "name": "AMERICAN DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "Farming system focused on high productivity, mechanization, and economic efficiency",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "Corporations and commercial enterprises involved in agriculture in North America",
+      "name": "NORTH AMERICAN AGRIBUSINESS FIRMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "Mechanical equipment used in farming that reduced the reliance on manual labor",
+      "name": "MOTORIZED MECHANICAL EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "Crops grown in fields where mechanization has been less dominant, requiring manual labor",
+      "name": "VEGETABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "Political ideology favoring limited government and free markets",
+      "name": "NEOLIBERALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1537"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The American Dust Bowl made advocates of industrial agriculture aware of associated environmental costs",
+      "source": "AMERICAN DUST BOWL",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "North American agribusiness firms adopted and lived happily with the industrial agriculture philosophy",
+      "source": "NORTH AMERICAN AGRIBUSINESS FIRMS",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "Motorized mechanical equipment reduced the importance of labor to farm production in industrial agriculture",
+      "source": "MOTORIZED MECHANICAL EQUIPMENT",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1537"
+    },
+    {
+      "description": "Vegetable crops still relied on manual labor where full mechanization had not taken over",
+      "source": "VEGETABLE CROPS",
+      "target": "MOTORIZED MECHANICAL EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1537"
+    }
+  ]
+}

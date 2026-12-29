@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Chemicals used in conventional farming for pest control",
+      "name": "CHEMICAL PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Farming system that avoids synthetic pesticides and additives, usually sold at premium prices",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Farming enterprise type where customers do the majority of the harvest labor",
+      "name": "U-PICK OPERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Community-supported agriculture where shareholders share risk and provide labor",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Crops that require large amounts of hand labor",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Machinery used for tilling soil, mentioned as an alternative to a tractor",
+      "name": "ROTOTILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Farm machinery used for heavier tasks compared to a rototiller",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Specialized harvesting equipment for potatoes",
+      "name": "POTATO DIGGER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Specialized harvesting equipment for cherry trees",
+      "name": "CHERRY TREE SHAKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1911"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Organic farming avoids the use of chemical pesticides",
+      "source": "ORGANIC FARMING",
+      "target": "CHEMICAL PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "Berries are an example of a crop that requires large amounts of hand labor",
+      "source": "BERRIES",
+      "target": "U-PICK OPERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1911"
+    },
+    {
+      "description": "A rototiller and a tractor are compared as machinery requirements for agricultural enterprises",
+      "source": "ROTOTILLER",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1911"
+    }
+  ]
+}

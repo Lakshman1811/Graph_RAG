@@ -1,0 +1,274 @@
+{
+  "chunk_id": "chunk_3972",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "BIODIGESTER",
+      "type": "TECHNOLOGY",
+      "description": "An airtight container that uses bacteria and microorganisms to turn organic waste into biogas and electricity.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "BACTERIA",
+      "type": "ORGANISM",
+      "description": "Microorganisms used inside biodigesters to break down organic waste into biogas.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "METHANE",
+      "type": "CHEMICAL",
+      "description": "A primary component of biogas produced from the anaerobic digestion of organic waste.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL",
+      "description": "A component of biogas produced during the anaerobic digestion of organic waste.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "BIOGAS",
+      "type": "PRODUCT",
+      "description": "A mixture of methane and carbon dioxide produced by biodigesters from organic waste.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "description": "A dairy state in the United States where pilot projects for biodigesters are being tested.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "description": "A dairy state in the United States hosting pilot projects for transforming animal waste into energy.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "ALLEN",
+      "type": "PERSON",
+      "description": "A pioneering urban farmer and founder of Growing Power who experiments with biodigesters and sustainable agriculture.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "description": "An organization founded by Allen that conducts urban farming, educational workshops, and community projects.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "HIGH SOLID ANAEROBIC DIGESTION",
+      "type": "TECHNOLOGY",
+      "description": "A biological process using microorganisms to convert food and organic waste into acetic acid and then methane gas.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "ACETIC ACID",
+      "type": "CHEMICAL",
+      "description": "An intermediate substance produced during the high solid anaerobic digestion of organic waste before turning into methane gas.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "WISCONSIN",
+      "type": "LOCATION",
+      "description": "A state with cold winters where Allen demonstrated greenhouse food production using compost heat.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "MILWAUKEE",
+      "type": "LOCATION",
+      "description": "The city where Growing Power operates and implements its urban farming initiatives.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "description": "Structure used for food production and year-round growing, which Allen heated using compost during cold winters.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "COMPOST",
+      "type": "PRODUCT",
+      "description": "Organic material used as a heat source for greenhouses and collected for fuel in biodigesters.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "VERMICOMPOSTING",
+      "type": "TECHNOLOGY",
+      "description": "Educational workshop topic offered by Growing Power involving worm composting.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "AQUACULTURE",
+      "type": "TECHNOLOGY",
+      "description": "Educational workshop topic related to the cultivation of aquatic organisms covered by Growing Power.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "BEEKEEPING",
+      "type": "ANIMAL",
+      "description": "Educational workshop topic related to raising bees offered by Growing Power.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "MYCOLOGY",
+      "type": "ORGANISM",
+      "description": "Educational workshop topic concerning the study of fungi offered by Growing Power.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "CHEESEMAKING",
+      "type": "PRODUCT",
+      "description": "Educational workshop topic concerning the production of cheese offered by Growing Power.",
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "name": "URBAN FARMING",
+      "type": "CONCEPT",
+      "description": "Agricultural practice of cultivating, processing, and distributing food in or around urban areas.",
+      "source_chunk": "chunk_3972"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BIODIGESTER",
+      "target": "BACTERIA",
+      "description": "Biodigesters use bacteria to break down organic waste.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "BIODIGESTER",
+      "target": "BIOGAS",
+      "description": "Biodigesters produce biogas from organic waste materials.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "BIOGAS",
+      "target": "METHANE",
+      "description": "Biogas is composed of a mixture including methane.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "BIOGAS",
+      "target": "CARBON DIOXIDE",
+      "description": "Biogas includes carbon dioxide as part of its gas mixture.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "VERMONT",
+      "target": "BIODIGESTER",
+      "description": "Vermont hosts pilot projects testing biodigesters for transforming animal waste into energy.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "CALIFORNIA",
+      "target": "BIODIGESTER",
+      "description": "California hosts pilot projects testing biodigesters for transforming animal waste into energy.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "ALLEN",
+      "target": "GROWING POWER",
+      "description": "Allen leads Growing Power and directs its urban farming and educational initiatives.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "HIGH SOLID ANAEROBIC DIGESTION",
+      "description": "Growing Power utilizes high solid anaerobic digestion to transform food waste into energy.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "HIGH SOLID ANAEROBIC DIGESTION",
+      "target": "ACETIC ACID",
+      "description": "High solid anaerobic digestion converts organic waste into acetic acid as an intermediate step.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "ACETIC ACID",
+      "target": "METHANE",
+      "description": "Acetic acid is converted into methane gas through the addition of biological microorganisms.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "ALLEN",
+      "target": "WISCONSIN",
+      "description": "Allen successfully grew greenhouse food through cold Wisconsin winters utilizing compost heat.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "MILWAUKEE",
+      "description": "Growing Power conducts its core urban farming operations and projects in Milwaukee.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "ALLEN",
+      "target": "GREENHOUSE",
+      "description": "Allen showed how greenhouse food can be grown through cold winters using compost as a heat source.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "COMPOST",
+      "target": "GREENHOUSE",
+      "description": "Compost is used as a heat source for growing food in greenhouses during cold winters.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "VERMICOMPOSTING",
+      "description": "Growing Power expanded its educational initiatives to include workshops on vermicomposting.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "AQUACULTURE",
+      "description": "Growing Power offers educational initiatives and workshops on aquaculture.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "BEEKEEPING",
+      "description": "Growing Power provides workshops on beekeeping as part of its educational initiatives.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "MYCOLOGY",
+      "description": "Growing Power offers workshops on mycology as part of its educational programs.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "GROWING POWER",
+      "target": "CHEESEMAKING",
+      "description": "Growing Power includes cheesemaking in its expanded educational workshops.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    },
+    {
+      "source": "ALLEN",
+      "target": "URBAN FARMING",
+      "description": "Allen shares his conviction that urban farming is part of our future and helps grow a new crop of urban farmers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3972"
+    }
+  ]
+}

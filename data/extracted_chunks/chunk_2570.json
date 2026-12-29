@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Professor who studied the grazing behavior and efficiency of cows",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2570"
+    },
+    {
+      "description": "Livestock whose grazing, ruminating, and behavior patterns are analyzed in the text",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2570"
+    },
+    {
+      "description": "Plant material consumed by cattle, varying in crude-fibre and water content",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2570"
+    },
+    {
+      "description": "Pests that might affect grazing cows and contribute to night grazing efficiency",
+      "name": "FLIES AND INSECTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2570"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Johnstone-Wallace conducted investigations and made observations regarding the grazing habits and efficiency of cows",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2570"
+    },
+    {
+      "description": "Cows spend approximately 8 hours a day grazing grass, regardless of whether it is tender or poor quality",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2570"
+    },
+    {
+      "description": "Flies and insects are hypothesized as a potential explanation for the behavioral differences in cow grazing between day and night",
+      "source": "FLIES AND INSECTS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2570"
+    }
+  ]
+}

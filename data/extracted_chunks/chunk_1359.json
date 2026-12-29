@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "A sustainable family farm known for its innovative business and agricultural practices, avoiding advertising, external financing, and large-scale waste transport.",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "Co-owner of Polyface Farm who advocates for autonomous collaborators, incentivized earnings, organic growth, and strict adherence to ecological carrying capacity.",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "Concentrated animal feeding operations that generate excess waste violating ecological carrying capacity principles.",
+      "name": "CAFO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "A compensation model where earnings are directly proportional to production rather than hourly wages.",
+      "name": "INCENTIVIZED EARNINGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "The principle of growing a business slowly and sustainably through local relationships and internal financing rather than huge cash infusions or IPOs.",
+      "name": "ORGANIC GROWTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "The ecological limit of a farm to manage its own waste and support the local community sustainably.",
+      "name": "ECOLOGICAL CARRYING CAPACITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1359"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Salatin manages and directs the operations and philosophy of Polyface Farm.",
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "Salatin implements incentivized earnings for staff at Polyface to avoid hourly wages.",
+      "source": "SALATIN",
+      "target": "INCENTIVIZED EARNINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "Polyface relies on organic growth rather than huge cash infusions or fast financing.",
+      "source": "POLYFACE",
+      "target": "ORGANIC GROWTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "Polyface adheres to its ecological carrying capacity by managing waste on-farm.",
+      "source": "POLYFACE",
+      "target": "ECOLOGICAL CARRYING CAPACITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1359"
+    },
+    {
+      "description": "Salatin argues that CAFOs violate the principle of ecological carrying capacity by generating excess waste.",
+      "source": "SALATIN",
+      "target": "CAFO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1359"
+    }
+  ]
+}

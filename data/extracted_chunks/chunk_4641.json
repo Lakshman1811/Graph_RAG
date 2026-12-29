@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Educational institution publishing agricultural economics documents",
+      "name": "UNIVERSITY OF MISSOURI—COLUMBIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4641"
+    },
+    {
+      "description": "Department within the university focusing on agricultural economics",
+      "name": "DEPARTMENT OF AGRICULTURAL ECONOMICS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4641"
+    },
+    {
+      "description": "Author or researcher referenced in the context of farm machinery management",
+      "name": "WENDELL BOWER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4641"
+    },
+    {
+      "description": "Author of agricultural planning budgets",
+      "name": "CHARLES DECOURLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4641"
+    },
+    {
+      "description": "Author of agricultural planning budgets",
+      "name": "KEVIN MOORE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4641"
+    },
+    {
+      "description": "Major agricultural machine used for farming operations and calculating operational hours",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4641"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Charles DeCourley and Kevin Moore authored selected fruit and vegetable planning budgets adapted in the text",
+      "source": "CHARLES DECOURLEY",
+      "target": "UNIVERSITY OF MISSOURI—COLUMBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4641"
+    },
+    {
+      "description": "Kevin Moore authored selected fruit and vegetable planning budgets published in connection with the university",
+      "source": "KEVIN MOORE",
+      "target": "UNIVERSITY OF MISSOURI—COLUMBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4641"
+    },
+    {
+      "description": "Wendell Bower wrote the book Modern Concepts of Farm Machinery Management regarding machinery life and costs",
+      "source": "WENDELL BOWER",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4641"
+    }
+  ]
+}

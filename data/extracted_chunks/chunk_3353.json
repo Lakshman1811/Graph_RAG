@@ -1,0 +1,159 @@
+{
+  "entities": [
+    {
+      "description": "Organic matter used as fertilizer and soil amendment that helps control pests and diseases",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Agricultural pest affecting soil and crops like tobacco and vegetables",
+      "name": "EELWORM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Agricultural crop grown and studied in relation to compost application and eelworm infestation",
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "General crop category grown in demonstration farms and gardens",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Demonstration farm where compost was applied to clear severe infestations",
+      "name": "WITCHWEED DEMONSTRATION FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Agricultural weed controlled by the application of compost",
+      "name": "WITCHWEED",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Individual who reported on the beneficial effects of compost in controlling witchweed",
+      "name": "MR. TIMSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Major crop experiencing reproduction loss and virus issues in Lincolnshire",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Geographical region experiencing potato trouble and loss of reproductive power",
+      "name": "SOUTH LINCOLNSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Geographical region known for supplying fresh potato seed",
+      "name": "SCOTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Geographical region providing fresh seed supply alternatives",
+      "name": "NORTHERN IRELAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Geographical region providing fresh seed supply alternatives",
+      "name": "NORTH WALES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Pathogen considered to be the cause of loss of reproductive power in potatoes",
+      "name": "VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Isolated island community whose experience proves the value of organic manuring for maintaining soil fertility",
+      "name": "TRISTAN DA CUNHA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Secretary of the Tristan da Cunha Fund who wrote regarding agricultural practices on the island",
+      "name": "MAJOR IRVING B. GANE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3353"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Applications of compost resulted in good yields of tobacco and the disappearance of eelworm",
+      "source": "COMPOST",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Applications of compost resulted in good yields of vegetables despite eelworm infestation",
+      "source": "COMPOST",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Compost application cleared up an extremely severe infestation at the Witchweed Demonstration Farm",
+      "source": "COMPOST",
+      "target": "WITCHWEED DEMONSTRATION FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Compost was observed to control witchweed effectively",
+      "source": "COMPOST",
+      "target": "WITCHWEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Mr. Timson reported on the beneficial effects of compost in controlling witchweed",
+      "source": "MR. TIMSON",
+      "target": "WITCHWEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Potatoes in South Lincolnshire suffer from loss of reproductive power and virus issues",
+      "source": "SOUTH LINCOLNSHIRE",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Virus is considered the cause of reproductive trouble in potatoes",
+      "source": "VIRUS",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Scotland supplies fresh potato seed to Lincolnshire",
+      "source": "SCOTLAND",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    },
+    {
+      "description": "Major Irving B. Gane wrote a letter discussing agricultural conditions and seed use",
+      "source": "MAJOR IRVING B. GANE",
+      "target": "TRISTAN DA CUNHA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3353"
+    }
+  ]
+}

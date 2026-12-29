@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "description": "Essential agricultural medium evaluated for farming purposes",
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Natural resource evaluated and managed for agriculture",
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Nitrogen-fixing bacteria associated with plant roots",
+      "name": "RHIZOBIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Cereal crop cultivated in agricultural practices",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Livestock raised on farms",
+      "name": "SHEEP",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Living organisms residing in the soil",
+      "name": "SOIL ORGANISMS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "The fertility level of soil maintained as an agricultural goal",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Renewable energy source utilized in farming",
+      "name": "SOLAR ENERGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Agricultural practice involving alternating strips of crops",
+      "name": "STRIP-CROPPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Farming approach based on specific ecological and economic principles",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Machinery utilized in agricultural operations",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Trees used strategically as windbreaks on farms",
+      "name": "WINDBREAKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Specific soil order relevant to agricultural land evaluation",
+      "name": "ULTISOLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Agricultural products that have been modified to provide higher value",
+      "name": "VALUE-ADDED PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Crop category grown in farming systems",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "The practice of raising worms for soil enhancement",
+      "name": "VERMICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1992"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Soil and water are fundamental natural resources evaluated together in farm planning",
+      "source": "SOIL",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Soil organisms interact directly with the soil matrix and plant roots",
+      "source": "SOIL ORGANISMS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Maintaining soil fertility is a core objective within sustainable agriculture",
+      "source": "SOIL FERTILITY",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Sheep require specific water management practices on the farm",
+      "source": "SHEEP",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1992"
+    },
+    {
+      "description": "Trees are implemented as windbreaks to protect agricultural land and crops",
+      "source": "WINDBREAKS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1992"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "Asian vegetables such as leafy and head types, often bunched and packed into standard containers",
+      "name": "ORIENTAL VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Decorative gourds sold by weight, packed in bulk bins or crates, with no USDA grade standards",
+      "name": "ORNAMENTAL GOURDS",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "United States Department of Agriculture, mentioned regarding grade standards for produce",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Green and snow peas packed in standard size containers and sold by standard weight",
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Peppers including bell peppers and chili peppers, packed into standard containers with specific weights and sizes",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Bell peppers categorized by size into small, medium, large, and extra large with specific filled weights",
+      "name": "BELL PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Chili peppers with no official standards for size and count",
+      "name": "CHILI PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Potatoes packaged by size and by count per 50 pounds with designated diameter ranges",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Pumpkins including jack o'lantern, processing, eating, and miniature types shipped in bulk or various containers",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Radishes packed topped or bunched with tops, featuring specific size designations based on diameter",
+      "name": "RADISHES",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Rhubarb packed in cartons or lugs of 20 pounds, with U.S. grade standards guiding length and diameter",
+      "name": "RHUBARB",
+      "type": "CROP",
+      "source_chunk": "chunk_3174"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ornamental gourds have no USDA grade standards",
+      "source": "ORNAMENTAL GOURDS",
+      "target": "USDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Bell peppers are a specific type of peppers packed by size into standard containers",
+      "source": "BELL PEPPERS",
+      "target": "PEPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Chili peppers are a category of peppers lacking official standards for size and count",
+      "source": "CHILI PEPPERS",
+      "target": "PEPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3174"
+    },
+    {
+      "description": "Rhubarb is subject to U.S. grade standards that provide guidelines on length and diameter",
+      "source": "RHUBARB",
+      "target": "USDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3174"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "PHOSPHORIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "PK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "NPK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "name": "NITRATE OF LIME AND AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4724"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ZÜRN",
+      "target": "TABLE 9",
+      "weight": 1.0,
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "description": "Phosphoric acid, potash, and nitrogenous fertilisers influence the vigour of grass growth and total annual yield.",
+      "source": "FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "description": "Phosphoric acid and potash are combined in the PK fertiliser treatment.",
+      "source": "PHOSPHORIC ACID",
+      "target": "PK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "description": "Potash is a component of the PK fertiliser dressing.",
+      "source": "POTASH",
+      "target": "PK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "description": "Nitrate of lime and ammonia serves as the nitrogenous fertiliser applied in the treatments.",
+      "source": "NITRATE OF LIME AND AMMONIA",
+      "target": "NITROGENOUS FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "description": "The PK treatment increased the yield of grass by thirty three percent.",
+      "source": "PK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4724"
+    },
+    {
+      "description": "The NPK treatment brings about an increase in total yield and grass growth vigour.",
+      "source": "NPK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4724"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "PACKAGED BEES",
+      "type": "CROPALITY_LIVESTOCK_OR_INSECT_GROUP_OR_CONCEPT_DEPENDING_ON_SCHEMA_LET_S_USE_CONCEPT_OR_TECHNOLOGY_ACTUALLY_LIVESTOCK_ISN_T_THERE_SO_CONCEPT_OR_CROP_LET_S_USE_CONCEPT_OR_ORGANISM_LET_S_USE_CONCEPT_OR_JUST_CROP_SINCE_BEES_ARE_POLINATORS_OR_CONCEPT_OR_TECHNOLOGY_LET_S_USE_CONCEPT_FOR_GENERAL_BEEKEEPING_TERMS_OR_CROP_NO_CROP_MEANS_PLANTS_LET_S_USE_CONCEPT_OR_TECHNOLOGY_ACTUALLY_CONCEPT_IS_SAFE_WAIT_LET_S_USE_CONCEPT_FOR_PACKAGED_BEES_AND_NUCS_AND_HIVUES_LET_S_USE_CONCEPT_FOR_ALL_BEES_AND_EQUIPMENT_OR_ORGANIZATION_NO_LET_S_JUST_USE_CONCEPT_OR_ORGANISM_WAIT_THE_PROMPT_SUGGESTS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_LET_S_USE_CONCEPT_FOR_PACKAGED_BEES",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Honey bees managed in a colony housed in a hive, often purchased as a package or nucleus.",
+      "name": "PACKAGED BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Alternative to packaged bees, consisting of a small established colony.",
+      "name": "NUCS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Complete established honey bee colonies.",
+      "name": "COMPLETE HIVES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Chemicals or pathogens that can contaminate hives.",
+      "name": "CHEMICAL RESIDUES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Parasitic mites that affect honey bees and hide in hives.",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Pests that infest beehives.",
+      "name": "SMALL HIVE BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "The female leader of the bee colony, crucial for egg-laying and colony survival.",
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Tool used by beekeepers to pry open packages, remove feed cans, and manipulate hive parts.",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3539"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Packaged bees may carry mites and small hive beetles, though typically less infested than established hives.",
+      "source": "PACKAGED BEES",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "Packaged bees can contain or be exposed to chemical residues and pests like small hive beetles.",
+      "source": "PACKAGED BEES",
+      "target": "SMALL HIVE BEETLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3539"
+    },
+    {
+      "description": "A hive tool is used to manage and open packages of bees and manipulate hive equipment.",
+      "source": "HIVE TOOL",
+      "target": "PACKAGED BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3539"
+    }
+  ]
+}

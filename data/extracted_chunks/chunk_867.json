@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated bovine animals kept for milk or meat production",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "A forage legume commonly used in pastures",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "A species of perennial grass often grown in pastures",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "A mineral supplement used to stimulate appetite in livestock",
+      "name": "SALT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "Concentrated feed supplement given to cattle",
+      "name": "CATTLE-CAKES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "Feed supplement derived from cotton used as a high-protein food",
+      "name": "COTTON CAKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "Researcher who reported instances of cattle grazing behavior",
+      "name": "J. W. GREGOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "Academic institution where palatability trials were conducted",
+      "name": "UNIVERSITY OF KENTUCKY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "Stomach compartment in ruminants housing micro-flora for fiber digestion",
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_867"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "White clover and cocksfoot were grown together as pasture for cows",
+      "source": "WHITE CLOVER",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "Cotton cake served as a high-protein feed that stimulated cow appetites",
+      "source": "COTTON CAKE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "J. W. Gregor reported on the grazing instances and behavior of cattle",
+      "source": "J. W. GREGOR",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_867"
+    },
+    {
+      "description": "The University of Kentucky conducted palatability trials involving bullocks and plants",
+      "source": "UNIVERSITY OF KENTUCKY",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_867"
+    }
+  ]
+}

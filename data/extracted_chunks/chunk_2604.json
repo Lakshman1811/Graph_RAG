@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "ANIMAL', ",
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "name": "FIBRE",
+      "type": "CONCEPT', ",
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "name": "RUMINATION",
+      "type": "CONCEPT', ",
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP', ",
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "name": "STRAW",
+      "type": "CROP', ",
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "name": "CATTLE CAKES",
+      "type": "TECHNOLOGY', ",
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY', ",
+      "source_chunk": "chunk_2604"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "RUMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "source": "FIBRE",
+      "target": "RUMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "source": "STRAW",
+      "target": "RUMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2604"
+    },
+    {
+      "source": "ROTATIONAL GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2604"
+    }
+  ]
+}

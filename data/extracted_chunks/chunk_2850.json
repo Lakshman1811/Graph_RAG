@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "name": "QUEEN",
+      "type": "CROP/ANIMAL (BEE CASTE/ORGANISM COMPONENT) -> wait, let us use CONCEPT or ANIMAL, let us use ANIMAL or BIOLOGY, but requested says CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let us use CONCEPT for queen since it is a biological role in the colony, or organism part, let us keep it consistent as CONCEPT or ORGANISM. Let us use CONCEPT for swarm impulse, bee biology, nutrition, etc.",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "The central reproductive female in a honey bee colony, whose confinement is noted as an inappropriate swarm control step.",
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Reproductive structures built by bees that should not be blindly destroyed.",
+      "name": "QUEEN CELLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Boxes added to a beehive to provide additional space for honey storage.",
+      "name": "SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "The natural instinct of honey bees to leave the hive to establish a new colony.",
+      "name": "SWARM IMPULSE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Practices and management techniques implemented to prevent honey bee colonies from swarming.",
+      "name": "SWARM CONTROL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "A person who raises and cares for honey bees, who must learn about bee biology and swarm prevention.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "The scientific study and understanding of honey bees, essential for proper management.",
+      "name": "BEE BIOLOGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "The provision of essential food elements required for the survival and health of honey bees.",
+      "name": "NUTRITION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "The primary food source for adult honey bees, derived from nectar, providing carbohydrates and sugars.",
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "A key dietary component for honey bees gathered from flowers, providing proteins and fats.",
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "A vital nutrient supplement that helps bees derive all elements of a balanced diet along with honey and pollen.",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Nutrient-rich secretion from glands in worker bees' heads fed to honey bee brood during early larval life.",
+      "name": "ROYAL JELLY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "The immature stage of honey bees that requires specific nutrition such as royal jelly, honey, and pollen.",
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2850"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers use supers to relieve congestion in the hive.",
+      "source": "BEEKEEPER",
+      "target": "SUPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Beekeepers must understand bee biology to correctly perform swarm control and prevention.",
+      "source": "BEEKEEPER",
+      "target": "BEE BIOLOGY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Swarm control measures are designed to manage and prevent the swarm impulse in honey bee colonies.",
+      "source": "SWARM CONTROL",
+      "target": "SWARM IMPULSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Honey bees produce honey from nectar, which serves as a primary source of carbohydrates.",
+      "source": "HONEY",
+      "target": "NUTRITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Pollen provides protein and fats as part of honey bee nutrition.",
+      "source": "POLLEN",
+      "target": "NUTRITION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2850"
+    },
+    {
+      "description": "Royal jelly is secreted by worker bees and fed to the brood as its first food during the larval stage.",
+      "source": "ROYAL JELLY",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2850"
+    }
+  ]
+}

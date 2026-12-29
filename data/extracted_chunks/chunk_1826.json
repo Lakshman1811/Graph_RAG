@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "description": "Land classification requiring intensive erosion control if regularly cultivated and may be excessively wet in spring.",
+      "name": "CLASS II LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Land classification suitable for cultivation for limited periods or better used as pasture, typically with a slope of 10 to 15 percent.",
+      "name": "CLASS IV LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Land classification not generally suitable for cultivation, limited to plants coping with extremely wet, poorly aerated, rocky soils.",
+      "name": "CLASS V LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Land classification suitable for pastureland or woodland with limited conservation practices, featuring shallow soil or steep slopes.",
+      "name": "CLASS VI LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Land classification good for wildlife but with severe limits for pasture or woods.",
+      "name": "CLASS VII LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Land classification that is generally unsuitable for growing much of anything.",
+      "name": "CLASS VIII LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "A specific soil area in Wisconsin, Minnesota, Iowa, Illinois, and Missouri characterized by gentle to sharply rolling hills.",
+      "name": "CLINTON-BOONE-LINDLEY AREAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "A cereal grain crop mentioned as unsuitable for large-scale planting on certain soil types like Clinton-Boone-Lindley areas.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Agricultural livestock operation requiring about 3 to 10 acres per cow-calf pair depending on the region and soil quality.",
+      "name": "COW-CALF OPERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Intensive high-value crops that can produce a large volume of income on small acreages provided adequate water is available.",
+      "name": "VEGETABLES OR U-PICK BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "State government department that can be contacted to find soil map sources.",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "Educational extension office that assists in finding soil maps and agricultural research.",
+      "name": "UNIVERSITY EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1826"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Clinton-Boone-Lindley areas are considered a poor soil type for planting large acreages of corn.",
+      "source": "CLINTON-BOONE-LINDLEY AREAS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1826"
+    },
+    {
+      "description": "University extension offices and the Department of Agriculture can be contacted to find soil maps for area research.",
+      "source": "UNIVERSITY EXTENSION OFFICE",
+      "target": "DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1826"
+    }
+  ]
+}

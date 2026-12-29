@@ -1,0 +1,159 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised on pasture with low-cost farrowing huts in niche markets",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "A breed of cattle mentioned as part of diversified produce sales",
+      "name": "DEXTER CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Produce item mentioned as part of diversified selling",
+      "name": "ARTICHOKES",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Produce item mentioned as part of diversified selling",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Produce item mentioned as part of diversified selling",
+      "name": "APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Promotions director for Small Farm Today magazine who started farming emus",
+      "name": "CHUCK DECOURLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Location in Missouri associated with Chuck DeCourley",
+      "name": "COLUMBIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Magazine where Chuck DeCourley worked as promotions director",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Group of ratite birds including ostrich, emu, and rhea",
+      "name": "RATITE",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Specific ratite bird purchased and bred by Chuck DeCourley",
+      "name": "EMU",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "State where many farmers gave up after the breeder market collapsed",
+      "name": "TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "State where many farmers gave up after the breeder market collapsed",
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Processed product marketed from emus",
+      "name": "EMU MEAT STICKS",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Processed product marketed from emus",
+      "name": "EMU SAUSAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Product derived from emus including a pain rub",
+      "name": "EMU OIL PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4582"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chuck DeCourley worked as promotions director for Small Farm Today magazine",
+      "source": "CHUCK DECOURLEY",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Chuck DeCourley is from Columbia, Missouri",
+      "source": "CHUCK DECOURLEY",
+      "target": "COLUMBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Chuck DeCourley purchased and bred emus at low prices",
+      "source": "CHUCK DECOURLEY",
+      "target": "EMU",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Emu is a type of ratite",
+      "source": "EMU",
+      "target": "RATITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Farmers in Texas gave up when the ratite breeder market collapsed",
+      "source": "TEXAS",
+      "target": "RATITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Farmers in Oklahoma gave up when the ratite breeder market collapsed",
+      "source": "OKLAHOMA",
+      "target": "RATITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Chuck DeCourley marketed emu meat sticks from his emus",
+      "source": "EMU",
+      "target": "EMU MEAT STICKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Chuck DeCourley marketed emu sausage from his emus",
+      "source": "EMU",
+      "target": "EMU SAUSAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    },
+    {
+      "description": "Chuck DeCourley produced and marketed emu oil products from his emus",
+      "source": "EMU",
+      "target": "EMU OIL PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4582"
+    }
+  ]
+}

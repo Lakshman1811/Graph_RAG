@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "Location where various miticides are tested and hives are monitored",
+      "name": "FRANKENSTEIN YARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "Parasitic mite that attacks honeybees and is monitored by beekeepers",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "A beekeeper managing numerous hives and dealing with swarming events",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "Plant used by a swarm of bees to rest and reconnoiter",
+      "name": "CORNSTALK",
+      "type": "CROP",
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "Historical figure and beekeeper quoted regarding the unpredictable nature of swarming",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "Insect that produces honey and forms colonies that periodically swarm",
+      "name": "HONEYBEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2474"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller visits the Frankenstein yard to inspect his hives and bees",
+      "source": "MILLER",
+      "target": "FRANKENSTEIN YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "Miller monitors the incursions of the varroa mite at his apiary and hives",
+      "source": "MILLER",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "A departing swarm of honeybees comes to rest on a cornstalk to reconnoiter",
+      "source": "HONEYBEE",
+      "target": "CORNSTALK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2474"
+    },
+    {
+      "description": "Langstroth wrote extensively about the difficulty of predicting the swarming behavior of honeybees",
+      "source": "LANGSTROTH",
+      "target": "HONEYBEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2474"
+    }
+  ]
+}

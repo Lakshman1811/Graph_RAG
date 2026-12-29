@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Multinational retail corporation selling organic food and driving market efficiencies",
+      "name": "WALMART",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Fast-casual restaurant chain purchasing food from Polyface Farm",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Sustainable family farm known for its core values and local food production",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Farmer and owner of Polyface Farm",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Author who discussed farming practices and issues with Salatin",
+      "name": "POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Fossil fuel whose price fluctuations impact the cost of nonlocal food transportation",
+      "name": "OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Food produced and sold locally, often compared to industrial food in pricing and sustainability",
+      "name": "LOCAL FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4169"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Walmart sells organics and exerts economic pressures on the organic industry and US organic farmers",
+      "source": "WALMART",
+      "target": "WALMART ORGANICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Chipotle is a customer of Polyface Farm, purchasing food with integrity",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Joel Salatin owns and operates Polyface Farm and discusses its pricing, regulations, and scaling",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Pollan met with Joel Salatin to discuss farming practices and environmental impacts",
+      "source": "POLLAN",
+      "target": "JOEL SALATIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4169"
+    },
+    {
+      "description": "Soaring oil prices drive up transportation costs for nonlocal food, making local food relatively less expensive",
+      "source": "OIL",
+      "target": "LOCAL FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4169"
+    }
+  ]
+}

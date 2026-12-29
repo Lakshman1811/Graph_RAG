@@ -1,0 +1,106 @@
+{
+  "entities": [
+    {
+      "description": "A cover crop and forage plant mentioned in the text that failed to thrive during the season",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Honey-producing insects that suffered due to poor weather conditions, lack of forage, and missed medication",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "name": "KRAUSE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "A facility for processing honey whose completion coincided with a failed crop",
+      "name": "HONEY HOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "A disease affecting bees that requires timely medication",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Medicine administered to bees to prevent or treat nosema disease",
+      "name": "NOSEMA MEDICINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Agricultural product harvested from bees, which saw record low production nationwide",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Geographic region experiencing a poor honey crop due to a cool, wet summer",
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "U.S. state mentioned as experiencing unusually cold winter temperatures",
+      "name": "FLORIDA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2499"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller owns or manages bees, referred to in the text as his 'dancing ladies' and hives",
+      "source": "MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Miller experienced a poor clover and honey crop during the season",
+      "source": "MILLER",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Krause also experienced a failed or poor crop",
+      "source": "KRAUSE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Bees failed to pick up or receive their nosema medicine because they were not foraging in the cold and rainy weather",
+      "source": "BEES",
+      "target": "NOSEMA MEDICINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "Nosema medicine is used to treat or prevent nosema disease in bees",
+      "source": "NOSEMA MEDICINE",
+      "target": "NOSEMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2499"
+    },
+    {
+      "description": "The cool, wet summer in the Midwest resulted in a poor honey crop",
+      "source": "MIDWEST",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2499"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "The domestic bovine animal raised for milk or meat production",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "Geographical location in the United States mentioned in the text",
+      "name": "MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "One of the best graziers met in the United States by the author",
+      "name": "WEIKO HOLOPAINEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "An area planted with trees and equipped with a watering point where cows rest and ruminate",
+      "name": "REST PARK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "The practice of feeding livestock with freshly cut green forage",
+      "name": "GREEN FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "Economic inputs and factors influencing grazing time rationing",
+      "name": "ECONOMIC FACTORS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "The division of land into smaller fenced areas for rotational grazing",
+      "name": "DIVISION OF PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "A fenced subdivision of a pasture used in rotational grazing systems",
+      "name": "PADDOCK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2725"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Weiko Holopainen practiced time rationing for his cows on a farm in Massachusetts",
+      "source": "WEIKO HOLOPAINEN",
+      "target": "MASSACHUSETTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "Weiko Holopainen managed cows using a specific timetable and rest park system",
+      "source": "WEIKO HOLOPAINEN",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "Cows spend the greater part of their time in the rest park to rest and ruminate",
+      "source": "COW",
+      "target": "REST PARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2725"
+    },
+    {
+      "description": "Economic factors along with technical and climatic factors determine the extent of grazing time rationing",
+      "source": "ECONOMIC FACTORS",
+      "target": "CONCEPT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2725"
+    }
+  ]
+}

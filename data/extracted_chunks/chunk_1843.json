@@ -1,0 +1,149 @@
+{
+  "entities": [
+    {
+      "description": "Plants known for deep roots, used in rotation to provide drainage and bring up minerals",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "A small grain crop that can be substituted for wheat",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Deep-rooted legume plant used in crop rotation to improve drainage and maintain soil organic matter",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "A cultivated crop that uses nitrogen from the soil",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "An agricultural practice of planting different crops sequentially to avoid nutrient depletion, build organic matter, and manage pests",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Grasses and legumes used for pasture or hay",
+      "name": "GRASS CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Plants such as legumes that fix nitrogen in the soil and help maintain organic matter",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "An essential nutrient used by corn and fixed by soybeans and other legumes",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "A crop that maintains the organic matter supply and furnishes raw food for soil bacteria",
+      "name": "SOD CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "A cultivated crop that replaces nitrogen in the soil, often planted after corn",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "A small grain cereal crop",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1843"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Alfalfa is used in crop rotation alongside clover to provide better drainage and bring up minerals",
+      "source": "CROP ROTATION",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Barley is a small grain crop that can be utilized within crop rotation systems",
+      "source": "CROP ROTATION",
+      "target": "BARLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Clover is alternated in crop rotations to improve soil drainage and organic matter",
+      "source": "CROP ROTATION",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Corn is a cultivated crop typically integrated into crop rotation sequences",
+      "source": "CROP ROTATION",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Legumes are planted in crop rotations to fix nitrogen and build organic matter in the soil",
+      "source": "CROP ROTATION",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Sod crops are used in rotations to maintain organic matter supply and feed soil bacteria",
+      "source": "CROP ROTATION",
+      "target": "SOD CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Soybeans are rotated with corn to manage nitrogen levels and avoid soil depletion",
+      "source": "CROP ROTATION",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Wheat is a grain crop grown as part of agricultural crop rotation practices",
+      "source": "CROP ROTATION",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Corn consumes and depletes nitrogen from the soil during its growth",
+      "source": "CORN",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Soybeans are legumes that replace nitrogen in the soil after crops like corn",
+      "source": "SOYBEANS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    },
+    {
+      "description": "Legumes fix nitrogen into the soil as part of their biological function",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1843"
+    }
+  ]
+}

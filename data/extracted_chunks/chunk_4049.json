@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "City in the United States where farmers' markets and local food programs operate",
+      "name": "BOSTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4049"
+    },
+    {
+      "description": "Program that doubles peoples' purchases up to $10 per person at farmers' markets",
+      "name": "BOUNTY BUCKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4049"
+    },
+    {
+      "description": "Government assistance program providing food purchasing dollars",
+      "name": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4049"
+    },
+    {
+      "description": "Fresh agricultural goods purchased using SNAP and Bounty Bucks",
+      "name": "FRESH PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4049"
+    },
+    {
+      "description": "Organization running youth development and farming programs for teens",
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4049"
+    },
+    {
+      "description": "Communications director at the Food Project",
+      "name": "JEN JAMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4049"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bounty Bucks operates within Boston's farmers' markets to double SNAP purchases for fresh produce",
+      "source": "BOUNTY BUCKS",
+      "target": "BOSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_4049"
+    },
+    {
+      "description": "Bounty Bucks enables participants to spend Supplemental Nutrition Assistance Program dollars on fresh produce",
+      "source": "BOUNTY BUCKS",
+      "target": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4049"
+    },
+    {
+      "description": "Jen James serves as the communications director for the Food Project and comments on its demographic mixing",
+      "source": "JEN JAMES",
+      "target": "THE FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4049"
+    }
+  ]
+}

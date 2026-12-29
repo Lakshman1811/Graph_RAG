@@ -1,0 +1,105 @@
+{
+  "entities": [
+    {
+      "description": "Expert quoted regarding the use of wood and natural materials in displays",
+      "name": "MANNETTA",
+      "type": "PERSON",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Natural material recommended for displays instead of plastics",
+      "name": "WOOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Synthetic material advised to be used sparingly in displays",
+      "name": "PLASTICS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Display medium used for produce",
+      "name": "BASKETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Container that can be wrapped in burlap sacks",
+      "name": "CARDBOARD BOXES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Material used to wrap crates to make nests for produce",
+      "name": "SISAL ROPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Floral items placed on the corner of a stand to attract customers",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Crop grown by vegetable farmers for bold and gold display colors at market",
+      "name": "SUNFLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Vegetable whose bunches are displayed standing up",
+      "name": "ASPARAGUS",
+      "type": "CROP",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Produce item used as an example of a vine-ripened item that sells well through tasting",
+      "name": "HEIRLOOM TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Ripe fruit that attracts customers with its scent",
+      "name": "MELON",
+      "type": "CROP",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Authorities that may have rules pertaining to food sampling",
+      "name": "LOCAL HEALTH DEPARTMENTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Market authority to ask for sampling guidance",
+      "name": "MARKET MANAGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3127"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mannetta advises using wood instead of plastics for displays",
+      "source": "MANNETTA",
+      "target": "WOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Mannetta advises going easy on the use of plastics",
+      "source": "MANNETTA",
+      "target": "PLASTICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3127"
+    },
+    {
+      "description": "Vegetable farmers grow sunflowers to display at market",
+      "source": "SUNFLOWERS",
+      "target": "ASPARAGUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3127"
+    }
+  ]
+}

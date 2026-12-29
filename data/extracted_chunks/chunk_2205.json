@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Natural predator whose elimination leads to ecosystem imbalance",
+      "name": "WOLVES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Herbivore population that explodes when predators are removed",
+      "name": "DEER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Ecologist and author who recognized the importance of predators in wildlife ecosystems",
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Market sector dealing with housing loans and real estate financing",
+      "name": "REAL ESTATE MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Financial instruments based on pooled home mortgages",
+      "name": "MORTGAGE SECURITIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Concept describing the health and balance of functional systems",
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Researcher whose work on economic viability of farm communities informed sustainability thinking",
+      "name": "WALTER GOLDSCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Agricultural communities studied for economic viability and social sustainability",
+      "name": "FARM COMMUNITIES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2205"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Aldo Leopold recognized that eliminating wolves destroys the integrity of the wildlife ecosystem",
+      "source": "ALDO LEOPOLD",
+      "target": "WOLVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "The absence of wolves causes the deer population to explode and over-browse plant life",
+      "source": "WOLVES",
+      "target": "DEER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "The real estate market depends heavily on the availability of home mortgages",
+      "source": "REAL ESTATE MARKET",
+      "target": "MORTGAGE SECURITIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2205"
+    },
+    {
+      "description": "Walter Goldschmidt's work informed thinking on the economic viability and sustainability of farm communities",
+      "source": "WALTER GOLDSCHMIDT",
+      "target": "FARM COMMUNITIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2205"
+    }
+  ]
+}

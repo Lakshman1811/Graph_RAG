@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Traditional religious and cultural group known for farming methods avoiding modern industrial costs",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Draft animals used successfully as cost-competitive alternatives to modern machinery",
+      "name": "HORSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Agricultural vehicle used for various tasks like plowing, hauling, and pulling implements",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Category of tractor implements rated for 20 to 45 horsepower, best for small operations",
+      "name": "CATEGORY I",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Category of tractor implements rated for 50 to 100 horsepower",
+      "name": "CATEGORY II",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Tillage tool used with tractors for farming operations",
+      "name": "MOLDBOARD PLOWS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Planting implement attached to tractors or used independently",
+      "name": "CORN PLANTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Vegetable farmer and contributor to Small Farm Today magazine who praises hand tools",
+      "name": "STEVE SALT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Agricultural magazine featuring contributions from Steve Salt",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Alternative farming equipment offering low cost, durability, and minimal environmental impact",
+      "name": "HAND TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4433"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Amish prove that horses can be cost-competitive with modern machinery",
+      "source": "AMISH",
+      "target": "HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Tractors are utilized with various attached implements",
+      "source": "TRACTOR",
+      "target": "MOLDBOARD PLOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Tractors are utilized with corn planters as planting implements",
+      "source": "TRACTOR",
+      "target": "CORN PLANTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Steve Salt is a frequent contributor to Small Farm Today magazine",
+      "source": "STEVE SALT",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Steve Salt praises hand tools for their low cost and durability",
+      "source": "STEVE SALT",
+      "target": "HAND TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4433"
+    },
+    {
+      "description": "Tractor implements are categorized, including Category I for smaller operations",
+      "source": "TRACTOR",
+      "target": "CATEGORY I",
+      "weight": 1.0,
+      "source_chunk": "chunk_4433"
+    }
+  ]
+}

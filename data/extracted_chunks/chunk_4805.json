@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Proteins derived from milk, used in the experiment as a source of nitrogen",
+      "name": "CASEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "A modified form of casein produced by heating in an alkaline solution and drying",
+      "name": "HARDENED CASEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Ammonia produced during the de-amination of casein nitrogen in the rumen",
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Animals with a single-compartment stomach, such as rats and dogs",
+      "name": "MONOGASTRIC ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Animals with a complex stomach system including a rumen, such as sheep and ewes",
+      "name": "RUMINANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Research institution mentioned in the text where experiments on protein digestion were conducted",
+      "name": "ROWETT INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Carbohydrates such as cereal meal or starch that stimulate the multiplication of rumen micro-organisms",
+      "name": "EASILY ASSIMILABLE CARBOHYDRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Micro-organisms residing in the rumen that assimilate amino acids and help break down nitrogenous substances",
+      "name": "RUMEN MICRO-ORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4805"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hardened casein was used to supplement the rations of ewes to study nitrogen balance and retention",
+      "source": "HARDENED CASEIN",
+      "target": "RUMINANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Hardening treatment reduced the biological value of casein as a food for monogastric animals",
+      "source": "HARDENED CASEIN",
+      "target": "MONOGASTRIC ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "The presence of easily assimilable carbohydrates reduced the quantity of ammonia produced in the rumen",
+      "source": "EASILY ASSIMILABLE CARBOHYDRATES",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Substances rich in energy stimulate the multiplication of rumen micro-organisms",
+      "source": "EASILY ASSIMILABLE CARBOHYDRATES",
+      "target": "RUMEN MICRO-ORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4805"
+    },
+    {
+      "description": "Workers at the Rowett Institute conducted experiments regarding protein digestion and ammonia reduction in the rumen",
+      "source": "ROWETT INSTITUTE",
+      "target": "RUMEN MICRO-ORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4805"
+    }
+  ]
+}

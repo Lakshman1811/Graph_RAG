@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "TERRAMYCIN",
+      "type": "CHEMICALIZED ANTIBIOTIC AND MEDICATION USED IN BEEKEEPING FOR AMERICAN FOULBROOD TREATMENT",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "VARROA MITES",
+      "type": "PEST",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "COUMAPHOS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "LEHR, NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "WILBUR HAUFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "RYAN ELISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "DEFORMED WING VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "name": "LORENZO LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2366"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TERRAMYCIN",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "source": "MILLER",
+      "target": "COUMAPHOS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "source": "COUMAPHOS",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "source": "VARROA MITES",
+      "target": "DEFORMED WING VIRUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "source": "MILLER",
+      "target": "LEHR, NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "source": "WILBUR HAUFF",
+      "target": "LEHR, NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2366"
+    },
+    {
+      "source": "RYAN ELISON",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2366"
+    }
+  ]
+}

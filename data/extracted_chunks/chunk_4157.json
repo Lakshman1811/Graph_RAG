@@ -1,0 +1,174 @@
+{
+  "entities": [
+    {
+      "description": "Joel Salatin, a pioneer of sustainable farming and innovator of agricultural systems",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "A portable commercial henhouse designed by Salatin",
+      "name": "EGGMOBILE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Portable commercial henhouse that improves upon the Eggmobile",
+      "name": "FEATHERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "An advanced portable commercial henhouse following the Feathernet",
+      "name": "MILLENNIUM FEATHERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "A publication featuring agricultural and livestock articles",
+      "name": "STOCKMAN GRASS FARMER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Livestock raised for egg and meat production on the farm",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Ruminants raised on the farm, preceding chickens in pasture rotation",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Animals previously experimented with by Salatin but removed because they competed with cows",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Journalist reporting on Salatin's farming experiments",
+      "name": "MARK NEUZIL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Birds experimented with to control flies on cows, but spent too much time in ponds",
+      "name": "DUCKS",
+      "type": "CROP",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Livestock used to turn compost through natural rooting and rotated through pasture",
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Salatin's farm practicing sustainable, integrated agriculture",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Feed option utilized by Polyface, which was partially displaced by acorn finishing",
+      "name": "GMO-FREE GRAIN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "A feeding and finishing system utilizing tree crops in a forested area for pigs",
+      "name": "ACORN FINISHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4157"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Salatin created and tinkered with the Eggmobile over the years",
+      "source": "SALATIN",
+      "target": "EGGMOBILE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "The Eggmobile was followed by the Feathernet as an improved portable henhouse model",
+      "source": "EGGMOBILE",
+      "target": "FEATHERNET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "The Feathernet was followed by the Millennium Feathernet",
+      "source": "FEATHERNET",
+      "target": "MILLENNIUM FEATHERNET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Salatin shared his views on labor and chores with the Stockman Grass Farmer",
+      "source": "SALATIN",
+      "target": "STOCKMAN GRASS FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Chickens are rotated through pasture, cleaning up after cows",
+      "source": "CHICKENS",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Mark Neuzil reports on Salatin's experiments with sheep",
+      "source": "MARK NEUZIL",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Sheep competed with cows and were removed from the farm",
+      "source": "SHEEP",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Salatin experimented with ducks to pick flies off cow noses",
+      "source": "DUCKS",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Pigs are used to turn the compost of Polyface farm",
+      "source": "PIGS",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Polyface used acorn finishing to displace 50 percent of the cost of GMO-free grain",
+      "source": "POLYFACE",
+      "target": "GMO-FREE GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Acorn finishing is utilized to feed and finish pigs at Polyface",
+      "source": "ACORN FINISHING",
+      "target": "PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    },
+    {
+      "description": "Acorn finishing transformed the economic model of Polyface",
+      "source": "ACORN FINISHING",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4157"
+    }
+  ]
+}

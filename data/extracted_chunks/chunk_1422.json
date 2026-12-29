@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "An organization that adopts a modular way of doing business and retains its creative edge.",
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Program director for Janus Youth's Village Gardens program.",
+      "name": "AMBER BAKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "A program under Janus Youth featuring a food farm for teens.",
+      "name": "VILLAGE GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "A food farm for teens operated by Janus Youth.",
+      "name": "VILLAGE GARDENS FOOD FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "An organization that has developed a strong partnership with Janus Youth.",
+      "name": "AMERICORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "An organization whose former volunteers are attracted to Janus Youth.",
+      "name": "PEACE CORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Cofounder of Jones Valley Urban Farm.",
+      "name": "EDWIN MARTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "An urban farm located in Birmingham, Alabama.",
+      "name": "JONES VALLEY URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "A city in Alabama where Jones Valley Urban Farm is located.",
+      "name": "BIRMINGHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "A city where Village Gardens sought to re-create its success.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1422"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Amber Baker serves as the program director for Janus Youth's Village Gardens program.",
+      "source": "AMBER BAKER",
+      "target": "VILLAGE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Amber Baker is program director for Village Gardens, which is a program under Janus Youth.",
+      "source": "AMBER BAKER",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Village Gardens operates a food farm for teens.",
+      "source": "VILLAGE GARDENS",
+      "target": "VILLAGE GARDENS FOOD FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Janus Youth has developed a strong partnership with AmeriCorps.",
+      "source": "JANUS YOUTH",
+      "target": "AMERICORPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Janus Youth has attracted former Peace Corps volunteers to its staff.",
+      "source": "JANUS YOUTH",
+      "target": "PEACE CORPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Edwin Marty is the cofounder of Jones Valley Urban Farm.",
+      "source": "EDWIN MARTY",
+      "target": "JONES VALLEY URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1422"
+    },
+    {
+      "description": "Jones Valley Urban Farm is located in Birmingham, Alabama.",
+      "source": "JONES VALLEY URBAN FARM",
+      "target": "BIRMINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1422"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure known for expressing agrarian ideals and political philosophy.",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "A modern kind of agrarian ideal that anchors hope and sustainability through material practice.",
+      "name": "LOCAL FOOD COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "Concept related to agriculture, environmental health, and the future fate of the earth.",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "Encompasses diverse laws and administrative procedures developed for the governance of agriculture.",
+      "name": "AGRICULTURAL POLICY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "Recurring law in the United States authorizing farm prices, conservation, and research programs.",
+      "name": "FARM BILL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "Author of the 2008 article 'Farmer in Chief' focusing on local food and better nutrition.",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "Former presidential candidate addressed in Michael Pollan's 2008 article.",
+      "name": "BARACK OBAMA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2144"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson expressed hope for a self-governing republic through agrarian ideals.",
+      "source": "THOMAS JEFFERSON",
+      "target": "LOCAL FOOD COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "Agricultural policy includes laws and administrative procedures that govern agriculture and affect sustainability.",
+      "source": "AGRICULTURAL POLICY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "The farm bill serves as the main instrument of farm policy in the United States.",
+      "source": "FARM BILL",
+      "target": "AGRICULTURAL POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2144"
+    },
+    {
+      "description": "Michael Pollan wrote an article calling on Barack Obama regarding agricultural policy and local food.",
+      "source": "MICHAEL POLLAN",
+      "target": "BARACK OBAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2144"
+    }
+  ]
+}

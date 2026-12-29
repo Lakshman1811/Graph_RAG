@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "ALBERT EINSTEIN",
+      "type": "PERSON\", \"description\": \"Historical figure mentioned as sharing a message comprehended with the help of bees",
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "name": "BENJAMIN FRANKLIN",
+      "type": "PERSON\", \"description\": \"Author of 'Poor Richard's Almanack' quoted regarding bees",
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP\", \"description\": \"The primary organism discussed, acting as a single cell within a superorganism colony",
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "name": "BEE COLONY",
+      "type": "CONCEPT\", \"description\": \"A single superorganism made up of thousands of individual bees\"",
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "name": "DRONES",
+      "type": "CROP\", \"description\": \"Male honey bees within a hive\"",
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "name": "QUEENS",
+      "type": "CROP\", \"description\": \"Fully developed female bees within a hive\"",
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "name": "WORKERS",
+      "type": "CROP\", \"description\": \"Less-developed female bees within a hive\"",
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL\", \"description\": \"Bee glue shaped by mandibles during hive-building activities\"",
+      "source_chunk": "chunk_3527"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE COLONY",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "source": "DRONES",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "source": "QUEENS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3527"
+    },
+    {
+      "source": "WORKERS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3527"
+    }
+  ]
+}

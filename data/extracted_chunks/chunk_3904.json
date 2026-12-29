@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Founders and operators of the Seattle Urban Farm Company who manage garden planning, installation, and maintenance services.",
+      "name": "MCCRATE AND HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_3904"
+    },
+    {
+      "description": "An urban farming enterprise providing garden planning, installation, maintenance, and chicken coop services in Seattle.",
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3904"
+    },
+    {
+      "description": "A geographical location where the urban farming company operates and where clients demand garden projects.",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3904"
+    },
+    {
+      "description": "A watering technology often included in garden installations to manage watering systems efficiently.",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3904"
+    },
+    {
+      "description": "Structures built to house backyard chickens, initially offered as a complementary off-season service by the company.",
+      "name": "BACKYARD CHICKEN COOPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3904"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "McCrate and Halm founded and operate the Seattle Urban Farm Company.",
+      "source": "MCCRATE AND HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3904"
+    },
+    {
+      "description": "The Seattle Urban Farm Company provides its services and operates primarily within Seattle.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3904"
+    },
+    {
+      "description": "The Seattle Urban Farm Company installs drip irrigation systems as part of its garden setup services.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "DRIP IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3904"
+    },
+    {
+      "description": "McCrate and Halm attempted to create complementary work by building backyard chicken coops to supplement their services.",
+      "source": "MCCRATE AND HALM",
+      "target": "BACKYARD CHICKEN COOPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3904"
+    }
+  ]
+}

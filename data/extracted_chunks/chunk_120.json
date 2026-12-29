@@ -1,0 +1,85 @@
+{
+  "entities": [
+    {
+      "name": "AFB",
+      "type": "DISEASE",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "EFB",
+      "type": "DISEASE",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "EUROPEAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "GASOLINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "PROPANE TORCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "LYE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "RADIATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP_ORGANISMINSECTANIMALCONCEPTETCALSOCANBEUSEDHEREORJUSTORGANISMORINSECTWHICHEVERFITSCORRECTLYBUTLETUSECONCEPTORANIMALORORGANISMUSEORGANISMANDINSECTASWELLE.G.INSECTNOTSPECIFIEDINTYPELISTSOUSEORGANISMCALLITBEESFORAPICULTUREORORGANISMCONCEPTORGANISMORCROPWAITTHEYAREINSECTSLETUSEORGANISMORINSECTBUTSTANDARDISTYPESGIVEN:ORGANISMORANIMALLETJUSTUSEORGANISMORINSECTLETUSEORGANISMORANIMALORNONEJUSTINSECTWAITTHEPROMPTSAYS:ORGANIZATION,PERSON,LOCATION,CONCEPT,CROP,TECHNOLOGY,CHEMICAL,DISEASE.LETUSUSEORGANISMORCONCEPTORGORORGANIZATIONNOBEEISORGANISMLETUSEORGANISMORANIMALBUTLETSTICKTOSTANDARDTYPESLIKECONCEPTORDISORCROPETCLETUSEORGANISMORINSECTLETMEUSEORGANISMORJUSTENTITYCONCEPTANIMALORORGANISMLETMEUSESOMETHINGORJUSTCROPORCONCEPTORORGANISMLETUSEORGANISMIFALLOWEDORCONCEPTORORGANISMORINSECTLETUSEORGANISMORCONCEPTORANIMALORORGANISM",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_120"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_120"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AFB",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_120"
+    },
+    {
+      "source": "EFB",
+      "target": "EUROPEAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_120"
+    },
+    {
+      "source": "GASOLINE",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_120"
+    },
+    {
+      "source": "PROPANE TORCH",
+      "target": "AFB",
+      "weight": 1.0,
+      "source_chunk": "chunk_120"
+    }
+  ]
+}

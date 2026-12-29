@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP dakota corn industry and usage in rotation models with soybeans and nitrogen management practices described in the text",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "CROP ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_197"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_197"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CORN",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    },
+    {
+      "source": "SOYBEANS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    },
+    {
+      "source": "CORN",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    },
+    {
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    },
+    {
+      "source": "CROP ROTATION",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    },
+    {
+      "source": "CLOVER",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    },
+    {
+      "source": "ALFALFA",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    },
+    {
+      "source": "WHEAT",
+      "target": "BARLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_197"
+    }
+  ]
+}

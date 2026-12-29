@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Co-founder of the farm who advocates for living off the grid and renewable energy.",
+      "name": "HABIB",
+      "type": "PERSON",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Co-founder of the farm.",
+      "name": "BARUC",
+      "type": "PERSON",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "An off-the-grid farm that operates on renewable energy and practices sustainable agriculture.",
+      "name": "SEEDS OF SOLIDARITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Clean energy source used to power the farm's systems.",
+      "name": "SOLAR POWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Mobile source of electricity used for irrigation pumps, power tools, and drying garlic.",
+      "name": "SOL PATROL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Crop grown on the farm and dried using a fan powered by the SOL Patrol van.",
+      "name": "GARLIC",
+      "type": "CROP",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Traditional non-renewable energy source contrasted with solar power.",
+      "name": "FOSSIL FUEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Agricultural practice of planting through previous crop residues without tilling the soil.",
+      "name": "NO-TILL METHODS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Alternative fuel used to run the family car and farm truck.",
+      "name": "BIODIESEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "System installed in the SOL Patrol van allowing it to run on waste grease.",
+      "name": "GREASECAR SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4144"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Habib and Baruc are the owners and operators of Seeds of Solidarity farm.",
+      "source": "HABIB",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Habib and Baruc operate Seeds of Solidarity farm.",
+      "source": "BARUC",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Seeds of Solidarity farm is powered by solar electric systems.",
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "SOLAR POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "The SOL Patrol van is a component of the farm's solar electric and battery systems.",
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "SOL PATROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "The SOL Patrol van provides power for the fan that dries garlic for the annual festival.",
+      "source": "SOL PATROL",
+      "target": "GARLIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "Seeds of Solidarity practices no-till methods to reduce reliance on fossil-fuel-powered machinery.",
+      "source": "NO-TILL METHODS",
+      "target": "FOSSIL FUEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "The farm truck and family car run primarily on biodiesel.",
+      "source": "BIODIESEL",
+      "target": "FOSSIL FUEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    },
+    {
+      "description": "The Greasecar system is utilized in the SOL Patrol van to run on alternative fuels.",
+      "source": "GREASECAR SYSTEM",
+      "target": "SOL PATROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4144"
+    }
+  ]
+}

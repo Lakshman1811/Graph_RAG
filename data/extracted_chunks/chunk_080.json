@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "The reproductive female bee in a colony responsible for laying eggs",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "Container holding the queen bee when introducing her to a new hive",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "Device used to provide sugar syrup or food to the honeybee colony",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "The structural wax built by honeybees inside the hive frames",
+      "name": "COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "Individual removable structures inside the hive where bees build comb and raise brood",
+      "name": "FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "The internal structure housing the honeybee colony",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "Tool used by beekeepers to separate frames and manage the hive",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "The central area of the hive where eggs and larvae are raised",
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_080"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The queen cage is initially located in the area where bees concentrate and draw comb",
+      "source": "QUEEN CAGE",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "Frames are manipulated and inspected to check for comb development and the queen's laying activity",
+      "source": "FRAME",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "The hive tool is used by the beekeeper to separate and slide the frames apart",
+      "source": "HIVE TOOL",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_080"
+    },
+    {
+      "description": "The queen starts laying eggs in the cells of the comb near where the queen cage was located",
+      "source": "QUEEN",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_080"
+    }
+  ]
+}

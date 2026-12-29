@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural product grown by farmers and traded in markets.",
+      "name": "GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "Infrastructure developments that enabled the transportation of goods beyond local villages.",
+      "name": "ROADS AND CANALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "A British labor historian who authored 'The Moral Economy of the English Crowd'.",
+      "name": "E. P. THOMPSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "Protests that occurred in many English villages due to the alienation of goods from local markets.",
+      "name": "FOOD RIOTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "The historical governing authority in England that intervened in grain pricing and markets.",
+      "name": "ENGLISH CROWN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "An economic system towards which the historical intervention in grain markets was a fundamental step.",
+      "name": "CAPITALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "The psychological and emotional attachment humans associate with specific locales or environments.",
+      "name": "SENSE OF PLACE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "An intellectual and academic figure mentioned in the context of rural studies and place identities.",
+      "name": "PAUL CLOKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2122"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Roads and canals enabled farmers to move grain beyond local markets in search of better prices.",
+      "source": "ROADS AND CANALS",
+      "target": "GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "E. P. Thompson wrote about the food riots and the moral economy surrounding the alienation of grain in English villages.",
+      "source": "E. P. THOMPSON",
+      "target": "FOOD RIOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "The English Crown intervened in the grain market struggles, marking a step toward capitalism.",
+      "source": "ENGLISH CROWN",
+      "target": "CAPITALISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2122"
+    },
+    {
+      "description": "Paul Cloke suggests that characterizations of rural areas in terms of place are social constructions.",
+      "source": "PAUL CLOKE",
+      "target": "SENSE OF PLACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2122"
+    }
+  ]
+}

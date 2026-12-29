@@ -1,0 +1,150 @@
+{
+  "chunk_id": "chunk_164",
+  "model": "gemini:gemini-3.5-flash",
+  "entities": [
+    {
+      "name": "UNIVERSITIES",
+      "type": "ORGANIZATION",
+      "description": "Higher education institutions whose federal program funding amounts are tied to the number of farmers residing in their state.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "FARMER",
+      "type": "CONCEPT",
+      "description": "An individual, partnership, or corporation that cultivates, operates, or manages a farm for gain or profit.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "FARM",
+      "type": "CONCEPT",
+      "description": "Land of any acreage used by a person or family to make a full or partial living through agricultural activities.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "SMALL FARM",
+      "type": "CONCEPT",
+      "description": "A farm that is small in physical size, regardless of its financial gross or net output.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "description": "Cultivated plant crops grown on farms or research plots to generate revenue.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "ANIMAL",
+      "description": "Farm animals raised in combination with crops on farms for income.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "HORSES",
+      "type": "ANIMAL",
+      "description": "Equine animals with special exception provisions under IRS tax rules regarding farm profitability.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "IRS",
+      "type": "ORGANIZATION",
+      "description": "The U.S. Internal Revenue Service, which enforces specific tax rules and definitions for farmers.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "FARMER'S TAX GUIDE 225",
+      "type": "PUBLICATION",
+      "description": "An IRS tax publication outlining income thresholds and filing requirements for farmers.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "PUBLICATION N-1000",
+      "type": "PUBLICATION",
+      "description": "An IRS document titled 'Farmers for Tax Purposes' explaining the detailed criteria for tax status as a farmer.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "BIGGEST LITTLE FARM IN AMERICA",
+      "type": "LOCATION",
+      "description": "A specific small farm referenced in the text that generates high gross earnings from a small plot of gourmet vegetables.",
+      "source_chunk": "chunk_164"
+    },
+    {
+      "name": "HOBBYIST",
+      "type": "PERSON",
+      "description": "An individual engaged in farming activities without meeting the primary profit criteria, treated differently from a farmer by the IRS for tax purposes.",
+      "source_chunk": "chunk_164"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "IRS",
+      "target": "FARMER",
+      "description": "The IRS defines criteria for individuals or businesses to qualify legally as a farmer for tax reductions.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "IRS",
+      "target": "FARMER'S TAX GUIDE 225",
+      "description": "The IRS publishes Farmer's Tax Guide 225 to explain short tax guidelines for farmers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "IRS",
+      "target": "PUBLICATION N-1000",
+      "description": "The IRS provides Publication N-1000 to give detailed explanations of tax status for farmers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "FARMER",
+      "target": "FARM",
+      "description": "Farmers manage, cultivate, or operate farms to generate a profit or living.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "FARM",
+      "target": "VEGETABLES",
+      "description": "Farms produce vegetables as a crop to generate income.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "FARM",
+      "target": "LIVESTOCK",
+      "description": "Farms raise livestock alongside crops to diversify revenue.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "IRS",
+      "target": "HORSES",
+      "description": "The IRS applies special exceptions for horse raising when evaluating profit history for hobby vs. business classification.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "UNIVERSITIES",
+      "target": "FARMER",
+      "description": "Universities receive federal funding based on the count of farmers in their respective state.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "BIGGEST LITTLE FARM IN AMERICA",
+      "target": "VEGETABLES",
+      "description": "The Biggest Little Farm in America grosses revenue primarily through the production of gourmet vegetables.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    },
+    {
+      "source": "IRS",
+      "target": "HOBBYIST",
+      "description": "The IRS distinguishes hobbyists from farmers, denying hobbyists the tax reductions granted to legitimate agricultural producers.",
+      "weight": 1.0,
+      "source_chunk": "chunk_164"
+    }
+  ]
+}

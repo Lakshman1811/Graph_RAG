@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "description": "Livestock whose manure is utilized for filling sinkholes rather than direct crop fertilization",
+      "name": "SHEEP",
+      "type": "CATTLE",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Organic waste used for filling sinkholes or in metal cans to smoke out pests",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Primary crop grown unusually deep to withstand intense desert winds and hard rain",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "A farmer practicing dry farming, utilizing deep planting and seed mixing techniques",
+      "name": "WILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Williams's daughter who invented a T-shaped instrument for planting",
+      "name": "WILLIAMS'S DAUGHTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "A specialized tool devised by Williams's daughter to sink into the ground for planting",
+      "name": "T-SHAPED INSTRUMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Traditional agricultural method of saving and mixing seeds from various years and dry farmers",
+      "name": "SEED SAVING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Location mentioned as a source of cheap corn seed that was not suited for the local climate",
+      "name": "SHIPROCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Location mentioned alongside Shiprock as a source of unsuitable corn seed",
+      "name": "SAN JUAN RIVER VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Vegetable that should not be planted near melons due to squash bugs stealing flavor",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Fruit whose flavor can be ruined if squash is planted too close",
+      "name": "MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Pest insects that move from squash to melons",
+      "name": "SQUASH BUGS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Agricultural pests that can be eradicated by burning horse or cow manure in metal cans",
+      "name": "GRASSHOPPERS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4115"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Williams uses sheep manure for filling sinkholes underground so it will not affect the crops",
+      "source": "WILLIAMS",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Williams plants corn unusually deep to prevent it from blowing over in the desert",
+      "source": "WILLIAMS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Williams's daughter devised a T-shaped instrument to help with planting",
+      "source": "WILLIAMS'S DAUGHTER",
+      "target": "T-SHAPED INSTRUMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Williams mixes seed from various years and sources to ensure continual renewal and adaptation",
+      "source": "WILLIAMS",
+      "target": "SEED SAVING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Shiprock was the source of cheap corn seed that failed to grow in Williams's climate",
+      "source": "SHIPROCK",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "San Juan River Valley provided corn seed that was not suited for Williams's region",
+      "source": "SAN JUAN RIVER VALLEY",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Squash bugs move from squash to melons and steal their flavor, leading to the advice never to plant them near each other",
+      "source": "SQUASH",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Squash bugs affect melons by stealing their flavor when planted near squash",
+      "source": "SQUASH BUGS",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    },
+    {
+      "description": "Horse or cow manure is burned in metal cans to eradicate grasshoppers",
+      "source": "MANURE",
+      "target": "GRASSHOPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4115"
+    }
+  ]
+}

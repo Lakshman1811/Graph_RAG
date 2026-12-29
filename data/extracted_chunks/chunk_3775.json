@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "description": "Chronic bee paralysis virus, also known as hairless black syndrome",
+      "name": "CHRONIC BEE PARALYSIS VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Cloudy wing virus affecting honey bees",
+      "name": "CLOUDY WING VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Deformed wing virus affecting honey bees",
+      "name": "DEFORMED WING VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Sacbrood virus affecting honey bees",
+      "name": "SACBROOD VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Black queen cell virus affecting honey bee colonies",
+      "name": "BLACK QUEEN CELL VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Parasitic mite known to spread certain honey bee viruses",
+      "name": "VARROA MITES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Management practices used to defend against viruses in honey bees",
+      "name": "CULTURAL CONTROLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Honey bees that possess natural resistance to diseases",
+      "name": "DISEASE-RESISTANT BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3775"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites are known to spread certain viruses while feeding on honey bees",
+      "source": "VARROA MITES",
+      "target": "CHRONIC BEE PARALYSIS VIRUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3775"
+    },
+    {
+      "description": "Cultural controls and disease-resistant bees serve as the best defenses against honey bee viruses",
+      "source": "CULTURAL CONTROLS",
+      "target": "CHRONIC BEE PARALYSIS VIRUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3775"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Historical inventor and company known for developing the first steel plows and agricultural equipment",
+      "name": "JOHN DEERE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Corn variety that became popular in the 1950s as agriculture modernized",
+      "name": "HYBRID CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Economic downturn in the 1980s that severely impacted farms and led to agricultural restructuring",
+      "name": "RURAL CRISIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "United States Department of Agriculture, involved in agricultural research and development",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Company that originally developed terminator genes along with the USDA",
+      "name": "DELTA LAND AND PINE COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Agricultural biotechnology and chemical company that acquired Delta Land and Pine",
+      "name": "MONSANTO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Genetically programmed trait to prevent seeds from germinating in the second year, forcing annual seed purchases",
+      "name": "TERMINATOR GENE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Major staple crop controlled heavily by consolidated seed and chemical companies",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Major grain crop mentioned in the context of seed and processing consolidation",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Legume crop subject to industry consolidation and control",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4463"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Deere developed the first steel plows used in farming",
+      "source": "JOHN DEERE",
+      "target": "STEEL PLOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "The USDA and Delta Land and Pine Company developed a terminator gene technology",
+      "source": "USDA",
+      "target": "TERMINATOR GENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Delta Land and Pine Company co-developed the terminator gene",
+      "source": "DELTA LAND AND PINE COMPANY",
+      "target": "TERMINATOR GENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Monsanto bought out Delta Land and Pine Company and managed its technologies",
+      "source": "MONSANTO",
+      "target": "DELTA LAND AND PINE COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Monsanto continued to develop varieties of terminator genes after the acquisition",
+      "source": "MONSANTO",
+      "target": "TERMINATOR GENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4463"
+    },
+    {
+      "description": "Terminator gene technology impacts major crops like corn by preventing seed saving",
+      "source": "TERMINATOR GENE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4463"
+    }
+  ]
+}

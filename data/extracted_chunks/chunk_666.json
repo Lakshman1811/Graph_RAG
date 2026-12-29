@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Appalachian Sustainable Agriculture Project, an organization that developed certification programs and regional branding for local food.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "Trademarked brand name and certification program created by ASAP for local farm products.",
+      "name": "APPALACHIAN GROWN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "City in North Carolina that serves as the center of ASAP's region and promotes itself as a food destination.",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "Individual who argues that food can be a profitable pathway for economic development by connecting local farms and small businesses.",
+      "name": "PETER MARKS",
+      "type": "PERSON",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "Concept promoted by Asheville combining tourism, local farms, independent restaurants, and microbreweries.",
+      "name": "FOODTOPIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "Southern state where Asheville and parts of the Appalachian region are located.",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "name": "TENNESSEE",
+      "type": "LOCATION\", \"description\": \"A neighboring state mentioned in the context of borders and local food definitions",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "name": "VIRGINIA",
+      "type": "LOCATION\", \"description\": \"A state crossed by the southern Appalachian mountains and part of the region defined in the context",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "name": "SOUTH CAROLINA",
+      "type": "LOCATION\", \"description\": \"A state included in the southern Appalachian mountain region relevant to the local food definition",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "name": "GEORGIA",
+      "type": "LOCATION\", \"description\": \"A state within the southern Appalachian mountain region context",
+      "source_chunk": "chunk_666"
+    },
+    {
+      "name": "LOCAL FOOD",
+      "type": "CONCEPT\", \"description\": \"Food produced within a specific geographic radius, commonly defined as within 100 miles in this context",
+      "source_chunk": "chunk_666"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP developed the Appalachian Grown certification program and brand name to foster recognition and build trust.",
+      "source": "ASAP",
+      "target": "APPALACHIAN GROWN",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "ASAP operates and centers its local agricultural region around Asheville.",
+      "source": "ASAP",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "Peter Marks argues for economic development strategies connecting local farms and small businesses, exemplified by Asheville.",
+      "source": "PETER MARKS",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "Asheville promotes itself as the World's First Foodtopian Society, featuring various food-oriented adventures and events.",
+      "source": "ASHEVILLE",
+      "target": "FOODTOPIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    },
+    {
+      "description": "Asheville is located within the state of North Carolina.",
+      "source": "ASHEVILLE",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    },
+    {
+      "source": "ASAP",
+      "target": "LOCAL FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    },
+    {
+      "source": "ASHEVILLE",
+      "target": "TENNESSEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    },
+    {
+      "source": "ASHEVILLE",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_666"
+    }
+  ]
+}

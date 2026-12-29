@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "The author and farmer who migrated to and attempted to farm the estate in Wiltshire",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3479"
+    },
+    {
+      "description": "An estate of 750 acres on the high chalk country of Salisbury Plain, characterized by poor quality and difficult conditions",
+      "name": "CHANTRY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3479"
+    },
+    {
+      "description": "A region of high land in Wiltshire where the estate is situated",
+      "name": "SALISBURY PLAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3479"
+    },
+    {
+      "description": "An agricultural expert and visionary who dreamed of seeing the ancient chalk highlands farmed again",
+      "name": "SIR ALBERT HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3479"
+    },
+    {
+      "description": "An ancient battle fought approximately four thousand years ago on the property",
+      "name": "BATTLE OF THE BLOODY FIELDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3479"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The farmer acquired and attempted to cultivate the difficult estate of Chantry",
+      "source": "FARMER",
+      "target": "CHANTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3479"
+    },
+    {
+      "description": "Sir Albert Howard expressed delight upon seeing the ancient chalk lands of Chantry under the plough and re-fertilized",
+      "source": "SIR ALBERT HOWARD",
+      "target": "CHANTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3479"
+    },
+    {
+      "description": "The estate of Chantry is located within the geographic context of Salisbury Plain",
+      "source": "CHANTRY",
+      "target": "SALISBURY PLAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3479"
+    },
+    {
+      "description": "The historical Battle of the Bloody Fields took place upon the property of Chantry",
+      "source": "BATTLE OF THE BLOODY FIELDS",
+      "target": "CHANTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3479"
+    }
+  ]
+}

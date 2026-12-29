@@ -1,0 +1,53 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPZONE",
+      "source_chunk": "chunk_4872"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4872"
+    },
+    {
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4872"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4872"
+    },
+    {
+      "name": "SCHUPPLI SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4872"
+    },
+    {
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4872"
+    },
+    {
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4872"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ROTATIONAL GRAZING",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4872"
+    },
+    {
+      "source": "ROTATIONAL GRAZING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4872"
+    }
+  ]
+}

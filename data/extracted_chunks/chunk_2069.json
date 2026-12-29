@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "PROPERTY RIGHTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "name": "SOCIAL EFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "name": "INDUSTRIALIZED AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2069"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROPERTY RIGHTS",
+      "target": "SOCIAL EFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "source": "INDUSTRIALIZED AGRICULTURE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "INDUSTRIALIZED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2069"
+    },
+    {
+      "source": "FERTILIZERS",
+      "target": "INDUSTRIALIZED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2069"
+    }
+  ]
+}

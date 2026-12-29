@@ -1,0 +1,84 @@
+{
+  "chunk_id": "chunk_3176",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "TOMATOES",
+      "type": "CROP",
+      "description": "A major crop discussed in various types such as cherry, plum, mature green, pink, and vine-ripe, with specific grading and packaging requirements.",
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "name": "CHERRY TOMATOES",
+      "type": "CROP",
+      "description": "A type of tomato sold in flats holding twelve 1-pint boxes or baskets, usually picked vine-ripe.",
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "name": "PLUM TOMATOES",
+      "type": "CROP",
+      "description": "A type of tomato packed in quart boxes or baskets, eight to a carton, picked vine-ripe.",
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "name": "MATURE GREEN TOMATOES",
+      "type": "CROP",
+      "description": "Tomatoes sold in bulk-packed cartons holding approximately 25 pounds and sorted by size.",
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "name": "PINK AND VINE-RIPE TOMATOES",
+      "type": "CROP",
+      "description": "Tomatoes packed by uniform size in two-layer lugs or tray packs to prevent bruising caused by bulk packing.",
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "name": "TURNIPS",
+      "type": "CROP",
+      "description": "A root vegetable packed bunched with tops, short-trimmed, or topped, with varying container and weight requirements.",
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "name": "WATERMELON",
+      "type": "CROP",
+      "description": "A fruit sold by weight, usually in bulk bins with prices quoted per hundredweight.",
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "name": "APPLES",
+      "type": "CROP",
+      "description": "Fruits packed by count and weight, often packaged in poly bags or standard bushel cartons using tray or cell packs.",
+      "source_chunk": "chunk_3176"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CHERRY TOMATOES",
+      "target": "TOMATOES",
+      "description": "Cherry tomatoes are a specific variety of tomatoes.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "source": "PLUM TOMATOES",
+      "target": "TOMATOES",
+      "description": "Plum tomatoes are a specific variety of tomatoes.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "source": "MATURE GREEN TOMATOES",
+      "target": "TOMATOES",
+      "description": "Mature green tomatoes represent a ripening and grading category of tomatoes.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3176"
+    },
+    {
+      "source": "PINK AND VINE-RIPE TOMATOES",
+      "target": "TOMATOES",
+      "description": "Pink and vine-ripe tomatoes are a specific classification of tomatoes requiring careful packaging.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3176"
+    }
+  ]
+}

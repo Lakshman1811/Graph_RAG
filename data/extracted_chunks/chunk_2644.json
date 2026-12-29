@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "GRAZING INTENSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "LIVESTOCK UNIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "ANIMAL UNIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "HERBAGE YIELD",
+      "type": "CROP",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "TABLE 41",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "BESATZLEISTUNG",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "JULY-AUGUST REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "MINIMUM REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2644"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TABLE 41",
+      "target": "BESATZLEISTUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "source": "TABLE 41",
+      "target": "STOCKING DENSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "source": "TABLE 41",
+      "target": "GRAZING INTENSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "source": "PERIOD OF STAY",
+      "target": "JULY-AUGUST REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2644"
+    },
+    {
+      "source": "PADDOCK",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2644"
+    }
+  ]
+}

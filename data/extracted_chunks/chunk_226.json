@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "name": "BLUEBERRIES",
+      "type": "CROP Niche or Fruit Crop referenced in planning goals context examples as a short term planting goal.",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "SHEILA",
+      "type": "PERSON",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "CROPS AND LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "ORGANIC MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "SOIL",
+      "type": "CROP/ENVIRONMENTAL CONCEPT or CONCEPT related to farming environment and health (using CONCEPT or similar if allowed, here CONCEPT fits well for general farm assets like net worth and quality of life, but SOIL is a natural resource/concept). Let's use CONCEPT or CROP/MATERIAL. Let's use CONCEPT for quality of life and net worth, and SOIL for soil. Let's list SOIL as CONCEPT or just skip if too granular, but it's prominent. Let's use CONCEPT for SOIL FERTILITY, wait SOIL FERTILITY is already there. Let's extract NET WORTH and QUALITY OF LIFE as CONCEPTS, and ORGANIC MARKET NICHE as CONCEPT. Let's stick to standard types: CONCEPT for abstract farm goals.",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "NET WORTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "QUALITY OF LIFE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_226"
+    },
+    {
+      "name": "ORGANIC MARKET NICHE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_226"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SHEILA",
+      "target": "BLUEBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_226"
+    },
+    {
+      "source": "CROPS AND LIVESTOCK",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_226"
+    },
+    {
+      "source": "HOGS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_226"
+    }
+  ]
+}

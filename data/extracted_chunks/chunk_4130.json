@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Traditional food product associated with native culture mentioned in the text",
+      "name": "MAPLE SYRUP",
+      "type": "CROP",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "Aquatic species reintroduced into reservation lakes and streams",
+      "name": "STURGEON",
+      "type": "CROP",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "Organization collaborating on sturgeon release and ecological restoration",
+      "name": "WELRP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "Author and activist discussing ecological and cultural restoration",
+      "name": "LADUKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "Geographical location where sturgeon are returning and cultural projects take place",
+      "name": "WHITE EARTH RESERVATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "Community farm in northwest Arizona focused on traditional local foods and agrarian activities",
+      "name": "NORTH LEUPP FAMILY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "Geographical location of the North Leupp Family Farm",
+      "name": "NORTHWEST ARIZONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "National program promoting better nutrition and hands-on food education for new generations",
+      "name": "FARM TO SCHOOL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "National organization establishing models for documenting heritage agriculture and foods",
+      "name": "RENEWING AMERICA'S FOOD TRADITIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4130"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "LaDuke describes how WELRP collaborated with fisheries biologists to release sturgeon",
+      "source": "LADUKE",
+      "target": "WELRP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "WELRP released sturgeon into the White Earth Reservation lakes and streams",
+      "source": "WELRP",
+      "target": "WHITE EARTH RESERVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "Sturgeon are returning to the White Earth Reservation",
+      "source": "STURGEON",
+      "target": "WHITE EARTH RESERVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4130"
+    },
+    {
+      "description": "North Leupp Family Farm is located in northwest Arizona",
+      "source": "NORTH LEUPP FAMILY FARM",
+      "target": "NORTHWEST ARIZONA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4130"
+    }
+  ]
+}

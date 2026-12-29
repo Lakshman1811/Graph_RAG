@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "The reproductive female honey bee in a colony, crucial for laying eggs and maintaining colony population",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "A man-made structure used to house honey bee colonies for management and honey production",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "A smaller colony created from a portion of bees and brood from a parent hive",
+      "name": "NUCS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "Immature honey bees in various stages of development, including eggs and larvae",
+      "name": "BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "The stored food resource made by bees from flower nectar, placed in combs",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "Protein-rich food source gathered by bees from flowers to feed developing larvae",
+      "name": "POLLEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "Young adult worker bees responsible for caring for the brood and queen",
+      "name": "NURSE BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3645"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The queen bee is introduced and housed within the hive to manage the colony",
+      "source": "QUEEN BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "Nucs are created using frames of brood, honey, and pollen taken from a parent hive",
+      "source": "NUCS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "Brood requires care from nurse bees within the colony environment",
+      "source": "BROOD",
+      "target": "NURSE BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "Honey and pollen are stored in combs within the hive alongside the brood",
+      "source": "HONEY",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3645"
+    },
+    {
+      "description": "Pollen is collected and stored within the hive to feed the brood",
+      "source": "POLLEN",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3645"
+    }
+  ]
+}

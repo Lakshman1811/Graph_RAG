@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "WORKER BEE",
+      "type": "CROPchts",
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "name": "EUROPEAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "name": "DRONE BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "name": "LANGSTROTH-STYLE HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "name": "TOP BAR HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3692"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "source": "DRONE BROOD",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3692"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3692"
+    }
+  ]
+}

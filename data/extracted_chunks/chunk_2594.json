@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated bovine animals kept for milk production",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "An agricultural practice where livestock graze continuously on the same pasture",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "An organized grazing system involving rotational paddocks or groups",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "Liquid food produced by mammary glands of cows, serving as the primary yield measure",
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "Additional feed provided to grazing livestock to meet nutritional requirements",
+      "name": "SUPPLEMENTARY FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "Tables containing nutritional values used to calculate animal rations",
+      "name": "FEED TABLES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2594"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Continuous grazing provides cows with a short period of abundant grass followed by a thin sward.",
+      "source": "CONTINUOUS GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "Rational grazing determines the bared sward and the restricted quantities of grass harvested by cows.",
+      "source": "RATIONAL GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "Cows on pasture produce milk yields that are influenced by grazing methods and supplementation.",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "Feed tables are used to compare harvested nutritive elements with the requirements of the cow relative to her milk yield.",
+      "source": "FEED TABLES",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2594"
+    },
+    {
+      "description": "Supplementary feeding is provided to grazing stock to regulate nutrition and affect milk production.",
+      "source": "SUPPLEMENTARY FEEDING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2594"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "name": "HACKENBERG",
+      "type": "PERSON\", \"description\": \"A beekeeper who contacted researchers regarding a crisis in his apiaries.",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "VANENGELSDORP",
+      "type": "PERSON\", \"description\": \"A senior extension associate and Ph.D. candidate at Penn State University who investigated the bee crisis.",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "VARROA MITES",
+      "type": "PARASITE\", \"description\": \"Parasites commonly blamed for bee health issues, though absent in Hackenberg's colonies.",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "PENN STATE UNIVERSITY",
+      "type": "ORGANIZATION\", \"description\": \"The academic institution where vanEngelsdorp and Cox-Foster worked.\"",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "DIANA COX-FOSTER",
+      "type": "PERSON\", \"description\": \"An entomologist at Penn State University specializing in bee viruses and pathogens.",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "DEFORMED WING VIRUS",
+      "type": "DISEASE\", \"description\": \"A viral infection found in some of the afflicted bees.\"",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "SAC-BROOD VIRUS",
+      "type": "DISEASE\", \"description\": \"A viral infection found in some of the afflicted bees.\"",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "BLACK QUEEN CELL VIRUS",
+      "type": "DISEASE\", \"description\": \"A viral infection found in some of the afflicted bees.\"",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "CHALKBROOD",
+      "type": "DISEASE\", \"description\": \"A fungal infection found in some of the afflicted bees.\"",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "NOSEMA",
+      "type": "DISEASE\", \"description\": \"An infection found in some of the afflicted bees.\"",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE\", \"description\": \"The apocalyptic yet vague name given by Penn State entomologists to the mysterious bee ailment.\"",
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "name": "USDA RESEARCH SERVICE",
+      "type": "ORGANIZATION\", \"description\": \"An agency providing scientists for the collaborative working group.\"",
+      "source_chunk": "chunk_2419"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HACKENBERG",
+      "target": "VANENGELSDORP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "source": "VANENGELSDORP",
+      "target": "PENN STATE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "source": "DIANA COX-FOSTER",
+      "target": "PENN STATE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "source": "HACKENBERG",
+      "target": "DIANA COX-FOSTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "source": "DIANA COX-FOSTER",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2419"
+    },
+    {
+      "source": "VANENGELSDORP",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2419"
+    }
+  ]
+}

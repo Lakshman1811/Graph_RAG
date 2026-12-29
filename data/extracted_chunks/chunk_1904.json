@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Direct marketer and author who provides marketing advice for farms",
+      "name": "KELLY KLOBER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1904"
+    },
+    {
+      "description": "Book authored by Kelly Klober focusing on raising pigs",
+      "name": "A GUIDE TO RAISING PIGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1904"
+    },
+    {
+      "description": "Marketing method using roadside boards to attract customers",
+      "name": "ROADISDE SIGNS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1904"
+    },
+    {
+      "description": "Paid promotional notices placed in print media",
+      "name": "CLASSIFIED AND DISPLAY ADVERTISEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1904"
+    },
+    {
+      "description": "Digital sales and marketing platform using internet pages",
+      "name": "WEB SITES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1904"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kelly Klober authored the publication A Guide to Raising Pigs",
+      "source": "KELLY KLOBER",
+      "target": "A GUIDE TO RAISING PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1904"
+    },
+    {
+      "description": "Kelly Klober recommends promotional strategies such as sending samples and maintaining mailing lists",
+      "source": "KELLY KLOBER",
+      "target": "ROADISDE SIGNS",
+      "weight": 0.8,
+      "source_chunk": "chunk_1904"
+    },
+    {
+      "description": "Kelly Klober provides marketing recommendations involving classified and display advertisements",
+      "source": "KELLY KLOBER",
+      "target": "CLASSIFIED AND DISPLAY ADVERTISEMENTS",
+      "weight": 0.8,
+      "source_chunk": "chunk_1904"
+    }
+  ]
+}

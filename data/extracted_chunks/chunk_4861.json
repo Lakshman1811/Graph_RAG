@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "Professor at the University of Leipzig who published Permanent Pastures in 1907 and laid the foundations for intensive pasture management.",
+      "name": "FALKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Book published by Falke in 1907 that laid foundations for intensive pasture management.",
+      "name": "PERMANENT PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Academic institution where Falke was a professor.",
+      "name": "UNIVERSITY OF LEIPZIG",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Individual influenced by Falke's lectures and book, and an instigator of rotational grazing methods.",
+      "name": "WARMBOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Workers at the Hohenheim Institute influenced by Falke.",
+      "name": "WORKERS AT THE HOHENHEIM INSTITUTE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Individual influenced by Falke and an instigator of rotational grazing methods.",
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Research institute associated with early pasture management workers.",
+      "name": "HOHENHEIM INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "German term for rotational grazing systems on pastures.",
+      "name": "UMTRIEBSWEIDE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Alternative term for Umtriebsweide or rotational grazing.",
+      "name": "ROTATION OF PASTURES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "System of pasture rotation developed with influences from Falke's work.",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Chemical element referenced for compensating seasonal fluctuations in grass growth, though omitted by Falke.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Reserve plots used to vary the number of paddocks when grass growth flags.",
+      "name": "RESERVEKOPPELN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4861"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Falke authored the book Permanent Pastures in 1907.",
+      "source": "FALKE",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Falke worked as a professor at the University of Leipzig.",
+      "source": "FALKE",
+      "target": "UNIVERSITY OF LEIPZIG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Falke's work and lectures heavily influenced Warmbold, the workers at the Hohenheim Institute, and Geith.",
+      "source": "FALKE",
+      "target": "WARMBOLD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Falke's principles inspired the development of Umtriebsweide.",
+      "source": "FALKE",
+      "target": "UMTRIEBSWEIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Warmbold, the workers at the Hohenheim Institute, and Geith are instigators of Umtriebsweide.",
+      "source": "WARMBOLD",
+      "target": "UMTRIEBSWEIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Workers at the Hohenheim Institute are linked to the Hohenheim Institute.",
+      "source": "WORKERS AT THE HOHENHEIM INSTITUTE",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "The Hohenheim System is related to the practice of rotation of pastures.",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "ROTATION OF PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    },
+    {
+      "description": "Reservekoppeln are used as reserve paddocks to manage grazing areas and grass growth.",
+      "source": "RESERVEKOPPELN",
+      "target": "UMTRIEBSWEIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4861"
+    }
+  ]
+}

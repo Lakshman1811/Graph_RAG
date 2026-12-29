@@ -1,0 +1,159 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated bovine animals raised on a farm for meat, milk, or breeding purposes",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Young bovine animals, particularly targeted for uniform sizing and selling purposes",
+      "name": "CALF",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Male cattle used for breeding cows",
+      "name": "BULL",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Herbivorous mammals such as cattle, sheep, and elk raised in groups",
+      "name": "HERD-TYPE ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Domesticated ruminant mammals kept in herds or flocks",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Large deer species sometimes raised in agricultural settings",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Agricultural equipment such as tractors or tillers used for field tasks",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "A self-propelled vehicle used in farming for pulling equipment",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Agricultural equipment used for tilling soil",
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Plant material used as food for livestock, often of higher quality for creep-feeding",
+      "name": "FORAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Plant life or agricultural produce grown on a farm",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Farm animals kept for use or profit",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "name": "SHEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "name": "GARDENS",
+      "type": "CROP",
+      "source_chunk": "chunk_187"
+    },
+    {
+      "name": "PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_187"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bulls must be kept with cows for a specific duration to ensure close calving",
+      "source": "BULL",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Close calving of cows leads to a more uniform-sized calf crop for selling purposes",
+      "source": "COWS",
+      "target": "CALF",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Calves can be creep-fed on higher-quality forage",
+      "source": "CALF",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Herd-type animals include species such as cattle, sheep, and elk",
+      "source": "HERD-TYPE ANIMALS",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Herd-type animals include species such as cattle, sheep, and elk",
+      "source": "HERD-TYPE ANIMALS",
+      "target": "ELK",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Machinery requirements include driving items such as tractors or tillers",
+      "source": "MACHINERY",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "description": "Machinery requirements include driving items such as tractors or tillers",
+      "source": "MACHINERY",
+      "target": "TILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "source": "LOW INPUTS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    },
+    {
+      "source": "SHEDS",
+      "target": "GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_187"
+    }
+  ]
+}

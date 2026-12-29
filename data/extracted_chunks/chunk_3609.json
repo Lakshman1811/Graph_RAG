@@ -1,0 +1,106 @@
+{
+  "entities": [
+    {
+      "name": "STARVATION",
+      "type": "DISEASE_OR_CONDITION",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Condition where the hive lacks honey reserves.",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "A failing queen or drone layer leading to scattered drone brood.",
+      "name": "OLD OR FAILED QUEEN/DRONE LAYER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Presence of mold or mildew covering combs or dead bees, indicating a weak or long-dead hive.",
+      "name": "MOLD OR MILDEW",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Robbing of honey stores by other bees, wasps, and hornets due to a weak hive.",
+      "name": "ROBBING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Disease or condition indicated by brown spotting on frames and hive fronts.",
+      "name": "NOSEMA DISEASE OR DYSENTERY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Parasitic mites affecting bees, causing K-wing orientation.",
+      "name": "TRACHEAL MITES (ACARAPIS WOODI)",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Pests that infest weak or dead hives, leaving webbing and damaged combs.",
+      "name": "GREATER OR LESSER WAX MOTHS (GALLERIA MELLONELLA, ACHROIA GRISELLA)",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Fungal disease causing hard larval remains within the brood comb.",
+      "name": "CHALKBROOD (ASCOSPHAERA APIS)",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Pest that infests weak hives, leaving slime and fermented honey.",
+      "name": "SMALL HIVE BEETLE (AETHINA TUMIDA)",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Cause of sudden hive collapse with dead bees having their tongues sticking out.",
+      "name": "PESTICIDE/CHEMICAL POISONING",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3609"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Starvation is identified as the probable cause when honey is absent and brood cells are scattered.",
+      "source": "STARVATION",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Mold or mildew growth indicates that the hive died a while ago or was too weak.",
+      "source": "MOLD OR MILDEW",
+      "target": "OLD OR FAILED QUEEN/DRONE LAYER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Tracheal mites cause specific symptoms such as disconnected wings resembling the letter K.",
+      "source": "TRACHEAL MITES (ACARAPIS WOODI)",
+      "target": "NOSEMA DISEASE OR DYSENTERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Wax moths move in once the hive becomes too weak or dies out.",
+      "source": "GREATER OR LESSER WAX MOTHS (GALLERIA MELLONELLA, ACHROIA GRISELLA)",
+      "target": "CHALKBROOD (ASCOSPHAERA APIS)",
+      "weight": 1.0,
+      "source_chunk": "chunk_3609"
+    },
+    {
+      "description": "Small hive beetle moves in once the hive dies out or becomes weak.",
+      "source": "SMALL HIVE BEETLE (AETHINA TUMIDA)",
+      "target": "PESTICIDE/CHEMICAL POISONING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3609"
+    }
+  ]
+}

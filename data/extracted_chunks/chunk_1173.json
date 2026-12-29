@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "An urban farm known for its flexibility and lean operation strategies",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Co-founder of Greensgrow Farm who advocates for lean investments and avoiding expensive equipment",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Crop grown hydroponically by Greensgrow before transitioning to raised beds",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Heavy machinery often unnecessarily purchased by new farmers",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Heavy equipment successfully avoided by Corboy for nine years until daily use justified it",
+      "name": "FORKLIFT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "An urban farm that operates without expensive equipment",
+      "name": "GREENSGROW FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Community Supported Agriculture distribution model used by farms",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Executive director of Jones Valley Urban Farm discussing challenges of scale",
+      "name": "EDWIN MARTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Urban farm in Knoxville, Tennessee, directed by Edwin Marty",
+      "name": "JONES VALLEY URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Location in Tennessee where Jones Valley Urban Farm is situated",
+      "name": "KNOXVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1173"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy co-founded and manages Greensgrow, implementing its lean operational strategy",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Greensgrow initially invested in equipment specifically for growing hydroponic lettuce",
+      "source": "GREENSGROW",
+      "target": "HYDROPONIC LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Corboy delayed purchasing a forklift for nine years to avoid unnecessary capital investment",
+      "source": "CORBOY",
+      "target": "FORKLIFT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Edwin Marty serves as the executive director of Jones Valley Urban Farm",
+      "source": "EDWIN MARTY",
+      "target": "JONES VALLEY URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1173"
+    },
+    {
+      "description": "Jones Valley Urban Farm is located in Knoxville, Tennessee",
+      "source": "JONES VALLEY URBAN FARM",
+      "target": "KNOXVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1173"
+    }
+  ]
+}

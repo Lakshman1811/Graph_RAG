@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "description": "An organization that helped create community gardens in public housing",
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "An organizer who worked with the community to create a community garden",
+      "name": "TERA WICK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "A community that worked to create a garden at St. Johns Woods",
+      "name": "ST. JOHNS WOODS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "A person involved with Food Works and community gardening initiatives",
+      "name": "DENNIS MORROW",
+      "type": "PERSON",
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "A program for teen youth focused on growing food and agricultural empowerment",
+      "name": "FOOD WORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "A state in the US mentioned as having high food insecurity at one time",
+      "name": "OREGON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "An early crop grown by teens in the Food Works program",
+      "name": "SALAD GREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1201"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tera Wick worked with Janus Youth to help the St. Johns Woods community create a garden",
+      "source": "TERA WICK",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "Janus Youth helped create a community garden at St. Johns Woods",
+      "source": "JANUS YOUTH",
+      "target": "ST. JOHNS WOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "Dennis Morrow discusses the Food Works program operated by Janus Youth",
+      "source": "DENNIS MORROW",
+      "target": "FOOD WORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "Food Works is a program created by Janus Youth",
+      "source": "JANUS YOUTH",
+      "target": "FOOD WORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "Food Works operates in the state of Oregon",
+      "source": "FOOD WORKS",
+      "target": "OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "Food Works teen managers started by growing salad greens",
+      "source": "FOOD WORKS",
+      "target": "SALAD GREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1201"
+    },
+    {
+      "description": "Tera Wick negotiated land use to help expand the Food Works garden project",
+      "source": "TERA WICK",
+      "target": "FOOD WORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1201"
+    }
+  ]
+}

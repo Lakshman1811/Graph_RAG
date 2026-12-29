@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Legume crop used for tethering beasts in mid-September in the Pays de Caux method",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "Grazing management method utilized in Normandy and Austria involving rotations and rest periods",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "Nutrient applied to pastures, adjusted based on grass growth and rotation variations",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "Geographical region known for its specific rest periods and centuries-old grazing method",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "Geographical region practicing rational grazing and specific rest periods",
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "Geographical region known for a centuries-old grazing method involving red clover",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2667"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing is practiced in Normandy with listed average rest periods",
+      "source": "RATIONAL GRAZING",
+      "target": "NORMANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "Rational grazing is practiced in Austria with listed average rest periods",
+      "source": "RATIONAL GRAZING",
+      "target": "AUSTRIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "The Pays de Caux method of rational grazing utilizes young red clover for tethering beasts in mid-September",
+      "source": "PAYS DE CAUX",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2667"
+    },
+    {
+      "description": "Nitrogen dressings can be reduced or must be increased based on grass growth variations observed during rational grazing rotations",
+      "source": "NITROGEN",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2667"
+    }
+  ]
+}

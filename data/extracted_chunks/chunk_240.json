@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Owner of the U-pick blueberry operation in Missouri who innovated with value-added products.",
+      "name": "EARNIE BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Wife of Earnie Bohner who collaborated on developing new blueberry-based products.",
+      "name": "MARTHA BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Location in Missouri where Earnie Bohner operates his U-pick blueberry farm.",
+      "name": "LAMPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Fruit crop grown and sold at high yields through U-pick sales and value-added processing.",
+      "name": "BLUEBERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Mushroom variety cultivated and used in sauces and dried product development.",
+      "name": "SHIITAKE MUSHROOM",
+      "type": "CROP",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Dried blueberries sold at a high price per pound to increase gross profit.",
+      "name": "BLAZON",
+      "type": "CROP",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Farm brand used for selling processed berry products like jams in small jars.",
+      "name": "PERSIMMON HILL BERRY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Livestock that experienced extremely low prices per pound in 1998, presenting niche market opportunities.",
+      "name": "HOG",
+      "type": "CROP",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "name": "BLUEBERRY BARBECUE SAUCE",
+      "type": "CROP DERIVATIVE",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "name": "SHIITAKE MUSHROOM SAUCE",
+      "type": "CROP DERIVATIVE",
+      "source_chunk": "chunk_240"
+    },
+    {
+      "name": "JAM",
+      "type": "CROP DERIVATIVE",
+      "source_chunk": "chunk_240"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Earnie Bohner owns and operates a U-pick blueberry operation located in Lampe, Missouri.",
+      "source": "EARNIE BOHNER",
+      "target": "LAMPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Earnie Bohner cultivates and sells blueberries at his operation.",
+      "source": "EARNIE BOHNER",
+      "target": "BLUEBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Earnie and Martha Bohner joined forces to develop new products like blueberry sauce and blazons.",
+      "source": "EARNIE BOHNER",
+      "target": "MARTHA BOHNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Blazons are processed and manufactured from dried blueberries.",
+      "source": "BLAZON",
+      "target": "BLUEBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    },
+    {
+      "description": "Persimmon Hill Berry Farm is the label used to market and sell berry products like jam.",
+      "source": "EARNIE BOHNER",
+      "target": "PERSIMMON HILL BERRY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    },
+    {
+      "source": "EARNIE BOHNER",
+      "target": "BLUEBERRY BARBECUE SAUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    },
+    {
+      "source": "EARNIE BOHNER",
+      "target": "SHIITAKE MUSHROOM SAUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    },
+    {
+      "source": "EARNIE BOHNER",
+      "target": "JAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_240"
+    }
+  ]
+}

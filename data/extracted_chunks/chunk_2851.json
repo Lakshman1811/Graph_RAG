@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/ORGANISMFAMILY",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "FAT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT/RESOURCE",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "VITAMIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "MINERAL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "ROYAL JELLY",
+      "type": "CHEMICAL/FOOD",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "HONEY",
+      "type": "FOOD",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CONCEPT/RESOURCE",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "GLUCOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "FRUCTOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "name": "SUCROSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2851"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "source": "POLLEN",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "source": "POLLEN",
+      "target": "FAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "source": "NECTAR",
+      "target": "SUCROSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2851"
+    },
+    {
+      "source": "NECTAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2851"
+    }
+  ]
+}

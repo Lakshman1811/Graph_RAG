@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Plant species utilized for livestock forage and pasture production",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "Domesticated bovine animals used for grazing and dairy or meat production",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "A grazing management method where animals have continuous access to pasture without rotational moves",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "An organized grazing method utilizing controlled rest and occupation periods to maximize productivity",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "The duration animals spend grazing a specific plot or section of pasture",
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "The duration pasture is left ungrazed to allow grass re-growth",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "The total annual yield of herbage or grass produced",
+      "name": "ANNUAL PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_791"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Continuous grazing impacts the growth and hidden rest periods of grass, resulting in lower productivity compared to rational grazing",
+      "source": "CONTINUOUS GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "Cattle engage in continuous or rotational grazing, affecting grass re-growth and pasture productivity",
+      "source": "CATTLE",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "The length of the rest period directly influences the annual production and re-growth rate of grass",
+      "source": "REST PERIOD",
+      "target": "ANNUAL PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_791"
+    },
+    {
+      "description": "Rational grazing utilizes optimized rest periods to achieve superior grass productivity compared to continuous grazing",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_791"
+    }
+  ]
+}

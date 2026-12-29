@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Exhibitions or state fairs where vendors sell products and interact with customers",
+      "name": "SHOWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1896"
+    },
+    {
+      "description": "Large-scale events such as food festivals and gourmet food fairs with high booth costs",
+      "name": "MAJOR LEAGUES OF SHOWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1896"
+    },
+    {
+      "description": "Products like jam produced in volume for commercial distribution",
+      "name": "JAM",
+      "type": "CROP",
+      "source_chunk": "chunk_1896"
+    },
+    {
+      "description": "Agricultural marketing and retail method where customers harvest their own produce directly from the farm",
+      "name": "U-PICK FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1896"
+    },
+    {
+      "description": "Local organizations providing agricultural information, research, and support to farmers",
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1896"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Major leagues of shows include high-cost food festivals and gourmet food fairs requiring significant cash reserves",
+      "source": "MAJOR LEAGUES OF SHOWS",
+      "target": "SHOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1896"
+    },
+    {
+      "description": "U-pick farms eliminate the traditional expense and time associated with harvesting crops",
+      "source": "U-PICK FARMS",
+      "target": "SHOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1896"
+    },
+    {
+      "description": "Extension offices provide information and guidance regarding the requirements and regulations for operating U-pick farms",
+      "source": "EXTENSION OFFICE",
+      "target": "U-PICK FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1896"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Bovine animals used for labor and fed with silage",
+      "name": "OXEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Preserved green forage stored in pits for animal feed",
+      "name": "SILAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Storage structure used to store silage efficiently",
+      "name": "PIT SILO",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Machine used in the preparation of silage by cutting fodder",
+      "name": "CHAFF CUTTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "A green fodder crop raised under irrigation from composted land",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Viral infectious disease affecting cattle, linked to malnutrition in the text",
+      "name": "FOOT-AND-MOUTH DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Agricultural research location in India where feeding experiments took place",
+      "name": "INDORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Feed component consisting of crushed cotton seed given to animals",
+      "name": "COTTON SEED",
+      "type": "CROP",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Agricultural research centre in Bihar and Orissa",
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Agricultural research centre on the Western Frontier",
+      "name": "QUETTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3360"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Pit silos are used to store silage efficiently for oxen rations",
+      "source": "PIT SILO",
+      "target": "SILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Oxen are fed with silage stored in pit silos",
+      "source": "OXEN",
+      "target": "SILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Chaff cutters are used to process and prepare food like silage for the oxen",
+      "source": "CHAFF CUTTER",
+      "target": "SILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Lucerne is fed as a supplement to oxen during hot months",
+      "source": "OXEN",
+      "target": "LUCERNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Malnutrition and poor feed at Indore led to mild cases of foot-and-mouth disease in oxen",
+      "source": "OXEN",
+      "target": "FOOT-AND-MOUTH DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3360"
+    },
+    {
+      "description": "Foot-and-mouth disease cases and experiments were observed and managed at Indore",
+      "source": "INDORE",
+      "target": "FOOT-AND-MOUTH DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3360"
+    }
+  ]
+}

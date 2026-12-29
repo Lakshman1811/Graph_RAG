@@ -1,0 +1,174 @@
+{
+  "entities": [
+    {
+      "description": "Geographical region mentioned in the context of sustainable agriculture and education",
+      "name": "WESTERN MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Guest speaker and author who highlighted the connection between food and oil at the 2009 Bioneers annual conference",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "President-elect at the time of Pollan's 2008 letter",
+      "name": "PRESIDENT-ELECT OBAMA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Agricultural inputs made from natural gas used in the industrial food system",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Agricultural inputs made from petroleum used in the industrial food system",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Fossil fuel required for the cultivation and transport of food in the industrial system",
+      "name": "OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Gases emitted by the industrial food system that contribute to climate change",
+      "name": "GREENHOUSE GASES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "A 30-acre farm in Orange, Massachusetts, that operates off the grid and promotes sustainable food cultivation",
+      "name": "SEEDS OF SOLIDARITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Small town in Massachusetts near the Quabbin Reservoir where Seeds of Solidarity is located",
+      "name": "ORANGE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Reservoir located near the town of Orange, Massachusetts",
+      "name": "QUABBIN RESERVOIR",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Co-owner and founder of Seeds of Solidarity",
+      "name": "DEBORAH HABIB",
+      "type": "PERSON",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Co-owner and founder of Seeds of Solidarity",
+      "name": "RICKY BARUC",
+      "type": "PERSON",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Nonprofit educational organization associated with Seeds of Solidarity",
+      "name": "SEEDS OF SOLIDARITY EDUCATION CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "A program inspiring activism and leadership among low-income teenagers through food cultivation",
+      "name": "SEEDS OF LEADERSHIP GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1330"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michael Pollan spoke at the 2009 Bioneers annual conference discussing the energy costs of food",
+      "source": "MICHAEL POLLAN",
+      "target": "OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Michael Pollan addressed a 2008 letter to President-elect Obama detailing the energy inefficiency of the industrial food system",
+      "source": "MICHAEL POLLAN",
+      "target": "PRESIDENT-ELECT OBAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Chemical fertilizers are made from natural gas within the industrial food system",
+      "source": "CHEMICAL FERTILIZERS",
+      "target": "INDUSTRIAL FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Pesticides are made from petroleum and used in modern agriculture",
+      "source": "PESTICIDES",
+      "target": "INDUSTRIAL FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Consuming from the industrial food system results in the consumption of oil and the emission of greenhouse gases",
+      "source": "INDUSTRIAL FOOD SYSTEM",
+      "target": "GREENHOUSE GASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Seeds of Solidarity is located in the small town of Orange, Massachusetts",
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "ORANGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Orange, Massachusetts is situated near the Quabbin Reservoir",
+      "source": "ORANGE",
+      "target": "QUABBIN RESERVOIR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Deborah Habib and Ricky Baruc own and operate Seeds of Solidarity",
+      "source": "DEBORAH HABIB",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Ricky Baruc and Deborah Habib own and operate Seeds of Solidarity",
+      "source": "RICKY BARUC",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Seeds of Solidarity Education Center is the nonprofit arm associated with Seeds of Solidarity",
+      "source": "SEEDS OF SOLIDARITY EDUCATION CENTER",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Seeds of Solidarity Education Center runs the Seeds of Leadership Garden program",
+      "source": "SEEDS OF SOLIDARITY EDUCATION CENTER",
+      "target": "SEEDS OF LEADERSHIP GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    },
+    {
+      "description": "Deborah Habib believes that living and farming off the grid is achievable for everyone",
+      "source": "DEBORAH HABIB",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1330"
+    }
+  ]
+}

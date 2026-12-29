@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "A beekeeper who is smart, funny, engaged, and cares deeply about his bees and industry.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2319"
+    },
+    {
+      "description": "John Miller's relative who took the car home that night.",
+      "name": "BILL MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2319"
+    },
+    {
+      "description": "A queen-rearer and almond farmer who commented on John Miller's sense of humor.",
+      "name": "BOB KOEHNEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2319"
+    },
+    {
+      "description": "A crop pollinated by bees, farmed by Bob Koehnen.",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_2319"
+    },
+    {
+      "description": "Industrious and fragile insects cared for by John Miller in hives.",
+      "name": "BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2319"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bob Koehnen is an almond farmer who interacts with and observes John Miller in the beekeeping business.",
+      "source": "BOB KOEHNEN",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2319"
+    },
+    {
+      "description": "Bob Koehnen farms almonds, which rely heavily on pollination and beekeeping contexts.",
+      "source": "BOB KOEHNEN",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2319"
+    },
+    {
+      "description": "John Miller manages and cares for bees in hives as part of his profession.",
+      "source": "JOHN MILLER",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2319"
+    }
+  ]
+}

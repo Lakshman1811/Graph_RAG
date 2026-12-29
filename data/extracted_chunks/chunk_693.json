@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON\", \"description\": \"Key individual leading the restaurant cooperative and advocating for local sourcing of meat",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "SHENANDOAH VALLEY",
+      "type": "LOCATION\", \"description\": \"Local region where cooperative farms are located and visited by restaurants\"y",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "AUSTRALIA",
+      "type": "LOCATION\", \"description\": \"Foreign country mentioned as a distant meat source\"y",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "ARGENTINA",
+      "type": "LOCATION\", \"description\": \"Foreign country mentioned as a distant meat source\"y",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "UK",
+      "type": "LOCATION\", \"description\": \"Foreign country mentioned as a distant meat source\"y",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "CATHERINE CASH",
+      "type": "PERSON\", \"description\": \"Staff member of the Virginia Department of Agriculture and Consumer Services who worked with Molovinsky\"y",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "type": "ORGANIZATION\", \"description\": \"Government agency involved in developing animal welfare rules and criteria\"y",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL\", \"description\": \"Substance restricted from being used on animals whose meat is labeled 'all natural' by the cooperative\"y",
+      "source_chunk": "chunk_693"
+    },
+    {
+      "name": "GRASS-FED MEAT",
+      "type": "CROP\", \"description\": \"Locally produced sustainable meat product stabilized in cost by the cooperative\"y",
+      "source_chunk": "chunk_693"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MOLOVINSKY",
+      "target": "CATHERINE CASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_693"
+    },
+    {
+      "source": "CATHERINE CASH",
+      "target": "VIRGINIA DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_693"
+    },
+    {
+      "source": "MOLOVINSKY",
+      "target": "SHENANDOAH VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_693"
+    },
+    {
+      "source": "MOLOVINSKY",
+      "target": "GRASS-FED MEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_693"
+    },
+    {
+      "source": "ANTIBIOTICS",
+      "target": "GRASS-FED MEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_693"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP_ANIMAL_LIVESTOCK_CATTLE_OR_SIMILAR_CATEGORY_BUT_LET_S_USE_ANIMAL_OR_LIVESTOCK_OR_CROP_PER_INSTRUCTION_SO_LIVESTOCK_OR_ANIMAL_WAIT_CATEGORY_CAN_BE_LIVESTOCK_LET_S_USE_CROP_OR_LIVESTOCK_OR_ANIMAL_LET_S_JUST_USE_ANIMAL_OR_LIVESTOCK_BUT_CROP_COULD_WORK_TOO_LET_S_USE_LIVESTOCK_WAIT_INSTRUCTION_SAYS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_LET_S_USE_CONCEPT_OR_ANIMAL_LET_S_USE_ANIMAL_AS_TYPE_WAIT_NO_LET_S_JUST_USE_CONCEPT_OR_LIVESTOCK_WELL_INSTRUCTION_LISTS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_SO_LET_S_USE_CONCEPT_FOR_GENERAL_ENTITIES_OR_LIVESTOCK_IS_FINE_TOO_LET_S_USE_LIVESTOCK_OR_CONCEPT_LET_S_USE_CONCEPT_OR_ANIMAL_LET_S_USE_ANIMAL",
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "The primary forage plant consumed by cows in pastures.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "Preserved green forage stored in a silo, made by compaction and fermentation.",
+      "name": "SILAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "Agricultural institution in the United States where research on cow grazing was conducted.",
+      "name": "UNIVERSITY OF CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "Researcher at Cornell University who conducted observational studies on cow grazing behavior between 1940 and 1943.",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "Land covered with grass and other plants suitable for grazing animals.",
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "The daily routine and behavioral operations performed by cows to harvest food.",
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_827"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows consume or harvest grass in pastures as part of their feeding behavior.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "Professor Johnstone-Wallace conducted research on cow grazing behavior at the University of Cornell.",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "UNIVERSITY OF CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "Cows graze on grass within the pasture environment.",
+      "source": "COW",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_827"
+    },
+    {
+      "description": "Grazing is the primary method by which cows harvest grass.",
+      "source": "GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_827"
+    }
+  ]
+}

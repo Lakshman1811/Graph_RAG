@@ -1,0 +1,132 @@
+{
+  "entities": [
+    {
+      "name": "GRANT",
+      "type": "PERSONNOWLEDGE",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "BLACKBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "VEGETABLE GARDEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "FRUIT TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "GOAT MILK",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "CHÈVRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "MOZZARELLA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "COOPERATIVE EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "name": "CLA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3915"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRANT",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GRANT",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GRANT",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GRANT",
+      "target": "BLACKBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "BLACKBERRIES",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GRANT",
+      "target": "GOAT MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GRANT",
+      "target": "CHÈVRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GRANT",
+      "target": "MOZZARELLA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GOATS",
+      "target": "GOAT MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GOAT MILK",
+      "target": "CLA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    },
+    {
+      "source": "GRANT",
+      "target": "COOPERATIVE EXTENSION OFFICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3915"
+    }
+  ]
+}

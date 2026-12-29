@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Plant species grown during off-seasons to protect soil and maintain soil temperature for worms",
+      "name": "COVER CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Soil-dwelling organisms whose populations benefit from cover crops and soil fertility management",
+      "name": "WORMS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Microscopic single-celled organisms numbering up to 2 tons per acre in healthy topsoil",
+      "name": "BACTERIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "A nutrient crucial for plant growth, often converted by bacteria into usable forms",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "A chemical element processed by soil bacteria into forms usable by plants",
+      "name": "SULFUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "A free-living soil microorganism that fixes nitrogen from soil and air",
+      "name": "AZOTOBACTER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "A nitrogen-fixing bacterium occurring naturally on leguminous plants",
+      "name": "RHIZOBIUM",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Plants such as peas, beans, and clover that host Rhizobium bacteria",
+      "name": "LEGUMINOUS PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "A type of bacterium that shares similarities with fungi, acting as a decomposer and humus former",
+      "name": "ACTINOMYCETE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Organisms including mold, yeasts, and mushrooms that decompose organic material",
+      "name": "FUNGI",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "A mycelium fungus that forms a mutually beneficial relationship with plant roots",
+      "name": "MYCORRHIZA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4341"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cover crops protect worms by preventing the ground temperature from dropping too quickly in the fall",
+      "source": "COVER CROP",
+      "target": "WORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Bacteria convert nitrogen and sulfur compounds into forms usable by plants",
+      "source": "BACTERIA",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Azotobacter is a microorganism that fixes nitrogen from the soil and air",
+      "source": "AZOTOBACTER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Rhizobium bacteria occur naturally on leguminous plants and fix nitrogen",
+      "source": "RHIZOBIUM",
+      "target": "LEGUMINOUS PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Rhizobium takes nitrogen from the air and converts it to a usable form",
+      "source": "RHIZOBIUM",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Actinomycetes act as decomposers of organic matter and facilitators in humus formation",
+      "source": "ACTINOMYCETE",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4341"
+    },
+    {
+      "description": "Mycorrhiza has a mutually beneficial relationship with plant roots, helping absorb nutrients and water",
+      "source": "MYCORRHIZA",
+      "target": "PLANT ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4341"
+    }
+  ]
+}

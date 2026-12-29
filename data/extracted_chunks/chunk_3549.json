@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "SMOKER",
+      "type": "TECHNOLOGY & EQUIPMENT",
+      "source_chunk": "chunk_3549"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP & LIVESTOCK",
+      "source_chunk": "chunk_3549"
+    },
+    {
+      "name": "GREEN GRASS",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_3549"
+    },
+    {
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3549"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3549"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SMOKER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3549"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3549"
+    },
+    {
+      "source": "GREEN GRASS",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3549"
+    }
+  ]
+}

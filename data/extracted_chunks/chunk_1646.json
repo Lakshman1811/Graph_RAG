@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Edible legume planted in agriculture",
+      "name": "PEA",
+      "type": "CROP",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Livestock raised in farming",
+      "name": "HOG",
+      "type": "CROP",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Fruit harvested for markets",
+      "name": "RASPBERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Concept representing romanticized rural life and agrarian values",
+      "name": "RURAL IDYLL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Author and proponent of agrarian ideals",
+      "name": "BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Author and commentator on agrarian topics",
+      "name": "HIGHTOWER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Traditional agricultural enterprise significant to American history",
+      "name": "FAMILY FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Philosopher and author who argues for the symbolic value of political communities",
+      "name": "MARK SAGOFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "The practice of cultivating land and raising livestock",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1646"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Berry and Hightower offer substantive versions of the rural idyll",
+      "source": "BERRY",
+      "target": "RURAL IDYLL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Hightower offers substantive versions of the rural idyll alongside Berry",
+      "source": "HIGHTOWER",
+      "target": "RURAL IDYLL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1646"
+    },
+    {
+      "description": "Mark Sagoff argues that symbols are capable of binding people into a true political community",
+      "source": "MARK SAGOFF",
+      "target": "RURAL IDYLL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1646"
+    }
+  ]
+}

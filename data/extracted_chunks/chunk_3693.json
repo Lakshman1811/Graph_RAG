@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Male honey bees raised within the hive, often sacrificed for temperature regulation or nutrition",
+      "name": "DRONE BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "Standard hive equipment featuring movable frames",
+      "name": "LANGSTROTH-STYLE HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "A type of hive where bees build comb without foundation",
+      "name": "TOP BAR HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "Female bees responsible for the production of comb, honey, and brood",
+      "name": "WORKER BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "The egg-laying female bee responsible for the colony's population and storing sperm",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "The process by which a new queen replaces an old one",
+      "name": "QUEEN SUPERSEDURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3693"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Langstroth-style hives typically house drone brood along the bottom or sides of the comb",
+      "source": "LANGSTROTH-STYLE HIVES",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "Top bar hives allow bees to build comb where drone brood is found between honey and pollen frames and the rest of the brood area",
+      "source": "TOP BAR HIVES",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "Drone brood is strategically placed to insulate worker brood from potential temperature fluctuations",
+      "source": "DRONE BROOD",
+      "target": "WORKER BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3693"
+    },
+    {
+      "description": "The queen stores sperm during mating flights to fertilize eggs, contrasting with unfertilized drone eggs",
+      "source": "QUEEN",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3693"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "description": "Federal organization setting guidelines and regulations for food processing and meat inspection",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "description": "Local agencies providing leads and enforcing health regulations for food processing",
+      "name": "LOCAL HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "description": "Educational institutions and offices offering information on food processing, adding value, and kitchen requirements",
+      "name": "UNIVERSITY EXTENSION OFFICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "description": "Livestock animals including chickens, pigs, beef, lamb, and goats that require specific processing and slaughtering rules",
+      "name": "MEAT ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "description": "Machinery and utensils used for preparing and preserving foods such as fruit presses, grinding mills, and sausage stuffers",
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "VALUE-ADDED FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "PORK CHOPS",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "PECANS",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "CANNED FRUITS AND VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "CURED MEATS",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "FISH",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "RABBITS",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "PORK",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "LAMB",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    },
+    {
+      "name": "CABRITO",
+      "type": "CROP",
+      "source_chunk": "chunk_244"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The USDA sets regulations and inspection requirements that food processing must comply with",
+      "source": "USDA",
+      "target": "DEPARTMENT OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_244"
+    },
+    {
+      "description": "University extension offices provide information on kitchen requirements and adding value to agricultural products",
+      "source": "UNIVERSITY EXTENSION OFFICES",
+      "target": "PROCESSING EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_244"
+    },
+    {
+      "description": "Meat animals like chickens, pigs, and cattle are subject to USDA and state processing regulations",
+      "source": "USDA",
+      "target": "MEAT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_244"
+    },
+    {
+      "source": "USDA",
+      "target": "VALUE-ADDED FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_244"
+    },
+    {
+      "source": "DEPARTMENT OF AGRICULTURE",
+      "target": "VALUE-ADDED FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_244"
+    },
+    {
+      "source": "LOCAL HEALTH DEPARTMENT",
+      "target": "VALUE-ADDED FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_244"
+    },
+    {
+      "source": "PROCESSING EQUIPMENT",
+      "target": "VALUE-ADDED FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_244"
+    }
+  ]
+}

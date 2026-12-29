@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "SELROSLT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "PROVIDENCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "RHODE ISLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "SCLT CITY FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "URBAN EDGE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "BIOINTENSIVE AGRICULTURAL PRACTICES",
+      "type": "TECHNOLOGYics and methods used to maximize yield on small plots of land, as modeled by the SCLT City Farm.",
+      "source_chunk": "chunk_421"
+    },
+    {
+      "name": "ORGANIC FARMING PRACTICES",
+      "type": "TECHNOLOGYethods used by farmers at the Urban Edge Farm to manage agricultural production without synthetic chemicals.",
+      "source_chunk": "chunk_421"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHNSON",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_421"
+    },
+    {
+      "source": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "target": "PROVIDENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_421"
+    },
+    {
+      "source": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "target": "SCLT CITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_421"
+    },
+    {
+      "source": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "target": "URBAN EDGE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_421"
+    },
+    {
+      "source": "SCLT CITY FARM",
+      "target": "BIOINTENSIVE AGRICULTURAL PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_421"
+    },
+    {
+      "source": "URBAN EDGE FARM",
+      "target": "ORGANIC FARMING PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_421"
+    }
+  ]
+}

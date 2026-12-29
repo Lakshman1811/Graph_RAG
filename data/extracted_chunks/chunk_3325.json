@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural crop identified as a mycorrhiza former, central to the text's discussion on soil fertility and yield",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Organic matter prepared from vegetable and animal wastes used to restore soil fertility",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Biological association between fungi and plant roots relevant to cotton nutrition and health",
+      "name": "MYCORRHIZA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "The foundational basis required for future agricultural research and crop health",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Agricultural problem prevented by maintaining a fertile soil that absorbs rainfall",
+      "name": "SOIL EROSION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Geographical location where cotton is grown and soil erosion is discussed",
+      "name": "NYASALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Region providing examples of cotton with luxuriantly developed mycorrhiza",
+      "name": "SUDAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Region in India known for black soils containing cotton with mycorrhiza",
+      "name": "GUJERAT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Country where the mycorrhizal relationship in cotton was recorded by Younis Sabet",
+      "name": "EGYPT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Researcher who confirmed the existence of mycorrhiza in cotton root samples",
+      "name": "DR. RAYNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Individual who collected cotton root samples for Dr. Rayner at Indore",
+      "name": "MR. Y. D. WAD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Researcher who mentioned the occurrence of mycorrhiza in cotton from the Sudan and Gujerat",
+      "name": "BUTLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Researcher who recorded the mycorrhizal relationship in cotton in Egypt",
+      "name": "YOUNIS SABET",
+      "type": "PERSON",
+      "source_chunk": "chunk_3325"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cotton is proven to be a mycorrhiza former, establishing a vital biological relationship",
+      "source": "COTTON",
+      "target": "MYCORRHIZA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Soil fertility is restored by means of humus prepared from vegetable and animal wastes",
+      "source": "HUMUS",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "A fertile soil prevents soil erosion in places like Nyasaland by absorbing rainfall",
+      "source": "SOIL FERTILITY",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Cotton is grown in Nyasaland where fertile soil helps prevent soil erosion",
+      "source": "COTTON",
+      "target": "NYASALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Butler noted the occurrence of mycorrhiza in cotton from the Sudan",
+      "source": "SUDAN",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Butler noted the occurrence of mycorrhiza in cotton from the black soils of Gujerat",
+      "source": "GUJERAT",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Younis Sabet recorded the mycorrhizal relationship in cotton in Egypt",
+      "source": "EGYPT",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Dr. Rayner confirmed the existence of mycorrhiza in cotton root samples collected by Mr. Y. D. Wad",
+      "source": "DR. RAYNER",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    },
+    {
+      "description": "Mr. Y. D. Wad collected cotton samples for Dr. Rayner",
+      "source": "MR. Y. D. WAD",
+      "target": "DR. RAYNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3325"
+    }
+  ]
+}

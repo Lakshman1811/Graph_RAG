@@ -1,0 +1,182 @@
+{
+  "entities": [
+    {
+      "description": "A cereal grain used as a cover crop, mulch, and for nutrient retention.",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "A legume cover crop that fixes nitrogen and is used in green manure and mulch.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "A major grain crop that is a heavy nitrogen feeder.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "A vegetable crop that follows corn in the rotation and benefits from nitrogen furnished by legumes.",
+      "name": "TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "A nutrient element essential for plant growth, often managed through cover crops and rotations.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "A technique using crop residues to suppress weeds, retain moisture, and prevent erosion.",
+      "name": "MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Vegetables categorized as big feeders of nitrogen in crop rotations.",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Vegetables categorized as big feeders of nitrogen in crop rotations.",
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Vegetables categorized as big feeders of nitrogen in crop rotations.",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Vegetables categorized as big feeders of nitrogen in crop rotations.",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Legume crops categorized as low users or fixers of nitrogen.",
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Legume crops categorized as low users or fixers of nitrogen.",
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Vegetables categorized as low users of nitrogen.",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Vegetables categorized as low users of nitrogen.",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Book reference providing information on vegetable growers.",
+      "name": "THE KNOTTS HANDBOOK FOR VEGETABLE GROWERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Author of The Knotts Handbook for Vegetable Growers.",
+      "name": "OSCAR LORENZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Author of The Knotts Handbook for Vegetable Growers.",
+      "name": "DONALD MAYNARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Author who developed a specific 2-year garden rotation.",
+      "name": "DICK RAYMOND",
+      "type": "PERSON",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Book authored by Dick Raymond.",
+      "name": "JOY OF GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "A grass crop used for soil protection and organic matter.",
+      "name": "RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4649"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The rye plant sops up and holds residual nitrogen left from the corn crop.",
+      "source": "RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Hairy vetch, being a legume, furnishes nitrogen useful for following crops like tomatoes.",
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Tomatoes are planted in the resulting mulch of mowed rye and vetch.",
+      "source": "TOMATO",
+      "target": "MULCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Peas and beans provide nitrogen for the following year's sweet corn.",
+      "source": "PEAS",
+      "target": "SWEET CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Beans provide nitrogen for the following year's sweet corn.",
+      "source": "BEANS",
+      "target": "SWEET CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Oscar Lorenz co-authored The Knotts Handbook for Vegetable Growers.",
+      "source": "OSCAR LORENZ",
+      "target": "THE KNOTTS HANDBOOK FOR VEGETABLE GROWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Donald Maynard co-authored The Knotts Handbook for Vegetable Growers.",
+      "source": "DONALD MAYNARD",
+      "target": "THE KNOTTS HANDBOOK FOR VEGETABLE GROWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    },
+    {
+      "description": "Dick Raymond authored Joy of Gardening.",
+      "source": "DICK RAYMOND",
+      "target": "JOY OF GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4649"
+    }
+  ]
+}

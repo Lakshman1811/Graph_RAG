@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "N. E. MILLER",
+      "type": "PERSON\", \"description\": \"A beekeeper who faced significant hardships, including droughts in North Dakota and financial struggles in his honey business",
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON\", \"description\": \"A beekeeper and descendent of N. E. Miller who continues to work with bees for a living",
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "name": "LORENZO LANGSTROTH",
+      "type": "PERSON\", \"description\": \"A historical figure and writer who documented the obsessive nature and duties of beekeepers\"",
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP\", \"description\": \"An introduced species that boosts the productivity of other introduced crops and is facing hard times due to parasites and environmental pressures\"",
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "name": "ALMONDS",
+      "type": "CROP\", \"description\": \"An introduced species whose productivity is boosted by honey bees\"",
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION\", \"description\": \"A location where back-to-back droughts severely impacted the honey business in 1988\"",
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "name": "SALT LAKE STINGERS",
+      "type": "ORGANIZATION\", \"description\": \"A baseball team whose cap is worn by John Miller as a sign of his apian affection\"",
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "name": "AGGRAVATION APIARIES",
+      "type": "ORGANIZATION\", \"description\": \"A humorous name suggested by Miller for his bee outfit reflecting the difficulties of beekeeping\"",
+      "source_chunk": "chunk_2348"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHN MILLER",
+      "target": "N. E. MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2348"
+    },
+    {
+      "source": "N. E. MILLER",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2348"
+    }
+  ]
+}

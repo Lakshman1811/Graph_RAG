@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Financial strategy to minimize risk and align with production cycles in farming",
+      "name": "AVOID DEBT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Management approach focused on minimizing expenses to improve soil, sustainability, and savings",
+      "name": "LOW INPUTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Farming principle emphasizing punctuality and matching labor with machinery requirements",
+      "name": "DO THINGS ON TIME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Strategic layout design to save time, energy, and improve movement of livestock and machinery",
+      "name": "MINIMIZE WORK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Practice of keeping careful financial and performance records including production costs",
+      "name": "KEEP GOOD RECORDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Domesticated livestock raised for meat, milk, or breeding",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Livestock raised for wool and meat",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Large wild or farmed ungulate raised in herds",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Agricultural machinery used for pulling and tilling",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Agricultural machinery used for soil cultivation",
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4333"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Low inputs contribute to making the farming operation more sustainable and improve the soil",
+      "source": "LOW INPUTS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Tractors and tillers are machinery requirements that must match labor when doing things on time",
+      "source": "DO THINGS ON TIME",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Tractors and tillers are tied to machinery efficiency and field sizing principles",
+      "source": "MINIMIZE WORK",
+      "target": "TILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4333"
+    },
+    {
+      "description": "Cattle, sheep, and elk are herd-type animals that benefit from being maintained as multiple animals",
+      "source": "CATTLE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4333"
+    }
+  ]
+}

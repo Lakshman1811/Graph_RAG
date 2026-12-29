@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP/FOODSTORE_PRODUCT",
+      "source_chunk": "chunk_097"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CROP/FOODSTORE_PRODUCT",
+      "source_chunk": "chunk_097"
+    },
+    {
+      "name": "BEES",
+      "type": "LIVESTOCK/INSECT",
+      "source_chunk": "chunk_097"
+    },
+    {
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL/FEED",
+      "source_chunk": "chunk_097"
+    },
+    {
+      "name": "SUGAR",
+      "type": "CHEMICAL/FEED",
+      "source_chunk": "chunk_097"
+    },
+    {
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_097"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY & EQUIPMENTँचा",
+      "source_chunk": "chunk_097"
+    },
+    {
+      "name": "FEEDING CANDY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_097"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_097"
+    },
+    {
+      "source": "BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_097"
+    },
+    {
+      "source": "SUGAR SYRUP",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_097"
+    },
+    {
+      "source": "SUGAR SYRUP",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_097"
+    },
+    {
+      "source": "BEES",
+      "target": "SUGAR SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_097"
+    },
+    {
+      "source": "BEES",
+      "target": "FEEDING CANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_097"
+    }
+  ]
+}

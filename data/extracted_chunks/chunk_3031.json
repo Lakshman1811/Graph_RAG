@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Plant varieties that have been around for decades or longer and are open-pollinated",
+      "name": "HEIRLOOM VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Nonhybrid vegetable varieties that allow seeds to be saved across generations",
+      "name": "OPEN-POLLINATED VARIETIES",
+      "type": "TECHNIQUE",
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Vegetable varieties bred for benefits like disease resistance and higher yields",
+      "name": "HYBRIDS",
+      "type": "CROP",
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Popular heirloom crop known for unusual colors, shapes, and popularity at local markets",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Agricultural technique of joining heirloom varieties onto hardy rootstocks to create vigorous plants",
+      "name": "GRAFTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Structure used by growers for purposes including plant grafting and seedling production",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Root systems used in grafting to provide hardiness and vigor to plants",
+      "name": "ROOTSTOCKS",
+      "type": "CROP",
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Organic fertilizer occasionally questioned by conscious consumers at markets",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3031"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Heirloom vegetables are open-pollinated varieties, which allows seeds to be saved and passed down",
+      "source": "HEIRLOOM VEGETABLES",
+      "target": "OPEN-POLLINATED VARIETIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Grafting is applied to heirloom varieties using hardy rootstocks to create more vigorous plants and solve disease problems",
+      "source": "GRAFTING",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "Grafting heirloom varieties onto hardy rootstocks creates more vigorous plants",
+      "source": "ROOTSTOCKS",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3031"
+    },
+    {
+      "description": "A greenhouse provides a suitable environment where a grower can graft tomato plants",
+      "source": "GREENHOUSE",
+      "target": "GRAFTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3031"
+    }
+  ]
+}

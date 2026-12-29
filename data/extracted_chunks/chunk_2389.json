@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "MILLER",
+      "type": "PERSON\", \"description\": \"A farmer or beekeeper managing almond orchards and negotiating honey bee rentals.",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "ALMONDS",
+      "type": "CROP\", \"description\": \"A major crop requiring insect pollination and forming the basis for large managed pollination events.",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "TECHNOLOGY\", \"description\": \"Managed pollinators rented by growers to pollinate almond crops.\"}",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "BEE BROKERS",
+      "type": "ORGANIZATION\", \"description\": \"Intermediaries who bring beekeepers and growers together, inspect hives, and oversee placement.\"}",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP\", \"description\": \"A large-scale crop that provides little to no nutrients for bees.\"}",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "GRAIN",
+      "type": "CROP\", \"description\": \"A monoculture crop providing little sustenance for native pollinators.\"}",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL\", \"description\": \"Chemical agents used on land that kill insects.\"}",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "HERBICIDES",
+      "type": "CHEMICAL\", \"description\": \"Chemical agents used to kill plants that insects rely on for survival.\"}",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION\", \"description\": \"A vast geographical region where almond trees are planted densely.\"}",
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION\", \"description\": \"United States Department of Agriculture, which permitted almond ranchers to bring in out-of-state insects.\"}",
+      "source_chunk": "chunk_2389"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILLER",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "source": "MILLER",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "source": "BEE BROKERS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "source": "BEE BROKERS",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "source": "HERBICIDES",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2389"
+    },
+    {
+      "source": "USDA",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2389"
+    }
+  ]
+}

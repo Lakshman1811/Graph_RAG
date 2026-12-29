@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPNOWLEDGE_CONCEPT_CROP_TURF_OR_VEGETATION_DESCRIBED_IN_THE_TEXT_AS_HAVING_HEIGHT_AND_DENSITY_VARIATIONS_ACROSS_DIFFERENT_PASTURES._TYPE_CROP_OR_PLANT_MATERIAL._DETAILS_INCLUDES_SPECIES_LIKE_COCKSFOOT_AND_DIFFERENT_AGE_GROUPS_OF_PASTURES._NAME_GRASS_TYPE_CROP_DESCRIPTION_VEGETATION_COVERING_THE_SOIL_LEVEL_WITH_MEASURABLE_HEIGHT_AND_DENSITY_VARIOUS_SPECIES_EXIST_WHICH_AFFECT_THE_HARVESTABLE_YIELD.",
+      "source_chunk": "chunk_4739"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_4739"
+    },
+    {
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4739"
+    },
+    {
+      "name": "OLD PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4739"
+    },
+    {
+      "name": "NEW PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4739"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WAITE",
+      "target": "OLD PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4739"
+    },
+    {
+      "source": "WAITE",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4739"
+    },
+    {
+      "source": "NEW PASTURE",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4739"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION_TYPE', 'Description': 'Culinary establishments that purchase fresh produce and agricultural products directly from farmers.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "SPECIALTY RESTAURANTS",
+      "type": "ORGANIZATION_TYPE', 'Description': 'High-end restaurants with staff chefs that are more interested in buying fresh and particular produce.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "CHEFS",
+      "type": "PERSON', 'Description': 'Kitchen staff at restaurants who make purchasing decisions for fresh produce and ingredients.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "FRESH PRODUCE",
+      "type": "CROP', 'Description': 'Fresh agricultural goods and vegetables supplied to restaurants and retail markets.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP', 'Description': 'Plant products grown and supplied as samples or for culinary use.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP', 'Description': 'Crops grown and supplied to restaurants and grocery stores.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "AQUACULTURE",
+      "type": "TECHNOLOGY', 'Description': 'The farming of aquatic organisms such as fish for commercial sales.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "TROUT",
+      "type": "CROP', 'Description': 'Fish species raised through aquaculture and sold to upscale restaurants.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "CATFISH",
+      "type": "CROP', 'Description': 'Fish species raised through aquaculture and sold to home-style restaurants and grocery stores.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "MARKET POOLS",
+      "type": "CONCEPT', 'Description': 'A group of farmers who agree to refer sales to each other and promote each other's businesses.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "GROCERY STORES",
+      "type": "ORGANIZATION_TYPE', 'Description': 'Retail locations that sell food and agricultural products to consumers.",
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "name": "CONSIGNMENT SALES",
+      "type": "CONCEPT', 'Description': 'A retail sales method where products are placed in a store and paid for after they sell.",
+      "source_chunk": "chunk_4399"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SPECIALTY RESTAURANTS",
+      "target": "CHEFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "source": "CHEFS",
+      "target": "FRESH PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "source": "AQUACULTURE",
+      "target": "TROUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "source": "AQUACULTURE",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "source": "TROUT",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "source": "CATFISH",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4399"
+    },
+    {
+      "source": "CATFISH",
+      "target": "GROCERY STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4399"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "A type of beehive characterized by top bars instead of full frames, known for its simplicity and low cost",
+      "name": "TBH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3576"
+    },
+    {
+      "description": "A conventional beehive design featuring a bee space between each frame's top bar",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3576"
+    },
+    {
+      "description": "Honey bees with Africanized genetic stock known for being more aggressive",
+      "name": "AFRICANIZED GENETIC STOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_3576"
+    },
+    {
+      "description": "Honey bees with European genetic stock",
+      "name": "EUROPEAN HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3576"
+    },
+    {
+      "description": "A beekeeper who utilizes a top bar hive in an urban environment with limited space",
+      "name": "URBAN BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3576"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The TBH is significantly less expensive to build compared to the conventional Langstroth design.",
+      "source": "TBH",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3576"
+    },
+    {
+      "description": "The TBH design reduces stress and defensive behavior when working with aggressive Africanized genetic stock.",
+      "source": "TBH",
+      "target": "AFRICANIZED GENETIC STOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3576"
+    },
+    {
+      "description": "Urban beekeepers benefit from the TBH design because it requires less equipment storage space.",
+      "source": "TBH",
+      "target": "URBAN BEEKEEPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3576"
+    }
+  ]
+}

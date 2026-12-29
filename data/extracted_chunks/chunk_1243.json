@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "An organization that engages youth in sustainable agriculture across multiple locations",
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "A farm managed by the Food Project located in Lincoln",
+      "name": "LINCOLN FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "A farming location managed by the Food Project on the North Shore",
+      "name": "NORTH SHORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "A farming location managed by the Food Project",
+      "name": "BEVERLY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "Neighborhood gardens managed by the Food Project",
+      "name": "ROXBURY NEIGHBORHOOD GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "A historical conservation program created in 1933 by Franklin D. Roosevelt",
+      "name": "CIVILIAN CONSERVATION CORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "The 32nd President of the United States who created the Civilian Conservation Corps",
+      "name": "FRANKLIN D. ROOSEVELT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1243"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Food Project manages and operates the Lincoln farm with three full-time farmers.",
+      "source": "THE FOOD PROJECT",
+      "target": "LINCOLN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "The Food Project operates farming locations on the North Shore.",
+      "source": "THE FOOD PROJECT",
+      "target": "NORTH SHORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "The Food Project operates a farm in Beverly.",
+      "source": "THE FOOD PROJECT",
+      "target": "BEVERLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "The Food Project maintains and farms in the Roxbury neighborhood gardens.",
+      "source": "THE FOOD PROJECT",
+      "target": "ROXBURY NEIGHBORHOOD GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1243"
+    },
+    {
+      "description": "Franklin D. Roosevelt created the Civilian Conservation Corps in 1933.",
+      "source": "FRANKLIN D. ROOSEVELT",
+      "target": "CIVILIAN CONSERVATION CORPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1243"
+    }
+  ]
+}

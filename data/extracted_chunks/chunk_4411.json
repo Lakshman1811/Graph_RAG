@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Chemicals used in traditional farming to control pests, avoided in organic farming",
+      "name": "CHEMICAL PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Farming method that avoids synthetic pesticides and additives, usually producing low volumes for premium prices",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Crops like berries that require large amounts of hand labor during production or harvest",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Community-supported agriculture model where shareholders share risk and provide farm labor",
+      "name": "CSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Agricultural equipment such as rototillers and tractors used for farming operations",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Specialized equipment required for digging potatoes",
+      "name": "POTATO DIGGER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Specialized equipment used for harvesting cherries",
+      "name": "CHERRY TREE SHAKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4411"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Organic farming completely avoids the use of chemical pesticides",
+      "source": "ORGANIC FARMING",
+      "target": "CHEMICAL PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Berries require large amounts of hand labor for harvesting operations",
+      "source": "BERRIES",
+      "target": "HAND LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Potato diggers serve as specialized machinery options for harvesting potatoes",
+      "source": "POTATO DIGGER",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4411"
+    },
+    {
+      "description": "Cherry tree shakers function as specialized harvest machinery",
+      "source": "CHERRY TREE SHAKER",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4411"
+    }
+  ]
+}

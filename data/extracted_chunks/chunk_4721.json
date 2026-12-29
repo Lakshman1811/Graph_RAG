@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Plant vegetation grown for grazing and pasture production",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Geographical region in France known for growth characteristics",
+      "name": "SOUTH OF FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Geographical location in the United Kingdom where grass yields were observed",
+      "name": "BERKSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Country in Europe where maximum grass yields were observed",
+      "name": "SWITZERLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Region in France where favorable grass growth was observed",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Country in Europe where a research station is referenced regarding grass growth",
+      "name": "AUSTRIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "The duration of time pasture is left ungrazed to allow recovery and growth",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "The amount of fresh grass produced per unit of time and area",
+      "name": "DAILY GROWTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "The rotational cycle of grazing and resting pastures",
+      "name": "ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4721"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Berkshire in England observed maximum fresh grass yields during April-May",
+      "source": "BERKSHIRE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Switzerland observed maximum fresh grass yields during April-May",
+      "source": "SWITZERLAND",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Normandy observed favorable fresh grass growth at the end of May",
+      "source": "NORMANDY",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "The rest period influences the average daily growth of the grass",
+      "source": "REST PERIOD",
+      "target": "DAILY GROWTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Daily grass growth determines the rest period to be observed between rotations",
+      "source": "DAILY GROWTH",
+      "target": "ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4721"
+    },
+    {
+      "description": "Prolonging the rest period increases the daily growth of the grass",
+      "source": "REST PERIOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4721"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "An insurance policy providing risk management for agricultural producers based on gross revenue",
+      "name": "AGR-LITE INSURANCE POLICY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3155"
+    },
+    {
+      "description": "A weather event involving a prolonged period of abnormally low rainfall, reducing crop yields and gross income",
+      "name": "DROUGHT",
+      "type": "DISASTER",
+      "source_chunk": "chunk_3155"
+    },
+    {
+      "description": "An agricultural enterprise or production system focused on intensive crop and vegetable production for local markets",
+      "name": "MARKET GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3155"
+    },
+    {
+      "description": "A publication and resource platform providing information for market gardeners",
+      "name": "GROWING FOR MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3155"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The AGR-Lite insurance policy helps mitigate financial losses caused by events such as a severe drought",
+      "source": "AGR-LITE INSURANCE POLICY",
+      "target": "DROUGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3155"
+    },
+    {
+      "description": "Growing for Market serves as a primary informational resource and publication for practitioners of market gardening",
+      "source": "GROWING FOR MARKET",
+      "target": "MARKET GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3155"
+    }
+  ]
+}

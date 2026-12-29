@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "RAAP",
+      "type": "PERSONIZED_ENTITY_OR_INDIVIDUAL_INVOLVED_IN_DEVELOPMENT_TESTS_OR_DISCUSSION_CONTEXT_BUT_HERED_RAAP_IS_A_PERSON_INVOLVED_IN_HOUSING_AFFORDABILITY_DISCUSSION_NAMED_RAAP_OR_SIMPLY_PERSON_RAAP_REPRESENTED_AS_RAAP_IN_TEXT_AS_RAAP_ACKNOWLEDGES_AFFORDABILITY_TESTS_IN_COMMUNITY_DEVELOPMENT_CONTEXT_BUT_TO_KEEP_SIMPLE_USE_RAAP_AS_PERSON_ENTITY_TYPE_PERSON_AND_DESCRIPTION_RAAP_IS_A_PERSON_WHO_ACKNOWLEDGES_HOUSING_AFFORDABILITY_TESTS_FOR_FARMERS_AND_RESIDENTS_IN_DEVELOPMENT_CONTEXTS_OR_SIMPLY_DESCRIBED_AS_A_KEY_COMMENTATOR_ON_AFFORDABILITY_TESTS_FOR_COMMUNITY_DEVELOPMENT_OR_SIMPLY_INDIVIDUAL_TESTING_THE_COMMUNITY_PROJECTS_OR_JUST_AN_INDIVIDUAL_ACKNOWLEDGING_THAT_AFFORDABILITY_FOR_FARMERS_SHOULD_BE_A_TEST_OF_DEVELOPMENT_SUCCESS_OR_SIMPLY_RAAP_AS_PERSON",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "name": "CITY OF SOUTH BURLINGTON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Conservation community in northern Illinois that includes agriculture and food production as a primary and central amenity in its development.",
+      "name": "PRAIRIE CROSSING",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Conservation community in Georgia, just outside Atlanta, featuring agriculture and food production as a central development amenity.",
+      "name": "SERENBE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Iconic green development in Davis, California, featuring agricultural elements like a community garden, vineyard, orchard, and commercially harvested almond trees.",
+      "name": "VILLAGE HOMES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Agricultural feature at Village Homes consisting of three hundred commercially harvested trees whose profits help fund the gardening staff.",
+      "name": "ALMOND TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Chemical substances used for pest control that are strictly forbidden within Village Homes.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Seattle's community gardening program that provides and manages garden plots across numerous locations throughout the city for residents.",
+      "name": "P-PATCH PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Researcher who contributed to the study and documentation of community gardening programs.",
+      "name": "ROBIN PROEBSTING",
+      "type": "PERSON",
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Major urban center in Washington state that hosts the P-Patch community gardening network.",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3945"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The developers negotiated a density bonus from the City of South Burlington in exchange for affordable housing options.",
+      "source": "CITY OF SOUTH BURLINGTON",
+      "target": "VILLAGE HOMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Village Homes features a block of three hundred almond trees as part of its agricultural and community design.",
+      "source": "VILLAGE HOMES",
+      "target": "ALMOND TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Pesticides are strictly forbidden in Village Homes as part of their unique method for tending the garden.",
+      "source": "VILLAGE HOMES",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Seattle manages and provides the P-Patch community gardening network throughout the city.",
+      "source": "SEATTLE",
+      "target": "P-PATCH PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3945"
+    },
+    {
+      "description": "Robin Proebsting conducted research supporting the documentation of the P-Patch Community Gardening Program.",
+      "source": "ROBIN PROEBSTING",
+      "target": "P-PATCH PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3945"
+    }
+  ]
+}

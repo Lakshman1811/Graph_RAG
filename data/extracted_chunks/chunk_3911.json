@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Bird raised for eggs and kept in backyards",
+      "name": "HENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Shelter and protection enclosure for hens",
+      "name": "COOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Natural material used to control parasites in hens",
+      "name": "FOOD-GRADE DIATOMACEOUS EARTH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Location where backyard hens study guidelines were established",
+      "name": "CITY OF VANCOUVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Organization advocating for backyard goats in urban environments",
+      "name": "GOAT JUSTICE LEAGUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Researcher who contributed to the study",
+      "name": "ROBIN PROEBSTING",
+      "type": "PERSON",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Homeowner and founder of the Goat Justice League",
+      "name": "JENNIE GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Major city in Washington state where backyard goats were legalized",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Lake overlooking the pen of Snowflake and Maple",
+      "name": "LAKE WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Elite founding member of an urban miniature goat herd",
+      "name": "SNOWFLAKE",
+      "type": "CROP",
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Goat that lives with Snowflake in a backyard pen",
+      "name": "MAPLE",
+      "type": "CROP",
+      "source_chunk": "chunk_3911"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jennie Grant founded the organization Goat Justice League",
+      "source": "JENNIE GRANT",
+      "target": "GOAT JUSTICE LEAGUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "The Goat Justice League advocated for legalizing backyard goats in Seattle",
+      "source": "GOAT JUSTICE LEAGUE",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Snowflake and Maple live in a backyard pen overlooking Lake Washington in Seattle",
+      "source": "SNOWFLAKE",
+      "target": "LAKE WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Jennie Grant owns goats including Snowflake",
+      "source": "JENNIE GRANT",
+      "target": "SNOWFLAKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3911"
+    },
+    {
+      "description": "Hens use coops for shelter and protection from predators",
+      "source": "HENS",
+      "target": "COOP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3911"
+    }
+  ]
+}

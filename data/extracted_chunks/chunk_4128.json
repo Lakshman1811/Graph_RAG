@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Geographic region in the United States where the White Earth Land Recovery Project operates",
+      "name": "NORTHERN MINNESOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Organization founded in 1989 whose mission includes land recovery, seed preservation, and protecting the culture and agriculture of the Anishinabeg",
+      "name": "WHITE EARTH LAND RECOVERY PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Indigenous people of the White Earth Indian Reservation whose agriculture and food heritage are protected by the WELRP",
+      "name": "ANISHINABEG",
+      "type": "PERSON",
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Founder of the White Earth Land Recovery Project and author who advocates for native seeds and heritage crops",
+      "name": "WINONA LADUKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Sacred grain central to Anishinabeg culture and tradition, harvested from northern lakes",
+      "name": "WILD RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Academic institution that attempted to create domesticated versions of wild rice grown in paddies",
+      "name": "UNIVERSITY OF MINNESOTA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Domesticated version of wild rice grown in paddies and harvested by machines",
+      "name": "PADDY RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Agricultural research and manufacturing company sued by the Ojibwe for false advertising of paddy rice",
+      "name": "BUSCH AGRICULTURAL RESOURCES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4128"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The White Earth Land Recovery Project operates in northern Minnesota to facilitate land recovery and protect indigenous culture.",
+      "source": "WHITE EARTH LAND RECOVERY PROJECT",
+      "target": "NORTHERN MINNESOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Winona LaDuke founded the White Earth Land Recovery Project in 1989.",
+      "source": "WINONA LADUKE",
+      "target": "WHITE EARTH LAND RECOVERY PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "The White Earth Land Recovery Project works to protect the agriculture, food heritage, and culture of the Anishinabeg.",
+      "source": "WHITE EARTH LAND RECOVERY PROJECT",
+      "target": "ANISHINABEG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "Wild rice is central to the culture and tradition of the Anishinabeg people.",
+      "source": "WILD RICE",
+      "target": "ANISHINABEG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "The University of Minnesota attempted to create domesticated versions of wild rice, leading to paddy rice.",
+      "source": "UNIVERSITY OF MINNESOTA",
+      "target": "PADDY RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4128"
+    },
+    {
+      "description": "The Ojibwe filed suit against Busch Agricultural Resources for false and misleading advertising of paddy rice.",
+      "source": "BUSCH AGRICULTURAL RESOURCES",
+      "target": "PADDY RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4128"
+    }
+  ]
+}

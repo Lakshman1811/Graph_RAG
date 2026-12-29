@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "A tree crop that produces acorns used in the acorn finishing system for pigs",
+      "name": "TREE CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "A finishing system for pigs utilizing acorns and forest floor disturbance",
+      "name": "ACORN FINISHING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "Pigs raised at Polyface Farm using the acorn finishing system",
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "Co-owner of Polyface Farm and prominent agricultural figure",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "The farm managed by Joel and Sheri Salatin known for local, sustainable practices",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "Manager of the Polyface Buying Club and family member",
+      "name": "SHERI SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "Direct-to-consumer distribution system created by Polyface Farm",
+      "name": "POLYFACE BUYING CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "State where customers originally traveled from to visit Polyface Farm",
+      "name": "MARYLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1345"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Polyface pigs are raised using the acorn finishing system involving tree crops",
+      "source": "ACORN FINISHING SYSTEM",
+      "target": "PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "Joel Salatin is associated with and speaks on behalf of Polyface Farm",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "Sheri Salatin manages the Polyface Buying Club for Polyface Farm",
+      "source": "SHERI SALATIN",
+      "target": "POLYFACE BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "The Polyface Buying Club was launched by Polyface Farm to distribute products locally",
+      "source": "POLYFACE FARM",
+      "target": "POLYFACE BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1345"
+    },
+    {
+      "description": "Customers from Maryland initially helped inspire the creation of the Buying Club delivery system",
+      "source": "MARYLAND",
+      "target": "POLYFACE BUYING CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1345"
+    }
+  ]
+}

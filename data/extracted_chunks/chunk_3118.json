@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "name": "VEGETABLES",
+      "type": "CROP, FOODCATEGORIES}, {\"description\": \"Vegetables classified based on acidity levels\", \"type\": \"CROP",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "LOW-ACID FOOD",
+      "type": "FOOD CATEGORY, CONCEPT",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "GREEN BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "ACIDIFIED FOOD",
+      "type": "FOOD CATEGORY, CONCEPT",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "PICKLES",
+      "type": "FOOD PRODUCT",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "FDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "SALSA",
+      "type": "FOOD PRODUCT",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "SAUCE",
+      "type": "FOOD PRODUCT",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "DRESSINGS",
+      "type": "FOOD PRODUCT",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "BETTER PROCESS CONTROL SCHOOL",
+      "type": "TECHNOLOGY, ORGANIZATION, CONCEPT",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "PRESSURE CANNERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "STATE EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3118"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Canned green beans are cited as an example of a low-acid food.",
+      "source": "GREEN BEANS",
+      "target": "LOW-ACID FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "description": "Pickles are cited as an example of an acidified food.",
+      "source": "PICKLES",
+      "target": "ACIDIFIED FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "description": "The FDA considers salsa, sauce, and dressings to be acidified foods unless refrigerated.",
+      "source": "FDA",
+      "target": "SALSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "description": "The FDA regulates acidified and low-acid foods and manages food processing compliance.",
+      "source": "FDA",
+      "target": "BETTER PROCESS CONTROL SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "description": "Pressure canners are required equipment for processing low-acid and acidified foods safely.",
+      "source": "PRESSURE CANNERS",
+      "target": "LOW-ACID FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3118"
+    },
+    {
+      "description": "Tomatoes were processed into salsa by a cooperative of farmers.",
+      "source": "TOMATOES",
+      "target": "SALSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3118"
+    }
+  ]
+}

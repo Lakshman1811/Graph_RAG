@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "description": "Research facility located in Scotland that conducted experiments on milk production and grazing systems",
+      "name": "HANNAH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "System of grazing involving controlled movement of animals across paddocks",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Location in the United Kingdom where the Hannah Institute is situated",
+      "name": "SCOTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Researcher associated with the Hannah Institute grassland and dairy research",
+      "name": "HOLMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Researcher collaborating with Holmes on dairy and grazing studies",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Researcher collaborating in the Hannah Institute group",
+      "name": "FERGUSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Researcher collaborating in the Hannah Institute group",
+      "name": "CAMPBELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Livestock used in the grazing experiments and milk production studies",
+      "name": "DAIRY COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Grazing management system where paddocks are rotated periodically",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Intensive grazing method where animals are given a very limited daily area of grass",
+      "name": "CLOSE FOLDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4880"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Hannah Institute in Scotland conducted experiments involving rationed grazing",
+      "source": "HANNAH INSTITUTE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "The Hannah Institute is located in Scotland",
+      "source": "HANNAH INSTITUTE",
+      "target": "SCOTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Holmes is a researcher who worked as part of the group at the Hannah Institute",
+      "source": "HOLMES",
+      "target": "HANNAH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Waite worked as part of the research group at the Hannah Institute",
+      "source": "WAITE",
+      "target": "HANNAH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Ferguson worked as part of the research group at the Hannah Institute",
+      "source": "FERGUSON",
+      "target": "HANNAH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Campbell worked as part of the research group at the Hannah Institute",
+      "source": "CAMPBELL",
+      "target": "HANNAH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Dairy cows were used as the livestock in the rotational grazing and close folding experiments",
+      "source": "DAIRY COWS",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Dairy cows were managed under the close folding system in the experiment",
+      "source": "DAIRY COWS",
+      "target": "CLOSE FOLDING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    },
+    {
+      "description": "Close folding is also described as rationed grazing",
+      "source": "CLOSE FOLDING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4880"
+    }
+  ]
+}

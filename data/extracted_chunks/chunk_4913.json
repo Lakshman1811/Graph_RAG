@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "REST PARK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "GRAZING PADDOCKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "CORRIDOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "HERD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "POND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "MILKING-SHED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4913"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "REST PARK",
+      "target": "GRAZING PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "source": "HERD",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "source": "CORRIDOR",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "source": "RIVER",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "source": "POND",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "source": "FENCE",
+      "target": "CORRIDOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "source": "MILKING-SHED",
+      "target": "CORRIDOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    },
+    {
+      "source": "VOISIN",
+      "target": "RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4913"
+    }
+  ]
+}

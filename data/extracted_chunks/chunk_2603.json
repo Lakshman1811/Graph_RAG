@@ -1,0 +1,135 @@
+{
+  "entities": [
+    {
+      "description": "The farm animal whose grazing behavior, sensory activities, and food selection are analyzed in the text.",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Sensory activity identified as the principal and basic experience guiding the cow in food selection.",
+      "name": "SMELL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Sensory activity used alongside touch, smell, and sight in food selection.",
+      "name": "TASTE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Sensory activity used to avoid prickly plants like thistles.",
+      "name": "SIGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Sensory activity involved in food texture evaluation.",
+      "name": "TOUCH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Prickly plant avoided by cows using sight.",
+      "name": "THISTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Spoiled forage rejected by the cow through smell.",
+      "name": "MOULDY FORAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Spoiled silage rejected by the cow through smell.",
+      "name": "ROTTEN SILAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Instinct described by Stapledon allowing the animal to harvest the ration best suited to physiological equilibrium.",
+      "name": "APPETITE INSTINCT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Researcher who described the 'appetite instinct'.",
+      "name": "STAPLEDON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Additional activity proposed as a primary driver for the animal to create a ration yielding maximum satisfaction.",
+      "name": "PURSUIT OF THE PLEASURE OF RUMINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2603"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The cow uses smell as the principal and basic sensory experience to guide her choice of food.",
+      "source": "COW",
+      "target": "SMELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "The cow uses taste and touch as sensory activities during feeding.",
+      "source": "COW",
+      "target": "TASTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "The cow uses touch in evaluating food.",
+      "source": "COW",
+      "target": "TOUCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "The cow uses sight to avoid eating prickly plants such as thistles.",
+      "source": "COW",
+      "target": "SIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Sight helps the cow avoid thistles.",
+      "source": "SIGHT",
+      "target": "THISTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "The cow rejects mouldy forage using her sense of smell.",
+      "source": "COW",
+      "target": "MOULDY FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "The cow rejects rotten silage using her sense of smell.",
+      "source": "COW",
+      "target": "ROTTEN SILAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "Stapledon described the appetite instinct.",
+      "source": "STAPLEDON",
+      "target": "APPETITE INSTINCT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    },
+    {
+      "description": "The cow is driven by the pursuit of the pleasure of rumination to create a specific ration.",
+      "source": "COW",
+      "target": "PURSUIT OF THE PLEASURE OF RUMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2603"
+    }
+  ]
+}

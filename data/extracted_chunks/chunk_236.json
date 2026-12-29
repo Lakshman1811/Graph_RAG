@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "name": "ALABAMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "DWIGHT",
+      "type": "PERSON",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "BLACK CHICKENS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "ORIENTAL VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "CORNMEAL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "CURTIS BENNETT",
+      "type": "PERSON",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "name": "MEXICO, MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "description": "Alternative crops and livestock raised for specific market segments",
+      "name": "NICHE MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_236"
+    },
+    {
+      "description": "Entrepreneurship applied to agriculture, focusing on being risk takers and price makers",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_236"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DWIGHT",
+      "target": "PUMPKIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_236"
+    },
+    {
+      "source": "DWIGHT",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_236"
+    },
+    {
+      "source": "CURTIS BENNETT",
+      "target": "MEXICO, MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_236"
+    },
+    {
+      "description": "Corn is processed into cornmeal to add value and increase earnings",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_236"
+    },
+    {
+      "description": "Black chickens are specialty produce marketed to certain Vietnamese ethnic groups",
+      "source": "BLACK CHICKENS",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_236"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "An initiative that connects schools with local agriculture to provide nutritious food and educational opportunities",
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "City in Oregon where Farm to School studies regarding fruit and vegetable consumption were conducted",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "City in California where Farm to School studies regarding fruit and vegetable consumption were conducted",
+      "name": "RIVERSIDE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "City in Pennsylvania where kindergarten knowledge about food sources was studied",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "City in California where salad bar choices were studied in schools",
+      "name": "VENTURA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "Major metropolitan school district that signed a contract with upstate New York farmers",
+      "name": "NEW YORK CITY SCHOOL DISTRICT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "State in the United States where local farms generate revenue from providing products to local schools",
+      "name": "MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1252"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Portland is the location of studies measuring the increased consumption of fruits and vegetables due to Farm to School programs",
+      "source": "FARM TO SCHOOL",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "Riverside is the location of studies measuring the increased consumption of fruits and vegetables due to Farm to School programs",
+      "source": "FARM TO SCHOOL",
+      "target": "RIVERSIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "Philadelphia is the location where the impact of Farm to School programs on kindergarteners knowledge of food sources was evaluated",
+      "source": "FARM TO SCHOOL",
+      "target": "PHILADELPHIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "Ventura is the location of a school where students demonstrated a willingness to choose a farmers-market salad bar over a hot lunch",
+      "source": "FARM TO SCHOOL",
+      "target": "VENTURA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "The New York City school district participates in Farm to School procurement by contracting with local farmers",
+      "source": "NEW YORK CITY SCHOOL DISTRICT",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1252"
+    },
+    {
+      "description": "Farms in Massachusetts generate revenue by supplying local schools through Farm to School initiatives",
+      "source": "MASSACHUSETTS",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1252"
+    }
+  ]
+}

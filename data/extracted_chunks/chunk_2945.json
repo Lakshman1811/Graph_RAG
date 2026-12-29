@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees that inhabit hives and can be targeted by pests like mice, skunks, and bears.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Rodents that pose a threat to bee colonies by entering hives and causing disruption.",
+      "name": "MICE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "A resinous mixture collected by honey bees from tree buds, used here to embalm dead mice.",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "A metal guard placed over the hive entrance to prevent mice from entering.",
+      "name": "MOUSE GUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Animals that eat adult bees and act as a serious pest to beehives.",
+      "name": "SKUNKS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Large mammals that consider beehives choice food, eating both honey and brood.",
+      "name": "BEARS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "A structure housing a colony of bees, targeted by various predators.",
+      "name": "BEEHIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "A defensive barrier used on the ground in front of the hive entrance to deter skunks.",
+      "name": "POULTRY NETTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2945"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mice attempt to enter beehives, causing disruptions and forcing bees to defend themselves or embalm them with propolis.",
+      "source": "MICE",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Bees use propolis to embalm a mouse that they killed inside the hive if they cannot move it.",
+      "source": "BEES",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "A mouse guard is used as a defense to prevent mice from entering the beehive.",
+      "source": "MOUSE GUARD",
+      "target": "MICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Skunks attack beehives at night to catch and eat adult bees.",
+      "source": "SKUNKS",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Skunks prey upon adult bees by catching them at the hive entrance.",
+      "source": "SKUNKS",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Poultry netting or similar fencing material is used on the ground as a defense to give skunks uncomfortable footing.",
+      "source": "POULTRY NETTING",
+      "target": "SKUNKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2945"
+    },
+    {
+      "description": "Bears target beehives to consume honey and brood.",
+      "source": "BEARS",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2945"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "BEEF",
+      "type": "CROPCHEEK AGRICULTURAL PRODUCT",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "NORTHERN ARIZONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "FLAGSTAFF",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "GARY NABHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "WIDMARK",
+      "type": "PERSON",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "LAVA LAKE LAND AND LIVESTOCK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "DIABLO TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "DIABLO BURGER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "DIABLO CANYON RURAL PLANNING AREA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "COCONINO COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "NOPALES",
+      "type": "CROP",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "PEPPER JACK CHEESE",
+      "type": "FOOD",
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "name": "ANCHO CHILE MAYO",
+      "type": "FOOD",
+      "source_chunk": "chunk_4239"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NORTHERN ARIZONA",
+      "target": "BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "source": "WIDMARK",
+      "target": "DIABLO BURGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "source": "GARY NABHAN",
+      "target": "WIDMARK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "source": "DIABLO TRUST",
+      "target": "DIABLO BURGER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4239"
+    },
+    {
+      "source": "LAVA LAKE LAND AND LIVESTOCK",
+      "target": "DIABLO TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_4239"
+    }
+  ]
+}

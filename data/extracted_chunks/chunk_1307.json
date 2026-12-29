@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP,CONCEPT,ORGANISM",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "MARIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "CARL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "HONEYESTEWAS",
+      "type": "ORGANIZATION,FAMILY",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "YUCCA",
+      "type": "CROP,PLANT",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "PIKI BREAD",
+      "type": "CONCEPT,FOOD",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "PIKI SANDSTONE SLAB",
+      "type": "TECHNOLOGY,TOOL",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "AZTEC",
+      "type": "ORGANIZATION,SOCIETY",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "MAYANS",
+      "type": "ORGANIZATION,SOCIETY",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "KACHINA SOCIETY",
+      "type": "ORGANIZATION,SOCIETY",
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "name": "BLUE CORN BATTER",
+      "type": "CHEMICAL,FOOD",
+      "source_chunk": "chunk_1307"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MARIE",
+      "target": "PIKI BREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "source": "CARL",
+      "target": "HONEYESTEWAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "source": "MARIE",
+      "target": "HONEYESTEWAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "source": "HONEYESTEWAS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "source": "PIKI BREAD",
+      "target": "PIKI SANDSTONE SLAB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1307"
+    },
+    {
+      "source": "BLUE CORN BATTER",
+      "target": "PIKI SANDSTONE SLAB",
+      "weight": 1.0,
+      "source_chunk": "chunk_1307"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Indigenous group facing health and cultural preservation challenges linked to diet and land disconnection",
+      "name": "NAVAJO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "Traditional agricultural plant cultivated in community farms",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "Traditional agricultural plant grown alongside squash",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "Individual managing or observing community farm activities and reporting on farmers' health improvements",
+      "name": "JENSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "Seeds of traditional and historical plant varieties encouraged by the farm",
+      "name": "HEIRLOOM SEEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "Metabolic disorder mentioned in relation to farmers' health improvements through farm work",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "Medical condition associated with an apathetic lifestyle and unhealthy dietary intake",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4105"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jensen discusses how working on the farm and eating grown food helps farmers manage and recover from diabetes",
+      "source": "JENSEN",
+      "target": "DIABETES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "The farm encourages farmers to use and save heirloom seeds to grow traditional crops like squash",
+      "source": "HEIRLOOM SEEDS",
+      "target": "SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4105"
+    },
+    {
+      "description": "Navajo concerns regarding diet and food connectivity reflect broader indigenous challenges mentioned in the text",
+      "source": "NAVAJO",
+      "target": "OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4105"
+    }
+  ]
+}

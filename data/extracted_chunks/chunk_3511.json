@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "APICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "ORGANIC TECHNIQUES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "TOXIC CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "SYNTHETIC CHEMICAL COMPOUNDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "CHEMOTHERAPY CONTROLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "name": "APITHERAPY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3511"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "APICULTURE",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "source": "BEEKEEPING",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "source": "ORGANIC TECHNIQUES",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "source": "TOXIC CHEMICALS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "source": "SYNTHETIC CHEMICAL COMPOUNDS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "source": "CHEMOTHERAPY CONTROLS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3511"
+    },
+    {
+      "source": "BEEKEEPING",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3511"
+    }
+  ]
+}

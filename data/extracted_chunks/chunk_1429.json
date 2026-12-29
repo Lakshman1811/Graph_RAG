@@ -1,0 +1,167 @@
+{
+  "entities": [
+    {
+      "description": "City in Arizona mentioned as the origin of a couple's comment and close to McClendon's Select organic farm.",
+      "name": "PHOENIX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Restaurant owner who rejects nostalgia and emphasizes the practical future of local food and working landscapes.",
+      "name": "WIDMARK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "A restaurant in Flagstaff that teams up with other local businesses to share delivery resources.",
+      "name": "DIABLO BURGER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "City in Arizona where Diablo Burger and other partner restaurants are located.",
+      "name": "FLAGSTAFF",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "An organic farm that provides products to restaurants in Flagstaff via farmers' markets and pooled deliveries.",
+      "name": "MCCLENDON'S SELECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "City in Arizona near Phoenix where McClendon's Select organic farm is located.",
+      "name": "PEORIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Owner of Brix, a high-end Flagstaff restaurant involved in the pooled delivery partnership.",
+      "name": "PAUL MOIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "A high-end restaurant in Flagstaff owned by Paul Moir.",
+      "name": "BRIX",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "An organization founded in 1979 with headquarters in Virginia, running the largest nationwide gleaning operation.",
+      "name": "THE SOCIETY OF ST. ANDREW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "City outside of which the headquarters of The Society of St. Andrew is located.",
+      "name": "LYNCHBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "State in the United States where Lynchburg and the Blue Ridge mountains are located.",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "An organization north of San Francisco that operates a farm gleaning operation to bring organic food into schools.",
+      "name": "MARIN ORGANIC",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "City located north of Marin Organic's operations.",
+      "name": "SAN FRANCISCO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "County where Marin Organic brings locally produced organic food into schools.",
+      "name": "MARIN COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1429"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Diablo Burger is located in Flagstaff.",
+      "source": "DIABLO BURGER",
+      "target": "FLAGSTAFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Diablo Burger teams with other restaurants in Flagstaff to share trips to McClendon's Select organic farm.",
+      "source": "DIABLO BURGER",
+      "target": "MCCLENDON'S SELECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "McClendon's Select organic farm is located in Peoria.",
+      "source": "MCCLENDON'S SELECT",
+      "target": "PEORIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Peoria is near Phoenix.",
+      "source": "PEORIA",
+      "target": "PHOENIX",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Paul Moir is the owner of the Brix restaurant.",
+      "source": "PAUL MOIR",
+      "target": "BRIX",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Brix is a high-end restaurant located in Flagstaff.",
+      "source": "BRIX",
+      "target": "FLAGSTAFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Brix participates in the food delivery partnership with McClendon's Select.",
+      "source": "BRIX",
+      "target": "MCCLENDON'S SELECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "The Society of St. Andrew has headquarters in Lynchburg.",
+      "source": "THE SOCIETY OF ST. ANDREW",
+      "target": "LYNCHBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Lynchburg is located in Virginia.",
+      "source": "LYNCHBURG",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Marin Organic operates north of San Francisco.",
+      "source": "MARIN ORGANIC",
+      "target": "SAN FRANCISCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    },
+    {
+      "description": "Marin Organic brings local organic food into schools within Marin County.",
+      "source": "MARIN ORGANIC",
+      "target": "MARIN COUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1429"
+    }
+  ]
+}

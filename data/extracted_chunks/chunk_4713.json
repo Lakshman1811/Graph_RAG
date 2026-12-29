@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Plants harvested for forage and pasture management",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "Livestock animals used in grazing systems",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "A grazing method where animals have continuous access to pasture",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "A well-managed system of grazing with optimized rest periods",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "The duration of time pasture is left ungrazed to allow grass recovery",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "The duration of time animals spend grazing a specific plot",
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4713"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Continuous grazing results in much lower productivity compared to rational grazing",
+      "source": "CONTINUOUS GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "Rational grazing provides superior grass productivity compared to continuous grazing",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "Extending the period of occupation causes grass production to fall significantly",
+      "source": "PERIOD OF OCCUPATION",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "Cattle graze on grass under continuous grazing systems",
+      "source": "CATTLE",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4713"
+    },
+    {
+      "description": "Rest periods significantly influence the annual production and re-growth of grass",
+      "source": "REST PERIOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4713"
+    }
+  ]
+}

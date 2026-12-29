@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "An organization operating in the Boston metropolitan region that provides internships and jobs to teens, focusing on sustainable food systems and youth leadership.",
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "Researcher who contributed research for The Food Project.",
+      "name": "ROBIN PROEBSTING",
+      "type": "PERSON",
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "Metropolitan region where The Food Project operates and distributes food.",
+      "name": "BOSTON, MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "A 21-acre farm located in Lincoln, Massachusetts, operated by The Food Project.",
+      "name": "LINCOLN FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "Town in Massachusetts known for its wealth, conservation commitment, and hosting The Food Project's 21-acre farm.",
+      "name": "LINCOLN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "Private land trust established in Lincoln in 1957, conserving agricultural and forest lands.",
+      "name": "LINCOLN LAND CONSERVATION TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "Local resident who approached the town in 1991 with an unusual idea for a pilot nonprofit.",
+      "name": "WARD CHENEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1233"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Robin Proebsting conducted research for The Food Project.",
+      "source": "ROBIN PROEBSTING",
+      "target": "THE FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "The Food Project operates in the Boston, Massachusetts metropolitan region.",
+      "source": "THE FOOD PROJECT",
+      "target": "BOSTON, MASSACHUSETTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "The Food Project operates a 21-acre farm in Lincoln, Massachusetts.",
+      "source": "THE FOOD PROJECT",
+      "target": "LINCOLN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "Lincoln Farm is located in the town of Lincoln.",
+      "source": "LINCOLN FARM",
+      "target": "LINCOLN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "The Lincoln Land Conservation Trust works alongside the town of Lincoln to conserve agricultural and forest lands.",
+      "source": "LINCOLN LAND CONSERVATION TRUST",
+      "target": "LINCOLN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1233"
+    },
+    {
+      "description": "Ward Cheney approached the town of Lincoln in 1991 with an idea for a pilot nonprofit.",
+      "source": "WARD CHENEY",
+      "target": "LINCOLN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1233"
+    }
+  ]
+}

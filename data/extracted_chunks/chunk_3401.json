@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "The country mentioned in the context of abnormal practices or conditions.",
+      "name": "CHINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "A valuable chemical element lost to the air due to anaerobic flora.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Organic fertilizer derived from animal dung and urine mixed with straw or other bedding material.",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Dark, organic material that forms in soil when plant and animal matter decays.",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "A gas released during denitrification from manure heaps.",
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Free gas released into the air from manure heaps.",
+      "name": "NITROGEN GAS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "A chemical element acting as a great purifying agent that burns up elements in decaying bodies.",
+      "name": "OXYGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "The process of alternative decay occurring in the absence of sufficient oxygen, accompanied by noxious gases.",
+      "name": "PUTREFACTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Practitioner of agriculture who can observe manure heaps on concrete or earth.",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3401"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmyard manure undergoes natural changes to eventually become humus.",
+      "source": "FARMYARD MANURE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Farmyard manure releases excess nitrogen into the air through denitrification.",
+      "source": "FARMYARD MANURE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Combined nitrogen escapes into the air from manure in the form of ammonia.",
+      "source": "NITROGEN",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Combined nitrogen escapes into the air from manure as free nitrogen gas.",
+      "source": "NITROGEN",
+      "target": "NITROGEN GAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Putrefactive processes are induced when there is insufficient oxygen.",
+      "source": "OXYGEN",
+      "target": "PUTREFACTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "Putrefactive processes are apt to take place in a manure heap when the air supply is cut off.",
+      "source": "FARMYARD MANURE",
+      "target": "PUTREFACTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3401"
+    },
+    {
+      "description": "A farmer can observe putrefactive processes by assembling manure heaps.",
+      "source": "FARMER",
+      "target": "PUTREFACTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3401"
+    }
+  ]
+}

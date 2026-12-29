@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "General term for farming machinery and tools discussed in maintenance and cost formulas",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Fluid used to lubricate gears and internal components of equipment",
+      "name": "LUBRICANTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Fluid used in engines requiring visual inspection and regular changes",
+      "name": "ENGINE OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Fluid used in transmissions, checked and changed during maintenance",
+      "name": "TRANSMISSION FLUID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Fluid used for cooling systems, changed if needed",
+      "name": "ANTIFREEZE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Fluid used in hydraulic systems for equipment operation",
+      "name": "HYDRAULIC FLUID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Program to systematically maintain and inspect equipment to prevent failures",
+      "name": "PREVENTIVE MAINTENANCE PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Costs associated with machinery that do not change with the level of use, such as depreciation, insurance, and housing",
+      "name": "FIXED COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Costs that vary directly with the operation of machinery, such as repairs, fuel, and lube costs",
+      "name": "VARIABLE COSTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4639"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Equipment requires regular maintenance such as running periodically and using lubricants to ensure proper functioning",
+      "source": "EQUIPMENT",
+      "target": "LUBRICANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Machinery maintenance involves checking and changing engine oil, transmission fluid, antifreeze, and hydraulic fluid",
+      "source": "MACHINERY",
+      "target": "ENGINE OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Scheduled equipment preventive maintenance programs help prolong machinery life and control operations",
+      "source": "PREVENTIVE MAINTENANCE PROGRAM",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4639"
+    },
+    {
+      "description": "Fixed costs and variable costs make up the total costs for operating machinery",
+      "source": "FIXED COSTS",
+      "target": "VARIABLE COSTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4639"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL / FERTILIZERNOWLEDGE GRAPH EXTRACTOR SPECIALIZING IN AGRICULTURE. YOUR TASK IS TO ANALYZE THE PROVIDED TEXT CHUNK AND EXTRACT ALL MAJOR ENTITIES AND THEIR RELATIONSHIPS.1. IDENTIFY ENTITIES OF TYPES LIKE CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE, ETC. - FOR ENTITY NAMES, USE NORMALIZED, CLEAR UPPERCASE NAMES (E.G. 'NITROGEN RUNOFF' INSTEAD OF 'NITROGEN RUNOFFS').2. IDENTIFY RELATIONSHIPS BETWEEN THOSE ENTITIES. - FOR EACH RELATIONSHIP, WRITE A DESCRIPTION OF HOW THEY INTERACT IN THE CONTEXT.CRITICAL JSON RULES:- YOU MUST RESPOND STRICTLY IN JSON FORMAT MATCHING THE SCHEMA PROVIDED.- DO NOT USE UNESCAPED DOUBLE QUOTES INSIDE DESCRIPTION OR TEXT FIELDS (E.G., DO NOT WRITE ",
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Fertilizer containing nitrogen used to increase grass growth and yield",
+      "name": "NITROGENOUS FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Vegetation whose growth and yield are measured in response to fertilizer treatments",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "A nitrogenous fertilizer whose action is much less rapid than that of nitrate of lime",
+      "name": "AMMONIUM NITRATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "A nitrogenous fertilizer mentioned for comparison with ammonium nitrate",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Location of experiments evaluating nitrogen production on grass",
+      "name": "ADMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Researcher whose experiments on nitrogen production are referenced",
+      "name": "ZIIRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2545"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Phospho-potassic fertiliser increases the yield of grass by 33 percent",
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Combined use of phospho-potassic and nitrogenous fertilisers increases grass yield by 70 percent",
+      "source": "NITROGENOUS FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Ammonium nitrate is a type of nitrogenous fertiliser with less rapid action than nitrate of lime",
+      "source": "AMMONIUM NITRATE",
+      "target": "NITROGENOUS FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Nitrate of lime is a type of nitrogenous fertiliser",
+      "source": "NITRATE OF LIME",
+      "target": "NITROGENOUS FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2545"
+    },
+    {
+      "description": "Ziirn conducted experiments evaluating production due to nitrogen at Admont",
+      "source": "ZIIRN",
+      "target": "ADMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2545"
+    }
+  ]
+}

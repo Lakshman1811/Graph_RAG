@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "An individual engaged in agricultural production and management of farm resources.",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "An analytical measure calculated as the ratio of benefit to cost in agricultural processes.",
+      "name": "EFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "Agricultural inputs such as seed, fuel, and fertilizer that incur financial costs.",
+      "name": "FARM INPUTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "The process of transitioning food production to large-scale, mechanized industrial operations.",
+      "name": "INDUSTRIALIZATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "Specialists who study agricultural economics and promote comprehensive approaches to efficiency.",
+      "name": "AGRICULTURAL ECONOMISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "The ultimate buyers and users of agricultural products who may benefit from cheaper food.",
+      "name": "FOOD CONSUMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1557"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers utilize farm inputs such as seed, fuel, and fertilizer, which represent expenditures and costs.",
+      "source": "FARMER",
+      "target": "FARM INPUTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "Agricultural economists promote a more comprehensive approach to efficiency in farming and food production.",
+      "source": "AGRICULTURAL ECONOMISTS",
+      "target": "EFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "Industrialization of food production changes how efficiency is calculated by increasing labor productivity and consolidation.",
+      "source": "INDUSTRIALIZATION",
+      "target": "EFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1557"
+    },
+    {
+      "description": "Food consumers receive benefits such as cheaper food as a result of industrialized food production.",
+      "source": "INDUSTRIALIZATION",
+      "target": "FOOD CONSUMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1557"
+    }
+  ]
+}

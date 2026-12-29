@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Individual whose garden in Heversham was studied for continuous potato cultivation.",
+      "name": "JOHN TARVES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Location in South Westmorland where continuous potato growing was observed.",
+      "name": "HEVERSHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Agricultural region known for potato cultivation and eelworm disease studies.",
+      "name": "SPALDING",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Plant crop grown continuously in Heversham and affected by diseases in Spalding.",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Traditional organic fertilizer used to maintain good soil condition at Heversham.",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Fungal disease that one might expect in high rainfall and low sunshine conditions, though absent in Tarves's garden.",
+      "name": "POTATO BLIGHT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Parasitic disease affecting potato roots, causing stunting and crop failure.",
+      "name": "EELWORM DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Synthetic or artificial fertilizers whose continuous use leads to soil degradation and eelworm outbreaks.",
+      "name": "STIMULATING FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Organic binding agent in soil destroyed by the continuous use of artificial manures.",
+      "name": "HUMIC CEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3351"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Tarves successfully grew potatoes continuously for forty-five years at Heversham.",
+      "source": "JOHN TARVES",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Potatoes were grown in a large plot located in Heversham.",
+      "source": "HEVERSHAM",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Farmyard manure was used to maintain the soil condition for potato plots in Heversham.",
+      "source": "FARMYARD MANURE",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Continuous dressings of stimulating fertilizers lead to the destruction of humic cement and subsequent eelworm outbreaks in potato soils.",
+      "source": "STIMULATING FERTILIZERS",
+      "target": "EELWORM DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Eelworm disease affects potato crops by invading roots and stunting plant growth.",
+      "source": "EELWORM DISEASE",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3351"
+    },
+    {
+      "description": "Continuous applications of stimulating fertilizers destroy the humic cement needed to maintain compound soil particles.",
+      "source": "STIMULATING FERTILIZERS",
+      "target": "HUMIC CEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3351"
+    }
+  ]
+}

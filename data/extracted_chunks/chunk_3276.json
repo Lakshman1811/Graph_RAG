@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "description": "The science and practice of cultivating soil, growing crops, and raising livestock, dealing with organized entities according to the text",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3276"
+    },
+    {
+      "description": "Scientific investigation applied to agricultural topics, criticized for fragmentation and artificial divisions",
+      "name": "AGRICULTURAL RESEARCH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3276"
+    },
+    {
+      "description": "Experimental methodology involving replicated and randomized plots used by statisticians",
+      "name": "STATISTICS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3276"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agricultural research is criticized for adopting artificial divisions when studying agriculture",
+      "source": "AGRICULTURAL RESEARCH",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3276"
+    },
+    {
+      "description": "Statistics is applied as a methodology to torment investigators in agricultural research",
+      "source": "STATISTICS",
+      "target": "AGRICULTURAL RESEARCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3276"
+    }
+  ]
+}

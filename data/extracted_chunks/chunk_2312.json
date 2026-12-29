@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "MILLER",
+      "type": "PERSON\", \"description\": \"A commercial beekeeper who oversees large numbers of beehives and experiences significant bee losses.",
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "name": "BEE",
+      "type": "ORGANISM\", \"description\": \"Insects managed in colonies for pollination and honey production, facing high mortality rates.",
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "name": "IDAHO",
+      "type": "LOCATION\", \"description\": \"State where the beehives spend their winter quarters in potato cellars.",
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "name": "NEWCASTLE",
+      "type": "LOCATION\", \"description\": \"Location in California where Miller has his farm and holding yards for bees.",
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION\", \"description\": \"Region in California with extensive almond orchards where bees are brought for pollination.",
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "name": "ALMOND",
+      "type": "CROP\", \"description\": \"Tree crop in California that depends on honeybees for pollination as its pollen is too heavy for the wind to transport.",
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "name": "CORN SYRUP",
+      "type": "TECHNOLOGY\", \"description\": \"Feed loaded into bee feeders by Miller to nourish the bees while waiting for trees to blossom.",
+      "source_chunk": "chunk_2312"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILLER",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "source": "IDAHO",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "source": "NEWCASTLE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "source": "CENTRAL VALLEY",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "source": "BEE",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2312"
+    },
+    {
+      "source": "CORN SYRUP",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2312"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "BOSTON'S FOOD PROJECT",
+      "type": "ORGANIZATION NPO FOOD PROJECT LOCATED IN BOSTON WITH A DIVERSIFIED BUDGET AND MULTIPLE STREAMS OF REVENUE",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION URBAN AGRICULTURE ORGANIZATION LED BY KAUFMAN KNOWN FOR DIVERSIFIED INCOME STREAMS LIKE CSA, PRODUCE, AND TRAINING",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "KAUFMAN",
+      "type": "PERSON REPRESENTATIVE OR LEADER OF GROWING POWER WHO DISCUSSED THE PITFALLS OF GRANT DEPENDENCY",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "TROY GARDENS",
+      "type": "LOCATION COMMUNITY GARDEN AND AGRICULTURAL SITE IN MADISON, WISCONSIN",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "MADISON, WISCONSIN",
+      "type": "LOCATION CITY AND STATE WHERE TROY GARDENS IS LOCATED",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "W.K. KELLOGG FOUNDATION",
+      "type": "ORGANIZATION PRIVATE FOUNDATION THAT PROVIDED A LARGE GRANT TO TROY GARDENS AND COMMUNITY GROUNDWORKS",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "COMMUNITY GROUNDWORKS",
+      "type": "ORGANIZATION PROGRAM AND NONPROFIT OPERATING AT TROY GARDENS IN MADISON",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "MARCIA CATON CAMPBELL",
+      "type": "PERSON COMMENTATOR ON THE SUCCESS AND RECOVERY OF COMMUNITY GROUNDWORKS",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "DIABLO BURGER",
+      "type": "ORGANIZATION LOCAL FOODS BASED BURGER JOINT LOCATED IN ARIZONA",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "ARIZONA",
+      "type": "LOCATION STATE WHERE DIABLO BURGER OPERATES",
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "name": "FLAGSTAFF",
+      "type": "LOCATION COMMUNITY IN NORTHERN ARIZONA HOME TO DIABLO BURGER",
+      "source_chunk": "chunk_1424"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GROWING POWER",
+      "target": "KAUFMAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "source": "TROY GARDENS",
+      "target": "MADISON, WISCONSIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "source": "W.K. KELLOGG FOUNDATION",
+      "target": "COMMUNITY GROUNDWORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "source": "COMMUNITY GROUNDWORKS",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "source": "DIABLO BURGER",
+      "target": "ARIZONA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1424"
+    },
+    {
+      "source": "DIABLO BURGER",
+      "target": "FLAGSTAFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1424"
+    }
+  ]
+}

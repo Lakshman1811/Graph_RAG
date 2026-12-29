@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "FARMERS",
+      "type": "PERSON_GROUP",
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "name": "LENDERS",
+      "type": "ORGANIZATION_GROUP",
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "name": "CONSUMERS",
+      "type": "PERSON_GROUP",
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "name": "INSTITUTIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "name": "MAKING YOUR SMALL FARM PROFITABLE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4500"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMERS",
+      "target": "CONSUMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "source": "LENDERS",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4500"
+    },
+    {
+      "source": "INSTITUTIONS",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4500"
+    }
+  ]
+}

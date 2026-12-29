@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "French philosopher and mathematician who invented the dualistic theory of reality and the Cartesian coordinate system.",
+      "name": "DESCARTES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2119"
+    },
+    {
+      "description": "Philosopher known for the concept of 'the ghost in the machine' regarding mind-body dualism.",
+      "name": "GILBERT RYLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2119"
+    },
+    {
+      "description": "A mathematical system consisting of x-, y-, and z-axes used for quantification of space.",
+      "name": "CARTESIAN COORDINATE SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2119"
+    },
+    {
+      "description": "The domain of minds, subjects, and ideas in Cartesian dualism.",
+      "name": "SUBJECT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2119"
+    },
+    {
+      "description": "Things in the material world having spatial existence and physical properties.",
+      "name": "OBJECT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2119"
+    },
+    {
+      "description": "A philosophical view dividing reality into minds and physical properties.",
+      "name": "DUALISTIC THEORY OF REALITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2119"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Descartes invented the dualistic theory of reality separating subjects and objects.",
+      "source": "DESCARTES",
+      "target": "DUALISTIC THEORY OF REALITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2119"
+    },
+    {
+      "description": "Descartes invented the Cartesian coordinate system to quantify space and physical properties.",
+      "source": "DESCARTES",
+      "target": "CARTESIAN COORDINATE SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2119"
+    },
+    {
+      "description": "Gilbert Ryle critiqued the mind-body model, describing the mind as 'the ghost in the machine'.",
+      "source": "GILBERT RYLE",
+      "target": "SUBJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2119"
+    }
+  ]
+}

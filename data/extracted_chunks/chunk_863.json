@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Livestock that graze on grass and select vegetation based on fiber and water content",
+      "name": "COW",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Plant material consumed by livestock, evaluated for fiber and water content",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Structural plant material that affects the effort required for a cow to shear and ruminate",
+      "name": "FIBER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Nutrient component found in grass samples alongside dry matter",
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Water contained within the food itself",
+      "name": "EATABLE WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Dry matter content present in pasture grass",
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Researcher who reported an experience regarding cows grazing on different pastures",
+      "name": "W. ELLISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Mixture of different rye-grasses sown on a tilled hill pasture",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Established pasture characterized by a high dry matter content",
+      "name": "OLD PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Researcher who explained that animals graze with discretion to balance 'eatable' water and dry matter",
+      "name": "STAPLEDON",
+      "type": "PERSON",
+      "source_chunk": "chunk_863"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows graze on grass and estimate its fiber content to balance their diet",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Grass contains varying levels of fiber which affect cow rumination and grazing preference",
+      "source": "GRASS",
+      "target": "FIBER",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "W. Ellison reported observations on cows grazing between new rye-grass and old pasture",
+      "source": "W. ELLISON",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "W. Ellison reported observations comparing rye-grass and old pasture grazing preferences",
+      "source": "W. ELLISON",
+      "target": "OLD PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Rye-grass mixtures analyzed showed specific levels of protein and dry matter percentage",
+      "source": "RYE-GRASS",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Old pasture samples exhibited high dry matter content compared to newer rye-grass mixtures",
+      "source": "OLD PASTURE",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Cows seek a balanced ration between protein, dry matter, and eatable water",
+      "source": "COW",
+      "target": "EATABLE WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    },
+    {
+      "description": "Stapledon explained that animals sense the need for a balance between eatable water and dry matter",
+      "source": "STAPLEDON",
+      "target": "EATABLE WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_863"
+    }
+  ]
+}

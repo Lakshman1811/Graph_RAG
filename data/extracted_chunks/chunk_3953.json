@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "An organization holding 99-year leases on garden locations",
+      "name": "SELROSLT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "An individual who discusses the preservation and legal protection of community gardens",
+      "name": "JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "A land trust in Providence, Rhode Island founded in 1981",
+      "name": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "Location in Rhode Island where SCLT operates",
+      "name": "PROVIDENCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "A farm managed by SCLT utilizing biointensive agricultural practices",
+      "name": "SCLT CITY FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "A state-preserved 50-acre farm managed by SCLT that serves as an incubator for new farmers",
+      "name": "URBAN EDGE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "Agricultural practices modeled at the SCLT City Farm for high-yield production on small spaces",
+      "name": "BIOINTENSIVE AGRICULTURAL PRACTICES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "Farming practices utilized by farmers at Urban Edge Farm",
+      "name": "ORGANIC FARMING PRACTICES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3953"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Johnson discusses the preservation strategies and legal protections for SELROSLT gardens",
+      "source": "JOHNSON",
+      "target": "SELROSLT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "Southside Community Land Trust is located and operates in Providence",
+      "source": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "target": "PROVIDENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "SCLT manages the SCLT City Farm in the city center",
+      "source": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "target": "SCLT CITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "SCLT manages the state-preserved Urban Edge Farm",
+      "source": "SOUTHSIDE COMMUNITY LAND TRUST",
+      "target": "URBAN EDGE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "SCLT City Farm models biointensive agricultural practices to grow food annually",
+      "source": "SCLT CITY FARM",
+      "target": "BIOINTENSIVE AGRICULTURAL PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3953"
+    },
+    {
+      "description": "Farmers at Urban Edge Farm use organic farming practices",
+      "source": "URBAN EDGE FARM",
+      "target": "ORGANIC FARMING PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3953"
+    }
+  ]
+}

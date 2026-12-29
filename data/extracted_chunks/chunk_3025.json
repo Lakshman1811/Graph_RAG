@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "TOMATOES",
+      "type": "CROP, description: 'Tomatoes mentioned as an example of produce that institutions might buy in large volumes over a long season.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "FOOD HUBS",
+      "type": "ORGANIZATION, description: 'Businesses or organizations that manage aggregation, distribution, and marketing of local and regional food products.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION, description: 'United States Department of Agriculture, a strong promoter of food hubs offering resources and information.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "PROCESSORS",
+      "type": "ORGANIZATION, description: 'Entities that buy agricultural products in large quantities, traditionally paying lower prices but offering premiums for certified-organic crops today.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "ORGANIC GROWERS",
+      "type": "PERSON, description: 'Farmers who produce organic crops and can benefit from organic food companies paying premiums.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "ANTHONY BOUTARD",
+      "type": "PERSON, description: 'An Oregon grower who sells his produce to Cascadian Farm and shares a positive experience about it.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "CASCADIAN FARM",
+      "type": "ORGANIZATION, description: 'An organic food company owned by General Mills that buys fruits and vegetables from growers like Anthony Boutard.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "GENERAL MILLS",
+      "type": "ORGANIZATION, description: 'Parent company owning Cascadian Farm.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "LEAH COOK",
+      "type": "PERSON, description: 'An individual featured in a photograph focusing on rural markets.'",
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "name": "MARADA COOK",
+      "type": "PERSON, description: 'An individual featured alongside Leah in a photograph focusing on rural markets.'",
+      "source_chunk": "chunk_3025"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "USDA",
+      "target": "FOOD HUBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "source": "ANTHONY BOUTARD",
+      "target": "CASCADIAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "source": "CASCADIAN FARM",
+      "target": "GENERAL MILLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3025"
+    },
+    {
+      "source": "FOOD HUBS",
+      "target": "ORGANIC GROWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3025"
+    }
+  ]
+}

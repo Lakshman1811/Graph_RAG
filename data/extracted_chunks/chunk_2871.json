@@ -1,0 +1,194 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination, central to beekeeping",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Tools and gear required for keeping bees, such as hives",
+      "name": "BEEKEEPING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A screened cage containing a specified quantity of bees and a queen",
+      "name": "PACKAGE OF BEES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A small established colony of bees provided on frames with comb, brood, and food",
+      "name": "NUCLEUS HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "An already established colony of bees",
+      "name": "ESTABLISHED COLONY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A natural cluster of bees looking for a new home",
+      "name": "SWARM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A colony of bees living in the wild",
+      "name": "WILD COLONY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Parasites that have been known to be carried by package bees",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "State in the southern United States known for originating package bees",
+      "name": "FLORIDA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "State in the southern United States known for originating package bees",
+      "name": "GEORGIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "State in the southern United States known for originating package bees",
+      "name": "ALABAMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "State in the southern United States known for originating package bees",
+      "name": "MISSISSIPPI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "State in the southern United States known for originating package bees",
+      "name": "LOUISIANA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "State in the southern United States known for originating package bees",
+      "name": "TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "State in the southern United States known for originating package bees",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2871"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeeping requires acquiring bees and equipment",
+      "source": "BEES",
+      "target": "BEEKEEPING EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A package of bees is one of the primary options for acquiring bees",
+      "source": "BEES",
+      "target": "PACKAGE OF BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A nucleus hive is one of the options for acquiring bees",
+      "source": "BEES",
+      "target": "NUCLEUS HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "An established colony is one of the options for acquiring bees",
+      "source": "BEES",
+      "target": "ESTABLISHED COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A swarm is one of the options for acquiring bees",
+      "source": "BEES",
+      "target": "SWARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "A wild colony is one of the options for acquiring bees",
+      "source": "BEES",
+      "target": "WILD COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees have historically been carriers of mites",
+      "source": "PACKAGE OF BEES",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees originate from Florida",
+      "source": "PACKAGE OF BEES",
+      "target": "FLORIDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees originate from Georgia",
+      "source": "PACKAGE OF BEES",
+      "target": "GEORGIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees originate from Alabama",
+      "source": "PACKAGE OF BEES",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees originate from Mississippi",
+      "source": "PACKAGE OF BEES",
+      "target": "MISSISSIPPI",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees originate from Louisiana",
+      "source": "PACKAGE OF BEES",
+      "target": "LOUISIANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees originate from Texas",
+      "source": "PACKAGE OF BEES",
+      "target": "TEXAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    },
+    {
+      "description": "Package bees originate from California",
+      "source": "PACKAGE OF BEES",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2871"
+    }
+  ]
+}

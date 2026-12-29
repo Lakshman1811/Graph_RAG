@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "SUPERING",
+      "type": "TECHNOLOGY or PRACTICE - BEEKEEPING PRACTICE",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP or PRODUCT",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "FALL MANAGEMENT",
+      "type": "TECHNOLOGY or PRACTICE - BEEKEEPING PRACTICE",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "WINTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "FOUNDATION",
+      "type": "TECHNOLOGYING EQUIPMENT",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "HIVE BODY",
+      "type": "TECHNOLOGYING EQUIPMENT",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_088"
+    },
+    {
+      "name": "HONEYBEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_088"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUPERING",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_088"
+    },
+    {
+      "source": "SUPER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_088"
+    },
+    {
+      "source": "NECTAR",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_088"
+    },
+    {
+      "source": "FALL MANAGEMENT",
+      "target": "WINTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_088"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SUPERING",
+      "weight": 1.0,
+      "source_chunk": "chunk_088"
+    },
+    {
+      "source": "HONEYBEE",
+      "target": "FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_088"
+    },
+    {
+      "source": "NECTAR",
+      "target": "FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_088"
+    }
+  ]
+}

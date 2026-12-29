@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/LIVESTOCK/INSECT CULTURE in context of agriculture/apiculture, designated as an insect entity here functioning as livestock or livestock equivalent in apiculture context, or CROP generic placeholder as livestock equivalent is often categorized. Let us use CONCEPT/LIVESTOCK/INSECT or CROP as appropriate. Let's use LIVESTOCK or CROP or conceptually BEE as an insect entity. Actually, let's use LIVESTOCK or CONCEPT, but since CROP/LIVESTOCK category isn't strictly defined as livestock, let's use ANIMAL or CROP for general agricultural context, or standard category. Let's use CONCEPT or CROP as requested in prompt types (CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE). Let's use CROP or CONCEPT for bees as standard category, or just CONCEPT since bees aren't crops. Let's use CROP for general agricultural production unit or CONCEPT.",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "WINTER MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "SPRING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "AUG",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "FORAGING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "EGG LAYING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "CLUSTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "FOOD STORES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    },
+    {
+      "name": "COLONY POPULATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_089"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WINTER MANAGEMENT",
+      "target": "SPRING",
+      "weight": 1.0,
+      "source_chunk": "chunk_089"
+    },
+    {
+      "source": "QUEEN",
+      "target": "EGG LAYING",
+      "weight": 1.0,
+      "source_chunk": "chunk_089"
+    },
+    {
+      "source": "BEE",
+      "target": "CLUSTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_089"
+    },
+    {
+      "source": "BEE",
+      "target": "FOOD STORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_089"
+    },
+    {
+      "source": "COLONY POPULATION",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_089"
+    }
+  ]
+}

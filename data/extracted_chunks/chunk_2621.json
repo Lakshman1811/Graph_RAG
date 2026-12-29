@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "An essential element studied in relation to ruminant digestion and protein synthesis",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Animals that chew the cud, possessing a complex stomach including a rumen",
+      "name": "RUMINANTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Author of an extensive review on nitrogen by ruminants",
+      "name": "THRSE TERROINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "A simple nitrogenous substance used in the feeding of ruminants",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Research institute in Scotland known for admirable work on ruminant digestion",
+      "name": "ROWETT INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Eminent Rowett worker and Nobel prize-winner who wrote on protein digestion",
+      "name": "SYNGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Protein built by micro-organisms in the stomach",
+      "name": "MICROBIAL PROTEIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "First stomach compartment of ruminants where microbial action takes place",
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "True stomach of ruminants",
+      "name": "ABOMASUM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Compound produced from broken down substances and absorbed by the animal directly from the rumen",
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2621"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thrse Terroine compiled an excellent review regarding nitrogen by ruminants",
+      "source": "THRSE TERROINE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Urea is investigated as a simple nitrogenous substance used in the feeding of ruminants",
+      "source": "UREA",
+      "target": "RUMINANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "The Rowett Institute published admirable work that clarified results concerning nitrogen digestion in ruminants",
+      "source": "ROWETT INSTITUTE",
+      "target": "RUMINANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Synge is a prominent worker at the Rowett Institute who wrote about protein breakdown by micro-organisms",
+      "source": "SYNGE",
+      "target": "ROWETT INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2621"
+    },
+    {
+      "description": "Micro-organisms in the rumen convert parts of food protein and other compounds into microbial protein and ammonia",
+      "source": "RUMEN",
+      "target": "MICROBIAL PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2621"
+    }
+  ]
+}

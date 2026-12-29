@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Insects that live in colonies, process sugar, and adjust their developmental phases and roles based on colony needs and pheromones.",
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2844"
+    },
+    {
+      "description": "The collective community of bees living together, having specific needs, developmental stages, and population dynamics.",
+      "name": "COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2844"
+    },
+    {
+      "description": "Chemical substances applied to crops that can wipe out foraging forces or cause the death of young bees when brought back to the hive.",
+      "name": "INSECTICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2844"
+    },
+    {
+      "description": "Chemical signals given off by adults and brood that signal the status and needs of life in the hive, regulating bee behavior and development.",
+      "name": "PHEROMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2844"
+    },
+    {
+      "description": "The management practices and annual cycle focused on by beekeepers, which may differ from the biological year of the bees.",
+      "name": "BEEKEEPER'S YEAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2844"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Insecticides can cause severe disruptions in a bee colony by wiping out foraging forces or killing newly emerged young bees.",
+      "source": "INSECTICIDE",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2844"
+    },
+    {
+      "description": "Pheromones given off by adults and brood signal the status and needs of the hive, triggering physiological and behavioral responses in bees.",
+      "source": "PHEROMONES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2844"
+    },
+    {
+      "description": "Bees adjust their activities, developmental phases, and roles to meet the dynamic requirements of the colony.",
+      "source": "BEES",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2844"
+    }
+  ]
+}

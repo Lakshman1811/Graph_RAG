@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "The fundamental concept discussed regarding collective will and social bonds",
+      "name": "COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "Values related to the environment and natural world",
+      "name": "ENVIRONMENTAL VALUES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "An ethical perspective that places human beings at the center of moral consideration",
+      "name": "ANTHROPOCENTRIC",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "An approach where nature has value as a means to human ends",
+      "name": "INSTRUMENTAL VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "The study of moral principles concerning the natural environment",
+      "name": "ENVIRONMENTAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "Nonhuman creatures that possess minds, psychological, and emotional states",
+      "name": "NONHUMAN ANIMALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "Living spaces and environments utilized by nonhuman animals",
+      "name": "ANIMAL HABITATS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2128"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Environmental values are questioned regarding their origin, often rooted in human needs and goals",
+      "source": "ENVIRONMENTAL VALUES",
+      "target": "ANTHROPOCENTRIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "The anthropocentric view of environmental values is often framed in an instrumental manner regarding human ends",
+      "source": "ANTHROPOCENTRIC",
+      "target": "INSTRUMENTAL VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "Environmental ethics can be developed by extending moral consideration and psychological states to nonhuman animals",
+      "source": "ENVIRONMENTAL ETHICS",
+      "target": "NONHUMAN ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2128"
+    },
+    {
+      "description": "Animal habitats gain instrumental significance because nonhuman animals derive mental satisfaction from living in them",
+      "source": "ANIMAL HABITATS",
+      "target": "NONHUMAN ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2128"
+    }
+  ]
+}

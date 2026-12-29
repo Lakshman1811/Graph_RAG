@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "The practice of moving livestock through a sequence of fenced pasture sections to allow grass recovery.",
+      "name": "ROTATION OF PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "Specific fenced sections of pasture used in rotational grazing systems.",
+      "name": "PADDOCKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "An author who discussed rotational grazing principles but overlooked varying rest periods.",
+      "name": "ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "The German term and system for rotational grazing and intensive pasture management.",
+      "name": "UMTRIEBSWEIDE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "A professor at the University of Leipzig who published Permanent Pastures and laid foundations for intensive pasture management.",
+      "name": "FALKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "A book published in 1907 by Falke that laid foundations for intensive pasture management.",
+      "name": "PERMANENT PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "A key figure influenced by Falke's lectures and book regarding pasture management.",
+      "name": "WARMBOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "An institution associated with early workers in intensive pasture management influenced by Falke.",
+      "name": "HOHENHEIM INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "A researcher influenced by Falke who contributed to the instigation of Umtriebsweide in Germany.",
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_938"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anderson wrote about agricultural practices but made no mention of varying the rest period in pasture rotation.",
+      "source": "ANDERSON",
+      "target": "ROTATION OF PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "Falke is recognized as the inspirer and foundational figure of the Umtriebsweide system.",
+      "source": "FALKE",
+      "target": "UMTRIEBSWEIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "Falke authored the book Permanent Pastures which laid the foundations for intensive pasture management.",
+      "source": "FALKE",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "Falke's work and lectures had a great influence on Warmbold.",
+      "source": "FALKE",
+      "target": "WARMBOLD",
+      "weight": 1.0,
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "Workers at the Hohenheim Institute were influenced by Falke.",
+      "source": "FALKE",
+      "target": "HOHENHEIM INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "Geith was influenced by Falke's work on pasture management.",
+      "source": "FALKE",
+      "target": "GEITH",
+      "weight": 1.0,
+      "source_chunk": "chunk_938"
+    },
+    {
+      "description": "Warmbold, workers at the Hohenheim Institute, and Geith were instigators of Umtriebsweide in Germany.",
+      "source": "WARMBOLD",
+      "target": "UMTRIEBSWEIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_938"
+    }
+  ]
+}

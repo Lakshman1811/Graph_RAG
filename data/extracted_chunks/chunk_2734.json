@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "name": "FIXED FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "name": "WATERING POINT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "name": "CORRIDOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "name": "MILKING-SHED",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2734"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "source": "FIXED FENCING",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "source": "CORRIDOR",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2734"
+    },
+    {
+      "source": "VOISIN",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2734"
+    }
+  ]
+}

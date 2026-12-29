@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "description": "Government or regional authority issuing permits for raising deer or fee hunting for game birds",
+      "name": "CONSERVATION DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4603"
+    },
+    {
+      "description": "Fast-growing crop mentioned as an example requiring 10 to 20 pounds of seed per acre",
+      "name": "RADISHES",
+      "type": "CROP",
+      "source_chunk": "chunk_4603"
+    },
+    {
+      "description": "Poultry that can begin laying eggs inside of a week of delivery",
+      "name": "CHICKEN PULLETS",
+      "type": "CROP",
+      "source_chunk": "chunk_4603"
+    },
+    {
+      "description": "Crop that takes 50 to 60 days to produce",
+      "name": "SNAP BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4603"
+    },
+    {
+      "description": "Fruit that takes 3 to 5 years before being in full production",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4603"
+    },
+    {
+      "description": "Insurance type needed for operations like u-picks and roadside stands to cover customer injuries",
+      "name": "LIABILITY INSURANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4603"
+    },
+    {
+      "description": "Insurance type for safeguarding crops, though difficult to secure for alternative crops",
+      "name": "CROP PROTECTION INSURANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4603"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Radishes are described as a crop requiring specific amounts of seed per acre to yield a certain weight within 21 days",
+      "source": "RADISHES",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4603"
+    }
+  ]
+}

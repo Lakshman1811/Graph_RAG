@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "A prominent sustainable farmer and agricultural innovator known for his work at Polyface Farm and concepts like bioregional food clusters",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "An organization focused on sustainable development in southwest Virginia, known for its Appalachian Harvest regional brand",
+      "name": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "An organization in North Carolina known for its Appalachian Grown regional brand supporting local agriculture",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "Joel Salatin's farm business that aggregates and distributes local farm products, including apple juice, vegetables, and cheese",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "An orchard that supplies apple juice to Polyface",
+      "name": "GOLDEN ACRES ORCHARD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "A food product sold in large quantities by Polyface from Golden Acres Orchard",
+      "name": "APPLE JUICE",
+      "type": "CROP",
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "A conceptual model proposed by Joel Salatin to support small family farms through local food networks",
+      "name": "BIOREGIONAL FOOD CLUSTERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1348"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin envisions and conceptualizes the bioregional food clusters model",
+      "source": "JOEL SALATIN",
+      "target": "BIOREGIONAL FOOD CLUSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "Polyface sells apple juice produced by Golden Acres Orchard",
+      "source": "POLYFACE",
+      "target": "GOLDEN ACRES ORCHARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1348"
+    },
+    {
+      "description": "Polyface distributes apple juice from Golden Acres Orchard as part of its business operations",
+      "source": "POLYFACE",
+      "target": "APPLE JUICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1348"
+    }
+  ]
+}

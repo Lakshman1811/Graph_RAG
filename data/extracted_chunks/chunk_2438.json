@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON', 'description': 'Individual who manages and cares for bee colonies",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "QUEEN BEE",
+      "type": "ANIMAL', 'description': 'The primary female bee in a colony responsible for egg laying and colony continuity",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "ANIMAL', 'description': 'Bees that perform general labor and defense within the hive",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY', 'description': 'Structure housing a colony of bees",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "NUCS",
+      "type": "TECHNOLOGY', 'description': 'Nucleus colonies used for starting new hives or requeening",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "JOHN MILLER",
+      "type": "PERSON', 'description': 'A commercial beekeeper known for large-scale operations and inventing efficiency machinery",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "NEWCASTLE",
+      "type": "LOCATION', 'description': 'Location where John Miller brings his hives for processing'}",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "SIERRA FOOTHILLS",
+      "type": "LOCATION', 'description': 'Region where bee yards are scattered'}",
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "name": "NUKING MACHINE",
+      "type": "TECHNOLOGY', 'description': 'A proprietary Y-shaped conveyor belt designed by John Miller to mechanically dismantle hives'}",
+      "source_chunk": "chunk_2438"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "source": "JOHN MILLER",
+      "target": "NUKING MACHINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "source": "QUEEN BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2438"
+    },
+    {
+      "source": "JOHN MILLER",
+      "target": "NEWCASTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2438"
+    }
+  ]
+}

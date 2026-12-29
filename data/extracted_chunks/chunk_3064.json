@@ -1,0 +1,170 @@
+{
+  "entities": [
+    {
+      "description": "Geographic region mentioned in the context of greenhouse post anchoring requirements",
+      "name": "NORTHEAST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Geographic region where high winds and drought affect greenhouse post stability",
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Rigid greenhouse covering material used for endwalls",
+      "name": "LEXAN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Machinery used to enter the hoophouse and assist with farm labor",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Tool used to shape steel hoops from chain-link fence top rails",
+      "name": "PIPE BENDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Company that developed a hoop bender and sells agricultural manuals and tools",
+      "name": "JOHNNY'S SELECTED SEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "A specific high tunnel design utilizing a hoop bender developed by Johnny's",
+      "name": "QUICK HOOPS HIGH TUNNEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Inexpensive electrical conduit used to make low tunnels",
+      "name": "ELECTRICAL CONDUIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Inexpensive season-extension structure named for its segmented appearance",
+      "name": "CATERPILLAR TUNNEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Web resource providing information on high tunnels",
+      "name": "WWW.HIGHTUNNELS.ORG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Root crop that can be seeded in tunnels in February",
+      "name": "CARROTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Fruit crop planted in tunnels after carrots to bear much earlier than field tomatoes",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Leafy green crop planted outside in late summer and later covered by a movable tunnel",
+      "name": "SPINACH",
+      "type": "CROP",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Vegetable crop that can be harvested until February in a movable tunnel",
+      "name": "LEEKS",
+      "type": "CROP",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Person who uses a caterpillar tunnel to extend the growing season",
+      "name": "MICHAEL ABLEMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Farm located in British Columbia where Michael Ableman extends his season",
+      "name": "FOXGLOVE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Province in Canada where Foxglove Farm is located",
+      "name": "BRITISH COLUMBIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Photographer who provided images for the book",
+      "name": "JOSH VOLK",
+      "type": "PERSON",
+      "source_chunk": "chunk_3064"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Johnny's Selected Seeds developed the Quick Hoops high tunnel bender and manual",
+      "source": "JOHNNY'S SELECTED SEEDS",
+      "target": "QUICK HOOPS HIGH TUNNEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Michael Ableman uses a caterpillar tunnel at Foxglove Farm",
+      "source": "MICHAEL ABLEMAN",
+      "target": "CATERPILLAR TUNNEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Foxglove Farm is located in British Columbia",
+      "source": "FOXGLOVE FARM",
+      "target": "BRITISH COLUMBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Michael Ableman operates at Foxglove Farm",
+      "source": "MICHAEL ABLEMAN",
+      "target": "FOXGLOVE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Movable tunnels are used to cover and schedule crops like carrots",
+      "source": "CATERPILLAR TUNNEL",
+      "target": "CARROTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Tomatoes are planted in movable tunnels after carrots",
+      "source": "CATERPILLAR TUNNEL",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Movable tunnels are pushed back over spinach to extend harvest",
+      "source": "CATERPILLAR TUNNEL",
+      "target": "SPINACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    },
+    {
+      "description": "Movable tunnels can be moved to crops like leeks",
+      "source": "CATERPILLAR TUNNEL",
+      "target": "LEEKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3064"
+    }
+  ]
+}

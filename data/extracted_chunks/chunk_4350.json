@@ -1,0 +1,168 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element released by green-manure crops and fixed by leguminous cover crops",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Crops grown specifically to add nutrients and organic matter back into the soil",
+      "name": "GREEN-MANURE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Microorganisms in the soil that perform well within specific pH ranges",
+      "name": "SOIL BACTERIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Cover crops that take nitrogen from the air and fix it in the soil",
+      "name": "LEGUMINOUS COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Insects that are attracted by leguminous cover crops and benefit the agricultural ecosystem",
+      "name": "BENEFICIAL INSECTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A type of clover species used as a cover crop",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A leguminous cover crop species known as Vigna unguiculata",
+      "name": "COWPEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A leguminous crop variety Pisum sativum var. arvense",
+      "name": "FIELD PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A cover crop belonging to the Medicago genus",
+      "name": "MEDIC",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Leguminous vetch cover crop species",
+      "name": "VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Crops that are not legumes and are compatible to be planted in a mix with legumes",
+      "name": "NON-LEGUMINOUS CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A non-leguminous cover crop belonging to Hordeum",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A non-leguminous cover crop species Fagopyrum esculentum",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A non-leguminous cover crop belonging to Avena",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Winter rye cover crop species Secale cereale",
+      "name": "WINTER RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Annual ryegrass cover crop species Lolium multiflorum",
+      "name": "ANNUAL RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Sorghum and Sudangrass hybrids used as cover crops",
+      "name": "SORGHUM/SUDANGRASS HYBRIDS",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "A non-leguminous cover crop belonging to Triticum",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Agricultural practice involving alternating crops like legumes and non-legumes to improve soil fertility",
+      "name": "CROP ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Animals fed by pasture crops in rotations",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4350"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Warmer temperatures and soil water affect the release of nitrogen from green-manure crops",
+      "source": "WEATHER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Leguminous cover crops take nitrogen from the air and put it in the soil",
+      "source": "LEGUMINOUS COVER CROPS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Leguminous cover crops often attract beneficial insects",
+      "source": "LEGUMINOUS COVER CROPS",
+      "target": "BENEFICIAL INSECTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Non-leguminous crops are compatible with legumes and furnish large amounts of biomass when planted as a mix",
+      "source": "NON-LEGUMINOUS CROPS",
+      "target": "LEGUMINOUS COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Crop rotations with legumes and non-legumes provide farms with opportunities to increase organic matter and soil fertility",
+      "source": "CROP ROTATION",
+      "target": "LEGUMINOUS COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4350"
+    },
+    {
+      "description": "Pastures and crop rotations are used for feeding livestock either by direct grazing or storing as hay",
+      "source": "LIVESTOCK",
+      "target": "CROP ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4350"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "entities": [
+    {
+      "description": "An agriculturist known for giving talks and workshops",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "Urban agriculture and farming project located in Lynchburg, Virginia",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "Author writing about beekeeping on a Chicago rooftop garden",
+      "name": "VERONICA HINKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "An organization representing beekeepers",
+      "name": "AMERICAN BEEKEEPING FEDERATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "A division of the United States Department of Agriculture focusing on agricultural research",
+      "name": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "An agency of the United States Department of Agriculture providing statistics on agricultural production including honey",
+      "name": "NATIONAL AGRICULTURAL STATISTICS SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "An association supporting honey producers in British Columbia",
+      "name": "BRITISH COLUMBIA HONEY PRODUCERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "A consortium involved in apiculture research and extension",
+      "name": "MID-ATLANTIC APICULTURE RESEARCH AND EXTENSION CONSORTIUM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "A significant phenomenon affecting honey bee colonies",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "Author writing about community and conservation land trusts at Troy Gardens",
+      "name": "MARCIA CATON CAMPBELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "Author partnering on research regarding Troy Gardens",
+      "name": "DANIELLE SALUS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "A community garden project located in Madison, Wisconsin",
+      "name": "TROY GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "Author of the book Bowling Alone",
+      "name": "ROBERT PUTNAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "A specialized agency of the United Nations concerned with international public health",
+      "name": "WORLD HEALTH ORGANIZATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "A commission established by the World Health Organization in 2005 to address health disparities",
+      "name": "COMMISSION ON SOCIAL DETERMINANTS OF HEALTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1440"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Will Allen gave talks and a workshop at Lynchburg Grows",
+      "source": "WILL ALLEN",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "The USDA Agricultural Research Service publishes information and research regarding Colony Collapse Disorder",
+      "source": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "The National Agricultural Statistics Service publishes data on honey production",
+      "source": "NATIONAL AGRICULTURAL STATISTICS SERVICE",
+      "target": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "The British Columbia Honey Producers Association reports on the unravelling of Colony Collapse Disorder",
+      "source": "BRITISH COLUMBIA HONEY PRODUCERS ASSOCIATION",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "The Mid-Atlantic Apiculture Research and Extension Consortium provides FAQs and resources on Colony Collapse Disorder",
+      "source": "MID-ATLANTIC APICULTURE RESEARCH AND EXTENSION CONSORTIUM",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "Marcia Caton Campbell and Danielle Salus co-authored a case study about Troy Gardens",
+      "source": "MARCIA CATON CAMPBELL",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "Danielle Salus co-authored a case study with Marcia Caton Campbell regarding Troy Gardens",
+      "source": "DANIELLE SALUS",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    },
+    {
+      "description": "The World Health Organization established the Commission on Social Determinants of Health",
+      "source": "WORLD HEALTH ORGANIZATION",
+      "target": "COMMISSION ON SOCIAL DETERMINANTS OF HEALTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1440"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "chunk_id": "chunk_4964",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "FISSMER",
+      "type": "PERSON",
+      "description": "Author of the publication regarding dairy cow's appetite published in 1941.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "MILCHKUH",
+      "type": "ANIMAL",
+      "description": "Dairy cow referenced in Fissmer's work regarding appetite satisfaction.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "ZEITSICHRIFT FUR TIERERNAHRUNG UND FUTTER-MITTELKUNDE",
+      "type": "PUBLICATION",
+      "description": "Academic journal where Fissmer's article was published in 1941.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "FLANDIN, P.",
+      "type": "PERSON",
+      "description": "Author of an article regarding rotational grazing on a Berry farm.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "BERRY",
+      "type": "LOCATION",
+      "description": "Region where the farm utilizing rotational grazing is located.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "FRARUE AGRICOLE",
+      "type": "PUBLICATION",
+      "description": "Agricultural journal that published P. Flandin's article in 1954.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "FRANZ H.",
+      "type": "PERSON",
+      "description": "Author of the book on soil zoology and methods of cultivation published in Berlin in 1950.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "FRASER, ALLAN",
+      "type": "PERSON",
+      "description": "Author of the article 'But is it science?' published in 1948.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "FARMERS WEEKLY",
+      "type": "PUBLICATION",
+      "description": "Weekly periodical that published Allan Fraser's article.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "GEERING, J.",
+      "type": "PERSON",
+      "description": "Author of the study on the influence of the frequency of mowing on flora, nutrient content, and yield in 1941.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "LANDWIRTSCHAFTLICHE JAHDBUCHER DER SCHWEIZ",
+      "type": "PUBLICATION",
+      "description": "Swiss agricultural journal that published Geering's work.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "GEITH, R.",
+      "type": "PERSON",
+      "description": "Author of multiple works concerning grassland management, nutrient content of pastures, and animal production norms.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "GERMANY",
+      "type": "LOCATION",
+      "description": "Country whose pastures and management systems are discussed in Geith's 1936 work.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "LANDWIRTSCHAFFLICHE JAHRBUCHER",
+      "type": "PUBLICATION",
+      "description": "Agricultural journal publishing German grassland studies by R. Geith.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "FUCHS, K.",
+      "type": "PERSON",
+      "description": "Co-author with R. Geith of the 1943 Grassland Manual.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "GILBERT, M.",
+      "type": "PERSON",
+      "description": "Author of the 1788 enquiry into temporary pastures in the Paris region.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "PARIS",
+      "type": "LOCATION",
+      "description": "Region whose temporary pastures and agricultural development were investigated by Gilbert.",
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "name": "GRAFF, O.",
+      "type": "PERSON",
+      "description": "Author of soil zoological investigations.",
+      "source_chunk": "chunk_4964"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FISSMER",
+      "target": "ZEITSICHRIFT FUR TIERERNAHRUNG UND FUTTER-MITTELKUNDE",
+      "description": "Fissmer authored an article published in this academic journal.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "FISSMER",
+      "target": "MILCHKUH",
+      "description": "Fissmer studied the subject of appetite satisfaction in the dairy cow.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "FLANDIN, P.",
+      "target": "FRARUE AGRICOLE",
+      "description": "Flandin authored an article published in this agricultural journal.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "FLANDIN, P.",
+      "target": "BERRY",
+      "description": "Flandin's article discusses a farm located in the Berry region implementing rotational grazing.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "FRASER, ALLAN",
+      "target": "FARMERS WEEKLY",
+      "description": "Allan Fraser authored an article published in Farmers Weekly.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "GEERING, J.",
+      "target": "LANDWIRTSCHAFTLICHE JAHDBUCHER DER SCHWEIZ",
+      "description": "Geering published his study on mowing frequency in this Swiss journal.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "GEITH, R.",
+      "target": "LANDWIRTSCHAFFLICHE JAHRBUCHER",
+      "description": "Geith published his research on grassland management systems in this publication.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "GEITH, R.",
+      "target": "GERMANY",
+      "description": "Geith's 1936 study focuses on the systems of management of German grasslands.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "GEITH, R.",
+      "target": "FUCHS, K.",
+      "description": "Geith and Fuchs co-authored the Grassland Manual in Berlin in 1943.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    },
+    {
+      "source": "GILBERT, M.",
+      "target": "PARIS",
+      "description": "Gilbert investigated temporary pastures and their profitable development in the region of Paris.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4964"
+    }
+  ]
+}

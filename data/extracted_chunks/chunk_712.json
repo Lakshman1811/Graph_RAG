@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "name": "STOCKHOLM INTERNATIONAL WATER INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Author of a 2008 study concluding that food losses between field and fork may reach 50 percent",
+      "name": "SIWI",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Author of the 1971 best seller 'Diet for a Small Planet' who discussed food production and hunger",
+      "name": "FRANCES MOORE LAPPE",
+      "type": "PERSON",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Organization providing data and insights on global food security and undernourishment",
+      "name": "UN WORLD FOOD PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Specialized nonprofit addressing hunger and related statistics",
+      "name": "STOPTHEHUNGER.ORG",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Cofounder of SoSA who describes gleaning as a simple, common sense solution to hunger",
+      "name": "KEN HORNE",
+      "type": "PERSON",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Organization cofounded by Ken Horne, operating as the nation's largest gleaner of fresh produce",
+      "name": "SOSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "The nation's largest gleaner of fresh produce, founded in Big Island, Virginia",
+      "name": "THE SOCIETY OF ST. ANDREW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Small place in central Virginia's Blue Ridge Mountains where The Society of St. Andrew was founded",
+      "name": "BIG ISLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Mountain range in central Virginia where Big Island is located",
+      "name": "BLUE RIDGE MOUNTAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_712"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Stockholm International Water Institute conducted a 2008 study on food losses",
+      "source": "STOCKHOLM INTERNATIONAL WATER INSTITUTE",
+      "target": "SIWI",
+      "weight": 1.0,
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Ken Horne is the cofounder of the Society of St. Andrew (SoSA)",
+      "source": "KEN HORNE",
+      "target": "SOSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "SoSA is also known as The Society of St. Andrew, the nation's largest gleaner of fresh produce",
+      "source": "SOSA",
+      "target": "THE SOCIETY OF ST. ANDREW",
+      "weight": 1.0,
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "The Society of St. Andrew was founded in Big Island",
+      "source": "THE SOCIETY OF ST. ANDREW",
+      "target": "BIG ISLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_712"
+    },
+    {
+      "description": "Big Island is located in the Blue Ridge Mountains",
+      "source": "BIG ISLAND",
+      "target": "BLUE RIDGE MOUNTAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_712"
+    }
+  ]
+}

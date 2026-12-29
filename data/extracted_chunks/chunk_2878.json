@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination, sensitive to vibrations and movements",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "Structure used to house honey bee colonies",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "Resinous mixture that honey bees collect from tree buds, used to seal unwanted open spaces in the hive",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "A person who keeps, breeds, and manages honey bees",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "A quantity of bees purchased in a package for installation in a hive",
+      "name": "PACKAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "A small established honey bee colony on frames, used to start a new hive",
+      "name": "NUC",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2878"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees inhabit and are managed inside the hive",
+      "source": "HONEY BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "Propolis can glue down parts of the hive, requiring the beekeeper to remove it",
+      "source": "PROPOLIS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "Beekeepers work with, manage, and inspect the hive and honey bees",
+      "source": "BEEKEEPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "Beekeepers observe and manage honey bees",
+      "source": "BEEKEEPER",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "Packages and nucs are options for starting and installing a new honey bee colony",
+      "source": "PACKAGE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2878"
+    },
+    {
+      "description": "Nucs are used as a starting colony for honey bees",
+      "source": "NUC",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2878"
+    }
+  ]
+}

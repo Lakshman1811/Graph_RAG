@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "A growing trend and interest among Americans focusing on natural and chemical-free agricultural produce.",
+      "name": "ORGANIC FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "A food distribution model that connects local agricultural producers directly with consumers in the community.",
+      "name": "CSA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "A restaurant located in Vancouver, British Columbia, known for offering a 100-mile tasting menu featuring locally sourced ingredients.",
+      "name": "THE RAIN CITY GRILL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "A major Canadian city and location of The Rain City Grill.",
+      "name": "VANCOUVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "A Canadian province where Vancouver is located.",
+      "name": "BRITISH COLUMBIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "Co-creator of the 100-mile diet and co-author of the book 'Plenty'.",
+      "name": "ALISA SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "Co-creator of the 100-mile diet and co-author of the book 'Plenty'.",
+      "name": "J B. MACKINNON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "A book describing the journey and concept of eating only food sourced from within a 100-mile radius.",
+      "name": "PLENTY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "Home and neighborhood gardens popularized during the early part of the last century to supplement food supplies.",
+      "name": "VICTORY GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1110"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Rain City Grill is located in Vancouver, British Columbia.",
+      "source": "THE RAIN CITY GRILL",
+      "target": "VANCOUVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "Vancouver is situated within the province of British Columbia.",
+      "source": "VANCOUVER",
+      "target": "BRITISH COLUMBIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "Alisa Smith and J B. Mackinnon initiated the 100-mile diet concept.",
+      "source": "ALISA SMITH",
+      "target": "PLENTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "J B. Mackinnon co-authored the book Plenty with Alisa Smith.",
+      "source": "J B. MACKINNON",
+      "target": "PLENTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1110"
+    },
+    {
+      "description": "The Rain City Grill was inspired by the local food movement and diet concepts like the ones documented in 'Plenty'.",
+      "source": "THE RAIN CITY GRILL",
+      "target": "PLENTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1110"
+    }
+  ]
+}

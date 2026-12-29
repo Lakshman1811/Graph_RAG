@@ -1,0 +1,174 @@
+{
+  "entities": [
+    {
+      "description": "A farm animal that requires significant amounts of water and forage",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Farm animals that can go weeks without drinking when provided with good pasture",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Essential resource for livestock, plants, and microorganisms on a farm",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Antibiotic derived from microorganisms that require water in the soil",
+      "name": "TERAMYCIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "A harmful fungus whose spores are loosened by large raindrops",
+      "name": "APPLE SCAB FUNGUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Plants that can grow with limited water, featuring arid-tolerant modifications",
+      "name": "XEROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Succulent xerophyte plants that contain water storage cells",
+      "name": "CACTUS",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Succulent xerophyte plants that contain water storage cells",
+      "name": "MILKWEED",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Arid-tolerant grasses found in western regions of the United States",
+      "name": "GAMA GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Arid-tolerant grasses found in western regions of the United States",
+      "name": "CURLY MESQUITE",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Arid-tolerant shrub found in western regions",
+      "name": "SALTBUSH",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Arid-tolerant shrub found in western regions",
+      "name": "SHRUB OAK",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Plants that grow in or near water, in contrast to xerophytes",
+      "name": "HYDROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Water lilies as an example of hydrophytes",
+      "name": "WATER LILIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4354"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mature cows require large quantities of water daily, ranging from 50 to 90 gallons",
+      "source": "COW",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Sheep can thrive without free-standing water if they have good pasture and forage",
+      "source": "SHEEP",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Teramycin is an antibiotic produced by soil microorganisms that require water",
+      "source": "TERAMYCIN",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Apple scab fungus spores are loosened by large raindrops, depending on water",
+      "source": "APPLE SCAB FUNGUS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Xerophytes are a category of plants that can grow with limited water",
+      "source": "XEROPHYTES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Cactus are succulent xerophytes containing water storage cells",
+      "source": "CACTUS",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Milkweed are succulent xerophytes containing water storage cells",
+      "source": "MILKWEED",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Gama grasses have arid-tolerant modifications allowing them to grow with low natural rainfall",
+      "source": "GAMA GRASSES",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Curly mesquite have arid-tolerant modifications allowing them to grow with low natural rainfall",
+      "source": "CURLY MESQUITE",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Saltbush have arid-tolerant modifications allowing them to grow with low natural rainfall",
+      "source": "SALTBUSH",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Shrub oak have arid-tolerant modifications allowing them to grow with low natural rainfall",
+      "source": "SHRUB OAK",
+      "target": "XEROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    },
+    {
+      "description": "Water lilies are an example of hydrophytes that grow in or near water",
+      "source": "WATER LILIES",
+      "target": "HYDROPHYTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4354"
+    }
+  ]
+}

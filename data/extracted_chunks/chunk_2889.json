@@ -1,0 +1,159 @@
+{
+  "entities": [
+    {
+      "description": "Insects that collect nectar and pollen, build comb, and are managed in hives",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The primary female bee in a colony responsible for laying eggs",
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "A cage used to introduce or contain the queen bee within the hive",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The structure of hexagonal wax cells built by bees to raise brood and store honey",
+      "name": "COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "A device used to provide supplemental food such as sugar syrup or nectar to the colony",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "A sweet fluid collected by bees from flowers to make honey",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "A natural sweet food made by bees from the nectar of flowers",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "A structure housing a bee colony, consisting of various components like bodies, covers, and frames",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The main structural component or box of the hive housing the frames",
+      "name": "HIVE BODY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The second inspection of the beehive to check on queen laying activity and colony progress",
+      "name": "SECOND INSPECTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "A fine powder produced by flowering plants, collected by bees as a protein source",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "A tool used by beekeepers to pry apart frames and manage the hive components",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The central area of the hive where bees raise their young (brood)",
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The early stage of bee development laid by the queen in the comb cells",
+      "name": "EGGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The developmental stage of bees after hatching from eggs before the pupa stage",
+      "name": "LARVAE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2889"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The queen cage is typically located in the area where bees concentrate their initial activity and comb building",
+      "source": "QUEEN CAGE",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "Bees clean out leftover nectar and honey from cut comb placed near the feeder",
+      "source": "BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "Bees process and store honey collected from floral sources",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The second inspection aims to monitor the progress of nectar and pollen collection",
+      "source": "SECOND INSPECTION",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The second inspection checks whether the queen is actively laying eggs in the comb",
+      "source": "SECOND INSPECTION",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The second inspection monitors the collection of pollen by the colony",
+      "source": "SECOND INSPECTION",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "Beekeepers use a hive tool to separate and slide frames apart during hive inspections",
+      "source": "HIVE TOOL",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "The queen lays eggs within the cells of the comb located in the brood nest",
+      "source": "QUEEN",
+      "target": "EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    },
+    {
+      "description": "Eggs hatch into larvae inside the cells of the comb",
+      "source": "EGGS",
+      "target": "LARVAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2889"
+    }
+  ]
+}

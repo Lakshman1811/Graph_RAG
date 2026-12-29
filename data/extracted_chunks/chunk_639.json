@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural enterprise known for its unique business model, transparency, and geographic market limits",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "A well-known restaurant chain that is a potential customer for Polyface products",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "Co-owner and prominent figure at Polyface Farm who advocates for transparency, values-driven business, and autonomous workforces",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "Author who visited Polyface Farm and featured Salatin in 'The Omnivore's Dilemma'",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "The specific farm operated by Salatin and the home of Polyface",
+      "name": "POLYFACE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "A book by Michael Pollan that featured Polyface Farm and propelled it into national prominence",
+      "name": "THE OMNIVORE'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_639"
+    },
+    {
+      "name": "U.S. MARKETPLACE",
+      "type": "LOCATION / CONCEPTAPPAREL OR MARKETPLACE REGION REFERENCED IN THE TEXT FOR GENERAL BUSINESS PRACTICES AND BIG COMPANIES GROWTH CONTEXT.",
+      "source_chunk": "chunk_639"
+    },
+    {
+      "name": "T-BONE STEAK",
+      "type": "CROP",
+      "source_chunk": "chunk_639"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Salatin is a co-owner and representative of Polyface who explains its business philosophy and practices",
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "Polyface takes a cautious approach to supplying Chipotle, refusing to set traditional sales targets for expansion",
+      "source": "POLYFACE",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "Michael Pollan visited Polyface Farm because Salatin refused to ship him a T-bone steak, leading to media coverage",
+      "source": "MICHAEL POLLAN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "Michael Pollan featured Salatin and Polyface Farm in his book The Omnivore's Dilemma",
+      "source": "MICHAEL POLLAN",
+      "target": "THE OMNIVORE'S DILEMMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_639"
+    },
+    {
+      "description": "The book The Omnivore's Dilemma propelled Polyface Farm into the national limelight",
+      "source": "THE OMNIVORE'S DILEMMA",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_639"
+    },
+    {
+      "source": "MICHAEL POLLAN",
+      "target": "T-BONE STEAK",
+      "weight": 1.0,
+      "source_chunk": "chunk_639"
+    }
+  ]
+}

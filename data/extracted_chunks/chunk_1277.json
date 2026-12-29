@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "An annual event where participants show off plowing and snigging abilities",
+      "name": "PLOW DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "An educational garden spanning 5 acres with greenhouses, hoop houses, and diverse crop production",
+      "name": "COLLEGE GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Edible plants produced in the college garden including vegetables, fruits, and herbs",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Plants grown alongside vegetables and fruits in the college garden",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Herbs produced in the college garden, including medicinal herbs",
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Key figure who expanded the garden and integrated agricultural education",
+      "name": "ROBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Educational institution hosting the garden and agricultural programs",
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Garden manager who uses traditional bed preparation as a teaching tool",
+      "name": "KAREN JOSLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Biodynamic method of soil preparation involving manual double-digging used to overcome soil compaction",
+      "name": "BIODYNAMIC METHOD OF DOUBLE-DIGGING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Livestock raised on the farm for educational and production purposes",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Draft animals raised and tended by students on the farm",
+      "name": "BELGIAN DRAFT HORSES",
+      "type": "CROP",
+      "source_chunk": "chunk_1277"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Robertson was invited to Warren Wilson College to create a larger garden and educational classes",
+      "source": "ROBERTSON",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "Karen Joslin works as the garden manager at the college garden",
+      "source": "KAREN JOSLIN",
+      "target": "COLLEGE GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "The biodynamic method of double-digging was applied by Robertson and students to prepare the garden soil",
+      "source": "BIODYNAMIC METHOD OF DOUBLE-DIGGING",
+      "target": "COLLEGE GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "The college garden produces vegetables, flowers, and herbs for the community and campus",
+      "source": "COLLEGE GARDEN",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "The college garden grows flowers alongside other crops",
+      "source": "COLLEGE GARDEN",
+      "target": "FLOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1277"
+    },
+    {
+      "description": "The college garden cultivates herbs including medicinal varieties",
+      "source": "COLLEGE GARDEN",
+      "target": "HERBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1277"
+    }
+  ]
+}

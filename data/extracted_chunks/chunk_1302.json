@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Livestock whose manure is utilized for filling sinkholes rather than direct crop fertilization",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Animal manure utilized as a soil amendment under specific conditions",
+      "name": "SHEEP MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Primary staple crop grown unusually deep to withstand desert winds and heavy rain",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "A farmer practicing dry farming, utilizing deep planting and seed mixing techniques",
+      "name": "WILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Daughter of Williams who created a T-shaped instrument for planting",
+      "name": "WILLIAMS DAUGHTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "A custom tool devised by Williams' daughter to sink into the ground for planting",
+      "name": "T-SHAPED INSTRUMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Traditional tools used for manual planting tasks",
+      "name": "HOE OR SHOVEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "A location from which cheap corn seed was previously purchased without success",
+      "name": "SHIPROCK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "A region from which cheap corn seed was previously purchased without success",
+      "name": "SAN JUAN RIVER VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Vegetable crop that should not be planted near melons to prevent pest issues and flavor transfer",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Fruit crop affected negatively when planted near squash",
+      "name": "MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Pest insects that move from squash to melons",
+      "name": "SQUASH BUGS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Agricultural pests eradicated by burning manure in metal cans",
+      "name": "GRASSHOPPERS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Animal manure burned in metal cans to create smoke for pest control",
+      "name": "HORSE OR COW MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1302"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Williams uses sheep manure for filling sinkholes when kept deep underground",
+      "source": "WILLIAMS",
+      "target": "SHEEP MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Williams plants corn unusually deep to prevent it from blowing over",
+      "source": "WILLIAMS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Williams' daughter devised a T-shaped instrument to assist with planting",
+      "source": "WILLIAMS DAUGHTER",
+      "target": "T-SHAPED INSTRUMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Williams purchases corn seed from Shiprock that ultimately fails to grow successfully",
+      "source": "WILLIAMS",
+      "target": "SHIPROCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Williams purchases corn seed from the San Juan River Valley that fails to thrive in her climate",
+      "source": "WILLIAMS",
+      "target": "SAN JUAN RIVER VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Squash bugs transfer from squash to melons and steal their flavor",
+      "source": "SQUASH BUGS",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Squash should not be planted near melons due to squash bugs",
+      "source": "SQUASH",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    },
+    {
+      "description": "Horse or cow manure is burned in metal cans to eradicate grasshoppers",
+      "source": "HORSE OR COW MANURE",
+      "target": "GRASSHOPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1302"
+    }
+  ]
+}

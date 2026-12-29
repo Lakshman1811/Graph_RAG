@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "name": "FOSSIL ENERGY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "name": "COAL AND OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "name": "CLIMATE CHANGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2003"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "COAL AND OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2003"
+    },
+    {
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2003"
+    }
+  ]
+}

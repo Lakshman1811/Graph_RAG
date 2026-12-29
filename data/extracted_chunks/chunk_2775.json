@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "MR. FRANKENA",
+      "type": "PERSON",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "MILK PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "HERBAGE GROWTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "PASTURE MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2775"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MR. FRANKENA",
+      "target": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "source": "HERBAGE GROWTH",
+      "target": "MILK PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "PASTURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2775"
+    },
+    {
+      "source": "FERTILIZERS",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2775"
+    }
+  ]
+}

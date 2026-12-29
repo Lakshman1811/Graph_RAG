@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Region mentioned where open-cast mining and agricultural policies have caused environmental impact",
+      "name": "EIFEL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Country where open-cast mining has laid waste large areas of agricultural land",
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Method of mining that lays waste large areas of agricultural land",
+      "name": "OPEN-CAST MINING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Plant species that returned spontaneously to pastures through rational grazing",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Grass species that developed vigorously thanks to rational grazing",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Agricultural management method used to transform run-down grazings into good pastures",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Chemical inputs applied to pastures to aid transformation and restoration",
+      "name": "BASIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Location in the United Kingdom where experiments on abandoned hill lands were conducted",
+      "name": "WALES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Researcher who conducted trials and experiments on improving grazings on abandoned farms",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Grass species found in the turf of wild pastures",
+      "name": "YORKSHIRE FOG",
+      "type": "CROP",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Plant species found in the turf of wild pastures",
+      "name": "MEADOW BUTTERCUP",
+      "type": "CROP",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Fertiliser element applied to experimental area A",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Fertiliser element applied to experimental area A",
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Fertiliser element applied to experimental area A",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4929"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing combined with basic fertiliser rapidly transformed old war-damaged pastures without re-seeding",
+      "source": "RATIONAL GRAZING",
+      "target": "BASIC FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Rational grazing encouraged the spontaneous return of white clover in old pastures",
+      "source": "RATIONAL GRAZING",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Rational grazing helped rye-grass develop vigorously in old pastures",
+      "source": "RATIONAL GRAZING",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Martin Jones showed how grazings on abandoned farms in the hills of Wales could be improved",
+      "source": "MARTIN JONES",
+      "target": "WALES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Open-cast mining in Britain has laid waste large areas of agricultural land",
+      "source": "OPEN-CAST MINING",
+      "target": "BRITAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Experimental area A received nitrogen as one of the three fertiliser elements",
+      "source": "NITROGEN",
+      "target": "WALES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Experimental area A received phosphate as one of the three fertiliser elements",
+      "source": "PHOSPHATE",
+      "target": "WALES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    },
+    {
+      "description": "Experimental area A received potash as one of the three fertiliser elements",
+      "source": "POTASH",
+      "target": "WALES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4929"
+    }
+  ]
+}

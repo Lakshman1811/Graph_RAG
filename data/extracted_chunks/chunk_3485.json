@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Traditional saying emphasizing the value of good cultivation over manure",
+      "name": "WILTSHIRE SAYING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Farm location mentioned by the author",
+      "name": "CHANTRY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Agricultural implement considered the finest for cultivation",
+      "name": "RANSOMES EQUITINE CULTIVATOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Noxious weed targeted by cultivation",
+      "name": "COUCH",
+      "type": "CROP",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Noxious weed targeted by cultivation",
+      "name": "CREEPING THISTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Noxious weed targeted by cultivation",
+      "name": "BUTTERCUP",
+      "type": "CROP",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Noxious weed targeted by cultivation",
+      "name": "RAGWORT",
+      "type": "CROP",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Pest killed through thorough land oxidation",
+      "name": "WIRE-WORMS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Pest killed through thorough land oxidation",
+      "name": "LEATHER JACKETS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Bacteria killed in the presence of air",
+      "name": "ANAEROBIC BACTERIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3485"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Ransomes Equitine cultivator is used extensively throughout the summer for thorough land cultivation.",
+      "source": "RANSOMES EQUITINE CULTIVATOR",
+      "target": "CHANTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Couch, creeping thistle, buttercup, and ragwort are classified as noxious weeds that are killed outright by cultivation.",
+      "source": "COUCH",
+      "target": "RANSOMES EQUITINE CULTIVATOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Creeping thistle is targeted and killed by the cultivation process.",
+      "source": "CREEPING THISTLE",
+      "target": "RANSOMES EQUITINE CULTIVATOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3485"
+    },
+    {
+      "description": "Wire-worms and leather jackets are killed by oxidizing the land through repeated cultivation.",
+      "source": "WIRE-WORMS",
+      "target": "RANSOMES EQUITINE CULTIVATOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3485"
+    }
+  ]
+}

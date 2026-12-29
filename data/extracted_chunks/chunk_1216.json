@@ -1,0 +1,169 @@
+{
+  "chunk_id": "chunk_1216",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "VAN NESS",
+      "type": "PERSON",
+      "description": "Land manager and partner concerned about soil contamination and safety at the site.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "DDT",
+      "type": "CHEMICAL",
+      "description": "Persistent chemical and carcinogen once used widely as a pesticide and for delousing, now lingering in soils.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "description": "Urban farm organization whose new owners sought soil remediation and entered a brownfields program.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "type": "ORGANIZATION",
+      "description": "State agency (DEQ) that assisted with soil cleanup and conducted site assessments.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "description": "Federal agency funding the voluntary brownfields remediation program.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "ARSENIC",
+      "type": "CHEMICAL",
+      "description": "Chemical residue found on the site originating from rose pesticides.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "description": "Contaminant found in a narrow strip along a greenhouse drip wall.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "description": "Emerging leader in urban farming and founder of Growing Power.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "description": "Milwaukee-based organization founded by Will Allen.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "MOSQUITOES",
+      "type": "ANIMAL",
+      "description": "Insects that carried deadly malaria and were targeted by DDT spraying.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "MALARIA",
+      "type": "PEST_DISEASE",
+      "description": "A deadly disease carried by mosquitoes.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "FOOD CROPS",
+      "type": "CROP",
+      "description": "Crops intended for human consumption that can take up persistent soil contaminants like DDT.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "VOLUNTARY BROWNFIELDS REMEDIATION PROGRAM",
+      "type": "EVENT",
+      "description": "A federally funded program by the EPA that helps clean contaminated sites and relieves property owners of long-term legal liability.",
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "name": "ROSE PESTICIDES",
+      "type": "CHEMICAL",
+      "description": "Pesticides used for roses which left arsenic residues in the soil.",
+      "source_chunk": "chunk_1216"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VAN NESS",
+      "target": "DDT",
+      "description": "Van Ness and his partners were especially concerned about the persistence of DDT in the soil.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "LYNCHBURG GROWS",
+      "target": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "description": "Lynchburg Grows sought assistance from the Virginia Department of Environmental Quality and entered their remediation program.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "description": "The federal program funded by the Environmental Protection Agency supported the remediation efforts managed by the DEQ.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "VIRGINIA DEPARTMENT OF ENVIRONMENTAL QUALITY",
+      "target": "LYNCHBURG GROWS",
+      "description": "The DEQ conducted a full site assessment on the Lynchburg Grows property.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "description": "Will Allen is the founder of Milwaukee's Growing Power.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "DDT",
+      "target": "MOSQUITOES",
+      "description": "DDT was used for killing mosquitoes that carried malaria.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "MOSQUITOES",
+      "target": "MALARIA",
+      "description": "Mosquitoes carried deadly malaria.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "DDT",
+      "target": "FOOD CROPS",
+      "description": "DDT persists in the soil and can be taken up in food crops for human consumption.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "LYNCHBURG GROWS",
+      "target": "VOLUNTARY BROWNFIELDS REMEDIATION PROGRAM",
+      "description": "Lynchburg Grows applied and was accepted into the voluntary brownfields remediation program for site cleanup.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "VOLUNTARY BROWNFIELDS REMEDIATION PROGRAM",
+      "description": "The voluntary brownfields remediation program is federally funded by the Environmental Protection Agency.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    },
+    {
+      "source": "ROSE PESTICIDES",
+      "target": "ARSENIC",
+      "description": "Arsenic was found as a residue of rose pesticides at the site.",
+      "weight": 1.0,
+      "source_chunk": "chunk_1216"
+    }
+  ]
+}

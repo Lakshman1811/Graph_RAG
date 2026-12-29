@@ -1,0 +1,71 @@
+{
+  "chunk_id": "chunk_4308",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "UNIVERSITY OF MISSOURI",
+      "type": "ORGANIZATION",
+      "description": "Conducted a study on why farmers farm and what farming practices they used.",
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "name": "DUPONT COMPANY",
+      "type": "ORGANIZATION",
+      "description": "Hired Doanes Agricultural Service to conduct a study on farmers.",
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "name": "DOANES AGRICULTURAL SERVICE",
+      "type": "ORGANIZATION",
+      "description": "Conducted a study in 1996 for the DuPont Company regarding farming reasons and practices.",
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "name": "HENRY FORD",
+      "type": "PERSON",
+      "description": "Quoted regarding the relationship between humanity and the land.",
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "description": "Government department involved with agricultural definitions and statistics.",
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "name": "CENSUS OF AGRICULTURE",
+      "type": "PUBLICATION",
+      "description": "The 1997 census report providing statistics on farms in the United States.",
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "description": "The country where the study of small farms and census data takes place.",
+      "source_chunk": "chunk_4308"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DUPONT COMPANY",
+      "target": "DOANES AGRICULTURAL SERVICE",
+      "description": "The DuPont Company hired Doanes Agricultural Service to perform a study on why farmers farm.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "source": "UNIVERSITY OF MISSOURI",
+      "target": "DUPONT COMPANY",
+      "description": "The DuPont Company study was conducted almost 40 years after the University of Missouri study.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4308"
+    },
+    {
+      "source": "CENSUS OF AGRICULTURE",
+      "target": "UNITED_STATES",
+      "description": "The 1997 Census of Agriculture provides data on all farms within the United States.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4308"
+    }
+  ]
+}

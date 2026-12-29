@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "The practice or concept discussed as a norm of agricultural production and environmental ethics",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "An approach to sustainability focusing on resource depletion and stock estimation",
+      "name": "RESOURCE SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "An approach to sustainability focusing on the self-regenerating capacity of a system",
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "A polite or moralistic phrasing used in certain regional contexts to describe good farming practices",
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "A geographic region noted for specific cultural norms regarding farming accusations and praise",
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "The field of ethics exploring implications of resource sufficiency and functional integrity",
+      "name": "ENVIRONMENTAL ETHICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1716"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Resource sufficiency is one of the conceptual approaches used to analyze sustainability",
+      "source": "RESOURCE SUFFICIENCY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "Functional integrity represents another major approach to conceptualizing sustainability",
+      "source": "FUNCTIONAL INTEGRITY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "Sustainable agriculture is examined as a contextual application or phrasing of sustainability",
+      "source": "SUSTAINABLE AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "Environmental ethics provides a framework to explore implications of resource sufficiency and functional integrity",
+      "source": "ENVIRONMENTAL ETHICS",
+      "target": "RESOURCE SUFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1716"
+    },
+    {
+      "description": "Environmental ethics incorporates functional integrity within its broader discussions",
+      "source": "ENVIRONMENTAL ETHICS",
+      "target": "FUNCTIONAL INTEGRITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1716"
+    }
+  ]
+}

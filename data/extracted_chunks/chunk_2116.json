@@ -1,0 +1,58 @@
+{
+  "entities": [
+    {
+      "name": "TERMINATOR GENE",
+      "type": "TECHNOLOGY\", \"description\": \"A genetic technology that forces farmers into seed markets by preventing saved seeds from germinating",
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON\", \"description\": \"An agricultural producer who must decide between planting or consuming seeds, and is impacted by market forces",
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "name": "SEED",
+      "type": "CROP\", \"description\": \"An agricultural good that can be planted to grow a new crop or consumed as food",
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "name": "HEARTH",
+      "type": "TECHNOLOGY\", \"description\": \"A traditional heating device that bundles space heating with cooking, drying, and household organization\"",
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "name": "CENTRAL HEATING SYSTEM",
+      "type": "TECHNOLOGY\", \"description\": \"A modern heating technology that separates space heating from other household tasks and relies on market utilities\"",
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "name": "ELECTRICITY",
+      "type": "CHEMICAL\", \"description\": \"A commodity utility used for powering modern heating and household systems\"",
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "name": "NATURAL GAS",
+      "type": "CHEMICAL\", \"description\": \"A commodity fuel used for central heating systems\"",
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "name": "INTERNET",
+      "type": "TECHNOLOGY\", \"description\": \"A modern technology that may reduce rivalry in economic contexts\"",
+      "source_chunk": "chunk_2116"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TERMINATOR GENE",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2116"
+    },
+    {
+      "source": "FARMER",
+      "target": "SEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2116"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "entities": [
+    {
+      "description": "The primary source of energy that drives plant growth and photosynthesis",
+      "name": "SUNLIGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "The green instrument in plants responsible for intercepting solar energy",
+      "name": "GREEN LEAF",
+      "type": "CROP",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "The substance inside green leaf cells that enables plants to grow and harness solar energy",
+      "name": "CHLOROPHYLL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "A gas absorbed from the air by plants to be combined with other elements for food manufacturing",
+      "name": "CARBON-DIOXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "An essential element for plant respiration and compound formation",
+      "name": "OXYGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Organic compounds manufactured by plants made of carbon",
+      "name": "CARBOHYDRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Organic compounds housing the life principle within plants",
+      "name": "PROTEINS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Organic compounds contributing to the structure of plants",
+      "name": "FATS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "A structural framework in plants made up of cells",
+      "name": "CELLULOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Essential liquid medium that permeates soil and keeps plant structures turgid",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Structures that conduct sap from roots to leaves and distribute manufactured food",
+      "name": "VASCULAR BUNDLES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Mycorrhizal association observed in the apple",
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "An apple variety or root-stock reference mentioned in the text context",
+      "name": "LANE'S PRINCE ALBERT",
+      "type": "CROP",
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Research location mentioned for root studies",
+      "name": "EAST MALLING",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3219"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sunlight acts as the prime agency and source of energy captured by the green leaf",
+      "source": "SUNLIGHT",
+      "target": "GREEN LEAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Chlorophyll is contained within the cells of the green leaf to intercept energy",
+      "source": "CHLOROPHYLL",
+      "target": "GREEN LEAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Chlorophyll enables the plant to grow by intercepting solar energy",
+      "source": "CHLOROPHYLL",
+      "target": "SUNLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Plants absorb carbon-dioxide from the air as a raw material for food production",
+      "source": "CARBON-DIOXIDE",
+      "target": "GREEN LEAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Water permeates the soil and provides the liquid medium to keep plant structures turgid",
+      "source": "WATER",
+      "target": "CELLULOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Vascular bundles conduct sap and distribute manufactured food throughout the plant structures",
+      "source": "VASCULAR BUNDLES",
+      "target": "CELLULOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3219"
+    },
+    {
+      "description": "Mycorrhizal associations are studied in relation to apples at East Malling",
+      "source": "MYCORRHIZAL ASSOCIATION",
+      "target": "EAST MALLING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3219"
+    }
+  ]
+}

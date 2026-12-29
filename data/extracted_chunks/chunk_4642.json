@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4642"
+    },
+    {
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4642"
+    },
+    {
+      "name": "DAIRY FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4642"
+    },
+    {
+      "name": "GRASS-BASED DAIRIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4642"
+    },
+    {
+      "name": "SEASONAL DAIRYING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4642"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4642"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SEASONAL DAIRYING",
+      "target": "GRASS-BASED DAIRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4642"
+    },
+    {
+      "source": "FARM MANAGEMENT",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4642"
+    }
+  ]
+}

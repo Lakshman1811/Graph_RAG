@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Honey produced by bees and harvested by beekeepers.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Bee equipment made from plastic to support comb-building.",
+      "name": "PLASTIC FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Natural material preferred by bees over plastic for comb building.",
+      "name": "BEESWAX",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Fossil fuel utilized in the manufacture of plastic hive parts.",
+      "name": "PETROLEUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Geographic region along the Mississippi River known for plastic factories and pollution.",
+      "name": "CANCER ALLEYS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Major river near areas with high concentrations of plastic factories.",
+      "name": "MISSISSIPPI RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Destructive bee disease requiring infected hives to be burned.",
+      "name": "AMERICAN FOULBROOD DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Foamed or expanded polystyrene used in constructing hive parts for insulation.",
+      "name": "STYROFOAM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3567"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The use of fully drawn plastic frames of comb reduces the consumption of honey.",
+      "source": "PLASTIC FRAMES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Bees prefer beeswax over plastic frames and foundation.",
+      "source": "BEESWAX",
+      "target": "PLASTIC FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Petroleum is used in the manufacture of plastic hive parts.",
+      "source": "PETROLEUM",
+      "target": "PLASTIC FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Cancer alleys are located along stretches of the Mississippi River.",
+      "source": "CANCER ALLEYS",
+      "target": "MISSISSIPPI RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3567"
+    },
+    {
+      "description": "Styrofoam is used to construct insulated hive bodies and other hive components.",
+      "source": "STYROFOAM",
+      "target": "PLASTIC FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3567"
+    }
+  ]
+}

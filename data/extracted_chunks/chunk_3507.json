@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "URBAN BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "TOP BAR HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "FRANCIS BACON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "MANHATTAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "CHARLIE MRAZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "BILL MRAZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "name": "CHAMPLAIN VALLEY APIARIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3507"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "URBAN BEEKEEPING",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "source": "TOP BAR HIVES",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "source": "CHARLIE MRAZ",
+      "target": "CHAMPLAIN VALLEY APIARIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "source": "BILL MRAZ",
+      "target": "CHAMPLAIN VALLEY APIARIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "source": "CHARLIE MRAZ",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "source": "CHAMPLAIN VALLEY APIARIES",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3507"
+    },
+    {
+      "source": "CHAMPLAIN VALLEY APIARIES",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3507"
+    }
+  ]
+}

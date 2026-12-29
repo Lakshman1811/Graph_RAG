@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "description": "Plants cultivated for ornamental purposes, specifically traded in the market",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "Edible plants grown for consumption or sale",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "Written guide authored by the text's writer about cultivating and selling flowers",
+      "name": "THE FLOWER FARMER: AN ORGANIC GROWER'S GUIDE TO RAISING AND SELLING CUT FLOWERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "Online platform associated with the author to purchase resources",
+      "name": "WWW.GROWINGFORMATKET.COM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "Protected structures used for extending the growing season",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "Hoop structures used for season extension and crop protection",
+      "name": "HOOPHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "Berry crop harvested out of season, such as in April or May",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "Berry crop harvested out of season, such as in October after frost",
+      "name": "RASPBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "State in the United States mentioned regarding climate and solar conditions for greenhouse production",
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "State in the United States mentioned regarding higher fuel costs due to cloud cover",
+      "name": "MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3042"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The book 'THE FLOWER FARMER: AN ORGANIC GROWER'S GUIDE TO RAISING AND SELLING CUT FLOWERS' is available for purchase on the website WWW.GROWINGFORMATKET.COM.",
+      "source": "THE FLOWER FARMER: AN ORGANIC GROWER'S GUIDE TO RAISING AND SELLING CUT FLOWERS",
+      "target": "WWW.GROWINGFORMATKET.COM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "GREENHOUSES and HOOPHOUSES are used to grow crops such as STRAWBERRIES, RASPBERRIES, and TOMATOES out of season.",
+      "source": "GREENHOUSES",
+      "target": "STRAWBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "GREENHOUSES and HOOPHOUSES are used to produce out-of-season RASPBERRIES.",
+      "source": "GREENHOUSES",
+      "target": "RASPBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "GREENHOUSES are utilized to cultivate TOMATOES outside of their normal peak summer season.",
+      "source": "GREENHOUSES",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "OKLAHOMA provides favorable sunshine conditions for growing TOMATOES in greenhouses with lower fuel costs.",
+      "source": "OKLAHOMA",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3042"
+    },
+    {
+      "description": "MASSACHUSETTS presents higher heating fuel requirements for growing greenhouse TOMATOES due to winter cloud cover.",
+      "source": "MASSACHUSETTS",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3042"
+    }
+  ]
+}

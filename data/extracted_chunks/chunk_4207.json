@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Appalachian Sustainable Development, an organization involved in marketing local organic produce, farmer profiles, and distribution.",
+      "name": "ASD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "Former director of Appalachian Sustainable Development who provides insights on produce marketing, supermarket challenges, and distribution models.",
+      "name": "ANTHONY FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "Appalachian Harvest displays used in supermarkets to showcase local organic produce and farmer profiles.",
+      "name": "APPALACHIAN HARVEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "A CSA partnership that collaborates with ASD by providing an outlet for seconds and receiving a reliable supply.",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "A for-profit cooperative with a social conscience mentioned as an alternative model.",
+      "name": "ORGANIC VALLEY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "A for-profit business model with a social conscience mentioned alongside Organic Valley.",
+      "name": "COUNTRY NATURAL BEEF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "Agricultural products grown organically and locally distributed by organizations like ASD.",
+      "name": "ORGANIC PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_4207"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anthony Flaccovento served as the director of Appalachian Sustainable Development (ASD) and provides commentary on its operations.",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "ASD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "ASD provides marketing materials and farmer profiles for Appalachian Harvest displays in supermarkets.",
+      "source": "ASD",
+      "target": "APPALACHIAN HARVEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "ASD maintains a mutually beneficial partnership with Lynchburg Grows to exchange produce and manage supply.",
+      "source": "ASD",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "Anthony Flaccovento discusses Organic Valley and Country Natural Beef as examples of for-profit cooperatives with a social conscience.",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "ORGANIC VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "Anthony Flaccovento discusses Country Natural Beef as an alternative for-profit model.",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "COUNTRY NATURAL BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4207"
+    },
+    {
+      "description": "ASD sells and distributes locally grown organic produce to supermarkets and smaller grocers.",
+      "source": "ASD",
+      "target": "ORGANIC PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4207"
+    }
+  ]
+}

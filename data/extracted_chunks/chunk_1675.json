@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "The United States as a nation and geographical location mentioned in the text",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "The financial crisis involving the U.S. mortgage industry starting in 2007",
+      "name": "U.S. MORTGAGE INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "The World Commission on Environment and Development, which issued the Brundtland Report",
+      "name": "BRUNDTLAND COMMISSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "Former Norwegian prime minister who led the Brundtland Commission",
+      "name": "GRO BRUNDTLAND",
+      "type": "PERSON",
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "The report entitled 'Our Common Future' issued by the World Commission on Environment and Development in 1987",
+      "name": "BRUNDTLAND REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "The concept of development that meets present needs without compromising future generations",
+      "name": "SUSTAINABLE DEVELOPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "An international organization whose resolution established the Brundtland Commission",
+      "name": "UNITED NATIONS GENERAL ASSEMBLY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1675"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gro Brundtland led the World Commission on Environment and Development, also known as the Brundtland Commission",
+      "source": "GRO BRUNDTLAND",
+      "target": "BRUNDTLAND COMMISSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "The Brundtland Commission issued the Brundtland Report entitled 'Our Common Future'",
+      "source": "BRUNDTLAND COMMISSION",
+      "target": "BRUNDTLAND REPORT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "The United Nations General Assembly resolution established the commission that led to the Brundtland Report",
+      "source": "UNITED NATIONS GENERAL ASSEMBLY",
+      "target": "BRUNDTLAND COMMISSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1675"
+    },
+    {
+      "description": "The Brundtland Report famously defined the concept of sustainable development",
+      "source": "BRUNDTLAND REPORT",
+      "target": "SUSTAINABLE DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1675"
+    }
+  ]
+}

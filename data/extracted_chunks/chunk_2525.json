@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "PLANT",
+      "type": "CROPZONE",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "RESERVE SUBSTANCES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "RESPIRATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "SULLIVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "SPRAGUE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "WEINMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "GROWTH HORMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "name": "R. O. WHYTE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2525"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PHOTOSYNTHESIS",
+      "target": "RESERVE SUBSTANCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "source": "RESERVE SUBSTANCES",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "source": "SULLIVAN",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "source": "SPRAGUE",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "source": "WEINMANN",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2525"
+    },
+    {
+      "source": "R. O. WHYTE",
+      "target": "GROWTH HORMONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2525"
+    }
+  ]
+}

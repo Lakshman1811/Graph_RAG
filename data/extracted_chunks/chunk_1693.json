@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "The Catholic bishop evaluating local parish churches in the Lansing Diocese",
+      "name": "CATHOLIC BISHOP",
+      "type": "PERSON",
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "The diocese associated with the Lansing area whose churches are being evaluated for sustainability",
+      "name": "LANSING DIOCESE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "The book authored by the writer discussing the philosophical and practical aspects of sustainability",
+      "name": "THE SPIRIT OF THE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "The narrow region of soil directly influenced by root secretions and associated soil microorganisms",
+      "name": "RHIZOSPHERE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "Living entities in the soil that interact with nutrients in the rhizosphere",
+      "name": "MICROORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "Chemical elements or compounds that interact systematically in the rhizosphere",
+      "name": "NUTRIENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "A complex global system involving agricultural production and trade",
+      "name": "GLOBAL AGRICULTURAL SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "The state of having enough food, linked to human population sustainability",
+      "name": "FOOD SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1693"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Catholic bishop belongs to and operates within the Lansing Diocese to evaluate parish sustainability",
+      "source": "CATHOLIC BISHOP",
+      "target": "LANSING DIOCESE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "Nutrients and microorganisms interact systematically within the rhizosphere to influence plant growth",
+      "source": "NUTRIENTS",
+      "target": "RHIZOSPHERE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "Microorganisms interact with nutrients in the rhizosphere",
+      "source": "MICROORGANISMS",
+      "target": "NUTRIENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1693"
+    },
+    {
+      "description": "Food sufficiency is critical for the sustainability of the human population within the global agricultural system",
+      "source": "FOOD SUFFICIENCY",
+      "target": "GLOBAL AGRICULTURAL SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1693"
+    }
+  ]
+}

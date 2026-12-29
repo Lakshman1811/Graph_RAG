@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "The foundation layer from which grass height is measured",
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "Plants covering the soil, consisting of a tangled mixture of roots and stems",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "The upper part of the turf formed by grasses",
+      "name": "SWARD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "A grass species mentioned in the seed mixture for re-seeding",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "Pastures recently re-sown or re-seeded",
+      "name": "NEW PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "Established, older pastures",
+      "name": "OLD PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "Researcher who showed comparative grass quantities on rich pastures",
+      "name": "WAITE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2559"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grass grows out of and covers the soil, with roots and stems forming a surface layer",
+      "source": "GRASS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "New pastures contain swards re-seeded with a mixture containing cocksfoot",
+      "source": "NEW PASTURE",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "Waite demonstrated the difference in fresh grass quantities between old and new pastures",
+      "source": "WAITE",
+      "target": "OLD PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2559"
+    },
+    {
+      "description": "Old pastures hold a greater quantity of fresh grass compared to new pastures at the same average height",
+      "source": "OLD PASTURE",
+      "target": "NEW PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2559"
+    }
+  ]
+}

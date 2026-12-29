@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "City in the United States where the community gardens and land trust operate",
+      "name": "BOSTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Neighborhood in Boston containing community gardens",
+      "name": "SOUTH END",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Neighborhood in Boston home to community gardens and open spaces",
+      "name": "LOWER ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Nonprofit organization founded in 1991 that acquires, owns, and maintains open spaces and community gardens",
+      "name": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Community garden located behind a decorative iron fence with raised vegetable and flower beds",
+      "name": "WORCESTER STREET COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Community garden known for an explosion of vegetables and flowers surrounded by brick buildings",
+      "name": "WEST SPRINGFIELD COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Large open space community garden utilizing buckets and sacks for watering and gathering produce",
+      "name": "LENOX/KENDALL COMMUNITY GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Individual who conducted research for the South End/Lower Roxbury Open Space Land Trust",
+      "name": "BENJAMIN CHRISINGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Volunteers used by the city to assist low-resource groups with gardening",
+      "name": "AMERICORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3948"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The South End/Lower Roxbury Open Space Land Trust operates in the South End and Lower Roxbury neighborhoods of Boston",
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "BOSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "The South End/Lower Roxbury Open Space Land Trust protects and maintains the Worcester Street Community Garden",
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "WORCESTER STREET COMMUNITY GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "The South End/Lower Roxbury Open Space Land Trust protects and maintains community gardens like the West Springfield Community Garden",
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "WEST SPRINGFIELD COMMUNITY GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "The South End/Lower Roxbury Open Space Land Trust protects and maintains gardens such as the Lenox/Kendall Community Garden",
+      "source": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "target": "LENOX/KENDALL COMMUNITY GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "Benjamin Chrisinger conducted research for the South End/Lower Roxbury Open Space Land Trust",
+      "source": "BENJAMIN CHRISINGER",
+      "target": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3948"
+    },
+    {
+      "description": "AmeriCorps volunteers assist low-resource groups and garden leaders in starting and maintaining gardens",
+      "source": "AMERICORPS",
+      "target": "SOUTH END/LOWER ROXBURY OPEN SPACE LAND TRUST",
+      "weight": 0.8,
+      "source_chunk": "chunk_3948"
+    }
+  ]
+}

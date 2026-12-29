@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK insect species forming colonies, including workers, drones, and queens",
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "name": "QUEEN BEE",
+      "type": "ORGANISM/CSTE specialized reproductive female member of the honey bee colony responsible for egg laying and pheromone production",
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "name": "WORKER BEE",
+      "type": "ORGANISM/CASTE female member of the honey bee colony with undeveloped reproductive organs that performs hive maintenance and foraging",
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "name": "DRONE",
+      "type": "ORGANISM/CASTE male member of the honey bee colony",
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "name": "THORAX",
+      "type": "CONCEPT/ANATOMY middle body segment of the honey bee containing muscles, wings, and legs",
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "name": "ABDOMEN",
+      "type": "CONCEPT/ANATOMY posterior body segment of the honey bee containing digestive, circulatory, and reproductive systems",
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "name": "PROBOSCIS",
+      "type": "CONCEPT/ANATOMY mouthpart used by honey bees to transfer nectar and honey",
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "name": "WAX GLANDS",
+      "type": "CONCEPT/ANATOMY glands located in the worker bee's abdomen used to produce wax flakes for comb building",
+      "source_chunk": "chunk_3528"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "QUEEN BEE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "source": "DRONE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3528"
+    },
+    {
+      "source": "WORKER BEE",
+      "target": "WAX GLANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3528"
+    }
+  ]
+}

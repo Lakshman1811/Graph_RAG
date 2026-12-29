@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "HOPI",
+      "type": "CULTURE/LOCATIONTHNICITY",
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "name": "MARIE HONEYESTEWA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "name": "SNAKE DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "name": "HOME DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "name": "RAIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4121"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MARIE HONEYESTEWA",
+      "target": "HOPI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "source": "MARIE HONEYESTEWA",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "source": "CORN",
+      "target": "HOPI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "source": "RAIN",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4121"
+    },
+    {
+      "source": "SNAKE DANCE",
+      "target": "RAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4121"
+    }
+  ]
+}

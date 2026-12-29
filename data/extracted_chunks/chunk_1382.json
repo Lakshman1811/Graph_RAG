@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An individual working with farmers who emphasizes building relationships and marketing tools for local food.",
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1382"
+    },
+    {
+      "description": "An organization that produced a local food guide, helped develop farmers' markets, and created the Asheville City Market.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1382"
+    },
+    {
+      "description": "A demonstration market managed by ASAP in downtown Asheville.",
+      "name": "ASHEVILLE CITY MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1382"
+    },
+    {
+      "description": "ASAP program director with experience in small business development helping farmers build capacity.",
+      "name": "PETER MARKS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1382"
+    },
+    {
+      "description": "System used for federal and state food assistance programs allowing users to access cash benefits through a debit card.",
+      "name": "ELECTRONIC BENEFIT TRANSFER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1382"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP produced the local food guide discussed by Jackson and began helping develop and expand local farmers' markets.",
+      "source": "ASAP",
+      "target": "JACKSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1382"
+    },
+    {
+      "description": "ASAP created and manages the Asheville City Market.",
+      "source": "ASAP",
+      "target": "ASHEVILLE CITY MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1382"
+    },
+    {
+      "description": "Peter Marks is the ASAP program director who heads up the initiative helping farmers build their capacity.",
+      "source": "PETER MARKS",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1382"
+    },
+    {
+      "description": "ASAP works with farmers' markets to develop ways for people to use electronic benefit transfer cards.",
+      "source": "ASAP",
+      "target": "ELECTRONIC BENEFIT TRANSFER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1382"
+    }
+  ]
+}

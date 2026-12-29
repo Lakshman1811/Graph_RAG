@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "description": "Farming system that avoids synthetic pesticides and additives, usually with lower production volume sold at premium prices",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Synthetic substances used in conventional farming to control pests",
+      "name": "CHEMICAL PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Fruit crop that requires large amounts of hand labor",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Community-supported agriculture model where shareholders share risk and provide farm labor",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Farm machinery used for tilling soil",
+      "name": "ROTOTILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Farm machinery used for heavy agricultural tasks",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Specialized harvesting equipment used for potatoes",
+      "name": "POTATO DIGGER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Specialized harvesting equipment used for cherry trees",
+      "name": "CHERRY TREE SHAKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4606"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Organic farming completely avoids the use of chemical pesticides and additives",
+      "source": "ORGANIC FARMING",
+      "target": "CHEMICAL PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4606"
+    },
+    {
+      "description": "Berries require large amounts of hand labor for harvesting",
+      "source": "BERRIES",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4606"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "A valuable legume plant that fixes nitrogen in pastures",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "Fertilizers containing phosphorus and potassium used on grassland",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "An organization that published a brochure on manuring of grassland",
+      "name": "POTASH SOCIETY OF ALSACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "A chemical element and essential nutrient for plant growth applied to pastures",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "An international event discussing grassland management held in 1952",
+      "name": "SIXTH INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "Plants such as legumes that supply soil with nitrogen",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "Fertilizers containing synthetic or commercial nitrogen",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "Grazing management systems and pastures managed by the author",
+      "name": "VOISIN GRAZINGS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "A mineral nitrogenous fertilizer applied annually to pastures",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2557"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Phospho-potassic fertilisers stimulate the development and flourishing of white clover in pastures",
+      "source": "PHOSPHO-POTASSIC FERTILISERS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "The Potash Society of Alsace published a brochure containing figures on grassland manuring",
+      "source": "POTASH SOCIETY OF ALSACE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "Legumes such as white clover supply the soil with a free source of nitrogen",
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "Nitrate of lime is a form of nitrogen applied annually to the Voisin grazings",
+      "source": "NITRATE OF LIME",
+      "target": "VOISIN GRAZINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2557"
+    },
+    {
+      "description": "Legumes supply soil with nitrogen as discussed at the Sixth International Grassland Congress",
+      "source": "SIXTH INTERNATIONAL GRASSLAND CONGRESS",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2557"
+    }
+  ]
+}

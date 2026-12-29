@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Unique grain native to the northern lakes of North America, central to the Anishinabeg culture and threatened by misrepresentation and genetic engineering",
+      "name": "NATIVE WILD RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Indigenous people for whom native wild rice is central to their past and future survival",
+      "name": "ANISHINABEG",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Organization that can be contacted for legal precedents and viable options regarding genetic policy",
+      "name": "GENETIC POLICY ALLIANCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Historical movement that constructed a food system increasingly dependent on nonrenewable energy resources",
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Movement alongside the Industrial Revolution that contributed to the food system's dependence on nonrenewable energy resources",
+      "name": "GREEN REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Nonrenewable energy resource used heavily in the modern food system for fertilizers, pesticides, and transport",
+      "name": "PETROLEUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Nonrenewable energy resource integrated into the food system and energy dependencies",
+      "name": "NATURAL GAS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Chemical inputs used in the food system that depend on nonrenewable energy resources",
+      "name": "FERTILIZERS AND PESTICIDES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Social movement motivated by the desire to transition to a food system less dependent on petroleum and natural gas",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Rice variety that is genetically engineered, against which the tribe pushed for a state moratorium",
+      "name": "GENETICALLY ENGINEERED RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_1319"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Native wild rice is central to the past and future survival of the Anishinabeg culture",
+      "source": "ANISHINABEG",
+      "target": "NATIVE WILD RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "The Anishinabeg tribe pushed for a state moratorium on genetically engineered rice",
+      "source": "ANISHINabeg",
+      "target": "GENETICALLY ENGINEERED RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "The Industrial Revolution and Green Revolution constructed a food system dependent on petroleum and natural gas",
+      "source": "INDUSTRIAL REVOLUTION",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "The Green Revolution contributed to the food system dependence on petroleum and natural gas",
+      "source": "GREEN REVOLUTION",
+      "target": "NATURAL GAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "Petroleum is heavily utilized in fertilizers and pesticides within the food system",
+      "source": "PETROLEUM",
+      "target": "FERTILIZERS AND PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "The grassroots food movement is motivated by a desire to reduce dependence on petroleum and natural gas",
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1319"
+    },
+    {
+      "description": "The grassroots food movement seeks to reduce dependence on natural gas reserves",
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "NATURAL GAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1319"
+    }
+  ]
+}

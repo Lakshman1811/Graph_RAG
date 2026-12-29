@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An insect known for its versatility, resilience, honey production, and pollination, which can live in almost any shape of cavity.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3581"
+    },
+    {
+      "description": "A specific honey bee subspecies that is often favored generally but is not considered a good candidate for top-bar hives due to its honey use.",
+      "name": "ITALIAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3581"
+    },
+    {
+      "description": "An alternative beehive design featuring top bars that provide room for colony expansion and require specific management techniques.",
+      "name": "TOP-BAR HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3581"
+    },
+    {
+      "description": "A traditional type of beehive where significant stores of honey are typically located above the brood nest.",
+      "name": "LANGSTROTH HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3581"
+    },
+    {
+      "description": "A northern location mentioned as an example of a climate where winter approaches and requires specific hive arrangement.",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3581"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Italian honey bee is discussed as not being a good candidate for the top-bar hive unless the keeper has prior experience.",
+      "source": "ITALIAN HONEY BEE",
+      "target": "TOP-BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3581"
+    },
+    {
+      "description": "Honey bees are the primary inhabitants and managed colonies kept inside top-bar hives and Langstroth hives.",
+      "source": "HONEY BEE",
+      "target": "TOP-BAR HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3581"
+    },
+    {
+      "description": "Honey bees are housed in Langstroth hives, which differ from top-bar hives in management and inspection time.",
+      "source": "HONEY BEE",
+      "target": "LANGSTROTH HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3581"
+    },
+    {
+      "description": "Top-bar hives require specific winter brood and honey store placement when used in northern climates such as Vermont.",
+      "source": "TOP-BAR HIVE",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3581"
+    }
+  ]
+}

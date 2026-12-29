@@ -1,0 +1,202 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural producer providing heirloom wheat flour through a CSA",
+      "name": "VALLEY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "An organization in Oklahoma linking family farms to consumers via a website",
+      "name": "OKLAHOMA FOOD COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A US state where the Oklahoma Food Cooperative operates",
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Agricultural crop products including wheat berries and flours",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Agricultural crop product featured alongside wheat",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Individuals leading the effort to revive regional grains and create demand",
+      "name": "BAKERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A region in the US where bakers are leading the push for local grain",
+      "name": "NORTHEAST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A region in California where notable bakers are creating demand for local grain",
+      "name": "SAN FRANCISCO BAY AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A market in Berkeley selling a 'Local Loaf' made from heirloom whole wheat",
+      "name": "BERKELEY'S SATURDAY MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A loaf sold at Berkeley's Saturday market made entirely from heirloom whole wheat",
+      "name": "LOCAL LOAF",
+      "type": "CROP",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A local farm that grows and mills heirloom whole wheat flour",
+      "name": "FULL BELLY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A baker at Morell's Breads who creates unique breads using local ingredients",
+      "name": "EDUARDO MORELL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A bakery operated by Eduardo Morell",
+      "name": "MORELL'S BREADS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A region in the US where the Cascade Baking Company operates",
+      "name": "NORTHWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A bakery using Food Alliance-certified unbleached flour",
+      "name": "CASCADE BAKING COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A co-op of regional grain farmers supplying grain flour",
+      "name": "SHEPHERD'S GRAIN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A region in Massachusetts where the Hungry Ghost Bakery is located",
+      "name": "WESTERN MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A bakery providing leadership for the restoration of local grains",
+      "name": "HUNGRY GHOST BAKERY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A project by Hungry Ghost Bakery distributing seed to bread lovers to grow test plots",
+      "name": "WHEAT PATCH PROJECT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "A valley in Massachusetts where test plots of wheat are evaluated",
+      "name": "PIONEER VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "The first site of a wheat harvest in North America in 1602",
+      "name": "MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1405"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Valley Farm makes its heirloom wheat flour available through a local CSA.",
+      "source": "VALLEY FARM",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "The Oklahoma Food Cooperative offers products including wheat berries and wheat and barley flours from Oklahoma farms.",
+      "source": "OKLAHOMA FOOD COOPERATIVE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "The Oklahoma Food Cooperative offers products including wheat and barley flours.",
+      "source": "OKLAHOMA FOOD COOPERATIVE",
+      "target": "BARLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Berkeley's Saturday market sells the Local Loaf made from heirloom whole wheat flour.",
+      "source": "BERKELEY'S SATURDAY MARKET",
+      "target": "LOCAL LOAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Full Belly Farm grows and mills heirloom whole wheat flour used in the Local Loaf.",
+      "source": "FULL BELLY FARM",
+      "target": "LOCAL LOAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Eduardo Morell is the creator of breads at Morell's Breads.",
+      "source": "EDUARDO MORELL",
+      "target": "MORELL'S BREADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Cascade Baking Company uses Food Alliance-certified unbleached flour from a Washington farmer cooperative.",
+      "source": "CASCADE BAKING COMPANY",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Cascade Baking Company sells grain flour sourced from Shepherd's Grain.",
+      "source": "CASCADE BAKING COMPANY",
+      "target": "SHEPHERD'S GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "Hungry Ghost Bakery is conducting the Wheat Patch Project in western Massachusetts.",
+      "source": "HUNGRY GHOST BAKERY",
+      "target": "WHEAT PATCH PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    },
+    {
+      "description": "The Wheat Patch Project involves growing test plots of wheat in the Pioneer Valley.",
+      "source": "WHEAT PATCH PROJECT",
+      "target": "PIONEER VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1405"
+    }
+  ]
+}

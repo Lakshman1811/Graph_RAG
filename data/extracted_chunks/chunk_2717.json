@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "FRESH GRASS",
+      "type": "CROPINITY",
+      "source_chunk": "chunk_2717"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2717"
+    },
+    {
+      "name": "H. STAEHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2717"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2717"
+    },
+    {
+      "name": "NORTH-EAST OF FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2717"
+    },
+    {
+      "name": "MILCH COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_2717"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "H. STAEHLER",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2717"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2717"
+    },
+    {
+      "source": "MILCH COWS",
+      "target": "FRESH GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2717"
+    }
+  ]
+}

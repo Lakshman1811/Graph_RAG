@@ -1,0 +1,174 @@
+{
+  "chunk_id": "chunk_4120",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "description": "The central plant crop grown by the Honeyestewas, serving as a vital food source and a profound cultural and spiritual parallel to human life.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "KA-TUNQWA",
+      "type": "CONCEPT",
+      "description": "The Hopi term for dead corn stalks, also metaphorically used to describe a human body after death as a remaining shell.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "YUCCA",
+      "type": "CROP",
+      "description": "Plant stored in the Honeyestewas' building and used for weaving into baskets.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "PIKI BREAD",
+      "type": "PRODUCT",
+      "description": "Traditional bread made by Marie using blue corn batter, a piki sandstone slab, and an open fire pit.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "BLUE CORN",
+      "type": "CROP",
+      "description": "Specific variety of corn used by Marie to prepare the batter for piki bread.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "PIKI SANDSTONE SLAB",
+      "type": "TECHNOLOGY",
+      "description": "A fine flat finished stone slab heated over an open fire pit used for baking piki bread.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "MARIE",
+      "type": "PERSON",
+      "description": "Member of the Honeyestewa family who makes piki bread and discusses Hopi prophecy.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "CARL",
+      "type": "PERSON",
+      "description": "Member of the Honeyestewa family who farms corn and is dedicated to keeping the farming heritage alive.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "HONEYESTEWAS",
+      "type": "ORGANIZATION",
+      "description": "A family whose way of life, farming practices, ceremonies, and identity are threatened by environmental and social changes.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "AZTEC",
+      "type": "ORGANIZATION",
+      "description": "A great ancient society referenced in the context of prophecy and calendars.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "MAYANS",
+      "type": "ORGANIZATION",
+      "description": "A great ancient society referenced in the context of prophecy and calendars.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "KACHINA SOCIETY",
+      "type": "ORGANIZATION",
+      "description": "The last intricate Hopi society mentioned in the context of prophecy and cultural preservation.",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "HONEYESTEWAS HOME",
+      "type": "LOCATION",
+      "description": "The home of the Honeyestewas family containing a building for processing corn, storing dried kernels, and weaving yucca",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "WATER",
+      "type": "CONCEPT",
+      "description": "Changes in water availability that pose a peril to traditional corn growing",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "CLIMATE",
+      "type": "CONCEPT",
+      "description": "Climate changes threatening the agricultural way of life for the Honeyestewas",
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "name": "WILDLIFE",
+      "type": "ANIMAL",
+      "description": "Wildlife contributing to the perils facing traditional farming",
+      "source_chunk": "chunk_4120"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CORN",
+      "target": "KA-TUNQWA",
+      "description": "When corn dies, the remaining stalks are referred to as ka-tunqwa.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "MARIE",
+      "target": "PIKI BREAD",
+      "description": "Marie engages in the difficult art of making piki bread.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "BLUE CORN",
+      "target": "PIKI BREAD",
+      "description": "Blue corn batter is spread over a griddle to cook piki bread.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "PIKI SANDSTONE SLAB",
+      "target": "PIKI BREAD",
+      "description": "The piki sandstone slab is heated over a fire pit to cook the piki bread batter.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "HONEYESTEWAS",
+      "target": "CORN",
+      "description": "The Honeyestewas grow corn as a central part of their way of life, which is currently in peril.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "CARL",
+      "target": "HONEYESTEWAS",
+      "description": "Carl is a member of the Honeyestewa family and is committed to keeping their farming heritage alive.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "HONEYESTEWAS",
+      "target": "HONEYESTEWAS HOME",
+      "description": "The Honeyestewas live near and maintain a building at this location for agricultural and domestic tasks",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "WATER",
+      "target": "CORN",
+      "description": "Changes in water threaten the growth of corn and the traditional way of life",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "CLIMATE",
+      "target": "CORN",
+      "description": "Changes in climate endanger the farming of corn",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    },
+    {
+      "source": "WILDLIFE",
+      "target": "CORN",
+      "description": "Wildlife is cited as part of the changing conditions putting corn farming in peril",
+      "weight": 1.0,
+      "source_chunk": "chunk_4120"
+    }
+  ]
+}

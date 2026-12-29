@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "A system where the cow always and exclusively eats very young grass 6-7 cm high",
+      "name": "SCHUPPLI SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "A ruminant animal whose health and grazing are discussed in relation to pasture management",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "A fatal condition or digestive issue prevented by proper rumination",
+      "name": "RUMINATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "A physiological disorder in cows increased by very young grass",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "A metabolic disorder in cattle associated with rationed grazing and nitrogen fertilisers",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Grazing management practice that can lead to grass tetany and health issues in cattle",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Chemical fertilizers whose badly spaced application can lead to grass tetany",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "A farm in Lincolnshire that experienced multiple cases of grass tetany",
+      "name": "LINCOLNSHIRE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Chemical treatment used to treat grass tetany in cows",
+      "name": "MAGNESIUM SALT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Technology used to delimit grazing areas",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4888"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Schuppli system involves feeding the cow grass of 6-7 cm high",
+      "source": "SCHUPPLI SYSTEM",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Feeding on very young grass in the Schuppli system makes it impossible for the cow to ruminate",
+      "source": "SCHUPPLI SYSTEM",
+      "target": "RUMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Very young grass increases the chances of bloat in cows",
+      "source": "SCHUPPLI SYSTEM",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Rationed grazing can endanger the health of the cow and increase grass tetany",
+      "source": "RATIONED GRAZING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Badly spaced application of nitrogenous fertilisers contributes to an increase in grass tetany",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "The Lincolnshire farm combined temporary pasture, rationed grazing, and nitrogen application resulting in cases of grass tetany",
+      "source": "LINCOLNSHIRE FARM",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Magnesium salt is used via intravenous injections to treat grass tetany in cows",
+      "source": "MAGNESIUM SALT",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    },
+    {
+      "description": "Electric fencing is used to delimit the grazing area in rationed grazing systems",
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4888"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "name": "LEGUMES",
+      "type": "CROPCTIONANAOFTHECROPSEVALUATEDFORFEEDNUTRITIONANDPROTEINCONTENTVALUEREFLECTEDINCLOVERLESPEDEZAANDALFALFARELATIONSTOTHEANIMALNUTRITIONANDPRODUCTIONPHASESANDREREPESENTEDASAHIGHPROTEINFOODSOURCE",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "LESPEDEZA",
+      "type": "CROP",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "SHEEP",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "HOGS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "UNIVERSITY EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "name": "FARMERS MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4331"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CLOVER",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "source": "LESPEDEZA",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "source": "ALFALFA",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "source": "LESPEDEZA",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "source": "ALFALFA",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "source": "LEGUMES",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "source": "FENCING",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    },
+    {
+      "source": "UNIVERSITY EXTENSION OFFICE",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4331"
+    }
+  ]
+}

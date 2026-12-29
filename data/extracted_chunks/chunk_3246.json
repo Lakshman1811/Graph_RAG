@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "WHEAT",
+      "type": "CROP, ",
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "Cereal crop cultivated in northern India and England with specific yield rates.",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "Organic matter in the soil providing fertility, which can be exhausted through continuous cultivation and heavy ploughing.",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "Organic fertilizer used to maintain soil fertility and prevent humus exhaustion.",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "Tillage implement that inverts the soil, tending to exhaust humus if manure is not supplied.",
+      "name": "SOIL-INVERTING PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "An early heavy tillage tool characterized by high penetrating power, used on heavier types of soil in northern Europe.",
+      "name": "MOULD BOARD PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "Ancient light tillage tool used by Celts and Italians, ineffective on heavier soils.",
+      "name": "SCRATCH PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "Historical agricultural field system utilized in England and Europe.",
+      "name": "ENGLISH OPEN FIELDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3246"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Wheat yields are measured in maunds per acre on both unirrigated and irrigated land.",
+      "source": "WHEAT",
+      "target": "ENGLISH OPEN FIELDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "The continued use of soil-inverting ploughs without farmyard manure leads to the exhaustion of humus.",
+      "source": "SOIL-INVERTING PLOUGH",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "Farmyard manure is required to replenish soil fertility and counteract humus exhaustion caused by ploughing.",
+      "source": "FARMYARD MANURE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3246"
+    },
+    {
+      "description": "The mould board plough is a type of heavy soil-inverting plough designed for heavy moist soils.",
+      "source": "MOULD BOARD PLOUGH",
+      "target": "SOIL-INVERTING PLOUGH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3246"
+    }
+  ]
+}

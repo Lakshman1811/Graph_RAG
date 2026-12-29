@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "CEREAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "ARABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "GRASSLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1026"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUGAR BEET",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "source": "KLAPP",
+      "target": "CEREAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "LUCERNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1026"
+    },
+    {
+      "source": "LUCERNE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1026"
+    }
+  ]
+}

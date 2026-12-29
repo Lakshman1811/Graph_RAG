@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Person who figured out a system and founded the restaurant cooperative to connect local farmers and D.C. restaurants",
+      "name": "MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Restaurant involved in early attempts to handle local meat sourcing before the cooperative was formed",
+      "name": "MIE N YU",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Association through which Molovinsky approached other restaurants to gauge interest in buying local meat",
+      "name": "D.C. RESTAURANT ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Cooperative created by Molovinsky that pools orders from restaurants and contracts with distributors to deliver local meat",
+      "name": "FARM TO TABLE D.C. RESTAURANT COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "State agency that Molovinsky worked with to help restaurants find farms supplying new products",
+      "name": "VIRGINIA AGRICULTURE AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Farmer who raises sheep, cattle, chickens, and eggs and benefits from the guaranteed pricing and whole-animal sales of the cooperative",
+      "name": "CATHERINE TATMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Farm located in central Virginia where Catherine Tatman raises livestock and poultry",
+      "name": "HILLDALE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Geographic region where the farms participating in the cooperative are located",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Geographic destination where the restaurants and cooperative operations are centered",
+      "name": "D.C.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1410"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Molovinsky attempted to work with Mie N Yu to solve local meat sourcing before realizing transportation costs were too high alone",
+      "source": "MOLOVINSKY",
+      "target": "MIE N YU",
+      "weight": 1.0,
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Molovinsky used his affiliation with the D.C. restaurant association to approach other restaurants about buying local meat",
+      "source": "MOLOVINSKY",
+      "target": "D.C. RESTAURANT ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Molovinsky created and founded the Farm to Table D.C. restaurant cooperative to coordinate orders and logistics",
+      "source": "MOLOVINSKY",
+      "target": "FARM TO TABLE D.C. RESTAURANT COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Molovinsky works with the Virginia agriculture agency to help restaurants find farms that can supply new products",
+      "source": "MOLOVINSKY",
+      "target": "VIRGINIA AGRICULTURE AGENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Catherine Tatman raises livestock at Hilldale Farm and benefits from the cooperative created by Molovinsky",
+      "source": "CATHERINE TATMAN",
+      "target": "HILLDALE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Catherine Tatman sells her farm products through the Farm to Table D.C. restaurant cooperative, reducing her financial risk",
+      "source": "CATHERINE TATMAN",
+      "target": "FARM TO TABLE D.C. RESTAURANT COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1410"
+    },
+    {
+      "description": "Hilldale Farm is located in central Virginia, supplying meat to the D.C.-based cooperative",
+      "source": "HILLDALE FARM",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1410"
+    }
+  ]
+}

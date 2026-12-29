@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Open-pollinated corn grown as feed for livestock",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Hair sheep breed raised for the farm conditions and efficient grass utilization",
+      "name": "KATAHDIN HAIR SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Japanese farmer famous for natural farming methods and books like One Straw Revolution",
+      "name": "MASANOBU FUKUOKA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Grain crop grown by Masanobu Fukuoka",
+      "name": "RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Grain crop grown during winter by Masanobu Fukuoka",
+      "name": "WINTER GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Agricultural philosophy emphasizing natural methods and minimal human intervention",
+      "name": "NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Value-added products derived from agricultural operations such as jams and meat cuts",
+      "name": "VALUE-ADDED PRODUCTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1878"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Masanobu Fukuoka practices natural farming methods and grows rice and winter grain",
+      "source": "MASANOBU FUKUOKA",
+      "target": "NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Masanobu Fukuoka grows rice on his fields",
+      "source": "MASANOBU FUKUOKA",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1878"
+    },
+    {
+      "description": "Masanobu Fukuoka grows winter grain on his fields",
+      "source": "MASANOBU FUKUOKA",
+      "target": "WINTER GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1878"
+    }
+  ]
+}

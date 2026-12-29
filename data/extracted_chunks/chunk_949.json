@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON\", \"description\": \"An authority cited regarding the importance of the 'time' factor in calculating the basic elements of a rotation",
+      "source_chunk": "chunk_949"
+    },
+    {
+      "name": "TIME FACTOR",
+      "type": "CONCEPT\", \"description\": \"A fundamental factor in rational grazing management and crop rotations that is often overlooked",
+      "source_chunk": "chunk_949"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY\", \"description\": \"A management system for pastures involving rotations and calculated rest periods",
+      "source_chunk": "chunk_949"
+    },
+    {
+      "name": "UNTOWARD ACCELERATION",
+      "type": "CONCEPT\", \"description\": \"A fault in rational pasture management where the rotation is mistakenly speeded up, leading to a shortage of grass and crop failure\"",
+      "source_chunk": "chunk_949"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY\", \"description\": \"The ordinary system of grazing consisting of putting beasts into a pasture in spring and leaving them there until the end of the season\"",
+      "source_chunk": "chunk_949"
+    },
+    {
+      "name": "GRASSLAND",
+      "type": "CROP\", \"description\": \"Vegetation managed through grazing systems and rotations\"",
+      "source_chunk": "chunk_949"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "TIME FACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_949"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "TIME FACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_949"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "UNTOWARD ACCELERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_949"
+    }
+  ]
+}

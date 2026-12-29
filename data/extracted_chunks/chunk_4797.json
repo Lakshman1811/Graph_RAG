@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPIZED",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "PROGRESSIVE DEFOLIATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "CREAMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "CRUDE PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "FIBRE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4797"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROGRESSIVE DEFOLIATION",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "source": "CREAMING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "source": "COW",
+      "target": "CRUDE PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "source": "COW",
+      "target": "FIBRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "source": "COW",
+      "target": "RUMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4797"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4797"
+    }
+  ]
+}

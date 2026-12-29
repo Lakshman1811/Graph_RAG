@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Livestock that were historically banned from cities due to development priorities",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Small ruminants that do well in small yards and are kept in urban settings",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Organization founded by Grant to advocate for the legalizing of goats",
+      "name": "GOAT JUSTICE LEAGUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Advocate and founder of the Goat Justice League who promotes urban goat keeping",
+      "name": "GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "City where backyard goats and urban herds are growing in popularity",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Local gardening and conservation organization in Seattle that hosts goat workshops",
+      "name": "SEATTLE TILTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Educational workshop hosted for Seattle Tilth teaching people about raising goats",
+      "name": "CITY GOATS 101",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Domesticated birds raised alongside goats by Grant",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3914"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grant founded and leads the Goat Justice League",
+      "source": "GRANT",
+      "target": "GOAT JUSTICE LEAGUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Grant teaches the City Goats 101 workshop",
+      "source": "GRANT",
+      "target": "CITY GOATS 101",
+      "weight": 1.0,
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Seattle Tilth hosts the City Goats 101 workshop",
+      "source": "SEATTLE TILTH",
+      "target": "CITY GOATS 101",
+      "weight": 1.0,
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Grant raises goats in the city of Seattle",
+      "source": "GRANT",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Grant keeps both goats and chickens in her backyard",
+      "source": "GRANT",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3914"
+    },
+    {
+      "description": "Grant keeps and forages food for goats in Seattle",
+      "source": "GOATS",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3914"
+    }
+  ]
+}

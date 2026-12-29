@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "AMERICAN DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "name": "SOIL EROSION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "name": "WATER POLLUTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "name": "NORTH AMERICAN AGRIBUSINESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "name": "MOTORIZED MECHANICAL EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "name": "VEGETABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2045"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AMERICAN DUST BOWL",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "WATER POLLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "source": "NORTH AMERICAN AGRIBUSINESS",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2045"
+    },
+    {
+      "source": "MOTORIZED MECHANICAL EQUIPMENT",
+      "target": "VEGETABLE CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2045"
+    }
+  ]
+}

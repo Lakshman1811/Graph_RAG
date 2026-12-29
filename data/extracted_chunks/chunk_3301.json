@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "Biological pathogens causing troubles and diseases in crops",
+      "name": "PARASITIC FUNGI",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Insects causing troubles and damage to crops",
+      "name": "INSECTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Pest organism known to cause crop diseases",
+      "name": "EELWORM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Pathogenic agent responsible for various crop diseases",
+      "name": "VIRUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Agricultural crop emphasized for development and research in the text",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "State-aided body incorporated by Royal Charter in 1921 for the development of cotton production",
+      "name": "EMPIRE COTTON GROWING CORPORATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Publication featuring notes on current literature and abstracts on cotton research",
+      "name": "EMPIRE COTTON GROWING REVIEW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Research center in Central India where cotton was the principal crop and disease was negligible",
+      "name": "INSTITUTE OF PLANT INDUSTRY AT INDORE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Geographical region where research took place and cotton was studied",
+      "name": "CENTRAL INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Geographical region where research adventures as a mycologist began in 1899",
+      "name": "WEST INDIES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3301"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Empire Cotton Growing Corporation publishes the Empire Cotton Growing Review to share research and literature",
+      "source": "EMPIRE COTTON GROWING CORPORATION",
+      "target": "EMPIRE COTTON GROWING REVIEW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "The Institute of Plant Industry at Indore is located in Central India and focused on cotton research",
+      "source": "INSTITUTE OF PLANT INDUSTRY AT INDORE",
+      "target": "CENTRAL INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "Cotton was the principal crop studied at the Institute of Plant Industry at Indore",
+      "source": "INSTITUTE OF PLANT INDUSTRY AT INDORE",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3301"
+    },
+    {
+      "description": "The Empire Cotton Growing Corporation works on the development of cotton production and research",
+      "source": "EMPIRE COTTON GROWING CORPORATION",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3301"
+    }
+  ]
+}

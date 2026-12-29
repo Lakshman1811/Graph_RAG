@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Cereals requiring annual applications of nitrogenous manures",
+      "name": "CEREALS",
+      "type": "CROP",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Staple crop known for manuring itself and being relatively free from diseases",
+      "name": "RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Manure typically used on well-aerated land for raising young rice plants",
+      "name": "CATTLE MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Essential nutrient found in organic combination in well-nourished rice seedlings",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Essential nutrient provided in organic combination in rice seedlings",
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Essential nutrient provided in organic combination in rice seedlings",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Fungi that form symbiotic relationships with the roots of the rice plant",
+      "name": "MYCORRHIZA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Agricultural method where young rice plants are moved from nurseries to mud",
+      "name": "TRANSPLANTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Agricultural method where seeds are sown directly without delay in growth",
+      "name": "BROADCAST RICE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Crops like fruit, tea, coffee, cacao, tobacco, and vegetables that benefit from well-nourished seedlings",
+      "name": "HORTICULTURAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Algal film found in rice fields that aerates water, fixes nitrogen, and leaves organic matter",
+      "name": "ALGAL FILM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Organic fertilizer that has been proved to benefit rice at Dichpali",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Location in India where the benefits of compost on rice have been proved",
+      "name": "DICHPALI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Aquatic weed providing readily fermentable vegetable matter for compost",
+      "name": "WATER HYACINTH",
+      "type": "CROP",
+      "source_chunk": "chunk_3327"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cattle manure is applied to the land where young rice seedlings are raised in nurseries",
+      "source": "CATTLE MANURE",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "The rice plant acts as a mycorrhiza former, facilitating protein circulation",
+      "source": "MYCORRHIZA",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Transplanted rice yields better than broadcast rice due to well-nourished seedlings",
+      "source": "TRANSPLANTING",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Well-nourished seedlings principle applies in particular to horticultural crops",
+      "source": "RICE",
+      "target": "HORTICULTURAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Algal film provides nitrogen-fixing powers and helps manure the rice fields",
+      "source": "ALGAL FILM",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Compost provides marked benefits to the rice crop as proved at Dichpali",
+      "source": "COMPOST",
+      "target": "DICHPALI",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Compost benefits the growth and yield of rice",
+      "source": "COMPOST",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    },
+    {
+      "description": "Water hyacinth is an aquatic weed that provides vegetable matter for rice compost",
+      "source": "WATER HYACINTH",
+      "target": "RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3327"
+    }
+  ]
+}

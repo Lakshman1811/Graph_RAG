@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Protective covering used for crops to prevent pest damage",
+      "name": "ROW COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Growing Degree Days, a useful tool for ecological farmers and vegetable growers to track plant and pest development",
+      "name": "GDD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "State in the US mentioned in the context of nursery crop and insect pest correlation",
+      "name": "ILLINOIS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Educational institution providing estimates on sprinkler system costs",
+      "name": "PENN STATE UNIVERSITY EXTENSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Essential practice and system required for growing vegetables and flowers reliably",
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Common irrigation method using sprinklers or overhead delivery",
+      "name": "OVERHEAD IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Efficient and popular irrigation method delivering water directly to the base or roots of crops",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Irrigation method used by a small percentage of farmers in specific areas",
+      "name": "FLOOD IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Diseases that can be promoted by wet foliage caused by overhead irrigation",
+      "name": "FOLIAR DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Diseases that can be spread via soil splash resulting from irrigation",
+      "name": "SOILBORNE DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Specific leafy crop mentioned in the context of mini sprinklers",
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3101"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Penn State University Extension provides cost estimates for various overhead sprinkler irrigation systems",
+      "source": "PENN STATE UNIVERSITY EXTENSION",
+      "target": "OVERHEAD IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Overhead irrigation can lead to wet foliage which causes foliar diseases",
+      "source": "OVERHEAD IRRIGATION",
+      "target": "FOLIAR DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Overhead irrigation can cause soil splash which spreads soilborne diseases",
+      "source": "OVERHEAD IRRIGATION",
+      "target": "SOILBORNE DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Mini sprinklers are used to keep specific areas moist, such as beds of lettuce",
+      "source": "OVERHEAD IRRIGATION",
+      "target": "LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Irrigation is described as an essential system and technology required for growing crops successfully",
+      "source": "IRRIGATION",
+      "target": "OVERHEAD IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3101"
+    },
+    {
+      "description": "Drip irrigation is categorized as a primary method of irrigation alongside overhead and flood irrigation",
+      "source": "IRRIGATION",
+      "target": "DRIP IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3101"
+    }
+  ]
+}

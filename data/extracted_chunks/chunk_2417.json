@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "A longtime fixture on the California beekeeping scene",
+      "name": "BRANDI",
+      "type": "PERSON",
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "Another individual mentioned in the context of fifteen minutes of fame",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "A Pennsylvania-based beekeeper who discovered his Florida apiaries virtually vacant in November 2006",
+      "name": "DAVID HACKENBERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "State where David Hackenberg visited his healthy apiaries and discovered them vacant",
+      "name": "FLORIDA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "State where Hackenberg lost 40 percent of the bees placed in apple orchards",
+      "name": "NEW YORK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "Fruit crop where Hackenberg placed bees in upstate New York",
+      "name": "APPLE ORCHARDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "Insects that experienced mysterious disappearance and colony issues",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "Another beekeeper compared to David Hackenberg",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2417"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "David Hackenberg visited his apiaries located in Florida and discovered them vacant",
+      "source": "DAVID HACKENBERG",
+      "target": "FLORIDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "David Hackenberg placed bees in apple orchards in upstate New York",
+      "source": "DAVID HACKENBERG",
+      "target": "APPLE ORCHARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "Apple orchards are located in New York where Hackenberg experienced bee losses",
+      "source": "APPLE ORCHARDS",
+      "target": "NEW YORK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2417"
+    },
+    {
+      "description": "David Hackenberg experienced losses involving bees",
+      "source": "DAVID HACKENBERG",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2417"
+    }
+  ]
+}

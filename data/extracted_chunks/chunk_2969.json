@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "HENDERSON",
+      "type": "PERSON\", \"description\": \"A historical figure mentioned as a market gardener who gave advice in 1886",
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "name": "MARKET GARDENER",
+      "type": "CONCEPT\", \"description\": \"A term referring to someone who grows a wide variety of produce to sell directly",
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "name": "TRUCK FARMER",
+      "type": "CONCEPT\", \"description\": \"An older term for farmers who farmed on the outskirts of cities and trucked produce into the city to sell",
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "name": "DIRECT-MARKET FARMER",
+      "type": "CONCEPT\", \"description\": \"An all-purpose phrase describing anyone who grows products sold directly to customers rather than through wholesale chains",
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "name": "AGRITOURISM",
+      "type": "CONCEPT\", \"description\": \"Operations that attract customers to the farm with retail stores and entertainment attractions",
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "name": "DESTINATION FARM",
+      "type": "CONCEPT\", \"description\": \"A farm that attracts visitors through various attractions and retail offerings",
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "name": "ENTERTAINMENT FARM",
+      "type": "CONCEPT\", \"description\": \"A farm featuring attractions such as pumpkin patches, hay rides, and corn mazes to draw customers\"",
+      "source_chunk": "chunk_2969"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HENDERSON",
+      "target": "MARKET GARDENER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "source": "AGRITOURISM",
+      "target": "DESTINATION FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2969"
+    },
+    {
+      "source": "DESTINATION FARM",
+      "target": "ENTERTAINMENT FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2969"
+    }
+  ]
+}

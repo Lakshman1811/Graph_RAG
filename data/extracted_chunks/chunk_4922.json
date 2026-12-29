@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Location mentioned in connection with Professor Martin Jones and flora observation",
+      "name": "HEREFORDSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Person who explained the evolution of flora as a function of management methods",
+      "name": "PROFESSOR MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Farm location in North Carolina U.S.A. featuring green pastures",
+      "name": "MORGAN FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "U.S. state where Morgan Farm and Cornell are located",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Livestock species used in grazing experiments",
+      "name": "SHEEP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Grass species studied in grazing system experiments",
+      "name": "BENT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Legume species studied alongside bent grass in grazing experiments",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Institution in the U.S.A. where Professor Johnstone-Wallace studied cutting effects on flora",
+      "name": "CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Researcher who studied the effects of cutting intervals on the evolution of flora",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Grass species also known as Kentucky Blue Grass, studied in mixtures with white clover",
+      "name": "SMOOTH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Alternative name for smooth-stalked meadow grass used in experiments",
+      "name": "KENTUCKY BLUE GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4922"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Martin Jones explains flora evolution in Herefordshire",
+      "source": "PROFESSOR MARTIN JONES",
+      "target": "HEREFORDSHIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Morgan Farm is located in North Carolina",
+      "source": "MORGAN FARM",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Sheep are used for grazing experiments influencing bent grass and white clover",
+      "source": "SHEEP",
+      "target": "BENT GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Sheep grazing systems directly influence white clover evolution",
+      "source": "SHEEP",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Table 56 shows the influence of grazing methods on bent grass and white clover",
+      "source": "BENT GRASS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Professor Johnstone-Wallace studied flora evolution at Cornell",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Smooth-stalked meadow grass forms a pure stand mixture with white clover",
+      "source": "SMOOTH-STALKED MEADOW GRASS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    },
+    {
+      "description": "Smooth-stalked meadow grass is also known as Kentucky Blue Grass",
+      "source": "SMOOTH-STALKED MEADOW GRASS",
+      "target": "KENTUCKY BLUE GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4922"
+    }
+  ]
+}

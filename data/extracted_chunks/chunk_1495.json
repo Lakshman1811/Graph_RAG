@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Fossil energy sources that power machinery, transport, and farm inputs like fertilizers and pesticides in modern industrial agriculture",
+      "name": "COAL AND OIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1495"
+    },
+    {
+      "description": "Chemical inputs used in modern farming manufactured using fossil energy",
+      "name": "FERTILIZERS AND PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1495"
+    },
+    {
+      "description": "Environmental challenges and factors putting pressure on the current agricultural system",
+      "name": "CLIMATE CHANGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1495"
+    },
+    {
+      "description": "The current dominant model of agricultural production dependent on fossil fuels and industrial inputs",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1495"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Industrial agriculture depends heavily on coal and oil for fuels and the manufacture of fertilizers and pesticides",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "COAL AND OIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1495"
+    },
+    {
+      "description": "Coal and oil are utilized for the manufacture of key farm inputs such as fertilizers and pesticides",
+      "source": "COAL AND OIL",
+      "target": "FERTILIZERS AND PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1495"
+    },
+    {
+      "description": "Climate change is highlighted alongside other factors as adding greater pressure to the agricultural system",
+      "source": "CLIMATE CHANGE",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1495"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "A chemical element and fertilizer used to increase and compensate for reductions in grass growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4841"
+    },
+    {
+      "description": "The target plant species whose growth, seasonal fluctuations, and productivity are studied in relation to nitrogen application",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4841"
+    },
+    {
+      "description": "A researcher or scientist who studied the relationship between nitrogen distribution and grass productivity",
+      "name": "KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_4841"
+    },
+    {
+      "description": "A researcher who continued the study of nitrogen distribution under Professor Klapp's direction",
+      "name": "SCHULZE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4841"
+    },
+    {
+      "description": "The location where agricultural trials and studies regarding grass production and nitrogen distribution were conducted",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4841"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen is applied to grass to compensate for reductions in growth and influence seasonal productivity curves",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4841"
+    },
+    {
+      "description": "Klapp conducted studies illustrating how nitrogen can compensate for reductions in grass growth and analyzed seasonal fluctuations",
+      "source": "KLAPP",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4841"
+    },
+    {
+      "description": "Schulze continued the study of nitrogen distribution and grass production under the direction of Professor Klapp",
+      "source": "SCHULZE",
+      "target": "KLAPP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4841"
+    },
+    {
+      "description": "Schulze conducted studies on nitrogen distribution and fresh grass production at Rengen",
+      "source": "SCHULZE",
+      "target": "RENGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4841"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "Direct marketer and author who recommends promotional strategies for farms",
+      "name": "KELLY KLOBER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4404"
+    },
+    {
+      "description": "Book authored by Kelly Klober concerning animal raising",
+      "name": "A GUIDE TO RAISING PIGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4404"
+    },
+    {
+      "description": "Marketing method using publications like ad gazettes, newspapers, and magazines",
+      "name": "CLASSIFIED AND DISPLAY ADVERTISEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4404"
+    },
+    {
+      "description": "Sales technique involving internet pages and online catalog sales",
+      "name": "WEB SITES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4404"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kelly Klober authored the book A Guide to Raising Pigs",
+      "source": "KELLY KLOBER",
+      "target": "A GUIDE TO RAISING PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4404"
+    },
+    {
+      "description": "Kelly Klober recommends promotional strategies involving media and direct marketing for farms",
+      "source": "KELLY KLOBER",
+      "target": "CLASSIFIED AND DISPLAY ADVERTISEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4404"
+    }
+  ]
+}

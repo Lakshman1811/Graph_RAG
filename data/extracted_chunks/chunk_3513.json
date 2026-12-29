@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Mahatma Gandhi is a historical figure whose quote on change is referenced at the beginning of the text",
+      "name": "MAHATMA GANDHI",
+      "type": "PERSON",
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "The scientific name for the honey bee, an insect that plays a crucial role in pollination and nature",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "A sweet substance collected by bees from flowers to produce honey",
+      "name": "NECTAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "A fine powdery substance discharged from the male part of a flower, collected by bees",
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "A resinous mixture that honey bees collect from tree buds and use to build and seal their hives",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "A sweet, health-promoting food substance made by honey bees from nectar",
+      "name": "HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "The practice of raising and caring for honey bee colonies",
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3513"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Apis mellifera collects nectar and pollen from flowers in the plant kingdom",
+      "source": "APIS MELLIFERA",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "Apis mellifera gathers pollen during its foraging activities",
+      "source": "APIS MELLIFERA",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "Bees use plant resins to make propolis",
+      "source": "APIS MELLIFERA",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "Honey bees transform collected nectar into honey",
+      "source": "APIS MELLIFERA",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3513"
+    },
+    {
+      "description": "Beekeeping involves the management and care of honey bees and their hives",
+      "source": "BEEKEEPING",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3513"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "FEE-HUNTING RANCH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1871"
+    },
+    {
+      "name": "LONG-TERM GOALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1871"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1871"
+    },
+    {
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1871"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1871"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FEE-HUNTING RANCH",
+      "target": "LONG-TERM GOALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1871"
+    },
+    {
+      "source": "LONG-TERM GOALS",
+      "target": "SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1871"
+    },
+    {
+      "source": "BLUEBERRIES",
+      "target": "LONG-TERM GOALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1871"
+    }
+  ]
+}

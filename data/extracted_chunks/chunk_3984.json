@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Crops planted to prevent soil from lying fallow and to protect fields",
+      "name": "COVER CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Regulations concerning wetlands and buffers affecting land use",
+      "name": "WETLANDS REGULATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Endangered bird species whose habitat protection affected land use negotiations",
+      "name": "ENDANGERED BIRD",
+      "type": "CROP",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Person involved in negotiating city land use, founder of Gladheart Farms",
+      "name": "PORTERFIELD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Appalachian Sustainable Agriculture Project, an organization helping local food systems and farmers",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "City council that passed a resolution allowing city land to be farmed",
+      "name": "ASHEVILLE CITY COUNCIL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Vegetables grown organically on unused city land",
+      "name": "ORGANIC VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Community Supported Agriculture, a method of selling produce",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Farm operated by Porterfield growing organic produce and selling through various channels",
+      "name": "GLADHEART FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Market set up by Gladheart Farms at an assisted living community",
+      "name": "FARM STAND",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Tea sold using Porterfield's prior business experience",
+      "name": "ORGANIC TEA",
+      "type": "CROP",
+      "source_chunk": "chunk_3984"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Porterfield's involvement with the Appalachian Sustainable Agriculture Project helped him negotiate hurdles with the city",
+      "source": "PORTERFIELD",
+      "target": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "The Asheville city council passed a resolution to allow Porterfield and other farmers to farm organic vegetables on city land",
+      "source": "ASHEVILLE CITY COUNCIL",
+      "target": "ORGANIC VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Gladheart Farms sets up a farm stand at an assisted living community",
+      "source": "GLADHEART FARMS",
+      "target": "FARM STAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "The Appalachian Sustainable Agriculture Project brokered the relationship between Gladheart Farms and the senior retirement community",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "GLADHEART FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3984"
+    },
+    {
+      "description": "Porterfield operates Gladheart Farms to grow and sell organic vegetables and other agricultural products",
+      "source": "PORTERFIELD",
+      "target": "GLADHEART FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3984"
+    }
+  ]
+}

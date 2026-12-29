@@ -1,0 +1,166 @@
+{
+  "entities": [
+    {
+      "description": "State in the United States where the events take place and highways are clogged with cars",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Airport in California where the journey begins",
+      "name": "SACRAMENTO AIRPORT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Location in California where John Miller's home and groves are situated",
+      "name": "NEWCASTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Valley region in California that begins its slow ascent toward the Sierras near Newcastle",
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Mountain range in California",
+      "name": "SIERRAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Crop grown on three acres of land overlooking the outbuildings at John Miller's home",
+      "name": "MANDARIN GROVES",
+      "type": "CROP",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Equipment used for beekeeping, grouped and stacked around the property",
+      "name": "BEE BOXES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Owner of the home, mandarin groves, and bee boxes, known for telling stories and owning a Corvette",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Wife of John Miller, a microbiology teacher with auburn hair who keeps track of family details",
+      "name": "JAN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Friend of John Miller and father of Alan Miller, who came to buy the Corvette",
+      "name": "BILL MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "High school beau of Jenny Miller and son of Bill Miller",
+      "name": "ALAN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Daughter of John and Jan Miller",
+      "name": "JENNY MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Hometown of Jan and John Miller",
+      "name": "BLACKFOOT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "State in the United States where Blackfoot is located",
+      "name": "IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Fast car owned by John Miller that was up for sale",
+      "name": "CORVETTE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2318"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller lives in a home located in Newcastle",
+      "source": "JOHN MILLER",
+      "target": "NEWCASTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "John Miller's home overlooks mandarin groves",
+      "source": "JOHN MILLER",
+      "target": "MANDARIN GROVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "John Miller's property features numerous bee boxes",
+      "source": "JOHN MILLER",
+      "target": "BEE BOXES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Jan Miller is married to John Miller",
+      "source": "JAN MILLER",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Bill Miller came to John Miller's house to buy the Corvette",
+      "source": "BILL MILLER",
+      "target": "CORVETTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Bill Miller is the father of Alan Miller",
+      "source": "BILL MILLER",
+      "target": "ALAN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Jenny Miller is the daughter of John Miller",
+      "source": "JENNY MILLER",
+      "target": "JOHN MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Jan Miller grew up in Blackfoot, Idaho",
+      "source": "JAN MILLER",
+      "target": "BLACKFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Blackfoot is located in Idaho",
+      "source": "BLACKFOOT",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    },
+    {
+      "description": "Newcastle is situated where the Central Valley begins its ascent toward the Sierras",
+      "source": "NEWCASTLE",
+      "target": "CENTRAL VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2318"
+    }
+  ]
+}

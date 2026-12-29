@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "description": "Sweet food substance made by bees, processed and bottled using various equipment",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Substances such as wax and propolis removed from honey during processing",
+      "name": "HIVE DEBRIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Containers used for storing and handling honey, commonly in 5-gallon sizes",
+      "name": "PLASTIC PAILS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Valves or faucets used on honey containers to control the flow of honey",
+      "name": "HONEY GATES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Tank used for bottling honey, equipped with a honey gate",
+      "name": "BOTTLING TANK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Machine used to extract honey from frames",
+      "name": "EXTRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2918"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hive debris such as wax and propolis are removed from honey through straining",
+      "source": "HONEY",
+      "target": "HIVE DEBRIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Plastic pails are used to store and hold honey and can be converted into bottling tanks",
+      "source": "PLASTIC PAILS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Honey gates are installed on honey containers and bottling tanks to control the flow of honey",
+      "source": "HONEY GATES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "A bottling tank is constructed using a plastic pail and a honey gate for easier honey bottling",
+      "source": "BOTTLING TANK",
+      "target": "PLASTIC PAILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "A bottling tank is equipped with a honey gate to manage the flow of viscous honey",
+      "source": "BOTTLING TANK",
+      "target": "HONEY GATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2918"
+    },
+    {
+      "description": "Extractors are used to separate honey from frames, producing the honey that is subsequently strained and bottled",
+      "source": "EXTRACTOR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2918"
+    }
+  ]
+}

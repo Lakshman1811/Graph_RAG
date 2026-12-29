@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Beekeeper who owns Miller Honey's False Hope Gym and transports bees, corn syrup, and experiences various adventures.",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Honey and beekeeping business owned by Miller in North Dakota.",
+      "name": "MILLER HONEY'S FALSE HOPE GYM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "State in the United States where Miller owns a summer hometown and converted a grocery store into a gym.",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Interstate highway in California where Miller flipped his truck.",
+      "name": "INTERSTATE 80",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "State where the truck accident occurred on Interstate 80.",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Substance transported in Miller's truck to feed bees until blooms appear.",
+      "name": "CORN SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Insects kept by Miller, which depend on corn syrup and nectar from plants for survival.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Tree crop whose blossoms provide food and pollination targets for bees.",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Old vehicle driven by a kid whose brakes failed, leading to the collision with Miller's truck.",
+      "name": "CAMARO",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Heavy transport truck driven by Miller that carried a thousand-gallon tank of corn syrup.",
+      "name": "TEN-WHEELER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2321"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller owns and operates Miller Honey's False Hope Gym.",
+      "source": "MILLER",
+      "target": "MILLER HONEY'S FALSE HOPE GYM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Miller's summer hometown and gym are located in North Dakota.",
+      "source": "MILLER HONEY'S FALSE HOPE GYM",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Miller was driving his ten-wheeler filled with corn syrup on Interstate 80 in California when he got into an accident.",
+      "source": "MILLER",
+      "target": "INTERSTATE 80",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "The truck accident involving Interstate 80 took place in California.",
+      "source": "INTERSTATE 80",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Miller transported corn syrup in his ten-wheeler to feed his bees.",
+      "source": "CORN SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Bees rely on corn syrup to stay alive until the almonds bloom.",
+      "source": "BEES",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "A kid driving an old Camaro caused an accident with Miller's ten-wheeler.",
+      "source": "CAMARO",
+      "target": "TEN-WHEELER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    },
+    {
+      "description": "Miller was driving the ten-wheeler that crashed after colliding with a Camaro.",
+      "source": "MILLER",
+      "target": "TEN-WHEELER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2321"
+    }
+  ]
+}

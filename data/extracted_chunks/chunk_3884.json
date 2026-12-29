@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Author of the book mentioned in the text, known for eloquent prose about food systems.",
+      "name": "COBB",
+      "type": "PERSON",
+      "source_chunk": "chunk_3884"
+    },
+    {
+      "description": "Photographer who provided compelling photo essays for the book, capturing community food systems.",
+      "name": "JASON HOUSTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3884"
+    },
+    {
+      "description": "A social movement focused on localizing food production, community gardens, and sustainable agriculture.",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3884"
+    },
+    {
+      "description": "Fresh produce specifically mentioned as a product people want to sell to local restaurants.",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3884"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cobb wrote prose that, combined with Jason Houston's photos, inspires reimagining the food system.",
+      "source": "COBB",
+      "target": "JASON HOUSTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3884"
+    },
+    {
+      "description": "Jason Houston created photo essays that help illustrate and promote the grassroots food movement.",
+      "source": "JASON HOUSTON",
+      "target": "GRASSROOTS FOOD MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3884"
+    },
+    {
+      "description": "Selling fresh tomatoes to local restaurants is cited as a motivation for people participating in the grassroots food movement.",
+      "source": "TOMATOES",
+      "target": "GRASSROOTS FOOD MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3884"
+    }
+  ]
+}

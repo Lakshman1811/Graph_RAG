@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural technique used to improve soil drainage and allow more intensive planting and targeted fertilization.",
+      "name": "RAISED BEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "Machinery used for plowing and preparing fields for raised beds.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "Equipment used to till the soil in preparation for planting and raised bed creation.",
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "An attachment used with a tiller to push soil to the sides and create furrows and raised beds.",
+      "name": "FURROWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "Systems used to deliver water to crops, planned during field layout.",
+      "name": "IRRIGATION LINES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "Plants grown to cover the soil, prevent erosion, increase nutrients, and provide other agricultural benefits.",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "A quick summer cover crop planted primarily to improve soil structure.",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "A nitrogen-fixing legume grown over the winter as a cover crop.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "An organization providing a summary of cover cropping and publications for investigation.",
+      "name": "ATTRA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "An agricultural tool used on a tractor to plow the length of a field and mound soil.",
+      "name": "TWO-BOTTOM PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3088"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A tractor can be used to plow and disk fields to make raised beds.",
+      "source": "TRACTOR",
+      "target": "RAISED BEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "A tiller equipped with a furrower attachment is used on a small scale to make raised beds.",
+      "source": "TILLER",
+      "target": "RAISED BEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "A furrower attachment is used with a tiller to push soil and form raised beds.",
+      "source": "FURROWER",
+      "target": "RAISED BEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "Buckwheat is utilized as a cover crop to improve soil structure.",
+      "source": "BUCKWHEAT",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "Hairy vetch is utilized as a winter cover crop and a nitrogen-fixing legume.",
+      "source": "HAIRY VETCH",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "ATTRA provides summaries and publications regarding cover crops.",
+      "source": "ATTRA",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3088"
+    },
+    {
+      "description": "A two-bottom plow on a tractor can be used to plow fields and create furrows and mounds similar to raised beds.",
+      "source": "TWO-BOTTOM PLOW",
+      "target": "RAISED BEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3088"
+    }
+  ]
+}

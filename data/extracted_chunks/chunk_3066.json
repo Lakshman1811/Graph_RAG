@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "PLANTING CALENDAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3066"
+    },
+    {
+      "name": "MARKET GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3066"
+    },
+    {
+      "name": "LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_3066"
+    },
+    {
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3066"
+    },
+    {
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3066"
+    },
+    {
+      "name": "EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3066"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PLANTING CALENDAR",
+      "target": "MARKET GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3066"
+    },
+    {
+      "source": "LETTUCE",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3066"
+    }
+  ]
+}

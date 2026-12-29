@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Commercial beekeeper mentioned in the text discussing hive migration and management",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "Major crop pollinated by migrated commercial bees in California",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "Syndrome affecting honeybee colonies significantly linked to stress and delayed blooms",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "State where Miller keeps fewer hives per yard compared to California",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "State where thousands of hives are concentrated for orchard pollination",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "Flowering plant species providing a clover flow for bees in the northern prairies",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "Fruit crop pollinated by bees after the almond bloom",
+      "name": "APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_2392"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller pioneered or continues a migratory beekeeping practice involving almonds",
+      "source": "JOHN MILLER",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "Bees are transported to California to pollinate almond crops and face intense environmental conditions",
+      "source": "CALIFORNIA",
+      "target": "ALMONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2392"
+    },
+    {
+      "description": "Delayed blooms in orchards coincided with the initial onslaught of CCD deaths",
+      "source": "ALMONDS",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2392"
+    }
+  ]
+}

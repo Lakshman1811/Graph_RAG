@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Person involved in farming activities, animal care, and slaughtering process",
+      "name": "VETTI",
+      "type": "PERSON",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Agricultural crop grown on the farm for checking on sows and feeding",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Livestock raised on the farm, getting close to market weight of 250 to 300 pounds",
+      "name": "SOWS",
+      "type": "CROP",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Medical condition affecting a sow on her neck, requiring antibiotics",
+      "name": "INFECTION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Treatment administered to the infected sow",
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Pork sold from pigs that have not received antibiotics",
+      "name": "ANTIBIOTIC-FREE PORK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Agricultural land and livestock operation mentioned in the context of starting a college farm",
+      "name": "WARREN WILSON",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Individual discussing the time and costs required to establish a college farm like Warren Wilson",
+      "name": "HUBBARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Livestock raised on the farm, including cattle for beef sales",
+      "name": "STEER",
+      "type": "CROP",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Poultry raised on the farm, sold as broilers",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Produce grown on the farm",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_562"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Vetti inspects and checks on the sows located in the alfalfa field",
+      "source": "VETTI",
+      "target": "SOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Vetti checks on the sows in the alfalfa field",
+      "source": "SOWS",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "A sow with an infection on her neck is receiving antibiotics",
+      "source": "SOWS",
+      "target": "ANTIBIOTICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "An infection affects a sow on her neck",
+      "source": "INFECTION",
+      "target": "SOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Antibiotics are used to treat the infection on the sow",
+      "source": "ANTIBIOTICS",
+      "target": "INFECTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_562"
+    },
+    {
+      "description": "Hubbard discusses the operation and establishment of the farm at Warren Wilson",
+      "source": "HUBBARD",
+      "target": "WARREN WILSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_562"
+    }
+  ]
+}

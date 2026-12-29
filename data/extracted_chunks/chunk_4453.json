@@ -1,0 +1,186 @@
+{
+  "entities": [
+    {
+      "description": "Exotic animals raised on farms as an alternative to traditional livestock",
+      "name": "EXOTIC ANIMALS",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Exotic bird species raised by some farmers",
+      "name": "EMU",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Exotic mammal species raised by some farmers",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Agricultural system growing only one crop or raising only one animal",
+      "name": "MONOCULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Essential macronutrients including nitrogen, phosphorus, and potassium used heavily by certain crops",
+      "name": "N-P-K",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "A heavy-feeding grain crop that depletes soil fertility if grown continuously",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Agricultural practice of alternating different crops to manage soil fertility and pests",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Cereal grain crop used in rotations",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Cereal grain crop used in rotations",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Row crop often followed by small grains",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Author of Organic Farming cited regarding the principles of crop rotations",
+      "name": "NICOLAS LAMPKIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Book on organic farming methods",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Root vegetable that can be combined with field crops",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Cover crop sown in corn ground to reduce erosion and nutrient leaching",
+      "name": "WINTER RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Legume cover crop that furnishes nitrogen",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Essential nutrient for plant growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4453"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Raising emu is an example of raising exotic animals on the farm",
+      "source": "EXOTIC ANIMALS",
+      "target": "EMU",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Raising elk is an example of raising exotic animals on the farm",
+      "source": "EXOTIC ANIMALS",
+      "target": "ELK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Corn is cited as a heavy feeder that uses large amounts of N-P-K",
+      "source": "CORN",
+      "target": "N-P-K",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Continuous use of corn as a monoculture depletes soil fertility",
+      "source": "CORN",
+      "target": "MONOCULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Crop rotations are used to combat the problems associated with monocultures",
+      "source": "CROP ROTATION",
+      "target": "MONOCULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Wheat is a type of small-grain crop used in rotations",
+      "source": "WHEAT",
+      "target": "CROP ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Oats is a type of small-grain crop used in rotations",
+      "source": "OATS",
+      "target": "CROP ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Nicolas Lampkin authored Organic Farming discussing soil fertility and crop rotations",
+      "source": "NICOLAS LAMPKIN",
+      "target": "ORGANIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Nicolas Lampkin describes the requirements of crop rotations regarding soil fertility",
+      "source": "NICOLAS LAMPKIN",
+      "target": "CROP ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Winter rye is sown after corn to keep down erosion and reduce nutrient leaching",
+      "source": "WINTER RYE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Hairy vetch is a legume that furnishes nitrogen for the rotation plan",
+      "source": "HAIRY VETCH",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    },
+    {
+      "description": "Winter rye sops up left-over nitrogen from the corn crop",
+      "source": "WINTER RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4453"
+    }
+  ]
+}

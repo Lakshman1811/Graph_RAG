@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL/SUBSTANCEINSECT PRODUCT USED TO SEAL HIVE OPENINGS",
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "name": "DRONE COMB",
+      "type": "CROP/BEEKEEPING COMPONENT",
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP/AGRICULTURAL PRODUCT",
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "name": "MITE TREATMENTS",
+      "type": "TECHNOLOGY/TREATMENT",
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "name": "MITE CONTROL TECHNIQUES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "name": "STICKY PAPER TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "name": "METHYL PALMITATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "name": "HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3689"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "STICKY PAPER TRAP",
+      "target": "METHYL PALMITATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "source": "MITE TREATMENTS",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3689"
+    },
+    {
+      "source": "STICKY PAPER TRAP",
+      "target": "HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3689"
+    }
+  ]
+}

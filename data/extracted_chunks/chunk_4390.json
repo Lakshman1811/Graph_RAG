@@ -1,0 +1,53 @@
+{
+  "entities": [
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4390"
+    },
+    {
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4390"
+    },
+    {
+      "name": "MEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4390"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4390"
+    },
+    {
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4390"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4390"
+    },
+    {
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4390"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "USDA",
+      "target": "MEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4390"
+    },
+    {
+      "source": "DEPARTMENT OF AGRICULTURE",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4390"
+    }
+  ]
+}

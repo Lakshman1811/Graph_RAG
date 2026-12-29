@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "BLUEGRASS SOD",
+      "type": "CROP dakota sod-laying crew context of harvesting grass sod for landscaping purposes",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "ST. LOUIS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "SOUTHERN SLOPES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "NORTHERN SLOPES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "SANDY SOILS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "CLAY SOILS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "name": "CLAY LOAM SOILS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4564"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HOGS",
+      "target": "ST. LOUIS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "source": "SOUTHERN SLOPES",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4564"
+    },
+    {
+      "source": "SANDY SOILS",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4564"
+    }
+  ]
+}

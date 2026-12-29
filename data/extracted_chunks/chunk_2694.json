@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated bovine animal raised for milk production",
+      "name": "MILK COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "A young bovine in its second year of age",
+      "name": "YEARLING",
+      "type": "CROP",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "A legume crop frequently grazed by livestock",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "A region known for specific agricultural practices involving young clover grazing",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Historical agricultural figure and economist from Scotland",
+      "name": "JOHN SINCLAIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Famous French agronomist who translated agricultural works",
+      "name": "MATHIEU DE DOMBASLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Historical British agricultural institution established in 1793",
+      "name": "BOARD OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Literary work authored by Sir John Sinclair containing information on tethering",
+      "name": "CODE OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Geographical region mentioned regarding tether grazing practices",
+      "name": "SCOTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Geographical region mentioned regarding tether grazing practices",
+      "name": "IRELAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2694"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Red clover flowering stage dictates how far a herdsman shifts the stake for grazing animals",
+      "source": "RED CLOVER",
+      "target": "MILK COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Young clover in Pays de Caux has high water content eliminating the need to water stock",
+      "source": "PAYS DE CAUX",
+      "target": "MILK COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "John Sinclair authored the Code of Agriculture",
+      "source": "JOHN SINCLAIR",
+      "target": "CODE OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "Mathieu de Dombasle translated the Code of Agriculture into French",
+      "source": "MATHIEU DE DOMBASLE",
+      "target": "CODE OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2694"
+    },
+    {
+      "description": "John Sinclair established the Board of Agriculture",
+      "source": "JOHN SINCLAIR",
+      "target": "BOARD OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2694"
+    }
+  ]
+}

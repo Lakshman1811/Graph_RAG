@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Yorkshire fog grass species mentioned in the study",
+      "name": "HOLCUS LANATUS",
+      "type": "CROP",
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Meadow buttercup plant species mentioned in the study",
+      "name": "MEADOW BUTTERCUP",
+      "type": "CROP",
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Fertilizer element used in area A",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Fertilizer element used in area A",
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Fertilizer element used in area A",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Legume species whose spread was assisted by cutting in area C",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Researcher who conducted pasture experiments",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Research location where experiments were carried out",
+      "name": "JEALOTT'S HILL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2750"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Area A received nitrogen, phosphate, and potash as fertilizer elements",
+      "source": "NITROGEN",
+      "target": "PHOSPHATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Martin Jones conducted agricultural experiments at Jealott's Hill",
+      "source": "MARTIN JONES",
+      "target": "JEALOTT'S HILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2750"
+    },
+    {
+      "description": "Area C treatment assisted the spread of white clover",
+      "source": "WHITE CLOVER",
+      "target": "MARTIN JONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2750"
+    }
+  ]
+}

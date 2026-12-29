@@ -1,0 +1,142 @@
+{
+  "entities": [
+    {
+      "description": "Parasitic pests that affect honey bees and can be detected using various methods like the ether roll or shaking method.",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Insects that are sampled and tested for mite infestations.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Developing bees in the brood stage, often inspected to detect mites.",
+      "name": "BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Male bees, whose brood is particularly useful for detecting mites due to size and preference by pests.",
+      "name": "DRONE BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "A tool used to uncap and remove drone pupae for mite inspection.",
+      "name": "CAPPING SCRATCHER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "A liquid used in the shaking method to dislodge mites from bees.",
+      "name": "ALCOHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "A liquid used in the shaking method to dislodge mites from bees.",
+      "name": "DETERGENT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "A liquid used in the shaking method to dislodge mites from bees.",
+      "name": "DIESEL FUEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "A liquid used in the shaking method to dislodge mites from bees.",
+      "name": "GASOLINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "A foundation used in the brood area to concentrate drone brood for easier mite detection.",
+      "name": "DRONE FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Inserts used on the hive bottom board to collect mites treated or killed within the hive.",
+      "name": "BOTTOM BOARD INSERTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2940"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mites are parasites found on or within colonies of bees.",
+      "source": "MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Mites are detected by inspecting the brood of the bees.",
+      "source": "MITES",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Drone brood is specifically targeted and inspected for mite infestations.",
+      "source": "MITES",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "A capping scratcher is used to remove drone pupae to inspect for mites.",
+      "source": "CAPPING SCRATCHER",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Alcohol is used as a liquid medium in the shaking method to wash mites off bees.",
+      "source": "ALCOHOL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Detergent is used in the shaking method to help dislodge mites from bees.",
+      "source": "DETERGENT",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Diesel fuel is used in the shaking method to extract mites from bees.",
+      "source": "DIESEL FUEL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Gasoline is used in the shaking method to dislodge mites from bees.",
+      "source": "GASOLINE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Drone foundation is placed in the brood area to concentrate drone brood for mite detection.",
+      "source": "DRONE FOUNDATION",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    },
+    {
+      "description": "Bottom board inserts are used to collect mites falling from the hive during treatments.",
+      "source": "BOTTOM BOARD INSERTS",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2940"
+    }
+  ]
+}

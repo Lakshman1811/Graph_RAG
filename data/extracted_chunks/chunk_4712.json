@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "GREEN GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Vegetation grown on pastures used for animal grazing",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Researcher whose observations and experiments detailed the daily growth of green grass",
+      "name": "LINEHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Technology used in pastures to control animal movement and grazing periods",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Grazing management method that can suffer from productivity drops if occupation periods are too long",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Livestock type capable of grazing grass, mentioned alongside sheep",
+      "name": "COW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Livestock type capable of grasping and shearing short grass",
+      "name": "SHEEP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4712"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Linehan conducted experiments and made observations regarding the growth of grass",
+      "source": "LINEHAN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Electric fences are used within pastures to manage grazing practices like rational grazing",
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4712"
+    },
+    {
+      "description": "Cows and sheep are types of animals involved in grazing systems and pasture consumption",
+      "source": "SHEEP",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4712"
+    }
+  ]
+}

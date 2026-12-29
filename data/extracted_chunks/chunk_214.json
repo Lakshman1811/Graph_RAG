@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "description": "A cover crop used to sop up excess nitrogen in the soil.",
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A cover crop effective at holding onto phosphorus.",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Chemical element that can be in excess in soil and is managed by cover crops like rye.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Chemical element held onto by hairy vetch.",
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Plant material used as fertilizer when plowed or disked under.",
+      "name": "GREEN MANURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A crop that is planted after green manure crops are turned under.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "An area protected from the worst effects of wind, weather, and temperature.",
+      "name": "MICROCLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A tool used to test soil temperatures daily.",
+      "name": "SOIL THERMOMETER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A common plant used as an indicator for specific temperatures and weather conditions.",
+      "name": "LILAC",
+      "type": "CROP",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A structure used to control a large microclimate by blocking wind.",
+      "name": "WINDBREAK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Organic material used to protect the ground, retain water, and add organic matter.",
+      "name": "STRAW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Material used to protect the ground and create a warmer environment for seedlings.",
+      "name": "PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A gardening method using elevated soil to protect plants from cold air and frost settling in low spots.",
+      "name": "RAISED BED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_214"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rye sopped up excess nitrogen in the soil.",
+      "source": "RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Hairy vetch hangs onto phosphorus in the soil.",
+      "source": "HAIRY VETCH",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Rye and hairy vetch act as green manure when plowed or disked under.",
+      "source": "RYE",
+      "target": "GREEN MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Green-manure crops need to be turned under before planting corn.",
+      "source": "GREEN MANURE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Lilac stages of growth are used to track specific temperatures and weather conditions.",
+      "source": "LILAC",
+      "target": "SOIL THERMOMETER",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A windbreak helps create and control a larger microclimate.",
+      "source": "WINDBREAK",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Straw is used to keep the ground protected and creates extra organic matter when it breaks down.",
+      "source": "STRAW",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "Plastic is used to protect the ground and create a warmer environment for seedlings.",
+      "source": "PLASTIC",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    },
+    {
+      "description": "A raised bed keeps plants away from cold air settling in low spots, enhancing the microclimate effect.",
+      "source": "RAISED BED",
+      "target": "MICROCLIMATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_214"
+    }
+  ]
+}

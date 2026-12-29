@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "A farmer who provides grass-fed beef to Hickory Nut Gap Farm and is moving his dairy operation toward organic milk",
+      "name": "DOBSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "A farm that receives grass-fed beef from Dobson and markets meat through Asheville outlets",
+      "name": "HICKORY NUT GAP FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Beef that is sustainably raised on grass by Dobson and sold through Hickory Nut Gap Farm",
+      "name": "GRASS-FED BEEF",
+      "type": "CROP",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Milk produced from a dairy operation that Dobson is moving toward",
+      "name": "ORGANIC MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Location where Dobson's farm is situated, known for its rural environment",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "City where Hickory Nut Gap markets Dobson's meat through various outlets",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Owners and operators of Hickory Nut Gap Farm who talk about post-industrial agriculture",
+      "name": "THE AGERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Co-owner of Hickory Nut Gap Farm who comments on the quality and demand for their beef",
+      "name": "AMY AGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Co-owner and leader of Hickory Nut Gap Farm who critiques the industrial agricultural system",
+      "name": "JAMIE AGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Countries mentioned as going into ultralarge production on a massive scale",
+      "name": "BRAZIL AND INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "A seed planted to illustrate the connection to food and growing things",
+      "name": "SUNFLOWER SEED",
+      "type": "CROP",
+      "source_chunk": "chunk_4184"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dobson supplies sustainably raised grass-fed beef to Hickory Nut Gap Farm",
+      "source": "DOBSON",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Dobson operates his farm in a rural part of North Carolina",
+      "source": "DOBSON",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Hickory Nut Gap markets Dobson's meat through outlets located in Asheville",
+      "source": "HICKORY NUT GAP FARM",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Amy Ager is one of the Agers who owns and operates Hickory Nut Gap Farm",
+      "source": "AMY AGER",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "Jamie Ager is one of the Agers who leads Hickory Nut Gap Farm and critiques industrial agriculture",
+      "source": "JAMIE AGER",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4184"
+    },
+    {
+      "description": "The Agers predict that Brazil and India will expand into ultralarge production scales",
+      "source": "THE AGERS",
+      "target": "BRAZIL AND INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4184"
+    }
+  ]
+}

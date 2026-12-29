@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "The fundamental concept of a social or ecological group sharing common values, discussed as both beneficial and problematic.",
+      "name": "COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "Values related to the environment, explored in terms of their origins and ethical grounding.",
+      "name": "ENVIRONMENTAL VALUES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "A human-centered perspective where environmental values derive solely from human needs and goals.",
+      "name": "ANTHROPOCENTRISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "An ethical approach where nature is valued as a means to accomplish other human ends.",
+      "name": "INSTRUMENTAL VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "Nonhuman animals such as woodchucks, wildebeest, and wolverines that possess psychological and emotional states.",
+      "name": "NONHUMAN ANIMALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "Natural environments and ecosystems that provide instrumental significance and mental satisfaction for creatures.",
+      "name": "ANIMAL HABITATS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1620"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Environmental values are questioned regarding their origins, leading to discussions about anthropocentric and instrumental perspectives.",
+      "source": "ENVIRONMENTAL VALUES",
+      "target": "ANTHROPOCENTRISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "Anthropocentric perspectives view nature through instrumental value, where nature serves as a means to human ends.",
+      "source": "ANTHROPOCENTRISM",
+      "target": "INSTRUMENTAL VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "Nonhuman animals possess minds and emotional states, extending moral consideration beyond just humans.",
+      "source": "NONHUMAN ANIMALS",
+      "target": "ENVIRONMENTAL VALUES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1620"
+    },
+    {
+      "description": "Animal habitats gain instrumental and moral significance because nonhuman animals derive satisfaction from living in them.",
+      "source": "NONHUMAN ANIMALS",
+      "target": "ANIMAL HABITATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1620"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "name": "ROOTS",
+      "type": "CROP PART",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "LEAF",
+      "type": "CROP PART",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "SOIL SOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "ROOT HAIRS",
+      "type": "CROP PART",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "TRANSPIRATION CURRENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "NITRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "LIEBIG",
+      "type": "PERSON",
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "name": "SOIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3221"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ROOTS",
+      "target": "LEAF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "source": "ROOT HAIRS",
+      "target": "SOIL SOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "source": "SOIL SOLUTION",
+      "target": "TRANSPIRATION CURRENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "source": "ORGANIC MATTER",
+      "target": "NITRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3221"
+    },
+    {
+      "source": "LIEBIG",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3221"
+    }
+  ]
+}

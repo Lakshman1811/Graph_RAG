@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "Natural farming system following Buddhist philosophy representing an unattainable philosophical ideal.",
+      "name": "MAHAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Practical natural farming method used by Fukuoka that removes human knowledge while allowing necessary human intrusions like planting.",
+      "name": "HINAYANA NATURAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Pioneer of natural farming who developed the principles of no tillage, no fertilizer, no pesticides, no weeding, and no pruning.",
+      "name": "FUKUOKA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Cover crop species used in overseeding applications within hinayana natural farming.",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Cereal crop grown in winter, serving as a shade crop for red clover in agricultural applications.",
+      "name": "WINTER WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Country where typical applications of hinayana natural farming like overseeding red clover in winter wheat occur.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Farming system that uses human knowledge and action to establish superior short-term farming goals.",
+      "name": "SCIENTIFIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Farming practice described by Fukuoka as just another type of scientific farming.",
+      "name": "AMERICAN ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Agricultural practice of turning a basic product into a product with additional profit and longer shelf life to reduce risk.",
+      "name": "VALUE-ADDED",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Main obstacles to small farm profits including weather, price, government regulations, and pests.",
+      "name": "FARMING RISK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Basic grain crop used as an example for comparing raw sales versus value-added cornmeal.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Value-added product processed from corn.",
+      "name": "CORNMEAL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4379"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fukuoka utilizes the hinayana natural farming method.",
+      "source": "FUKUOKA",
+      "target": "HINAYANA NATURAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "A typical application of hinayana natural farming in the United States involves overseeding red clover in winter wheat.",
+      "source": "HINAYANA NATURAL FARMING",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Winter wheat is used alongside red clover in hinayana natural farming applications.",
+      "source": "HINAYANA NATURAL FARMING",
+      "target": "WINTER WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Red clover is overseeded in winter wheat as a typical application in the United States.",
+      "source": "UNITED STATES",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Fukuoka believes American organic farming is just another type of scientific farming.",
+      "source": "AMERICAN ORGANIC FARMING",
+      "target": "SCIENTIFIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Adding value turns corn into cornmeal to protect gross revenues and reduce risk.",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4379"
+    },
+    {
+      "description": "Value-added products reduce farming risk by improving profit and shelf life.",
+      "source": "VALUE-ADDED",
+      "target": "FARMING RISK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4379"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Executive director of the Intervale Center who highlights the advantages of mentoring and daily interaction among farmers",
+      "name": "GLENN MCRAE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "An organization or incubator program that hosts multiple small farms, providing shared equipment, land, and market access",
+      "name": "INTERVALE CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Farmer who runs Adam's Berry Farm within the Intervale and discusses the benefits and limitations of the incubator model",
+      "name": "ADAM HAUSMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "A pick-your-own and wholesale berry farm operating as one of the Intervale's farms",
+      "name": "ADAM'S BERRY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Machinery utilized by farmers, mentioned as a shared resource in the incubator program",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Specialized agricultural infrastructure available for shared use by farmers in the incubator program",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Perennial crops grown by Adam Hausman that represent substantial up-front investments",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Perennial plants mentioned alongside berries as investments that are not portable",
+      "name": "FRUIT TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Shared equipment rented by Adam Hausman to help manage storage costs for his farm",
+      "name": "WALK-IN FREEZERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3992"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Glenn McRae served as the executive director of the Intervale Center and commented on its community benefits",
+      "source": "GLENN MCRAE",
+      "target": "INTERVALE CENTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Adam Hausman operates Adam's Berry Farm, which is one of the farms located within the Intervale",
+      "source": "ADAM HAUSMAN",
+      "target": "ADAM'S BERRY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Adam's Berry Farm is hosted as one of the farms within the Intervale Center incubator program",
+      "source": "ADAM'S BERRY FARM",
+      "target": "INTERVALE CENTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Adam Hausman grows berries as part of his farming operations at Adam's Berry Farm",
+      "source": "ADAM HAUSMAN",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "Adam Hausman utilizes walk-in freezers as shared equipment to support his berry farming operations",
+      "source": "ADAM HAUSMAN",
+      "target": "WALK-IN FREEZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "The Intervale Center provides access to tractors, greenhouses, and specialized equipment for farmers",
+      "source": "INTERVALE CENTER",
+      "target": "TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3992"
+    },
+    {
+      "description": "The Intervale Center provides greenhouse space as part of its shared infrastructure for start-up farmers",
+      "source": "INTERVALE CENTER",
+      "target": "GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3992"
+    }
+  ]
+}

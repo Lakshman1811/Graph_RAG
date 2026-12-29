@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "name": "HERBAGE PLANTS",
+      "type": "CROP_CATEGORYOR_PLANT_TYPE_CONCEPT_ETC_DEPENDING_ON_CONTEXT_WHICH_IS_CROP_OR_PLANT_GROUP_REALLY_LET_S_USE_CROP_OR_CONCEPT_CROP_IS_FINE_OR_CONCEPT_LET_S_USE_CROP_OR_PLANT_GROUP_WAIT_THE_SCHEMA_SUGGESTS_CROP_ORGANIZATION_ETC_LET_S_USE_CROP_FOR_HERBAGE_PLANTS_OR_CONCEPT_LET_S_USE_CROP_OR_PLANT_GROUP_WAIT_JUST_CROP_IS_BETTER_OR_CONCEPT_LET_S_USE_CROP_AS_PER_INSTRUCTION_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_ETC_LET_S_USE_CROP_FOR_HERBAGE_PLANTS_AND_FOR_COCKSFOOT_AND_SMOOTH_STALKED_MEADOW_GRASS_SO_HERBAGE_PLANTS_IS_A_CROP_OR_CONCEPT_LET_S_USE_CROP_OR_CONCEPT_LET_S_USE_CROP_BECAUSE_PLANTS_ARE_CROPS_IN_AGRICULTURE_CONTEXT_ACTUALLY_CONCEPT_IS_GOOD_FOR_GENERAL_GROUP_BUT_CROP_IS_SPECIFIC_LET_S_USE_CROP_OR_CONCEPT_LET_S_USE_CROP_FOR_HERBAGE_PLANTS_AND_COCKSFOOT_AND_SMOOTH_STALKED_MEADOW_GRASS_OR_CONCEPT_FOR_GENERAL_AND_CROP_FOR_SPECIFIC_OR_BOTH_CROP_OR_CONCEPT_LET_S_USE_CROP_FOR_HERBAGE_PLANTS_AND_COCKSFOOT_AND_SMOOTH_STALKED_MEADOW_GRASS_LET_S_USE_CROP_FOR_HERBAGE_PLANTS_AND_COCKSFOOT_AND_SMOOTH_STALKED_MEADOW_GRASS_AND_CONCEPT_FOR_GROWTH_HORMONE_AND_RESERVE_SUBSTANCES_WAIT_LET_S_MAKE_HERBAGE_PLANTS_A_CROP_ENTITY_INSTEAD_OF_CROP_OR_CONCEPT_LET_S_USE_CROP_FOR_HERBAGE_PLANTS_AND_COCKS_FOOT_AND_SMOOTH_STALKED_MEADOW_GRASS_AND_CONCEPT_FOR_GROWTH_HORMONE_AND_RESERVE_SUBSTANCES_AND_PERSON_FOR_R_O_WHYTE_AND_MCINTYRE_AND_PROFESSOR_KLAPP_AND_SÖDING_AND_ORGANIZATION_OR_LOCATION_NOTHING_REALLY_WAIT_JUST_FOLLOW_THE_RULES_AND_CREATE_VALID_JSON_ONLY_NO_COMMENTS_NO_CONTROL_TOKENS_AND_SINGLE_QUOTES_FOR_QUOTES_INSIDE_STRINGS_IF_ANY_OR_AVOID_QUOTES_ALTOGETHER_TO_BE_SAFE_LET_S_WRITE_DESCRIPTIONS_WITHOUT_QUOTES_OR_WITH_SINGLE_QUOTES_ONLY_OK_LET_S_BUILD_THE_JSON_NOW_WAIT_THE_ENTITY_HERBAGE_PLANTS_TYPE_CROP_DESCRIPTION_PLANTS_STUDIED_FOR_THEIR_PHYSIOLOGICAL_BEHAVIOUR_AND_GROWTH_HORMONES_AFTER_DEFOLIATION_OR_CUTTING_ACTIVITIES_ETC_LET_S_DO_IT_CAREFULLY_AND_COMPLETELY_ACCORDING_TO_SCHEMA_VALIDATION_RULES_ONLY_VALID_JSON_NO_EXTRA_TEXT_NO_MARKDOWN_BACKTICKS_EXCEPT_JSON_BLOCK_WAIT_THE_PROMPT_SAYS_DO_NOT_INCLUDE_ANY_EXTRA_TEXT_OUTSIDE_OF_THE_JSON_STRING_SO_NO_MARKDOWN_BACKTICKS_OR_JUST_THE_JSON_BLOCK_LET_S_PROVIDE_JUST_THE_JSON_OBJECT_DIRECTLY_WITHOUT_BACKTICKS_OR_WITH_BACKTICKS_IF_JSON_BLOCK_IS_EXPECTED_WAIT_THE_PROMPT_SAYS_ONLY_GENERATE_A_VALID_PARSEABLE_JSON_DO_NOT_INCLUDE_ANY_EXTRA_TEXT_OUTSIDE_OF_THE_JSON_STRING_SO_RAW_JSON_OR_JSON_MARKDOWN_IS_OK_BUT_RAW_JSON_WITHOUT_BACKTICKS_IS_SAFER_TO_AVOID_EXTRA_TEXT_LET_S_USE_RAW_JSON_OR_JSON_CODE_BLOCK_WITHOUT_ANY_OTHER_WORDS_LET_S_MAKE_SURE_THE_JSON_IS_VALID_AND_PARSEABLE_LET_S_FILL_THE_ENTITIES_AND_RELATIONSHIPS_PROPERLY_OK_LET_S_START_THE_JSON_OBJECT_NOW",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "name": "R. O. WHYTE",
+      "type": "PERSON",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Plant physiologist studying herbage plants and their physiological behavior",
+      "name": "PLANT PHYSIOLOGIST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Hormones that allow the growth of the plant to be set in motion once more after being cut",
+      "name": "GROWTH HORMONE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Substances used in cultivation to potentially augment reserves",
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Researcher mentioned regarding the recuperation of plants from defoliation",
+      "name": "MCINTYRE",
+      "type": "PERSON",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Professor who studied the evolution of reserve substances in grasses",
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "A type of grass studied for its reserve substances and evolution under different cuts",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "A type of grass studied alongside cocksfoot for reserve substances",
+      "name": "SMOOTH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Family of plants including cocksfoot and smooth-stalked meadow grass",
+      "name": "GRAMINEAE",
+      "type": "CROP",
+      "source_chunk": "chunk_784"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "R. O. Whyte is identified as a plant physiologist discussing herbage plants",
+      "source": "R. O. WHYTE",
+      "target": "PLANT PHYSIOLOGIST",
+      "weight": 1.0,
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Herbage plants possess a growth hormone that enables re-growth after being cut",
+      "source": "HERBAGE PLANTS",
+      "target": "GROWTH HORMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Cultivation methods such as fertilisers are suggested to potentially augment growth hormone reserves",
+      "source": "FERTILISERS",
+      "target": "GROWTH HORMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Professor Klapp studied reserve substances in cocksfoot",
+      "source": "PROFESSOR KLAPP",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Professor Klapp studied reserve substances in smooth-stalked meadow grass",
+      "source": "PROFESSOR KLAPP",
+      "target": "SMOOTH-STALKED MEADOW GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Cocksfoot is a member of the gramineae family compared in the study",
+      "source": "COCKSFOOT",
+      "target": "GRAMINEAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_784"
+    },
+    {
+      "description": "Smooth-stalked meadow grass is a member of the gramineae family compared in the study",
+      "source": "SMOOTH-STALKED MEADOW GRASS",
+      "target": "GRAMINEAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_784"
+    }
+  ]
+}

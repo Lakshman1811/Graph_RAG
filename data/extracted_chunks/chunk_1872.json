@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Person mentioned in the context of setting short-term farming goals",
+      "name": "SHEILA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Fruit crop mentioned as an example for planting",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Agricultural animals integrated with crops to improve diversity and reduce input costs",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Animals raised for pork production used as an example of farm integration",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Crop used as homegrown feed for livestock to reduce expenditures",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Farming market segment focused on certified organic production",
+      "name": "ORGANIC MARKET NICHE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Farm equipment that depreciates in value over time",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Agricultural concept related to health and nutrient levels of the land",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1872"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sheila is associated with planting blueberries as an example of a short-term goal",
+      "source": "SHEILA",
+      "target": "BLUEBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Hogs eating homegrown corn is used as an example of utilizing diversity to reduce feed expenditures",
+      "source": "HOGS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1872"
+    },
+    {
+      "description": "Livestock and crops complement one another to improve soil and reduce input costs",
+      "source": "LIVESTOCK",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1872"
+    }
+  ]
+}

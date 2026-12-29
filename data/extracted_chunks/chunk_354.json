@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "name": "THE BEAUTY WAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "name": "NAVAJO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "name": "HEART DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "name": "NATIONAL GARDENING ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "name": "BACKYARD GARDENERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Health conditions resulting from poor diet and unmindful daily fare that stress the health-care system",
+      "name": "HEALTH-CARE SYSTEM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Organizations that produce highly processed daily fare and benefit from it",
+      "name": "CORPORATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Agricultural products grown and harvested by gardeners",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Natural product raised by home producers",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Berries picked by people for food",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Eggs gathered by people as part of home food production",
+      "name": "EGGS",
+      "type": "CROP",
+      "source_chunk": "chunk_354"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NAVAJO",
+      "target": "THE BEAUTY WAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_354"
+    },
+    {
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "THE BEAUTY WAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_354"
+    },
+    {
+      "source": "NATIONAL GARDENING ASSOCIATION",
+      "target": "BACKYARD GARDENERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Epidemics like obesity, diabetes, and heart disease are stressing the health-care system",
+      "source": "OBESITY",
+      "target": "HEALTH-CARE SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Corporations produce highly processed daily fare that contributes to poor health",
+      "source": "CORPORATIONS",
+      "target": "OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_354"
+    },
+    {
+      "description": "Backyard gardeners grow and harvest vegetables for better quality and nutrition",
+      "source": "BACKYARD GARDENERS",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_354"
+    }
+  ]
+}

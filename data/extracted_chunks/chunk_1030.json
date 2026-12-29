@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "International scientific and professional gathering focused on grasslands",
+      "name": "INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Event held in 1954 focusing on grassland management and European agriculture",
+      "name": "EUROPEAN GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Educational institutions providing courses in agriculture, botany, and animal husbandry",
+      "name": "SCHOOLS OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Method or system of managing livestock grazing on pastures",
+      "name": "PASTURE MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Advanced method of grazing management requiring practical skill and instruction",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Process of preserving grass as winter feed for cattle",
+      "name": "HAY-MAKING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Process of making silage from green forage for animal feed",
+      "name": "ENSILAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1030"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The European Grassland Congress held a conference in 1954 where pasture management was discussed",
+      "source": "EUROPEAN GRASSLAND CONGRESS",
+      "target": "PASTURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Schools of Agriculture offer courses in various subjects but lack comprehensive instruction on pasture management",
+      "source": "SCHOOLS OF AGRICULTURE",
+      "target": "PASTURE MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1030"
+    },
+    {
+      "description": "Rational grazing represents an advanced form of pasture management requiring specialised training",
+      "source": "PASTURE MANAGEMENT",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1030"
+    }
+  ]
+}

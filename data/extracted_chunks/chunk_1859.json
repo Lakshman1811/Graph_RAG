@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "EARTHWORMS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "PONDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "FRESHWATER SHRIMP",
+      "type": "CROP",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "CRAYFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "WINTER RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1859"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "EARTHWORMS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "source": "EARTHWORMS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "source": "COVER CROPS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "source": "PONDS",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "source": "WINTER RYE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "source": "HAIRY VETCH",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1859"
+    },
+    {
+      "source": "CATFISH",
+      "target": "PONDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1859"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "An organization that operates a food facility in Athens and Nelsonville, providing technical support and physical infrastructure for small businesses.",
+      "name": "ACENET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "An umbrella brand created by ACEnet for a range of products manufactured by its clients, assuring local provenance and wider distribution.",
+      "name": "FOOD WE LOVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "Location in Ohio where ACEnet operates a facility for entrepreneurs.",
+      "name": "ATHENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "Location in Ohio where ACEnet opened a business incubation center in 2006 for manufacturing and distribution companies.",
+      "name": "NELSONVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "Director of programming for ACEnet who advises on community food projects and stakeholder engagement.",
+      "name": "LESLIE SCHALLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "Facilities providing technical support, physical infrastructure, and commercial kitchens to help launch and grow new businesses.",
+      "name": "BUSINESS INCUBATORS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4214"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ACEnet manages the Food We Love umbrella brand to market products manufactured by its clients.",
+      "source": "ACENET",
+      "target": "FOOD WE LOVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "ACEnet operates an entrepreneurial facility located in Athens.",
+      "source": "ACENET",
+      "target": "ATHENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "ACEnet opened a business incubation center in Nelsonville in 2006.",
+      "source": "ACENET",
+      "target": "NELSONVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "Leslie Schaller serves as the director of programming for ACEnet.",
+      "source": "LESLIE SCHALLER",
+      "target": "ACENET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4214"
+    },
+    {
+      "description": "ACEnet utilizes business incubators to provide technical support and physical infrastructure for regional opportunities.",
+      "source": "ACENET",
+      "target": "BUSINESS INCUBATORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4214"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Divided sections of a pasture used for rotational grazing",
+      "name": "PADDOCKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "System of managing livestock grazing by rotating them through different paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "Nutrient used to accelerate the initial growth of grass in paddocks",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "A nitrogenous fertilizer used for accelerating grass growth",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "An alkaline nitrogenous fertiliser that also destroys certain weeds",
+      "name": "CYANAMIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "A genus of plants commonly known as buttercup, classified as a weed in pastures",
+      "name": "RANUNCULUS",
+      "type": "CROP",
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "Unwanted plants in pastures such as buttercup",
+      "name": "WEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2672"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen is applied to paddocks to accelerate grass growth",
+      "source": "NITROGEN",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "Nitrate of lime is applied to specific paddocks at varying rates to accelerate growth",
+      "source": "NITRATE OF LIME",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "Cyanamide is a nitrogenous fertilizer used as an alternative to nitrate of lime",
+      "source": "CYANAMIDE",
+      "target": "NITRATE OF LIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "Cyanamide has the advantage of destroying certain weeds such as Ranunculus",
+      "source": "CYANAMIDE",
+      "target": "RANUNCULUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2672"
+    },
+    {
+      "description": "Ranunculus is an example of weeds targeted by cyanamide",
+      "source": "RANUNCULUS",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2672"
+    }
+  ]
+}

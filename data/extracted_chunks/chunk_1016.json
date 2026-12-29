@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP, GRASSLAND, OR PASTURE MANAGEMENT",
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "name": "NITROGENOUS FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "name": "UNTOWARD ACCELERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "name": "CRIMSON CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "name": "MARROW-STEM KALE",
+      "type": "CROP",
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "name": "MARKING PEGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1016"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NITROGENOUS FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "source": "UNTOWARD ACCELERATION",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "MARROW-STEM KALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "source": "MARKING PEGS",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1016"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "CRIMSON CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1016"
+    }
+  ]
+}

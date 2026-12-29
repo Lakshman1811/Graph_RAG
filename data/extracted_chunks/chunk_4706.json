@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "HERBAGE PLANTS",
+      "type": "CROP_CATEGORY SOUGHT BY R. O. WHYTE AND KLAPP DESCRIBING VEGETATION USED FOR GRAZING OR FODDER.",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "R. O. WHYTE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "GROWTH HORMONE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "MERISTEMATIC ACTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "FERTILISERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "MCINTYRE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "SMOOTH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "name": "PHOTOSYNTHETIC SURFACE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4706"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "R. O. WHYTE",
+      "target": "GROWTH HORMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "source": "GROWTH HORMONE",
+      "target": "MERISTEMATIC ACTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "source": "FERTILISERS",
+      "target": "GROWTH HORMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "SMOOTH-STALKED MEADOW GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4706"
+    },
+    {
+      "source": "MCINTYRE",
+      "target": "PHOTOSYNTHETIC SURFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4706"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING CHEMICALS",
+      "type": "CHEMICALIZED TECHNOLOGY or CHEMICAL in apiculture, used inappropriately by some conventional beekeepers.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL used in hives by conventional beekeepers, sometimes improperly or unapproved.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL applied in hives, with unapproved substances sometimes being used illegally.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "CONVENTIONAL BEEKEEPERS",
+      "type": "PERSON or ORGANIZATION type representing beekeepers who do not follow organic standards and sometimes misuse chemicals.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "ORGANIC BEEKEEPERS",
+      "type": "PERSON or ORGANIZATION type representing beekeepers who follow strict organic certification and management standards.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP or FOOD PRODUCT produced by bees, valued as a pure, natural product.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "THIRD-PARTY CERTIFICATION",
+      "type": "CONCEPT or ORGANIZATION structure used in organic production to prevent cheating and ensure compliance.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "ORGANIC FOOD INDUSTRY",
+      "type": "ORGANIZATION or MARKET SECTOR experiencing current expansion driven by consumer demand.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "FARMERS MARKETS",
+      "type": "ORGANIZATION or RETAIL CHANNEL allowing direct sales from farmers to consumers.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "ORGANIZATION or FARMING MODEL that connects local producers directly with end users.",
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "name": "ORGANIC APICULTURE",
+      "type": "CONCEPT or TECHNOLOGY of producing honey according to strict organic standards.",
+      "source_chunk": "chunk_3843"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CONVENTIONAL BEEKEEPERS",
+      "target": "BEEKEEPING CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "source": "CONVENTIONAL BEEKEEPERS",
+      "target": "ANTIBIOTICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "source": "CONVENTIONAL BEEKEEPERS",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "source": "ORGANIC PRODUCERS",
+      "target": "THIRD-PARTY CERTIFICATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "source": "CONSUMERS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3843"
+    },
+    {
+      "source": "ORGANIC APICULTURE",
+      "target": "ORGANIC HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3843"
+    }
+  ]
+}

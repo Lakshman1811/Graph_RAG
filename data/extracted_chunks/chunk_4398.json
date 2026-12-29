@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "An informal system where people gather to trade or barter goods, requiring significant organizational effort from participating farmers.",
+      "name": "FOOD CIRCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "Agricultural business entities that require set volumes of produce and upfront financial contributions from customers.",
+      "name": "CSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "Retail stores that serve as wholesale outlets for agricultural products.",
+      "name": "GROCERY STORE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "Retail establishments focusing on health foods that can serve as wholesale outlets for farmers.",
+      "name": "HEALTH-FOOD STORE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "An alternative agriculture venture involving the raising of catfish for commercial sale.",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "Regulatory body providing guidelines and requirements for food safety and packaging for sale.",
+      "name": "HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "Eating establishments that can serve as markets for agricultural products, offering slightly better than wholesale prices.",
+      "name": "RESTAURANT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "Traditional livestock venture providing a return on investment compared to alternative agriculture options.",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4398"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Food circles have advantages over CSAs regarding upfront customer money and required produce volumes.",
+      "source": "FOOD CIRCLE",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "Grocery stores act as wholesale outlets for farmers selling agricultural products like catfish.",
+      "source": "GROCERY STORE",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "The Health Department provides specific regulations on how catfish must be arranged and packaged for retail sale.",
+      "source": "HEALTH DEPARTMENT",
+      "target": "CATFISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4398"
+    },
+    {
+      "description": "A farmer investigated raising catfish as an alternative agriculture venture to replace cattle for a better return on investment.",
+      "source": "CATFISH",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4398"
+    }
+  ]
+}

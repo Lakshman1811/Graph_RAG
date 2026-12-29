@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Male honey bees responsible for mating with a queen, living a short active season and often viewed negatively by beekeepers.",
+      "name": "DRONE",
+      "type": "CROP",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "The female ruler of the hive, pursued by drones for mating.",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "The living environment and colony structure of honey bees.",
+      "name": "HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "Humans who manage honey bee colonies, often holding varying opinions about drones.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "Female bees responsible for foraging, raising replacements, and maintaining the hive.",
+      "name": "WORKER",
+      "type": "CROP",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "The broader category of insects that honey bees belong to, characterized by reactive rather than thoughtful behaviors.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "The biological glands in bees responsible for producing venom, which mature over time.",
+      "name": "VENOM GLAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "name": "BROOD",
+      "type": "CROP_STAGE_OR_BIOLOGICAL_STATEPERTAININGTOBEESINTHISCONTEXTBASEDONHIVEPOPULATIONSTAGEAPPROPRIATELYNOTCROPBUTBIOLOGICALSTAGEINSECTDEVELOPMENTCONCEPTORANIMALBIOLOGYAPPROPRIATETOUSECONCEPTORORGANISMSTAGEGENERALCATEGORYCONCEPTORBIOLOGYORINSECTSTAGEBUTSCHEMASAIDDISEASECONCEPTETC.ILLUSECONCEPTORORGANISMDEVELOPMENTSTAGEUSECONCEPTCONCEPTORANIMALSTAGE.LETSJUSTUSECONCEPTORENITYORGANISMSTAGEFORSIMPLICITY.ACTUALLYLETSTYPEASCONCEPTFORDESCRIPTIONOFBROODSTAGEOFBEESBECAUSENOCATHERCATEGORYFITSWELLENOUGHORJUSTCONCEPTORORGANISMDEVELOPMENTSTAGE.LETSTYPEITCONCEPTVALUETOSEARCHBUTUSEAPPROPRIATENAME.NAME: BROOD, TYPE: CONCEPT, DESCRIPTION: Immature stages of bees including larvae, eggs, and pupae within the hive.",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "name": "VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_029"
+    },
+    {
+      "name": "WAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_029"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Drones seek out a queen during flights for the purpose of mating, which ends the drone's life.",
+      "source": "DRONE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "Beekeepers often harbor poor reputations of drones and attempt to get rid of them from the hive.",
+      "source": "BEEKEEPER",
+      "target": "DRONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "Workers go to great lengths to raise replacement drones during the active season, expending colony resources.",
+      "source": "WORKER",
+      "target": "DRONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    },
+    {
+      "description": "Honey bees react to specific stimuli based on genetic preprogramming and physiological development rather than conscious thought.",
+      "source": "HONEY BEE",
+      "target": "VENOM GLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    },
+    {
+      "source": "VENOM GLAND",
+      "target": "VENOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_029"
+    }
+  ]
+}

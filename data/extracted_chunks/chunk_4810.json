@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "CALCIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "MAGNESIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "ALKALOSIS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "RESPIRATORY CENTRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "LIVER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "KIDNEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "name": "LATTEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4810"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NON-PROTEIN NITROGEN",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "source": "AMMONIA",
+      "target": "ALKALOSIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "source": "ALKALOSIS",
+      "target": "CALCIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "source": "ALKALOSIS",
+      "target": "MAGNESIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "source": "AMMONIA",
+      "target": "RESPIRATORY CENTRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "source": "AMMONIA",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "source": "LIVER",
+      "target": "UREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    },
+    {
+      "source": "AMMONIA",
+      "target": "UREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4810"
+    }
+  ]
+}

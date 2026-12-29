@@ -1,0 +1,47 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3629"
+    },
+    {
+      "description": "The central insect managed in beekeeping, whose natural tendencies and needs are often overridden by human management choices.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3629"
+    },
+    {
+      "name": "MRAZ FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3629"
+    },
+    {
+      "name": "CHAMPLAIN VALLEY APIARIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3629"
+    },
+    {
+      "description": "A food source provided to hives as a replacement after removing honey.",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3629"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers manage hives and often intervene in the natural behaviors and lifecycle of bees.",
+      "source": "BEEKEEPER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3629"
+    },
+    {
+      "description": "The Mraz family mentored the author in beekeeping practices at Champlain Valley Apiaries.",
+      "source": "MRAZ FAMILY",
+      "target": "CHAMPLAIN VALLEY APIARIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3629"
+    }
+  ]
+}

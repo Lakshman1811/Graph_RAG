@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Plant material used as natural bedding in animal shelters",
+      "name": "STRAW",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Vegetation used as natural windbreaks and bedding for livestock",
+      "name": "CEDAR GROVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Domesticated animals raised on pasture such as sheep, hogs, and poultry",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Fenced structures designed to protect livestock from weather and predators",
+      "name": "ANIMAL SHELTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Agricultural land used for grazing livestock",
+      "name": "GRASS PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Avian livestock that require predator-proof shelters at night",
+      "name": "POULTRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1857"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Animal shelters are recommended to be well bedded with straw for livestock comfort.",
+      "source": "ANIMAL SHELTERS",
+      "target": "STRAW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Cedar groves serve as natural shelters for calving or lambing livestock.",
+      "source": "CEDAR GROVE",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Livestock benefit from grazing and birthing on grass pastures during favorable weather.",
+      "source": "LIVESTOCK",
+      "target": "GRASS PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1857"
+    },
+    {
+      "description": "Poultry require specialized shelters to protect them from predators.",
+      "source": "POULTRY",
+      "target": "ANIMAL SHELTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1857"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "VOISIN",
+      "type": "PERSONINGCROPPERSONARESUMEDINAGRICULTURECONCEPTREFERENCEDINTHEORETICALDISCUSSIOONABOUTGRAZINGINTENSITY",
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "German agricultural scientist and recipient of the Justus Liebig Prize who developed the concept of Besatzleistung.",
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "Scientific concept created by Professor Klapp, analogous to intensity of grazing, measuring animal units per acre/hectare and per day.",
+      "name": "BESATZLEISTUNG",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "Scientific measure representing the pressure brought by animal units on the sward over time, taking into account stocking density and time.",
+      "name": "INTENSITY OF GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "The number of animal units or weight per unit of area at a given time.",
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "A standardized measure of livestock, typically a cow of 10 cwt. live weight.",
+      "name": "LIVESTOCK UNIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "The green pasture vegetation or crop grazed by livestock.",
+      "name": "SWARD",
+      "type": "CROP",
+      "source_chunk": "chunk_901"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Klapp developed a unit named Besatzleistung which is analogous to Voisins concept of intensity of grazing.",
+      "source": "PROFESSOR KLAPP",
+      "target": "BESATZLEISTUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "Besatzleistung takes into consideration both the stocking density and time, acting as an equivalent to the intensity of grazing.",
+      "source": "BESATZLEISTUNG",
+      "target": "INTENSITY OF GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "Intensity of grazing incorporates stocking density as a core factor alongside the time factor.",
+      "source": "INTENSITY OF GRAZING",
+      "target": "STOCKING DENSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_901"
+    },
+    {
+      "description": "Livestock units exert pressure on the sward during the grazing process.",
+      "source": "LIVESTOCK UNIT",
+      "target": "SWARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_901"
+    }
+  ]
+}

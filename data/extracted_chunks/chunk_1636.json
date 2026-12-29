@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure known for expressing agrarian ideals and political sustainability.",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Modern agrarian ideal that anchors hope and orients practice toward sustainability.",
+      "name": "LOCAL FOOD COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Focus on the long-term viability of the soil and the earth.",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Diverse laws and administrative procedures developed for the governance of agriculture.",
+      "name": "AGRICULTURAL POLICY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Recurring law in the United States that authorizes farm price supports, conservation, and research.",
+      "name": "FARM BILL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Author who wrote the 2008 article 'Farmer in Chief' regarding agricultural policy.",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Former U.S. presidential candidate addressed in Michael Pollan's article.",
+      "name": "BARACK OBAMA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Article written by Michael Pollan calling for a renewed focus on local food and better nutrition.",
+      "name": "FARMER IN CHIEF",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1636"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson expressed hope for a republic through agrarian ideals.",
+      "source": "THOMAS JEFFERSON",
+      "target": "LOCAL FOOD COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "The local food community orients hope toward the sustainability of the soil and earth.",
+      "source": "LOCAL FOOD COMMUNITY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Agricultural policy encompasses diverse laws and administrative procedures for agriculture governance.",
+      "source": "AGRICULTURAL POLICY",
+      "target": "FARM BILL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Michael Pollan wrote the article 'Farmer in Chief' addressing Barack Obama about agricultural policy and local food.",
+      "source": "MICHAEL POLLAN",
+      "target": "FARMER IN CHIEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1636"
+    },
+    {
+      "description": "Barack Obama was the presidential candidate addressed in the article 'Farmer in Chief'.",
+      "source": "BARACK OBAMA",
+      "target": "FARMER IN CHIEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1636"
+    }
+  ]
+}

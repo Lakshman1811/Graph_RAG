@@ -1,0 +1,67 @@
+{
+  "entities": [
+    {
+      "description": "Root crop grown and celebrated during seasonal festivals on the farm",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Produce harvested during seasonal events",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Value-added farm product sold through catalogs",
+      "name": "JELLY JARS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Specialty food product mentioned as an example of a local item",
+      "name": "AUNT SALLY'S SPECIAL MUSTARD RECIPE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Craft activity demonstrated at trade booths",
+      "name": "SOAPMAKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Craft activity demonstrated at trade booths",
+      "name": "SPINNING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Craft activity demonstrated at trade booths",
+      "name": "FELTING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Local organization that can provide information on available community events",
+      "name": "CHAMBERS OF COMMERCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4395"
+    },
+    {
+      "description": "Local office that can assist in finding events for farm promotion",
+      "name": "LOCAL EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4395"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chambers of commerce can be checked to see what community and trade events are available",
+      "source": "CHAMBERS OF COMMERCE",
+      "target": "LOCAL EXTENSION OFFICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4395"
+    }
+  ]
+}

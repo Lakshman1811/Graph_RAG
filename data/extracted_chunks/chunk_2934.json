@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees that serve as hosts for tracheal mites",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "Parasitic mites that infest the tracheae of bees",
+      "name": "TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "A medication used to control tracheal mites in bee colonies",
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "A medication also known as amitraz, used to protect colonies against tracheal mites",
+      "name": "MITICUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "Active chemical ingredient in Miticur",
+      "name": "AMITRAZ",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "The respiratory system of bees where mites develop",
+      "name": "TRACHEAE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2934"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tracheal mites infest the tracheae of honey bees",
+      "source": "TRACHEAL MITE",
+      "target": "TRACHEAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "Menthol treatment is used in the late season to help control the mite's winter buildup",
+      "source": "MENTHOL",
+      "target": "TRACHEAL MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "Miticur contains amitraz and is used to protect colonies against tracheal mites",
+      "source": "MITICUR",
+      "target": "TRACHEAL MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2934"
+    },
+    {
+      "description": "Honey bees are the primary hosts impacted by tracheal mites",
+      "source": "TRACHEAL MITE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2934"
+    }
+  ]
+}

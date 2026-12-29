@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "Plants traditionally harvested for culinary use, often discussed in sales pitches to chefs",
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3018"
+    },
+    {
+      "description": "Agricultural producers who grow and sell crops to restaurants",
+      "name": "GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3018"
+    },
+    {
+      "description": "Culinary professionals who purchase fresh produce and ingredients from growers",
+      "name": "CHEFS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3018"
+    },
+    {
+      "description": "Establishments that purchase produce from local growers",
+      "name": "RESTAURANTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3018"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growers attempt to sell fresh-cut herbs and other crops to restaurants and chefs",
+      "source": "GROWERS",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3018"
+    },
+    {
+      "description": "Chefs buy herbs and other produce from growers",
+      "source": "CHEFS",
+      "target": "HERBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3018"
+    }
+  ]
+}

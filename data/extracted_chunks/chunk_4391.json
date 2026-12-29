@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Livestock species including fish, chickens, and rabbits that can be butchered at home",
+      "name": "HOME-BUTCHERED LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4391"
+    },
+    {
+      "description": "Livestock including pork, beef, lamb, and cabrito (goat) requiring state-inspected or USDA processing plants",
+      "name": "INSPECTED LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4391"
+    },
+    {
+      "description": "Equipment used for processing meat and other farm goods",
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4391"
+    },
+    {
+      "description": "Raw agricultural commodity mentioned as yielding low returns for farmers",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4391"
+    },
+    {
+      "description": "Business entities that process food and consistently receive higher returns on investment",
+      "name": "FOOD PROCESSORS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4391"
+    },
+    {
+      "description": "Strategy focused on selling farm products directly to consumers to increase profit",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4391"
+    },
+    {
+      "description": "Livestock species explicitly mentioned being sold at 80 cents a pound liveweight",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4391"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers selling raw products like corn make low returns compared to food processors",
+      "source": "CORN",
+      "target": "FOOD PROCESSORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4391"
+    },
+    {
+      "description": "Direct marketing serves as the profit equalizer and primary method for small family farms to sell products",
+      "source": "DIRECT MARKETING",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4391"
+    }
+  ]
+}

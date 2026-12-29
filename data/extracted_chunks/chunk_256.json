@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "RED CUP",
+      "type": "CROPING",
+      "source_chunk": "chunk_256"
+    },
+    {
+      "name": "HEIRLOOM STUFFING TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_256"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_256"
+    },
+    {
+      "name": "HOGS",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_256"
+    },
+    {
+      "name": "GARDEN CSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_256"
+    },
+    {
+      "name": "FARMERS' MARKETS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_256"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RED CUP",
+      "target": "HEIRLOOM STUFFING TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_256"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "RED CUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_256"
+    },
+    {
+      "source": "HOGS",
+      "target": "RED CUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_256"
+    }
+  ]
+}

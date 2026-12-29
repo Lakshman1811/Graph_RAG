@@ -1,0 +1,230 @@
+{
+  "entities": [
+    {
+      "description": "Glands in a worker bee's head that secrete royal jelly or bee milk",
+      "name": "HYPOPHARYNGEAL GLANDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "The second or feeding stage of the brood development cycle",
+      "name": "LARVA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "External parasites of bees including Acarapis woodi and Varroa jacobsonii",
+      "name": "MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Sugary solution secreted by flowers and collected by bees to be converted into honey",
+      "name": "NECTAR",
+      "type": "CROP",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "A small but complete colony, usually of three to five frames, used as a starter unit",
+      "name": "NUCLEUS HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "A protozoan infection of the mid-gut of adult honey bees",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Brood that has not yet been capped with wax, specifically eggs and larvae",
+      "name": "OPEN BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Screened container containing adult bees and a queen, sold to start new colonies",
+      "name": "PACKAGE BEES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Phenomenon by which certain male insects develop from unfertilized eggs",
+      "name": "PARTHENOGENESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Chemical substance secreted by bees that causes specific actions or responses in others",
+      "name": "PHEROMONE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Dustlike grains produced in flower anthers, collected and stored by bees as a protein source",
+      "name": "POLLEN",
+      "type": "CROP",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Resinous substance collected by bees from trees, used for filling cracks and reinforcing comb",
+      "name": "PROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "The third stage of the brood development cycle",
+      "name": "PUPA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "A device used in the hive to restrict the passage of the queen and drones",
+      "name": "QUEEN EXCLUDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "A viral infection of honey bee brood",
+      "name": "SACBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "An organ within the queen which carries sperm received from drones",
+      "name": "SPERMATHECA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Openings on the sides of the thorax and abdomen through which a bee breathes",
+      "name": "SPIRACLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "The act in which a portion of a colony leaves its home to establish a new one",
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "The second or middle division of an insect's body where legs and wings are attached",
+      "name": "THORAX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Breathing tubes which open from the spiracles and spread throughout the bee's body",
+      "name": "TRACHEAL TUBES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "The exchange of food that constantly takes place among bees",
+      "name": "TROPHALLAXIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "ACARAPIS WOODI",
+      "type": "DISEASE/PARASITE",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "VARROA JACOBSONII",
+      "type": "DISEASE/PARASITE",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "ROYAL JELLY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "BEE MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    },
+    {
+      "name": "DRONE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_147"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Open brood specifically includes both eggs and larvae stages.",
+      "source": "OPEN BROOD",
+      "target": "LARVA",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Nectar is collected by bees and converted into honey.",
+      "source": "NECTAR",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Tracheal tubes open from the spiracles to facilitate breathing in bees.",
+      "source": "TRACHEAL TUBES",
+      "target": "SPIRACLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "description": "Spiracles are located on the thorax and abdomen of the bee.",
+      "source": "SPIRACLE",
+      "target": "THORAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "source": "HYPOPHARYNGEAL GLANDS",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "source": "HYPOPHARYNGEAL GLANDS",
+      "target": "BEE MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "source": "NECTAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "source": "MITE",
+      "target": "ACARAPIS WOODI",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    },
+    {
+      "source": "MITE",
+      "target": "VARROA JACOBSONII",
+      "weight": 1.0,
+      "source_chunk": "chunk_147"
+    }
+  ]
+}

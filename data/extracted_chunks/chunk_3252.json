@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Livestock used for making compost on a tea estate in Africa",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "A tea estate located in Africa mentioned in the text",
+      "name": "TEA ESTATE IN AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Guava plant species Psidium Guyava",
+      "name": "GUAVA",
+      "type": "CROP",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Historical acts covering the period 1235-1845 that led to a new agriculture and the Industrial Revolution",
+      "name": "ENCLOSURE ACTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "The historical period characterized by the exploitation of coal, iron, and minerals arising from agricultural and trade changes",
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Famous wheat plots laid out around the same time as the last Enclosure Acts",
+      "name": "BROADBALK WHEAT PLOTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Agricultural research station where the Broadbalk wheat plots are located",
+      "name": "ROTHAMSTED EXPERIMENTAL STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Cultivation layout method used in experimental stations and town allotments",
+      "name": "STRIP SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Agricultural practice involving grazing sheep or cattle to maintain land health",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_3252"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Livestock are used for making compost on a tea estate in Africa",
+      "source": "LIVESTOCK",
+      "target": "TEA ESTATE IN AFRICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "The Enclosure Acts led to the Industrial Revolution and a new agriculture",
+      "source": "ENCLOSURE ACTS",
+      "target": "INDUSTRIAL REVOLUTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "The Rothamsted Experimental Station is home to the Broadbalk wheat plots",
+      "source": "ROTHAMSTED EXPERIMENTAL STATION",
+      "target": "BROADBALK WHEAT PLOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Agricultural experiment stations have adopted the strip system pioneered or exemplified by Rothamsted",
+      "source": "ROTHAMSTED EXPERIMENTAL STATION",
+      "target": "STRIP SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3252"
+    },
+    {
+      "description": "Land under allotments and experiments is recommended to rest under grass and livestock",
+      "source": "STRIP SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3252"
+    }
+  ]
+}

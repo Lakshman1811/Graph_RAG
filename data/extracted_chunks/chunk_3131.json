@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "description": "Livestock used as an attraction at farmers markets",
+      "name": "LAMBS",
+      "type": "CROP",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Small animals used to draw children and parents to market booths",
+      "name": "RABBITS",
+      "type": "CROP",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Agricultural product used creatively for display and advertising",
+      "name": "WHEATGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Novelty product advertised by a grower at the market",
+      "name": "NEW YORK METS SOUVENIR CABBAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Payment system enabling farmers to accept food stamps",
+      "name": "ELECTRONIC BENEFIT TRANSFER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Mobile devices used by farmers to process payments",
+      "name": "SMARTPHONES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Devices used for processing card payments at markets",
+      "name": "WIRELESS TERMINALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Federal food assistance program supported at farmers markets",
+      "name": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Federal assistance program for women, infants, and children operating at markets",
+      "name": "WOMEN, INFANTS, AND CHILDREN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Expert source quoted regarding market displays and attitude",
+      "name": "MANNETTA",
+      "type": "PERSON",
+      "source_chunk": "chunk_3131"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers markets utilize Electronic Benefit Transfer for food assistance programs",
+      "source": "ELECTRONIC BENEFIT TRANSFER",
+      "target": "SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3131"
+    },
+    {
+      "description": "Smartphones are utilized to accept credit and debit card payments at markets",
+      "source": "SMARTPHONES",
+      "target": "WIRELESS TERMINALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3131"
+    }
+  ]
+}

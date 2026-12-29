@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated for its edible fruit, used in cost and yield calculations",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Author of the publication 'High Tunnel Tomato Production'",
+      "name": "LEWIS JETT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Extension service providing agricultural publications",
+      "name": "UNIVERSITY OF MISSOURI EXTENSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Publication detailing high tunnel tomato production methods and economics",
+      "name": "HIGH TUNNEL TOMATO PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Warm-season crop mentioned alongside tomatoes and melons",
+      "name": "PEPPERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Warm-season crop mentioned alongside tomatoes and peppers",
+      "name": "MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Cool-loving crop that can be planted earlier than warm-season crops",
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Cool-loving crop that can be planted earlier than warm-season crops",
+      "name": "SPINACH",
+      "type": "CROP",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Protected growing structure allowing earlier planting dates compared to fields",
+      "name": "HOOPHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Seed company that provides an online calculator model for planting plans",
+      "name": "JOHNNY'S SELECTED SEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3075"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lewis Jett authored the publication High Tunnel Tomato Production",
+      "source": "LEWIS JETT",
+      "target": "HIGH TUNNEL TOMATO PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "University of Missouri Extension distributes the High Tunnel Tomato Production publication",
+      "source": "UNIVERSITY OF MISSOURI EXTENSION",
+      "target": "HIGH TUNNEL TOMATO PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Tomatoes are analyzed for fixed costs and income sensitivity per 1,000 square feet",
+      "source": "TOMATOES",
+      "target": "HIGH TUNNEL TOMATO PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Tomatoes, peppers, and melons are grouped together as heat-loving crops",
+      "source": "TOMATOES",
+      "target": "PEPPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Tomatoes and melons are both highlighted as heat-loving summer crops",
+      "source": "TOMATOES",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Peas and spinach are grouped together as cool-loving crops",
+      "source": "PEAS",
+      "target": "SPINACH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Hoophouses enable scheduling first plantings earlier than field plantings",
+      "source": "HOOPHOUSE",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    },
+    {
+      "description": "Johnny's Selected Seeds offers a calculator tool that can be used for planting plans",
+      "source": "JOHNNY'S SELECTED SEEDS",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3075"
+    }
+  ]
+}

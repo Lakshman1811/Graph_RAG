@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP_ORGANISM_LIVESTOCK_INSECT_ORGANIZATION_ETC (INSECT/ANIMAL in broader contexts, let's use INSECT or conceptual livestock, but schema says CROP/etc. We will use CROP or just generic context. Let's use INSECT/CROP category equivalents or just standard CROP as schema mentions CROP, or CONCEPT/ORGANISM. Let's use CROP since bees are agricultural pollinators, or just generic ORGANISM. Wait, the prompt lists CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's classify BEE as CROP or CONCEPT.) Let's use CROP for honey bee as managed livestock/pollinator, or CONCEPT. Let's use CROP for agricultural context or general insect category. Let's use CROP because bees are managed like crops/livestock in agriculture, or define type as LIVESTOCK. Let's stick closely to suggested types or reasonable ones: CROP, DISEASE, CHEMICAL, TECHNOLOGY, PERSON, LOCATION, ORGANIZATION, CONCEPT.",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "MITICUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "AMITRAZ",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "HONEY CROP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "QUEEN BEE",
+      "type": "CROP_ORGANISM",
+      "source_chunk": "chunk_125"
+    },
+    {
+      "name": "SPRING REQUEENING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_125"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MENTHOL",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_125"
+    },
+    {
+      "source": "MITICUR",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_125"
+    },
+    {
+      "source": "TRACHEAL MITES",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_125"
+    },
+    {
+      "source": "QUEEN BEE",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_125"
+    },
+    {
+      "source": "SPRING REQUEENING",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_125"
+    },
+    {
+      "source": "MENTHOL",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_125"
+    }
+  ]
+}

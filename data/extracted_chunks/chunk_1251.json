@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "A national advocacy group working to support existing Farm to School programs and promote new ones.",
+      "name": "NATIONAL FARM TO SCHOOL NETWORK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "Government department that announced its Farm to School Team to support local and regional food systems.",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "Task force that recommended Farm to School, school gardens, and nutrition education as solutions to childhood obesity.",
+      "name": "WHITE HOUSE CHILDHOOD OBESITY TASK FORCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "Campaign promoting community gardens, school gardens, and Farm to School programs.",
+      "name": "LET'S MOVE!",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "A national public-service school garden and Farm to School program aimed at improving child health and supporting new farmers.",
+      "name": "FOODCORPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1251"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The National Farm to School Network describes and supports Farm to School programs.",
+      "source": "NATIONAL FARM TO SCHOOL NETWORK",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "The USDA supports Farm to School initiatives through its Farm to School Team.",
+      "source": "USDA",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "The White House Childhood Obesity Task Force recommends Farm to School programs.",
+      "source": "WHITE HOUSE CHILDHOOD OBESITY TASK FORCE",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "Michelle Obama's Let's Move! campaign promotes Farm to School programs.",
+      "source": "LET'S MOVE!",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1251"
+    },
+    {
+      "description": "FoodCorps operates as a national public-service program focused on Farm to School and school gardens.",
+      "source": "FOODCORPS",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1251"
+    }
+  ]
+}

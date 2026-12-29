@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Global superpower involved in the contest that dominated global politics",
+      "name": "UNITED STATES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2185"
+    },
+    {
+      "description": "Global superpower and counterpart to the United States in global politics",
+      "name": "USSR",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2185"
+    },
+    {
+      "description": "Report presenting recommendations within a framework implying a division between North and South",
+      "name": "BRANDT REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2185"
+    },
+    {
+      "description": "Report shifting the framework from claims of rights and responsibilities to mutual interest and common future",
+      "name": "BRUNDTLAND REPORT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2185"
+    },
+    {
+      "description": "Developed economies characterized by manufacturing and service sectors",
+      "name": "NORTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2185"
+    },
+    {
+      "description": "Developing economies characterized by reliance on raw commodity supply",
+      "name": "SOUTH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2185"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Brandt Report presents recommendations within a framework that implies a division between North and South.",
+      "source": "BRANDT REPORT",
+      "target": "NORTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2185"
+    },
+    {
+      "description": "The Brandt Report details the dependency of the South on northern industrialized economies.",
+      "source": "BRANDT REPORT",
+      "target": "SOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2185"
+    },
+    {
+      "description": "North-South relations are characterized by southern dependency on northern industrialized economies for markets and industrial products.",
+      "source": "NORTH",
+      "target": "SOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2185"
+    }
+  ]
+}

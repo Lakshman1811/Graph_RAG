@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "A chemical used as an organic acid treatment for honeybee hives to combat mites",
+      "name": "FORMIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "An essential oil applied to the hive to reduce stress and queen replacement tendencies during acid treatments",
+      "name": "LEMONGRASS OIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A component of lemongrass oil also found in bees homing pheromone",
+      "name": "GERANIOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A component of lemongrass oil also found in bees homing pheromone",
+      "name": "CITRAL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A parasitic mite affecting honeybees",
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A regulatory agency that approved early formic acid gel packs",
+      "name": "FDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A company based in Greenwich, New York that distributed formic acid gel packs",
+      "name": "BETTERBEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A location in New York where Betterbee is based",
+      "name": "GREENWICH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "An early formic acid product packaged in a gel pack format",
+      "name": "FORMIC ACID GEL PACK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A mite treatment product that followed gel packs",
+      "name": "MITE AWAY II PAD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "A mite treatment product introduced in 2011 to replace Mite Away II",
+      "name": "MITE AWAY QUICK STRIP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3716"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lemongrass oil contains the components geraniol and citral",
+      "source": "LEMONGRASS OIL",
+      "target": "GERANIOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "Lemongrass oil contains the components geraniol and citral",
+      "source": "LEMONGRASS OIL",
+      "target": "CITRAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "Lemongrass oil is applied alongside the organic acid treatment to mitigate negative effects",
+      "source": "LEMONGRASS OIL",
+      "target": "FORMIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "Betterbee distributed the formic acid gel pack approved by the FDA",
+      "source": "BETTERBEE",
+      "target": "FORMIC ACID GEL PACK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "The FDA approved the formic acid gel pack for use against Varroa destructor",
+      "source": "FORMIC ACID GEL PACK",
+      "target": "VARROA DESTRUCTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "Betterbee is based in Greenwich, New York",
+      "source": "BETTERBEE",
+      "target": "GREENWICH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "Mite Away Quick Strip replaced Mite Away II pad on the market",
+      "source": "MITE AWAY QUICK STRIP",
+      "target": "MITE AWAY II PAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    },
+    {
+      "description": "Mite Away Quick Strip kills varroa mites",
+      "source": "MITE AWAY QUICK STRIP",
+      "target": "VARROA DESTRUCTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3716"
+    }
+  ]
+}

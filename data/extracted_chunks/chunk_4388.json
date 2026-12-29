@@ -1,0 +1,153 @@
+{
+  "entities": [
+    {
+      "description": "An individual who breeds emus and produces various emu products for direct sale",
+      "name": "CHUCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "A type of livestock raised for meat, oil, eggs, and leather products",
+      "name": "EMU",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Value-added meat product derived from emus",
+      "name": "EMU MEAT STICKS",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Value-added meat product derived from emus",
+      "name": "EMU SAUSAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Consumer product derived from emus, including pain rubs",
+      "name": "EMU OIL PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Decorative item produced from emu eggs",
+      "name": "CARVED EGGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "An agricultural business strategy focused on direct marketing and selling to the public",
+      "name": "NICHE PRODUCT MARKETER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Collaborative marketing effort involving multiple farmers",
+      "name": "COOPERATIVE MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "An agricultural principle where processing a raw commodity creates a new product to increase income and profit",
+      "name": "ADD-ON VALUE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Raw agricultural fruits processed into jams and jellies",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Value-added fruit products sold throughout the year",
+      "name": "JAMS AND JELLIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Livestock sold as a raw commodity to packers",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Large game animals used for meat, velvet, craft projects, and hides",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "A group of flightless birds including emus used for meat, oil, eggs, and leather",
+      "name": "RATITES",
+      "type": "CROP",
+      "source_chunk": "chunk_4388"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chuck breeds and raises emus to produce various products",
+      "source": "CHUCK",
+      "target": "EMU",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Chuck markets and sells emu meat sticks derived from emus",
+      "source": "CHUCK",
+      "target": "EMU MEAT STICKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Chuck produces and sells emu sausage",
+      "source": "CHUCK",
+      "target": "EMU SAUSAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Chuck manufactures and sells emu oil products",
+      "source": "CHUCK",
+      "target": "EMU OIL PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Chuck creates and sells carved eggs from emus",
+      "source": "CHUCK",
+      "target": "CARVED EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Berries are processed to create add-on value products like jams and jellies",
+      "source": "BERRIES",
+      "target": "JAMS AND JELLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Hogs can be turned into sausage as an example of add-on value",
+      "source": "HOGS",
+      "target": "EMU SAUSAGE",
+      "weight": 0.5,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Elk are utilized as add-on value animals for meat, antlers, and hides",
+      "source": "ELK",
+      "target": "ADD-ON VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    },
+    {
+      "description": "Ratites are used for various add-on value products including emu oil products and carved eggs",
+      "source": "RATITES",
+      "target": "ADD-ON VALUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4388"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "MICHAEL FIELDS AGRICULTURAL INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "MARKET GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "GROWING FOR MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "EXTENSION SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "TILLAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "PRIMARY TILLAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "SECONDARY TILLAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "MOLDBOARD PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "SOIL STRUCTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "name": "EARTHWORMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3049"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MICHAEL FIELDS AGRICULTURAL INSTITUTE",
+      "target": "MARKET GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "source": "GROWING FOR MARKET",
+      "target": "MARKET GARDENING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "source": "TILLAGE",
+      "target": "SOIL STRUCTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "source": "TILLAGE",
+      "target": "EARTHWORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "source": "PRIMARY TILLAGE",
+      "target": "TILLAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "source": "SECONDARY TILLAGE",
+      "target": "TILLAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3049"
+    },
+    {
+      "source": "MOLDBOARD PLOW",
+      "target": "PRIMARY TILLAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3049"
+    }
+  ]
+}

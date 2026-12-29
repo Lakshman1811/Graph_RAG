@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "Plant species used for forage and pasture, subject to growth measurements and grazing management.",
+      "name": "GRASSLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "Research facilities responsible for regular and continuous measurement of grass growth amounts.",
+      "name": "GRASSLAND RESEARCH STATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "Fungal plant pathogen mentioned as an example of attack warnings provided by research stations.",
+      "name": "MILDEW",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "Pest insect species mentioned as an example of agricultural attack warnings.",
+      "name": "COLORADO BEETLE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "Chemical fertilizer used as a heavier dressing to sustain failing grass growth.",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "Chemical nutrient applied in dressings, which can be reduced when grass growth is very vigorous.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "The study of plant communities considering environmental conditions, soil, climate, and management.",
+      "name": "DYNAMIC ECOLOGY OF HERBAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4723"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grassland research stations monitor the growth amounts of grass and can issue warnings regarding conditions.",
+      "source": "GRASSLAND RESEARCH STATIONS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "A failing grass growth should be sustained by the application of a heavier dressing of nitrate of lime.",
+      "source": "NITRATE OF LIME",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4723"
+    },
+    {
+      "description": "Agriculturalists are advised to reduce their dressings of nitrogen when grass growth is very vigorous.",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4723"
+    }
+  ]
+}

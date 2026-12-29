@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "The geographical position of the farm, impacting climate access and transport.",
+      "name": "FARM LOCATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "An organization that has issued a map of climate zones for growing plants based on minimum weather temperatures.",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "Regions categorized by minimum weather temperatures to determine plant hardiness.",
+      "name": "CLIMATE ZONES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "Specific, localized climate conditions that allow growing plants not normally surviving in the broader area.",
+      "name": "MICROCLIMATES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "Structures used to create artificial microclimates for plant farming.",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "Machinery and high-quality hand tools used for crop and livestock enterprises.",
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "An agricultural practice using plants to nourish the soil and improve yields without commercial fertilizers.",
+      "name": "CROP ROTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4524"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The USDA defines and maps climate zones used for agricultural planning.",
+      "source": "USDA",
+      "target": "CLIMATE ZONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "Climate zones are directly related to the farm location and determine plant hardiness.",
+      "source": "FARM LOCATION",
+      "target": "CLIMATE ZONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "Greenhouses are used to create artificial microclimates for plant cultivation.",
+      "source": "GREENHOUSES",
+      "target": "MICROCLIMATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4524"
+    },
+    {
+      "description": "Crop rotations utilize plants to nourish soil, reducing reliance on commercial fertilizers and energy resources.",
+      "source": "CROP ROTATIONS",
+      "target": "EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4524"
+    }
+  ]
+}

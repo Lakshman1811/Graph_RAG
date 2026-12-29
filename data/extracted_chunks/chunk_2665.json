@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "name": "RED CLOVER",
+      "type": "CROPURAL CROP AND FORAGE PLANT SOWN UNDER OATS IN THE TEXT",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "SCLEROTINIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "SOILING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "ELORN VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "FINISTERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "U.S.A.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "HAY CHOPPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "FORAGE ELEVATOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2665"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RED CLOVER",
+      "target": "OATS",
+      "weight": Infinity,
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "source": "GRAZING",
+      "target": "SCLEROTINIA",
+      "weight": Infinity,
+      "source_chunk": "chunk_2665"
+    },
+    {
+      "source": "HAY CHOPPER",
+      "target": "RED CLOVER",
+      "weight": Infinity,
+      "source_chunk": "chunk_2665"
+    }
+  ]
+}

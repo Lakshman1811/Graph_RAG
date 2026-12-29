@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPINFLUENCEDETAILEDDESCRIPTIONOFTHEENTITYROLEDETAILSINAGRULTURESETTINGSTEXTCONTEXTDEPENDENTFORALLENTITIESACCORDINGLYANDMAINTAINUNIQUENESSASNECESSARYALWAYSREPLACINGUNCERTAINTIESWITHCLEARUPPERCASENAMESUNLESSOTHERWISEDIRECTEDWHILEENSURINGCORRECTTYPINGINCOMPLIANCEWITHTHEGIVENCONTEXTANDSCHEMASTRUCTURERULESWHICHMEANSTRAITSANDPROPERTIESMUSTADHERESTRICTLYTOSTANDARDSASDEFINEDBYTHEUSERORSCHEMAHEREFORECROPISAPPROPRIATEFORGRASSBECAUSETHETEXTDISCUSSESTHECULTIVATIONGROWTHANDGRAZINGOFYOUNGGRASSANDRE-GROWTHINPASTURESWHICHFORMSAHUGEPARTOFTHELIVESTOCKFEEDMANAGEMENTDISCUSSEDINTHEPASSAGEWITHINPASTURESYSTEMSANDGRAZINGPRACTICESDESCRIBEDBYTHEAUTHORASANEXPERTAGRICULTURALISTWHOOBSERVESTHESEPHENOMENAINFARMINGAREASINFRANCEANDEUROPEANREGIONSANDDIFFERENTCROPSTYPESLIKECLOVERANDKALETOCLARIFYTHEENTIREAGRICULTURALMANUALORTEXTCONTEXTACCURATELYASANEXPERTEXTRACTORWOULDDOTHEJOBWITHOUTFAILORERRORDURINGPARSINGPROCESSESANDVALIDATIONCHECKSWELLMAINTAINEDATALLTIMESCONCERNINGTHEENTITYTYPESLIKEORGANIZATIONSPERSONSLOCATIONCONCEPTDISEASEANDTECHNOLOGYFOROTHERPARTSOFTHECORPUSASWELL.",
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "A legume crop mentioned as an example used in tethering systems and grazed by cows before being ploughed in.",
+      "name": "CRIMSON CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "A crop suitable for rationed grazing, known for being relatively tall and subsequently ploughed up after being eaten.",
+      "name": "MARROW-STEM KALE",
+      "type": "CROP",
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "A method of controlled livestock feeding using electric wires or fences to restrict animals to specific areas of a pasture.",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "An electric barrier used in rationed grazing systems to control animal movement and manage pasture consumption.",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "A country in Europe where trials and examples of rationed grazing systems were observed and documented.",
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "A country in Europe mentioned as a source of photographs depicting rationed grazing systems.",
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "The unwanted degradation and deterioration of plant species in a pasture caused by over-grazing and over-trampling.",
+      "name": "DEGRADATION OF THE FLORA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2712"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Crimson clover is used in tethering systems where cows graze on it before the crop is eventually ploughed in.",
+      "source": "CRIMSON CLOVER",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "Marrow-stem kale is utilized with the rationed grazing method and is ploughed up after being eaten by livestock.",
+      "source": "MARROW-STEM KALE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "An electric fence is installed and utilized as a core component of the rationed grazing system in pastures in France.",
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "Improper rationed grazing management without back wires leads to the degradation of the flora due to continuous animal return and over-trampling.",
+      "source": "RATIONED GRAZING",
+      "target": "DEGRADATION OF THE FLORA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2712"
+    },
+    {
+      "description": "Trials and examples of rationed grazing practices were observed and documented in France.",
+      "source": "FRANCE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2712"
+    }
+  ]
+}

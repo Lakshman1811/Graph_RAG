@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Historical key resource in agriculture representing the labor input of the worker",
+      "name": "FARMER'S TIME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "Mathematical representation used to describe the ratio of benefit to cost in agricultural work processes",
+      "name": "EFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "Input materials and resources that require financial expenditure such as seed, fuel, or fertilizer",
+      "name": "AGRICULTURAL INPUTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "Financial returns obtained by the farmer after selling harvested produce",
+      "name": "CROP INCOME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "The process of scaling up food production by consolidating small farms into larger operations",
+      "name": "INDUSTRIALIZATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "Comprehensive approach advocated by agricultural economists to include long-term and externalized costs and benefits",
+      "name": "SOCIAL EFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2065"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "EFFICIENCY is mathematically expressed as the ratio of benefit to cost, where inputs like FARMER'S TIME and AGRICULTURAL INPUTS act as costs.",
+      "source": "EFFICIENCY",
+      "target": "FARMER'S TIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "AGRICULTURAL INPUTS are categorized as expenditures or costs within the efficiency equation.",
+      "source": "EFFICIENCY",
+      "target": "AGRICULTURAL INPUTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "CROP INCOME represents the primary benefit gained in the top half of the efficiency ratio.",
+      "source": "EFFICIENCY",
+      "target": "CROP INCOME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "INDUSTRIALIZATION is evaluated using the framework of efficiency to determine productivity and cost ratios.",
+      "source": "INDUSTRIALIZATION",
+      "target": "EFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2065"
+    },
+    {
+      "description": "SOCIAL EFFICIENCY expands upon standard efficiency by accounting for broader societal costs and benefits.",
+      "source": "SOCIAL EFFICIENCY",
+      "target": "EFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2065"
+    }
+  ]
+}

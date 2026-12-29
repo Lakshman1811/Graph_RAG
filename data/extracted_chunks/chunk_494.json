@@ -1,0 +1,284 @@
+{
+  "entities": [
+    {
+      "description": "Location in Virginia where the urban food farm is established",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "City in Virginia where the farm and downtown shoe manufacturing center are located",
+      "name": "LYNCHBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "A large abandoned industrial site transformed into a lush urban food farm",
+      "name": "INDUSTRIAL SITE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Historic growing structures located on the urban farm used for vegetables, flowers, and herbs",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Crops grown in raised beds inside the historic greenhouses",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Flowers cultivated inside the greenhouses and historically grown as cut flowers",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Herbs grown in raised beds inside the greenhouses",
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Historic roses climbing through greenhouse roofs and cultivated on the site",
+      "name": "ROSES",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Aquaculture structures built for raising fish on the farm",
+      "name": "AQUACULTURE STRUCTURES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Fish species raised in the aquaculture structures",
+      "name": "TILAPIA",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Fish species raised in the aquaculture structures",
+      "name": "PERCH",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Animals kept on the farm that lay eggs",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Insects pollinating and making honey in hives on the farm",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Organisms creating rich compost on the farm",
+      "name": "WORMS",
+      "type": "CROP",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Rich organic fertilizer created by worms to fertilize raised beds",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "The urban food farm organization responsible for the transformation of the industrial site",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Shelter and soup kitchen receiving weekly deliveries from Lynchburg Grows",
+      "name": "LYNCHBURG DAILY BREAD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "One of the three leaders of Lynchburg Grows",
+      "name": "MICHAEL VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "One of the three leaders of Lynchburg Grows",
+      "name": "DERECK CUNNINGHAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "One of the three leaders of Lynchburg Grows",
+      "name": "SCOTT LOWMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Historical owner who bought the site and converted greenhouses to growing roses",
+      "name": "H. R. SCHENKEL SR.",
+      "type": "PERSON",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Historical wholesale florist that received exclusive rose production from the site",
+      "name": "LYNCHBURG WHOLESALE FLORIST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "name": "ORGANIC FOOD",
+      "type": "CROPο/CONCEPT_OR_FOOD",
+      "source_chunk": "chunk_494"
+    },
+    {
+      "name": "CSA SHARES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_494"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lynchburg Grows operates on and transformed the industrial site into an urban food farm",
+      "source": "LYNCHBURG GROWS",
+      "target": "INDUSTRIAL SITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Greenhouses are located on the industrial site",
+      "source": "INDUSTRIAL SITE",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Vegetables are grown inside the greenhouses",
+      "source": "GREENHOUSES",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Flowers are grown inside the greenhouses",
+      "source": "GREENHOUSES",
+      "target": "FLOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Herbs are grown inside the greenhouses",
+      "source": "GREENHOUSES",
+      "target": "HERBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Roses are cultivated on the site and within the greenhouses",
+      "source": "GREENHOUSES",
+      "target": "ROSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Tilapia are raised in aquaculture structures",
+      "source": "AQUACULTURE STRUCTURES",
+      "target": "TILAPIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Perch are raised in aquaculture structures",
+      "source": "AQUACULTURE STRUCTURES",
+      "target": "PERCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Worms create rich compost on the farm",
+      "source": "WORMS",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Compost is used to fertilize raised beds",
+      "source": "COMPOST",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Lynchburg Grows provides weekly deliveries to Lynchburg Daily Bread",
+      "source": "LYNCHBURG GROWS",
+      "target": "LYNCHBURG DAILY BREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Michael Van Ness is a leader of Lynchburg Grows",
+      "source": "MICHAEL VAN NESS",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Dereck Cunningham is a leader of Lynchburg Grows",
+      "source": "DERECK CUNNINGHAM",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Scott Lowman is a leader of Lynchburg Grows",
+      "source": "SCOTT LOWMAN",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "H.R. Schenkel Sr. bought the industrial site and converted greenhouses",
+      "source": "H. R. SCHENKEL SR.",
+      "target": "INDUSTRIAL SITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "description": "Roses grown on the site were supplied exclusively to Lynchburg Wholesale Florist",
+      "source": "ROSES",
+      "target": "LYNCHBURG WHOLESALE FLORIST",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "source": "LYNCHBURG GROWS",
+      "target": "ORGANIC FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "ORGANIC FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "source": "BEES",
+      "target": "ORGANIC FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    },
+    {
+      "source": "LYNCHBURG GROWS",
+      "target": "CSA SHARES",
+      "weight": 1.0,
+      "source_chunk": "chunk_494"
+    }
+  ]
+}

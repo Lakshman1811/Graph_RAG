@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "THE FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "An organization founded by Growing Power, led by Will Allen, focusing on sustainable farming, youth employment, and community health.",
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "Urban farmer and founder of Growing Power who advocates for youth involvement in agriculture and sustainable food systems.",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "A medical condition often treated or prevented through farm-based youth programs and connection with nature.",
+      "name": "ADHD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "Proposed community farms where children can work, learn, and improve personal health.",
+      "name": "YOUTH COMMUNITY FOOD FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "Federal agency that tracks public health statistics, including the cost of illness for ADHD.",
+      "name": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4057"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Will Allen is associated with Growing Power in Milwaukee.",
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "The text discusses utilizing funds normally spent on ADHD illness costs toward establishing Youth Community Food Farms.",
+      "source": "ADHD",
+      "target": "YOUTH COMMUNITY FOOD FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "The Centers for Disease Control and Prevention provides cost estimates for the illness of ADHD.",
+      "source": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+      "target": "ADHD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4057"
+    },
+    {
+      "description": "Will Allen uses compost and farming at Growing Power to help hyperactive youth.",
+      "source": "WILL ALLEN",
+      "target": "THE FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4057"
+    }
+  ]
+}

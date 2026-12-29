@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "name": "ORGANIC PRACTICES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "name": "CHEMICAL-RESISTANT MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "name": "ORGANIC HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "name": "APIARY LOCATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "name": "ORGANIC AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "name": "CERTIFIED ORGANIC FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3560"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ORGANIC PRACTICES",
+      "target": "BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "source": "ORGANIC PRACTICES",
+      "target": "ORGANIC HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "source": "ORGANIC PRACTICES",
+      "target": "CHEMICAL-RESISTANT MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "source": "HONEY BEES",
+      "target": "ORGANIC AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3560"
+    },
+    {
+      "source": "CERTIFIED ORGANIC FARM",
+      "target": "APIARY LOCATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3560"
+    }
+  ]
+}

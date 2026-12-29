@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Colorful mixtures of lettuces, greens, herbs, and edible flowers grown for profit",
+      "name": "SALAD MIX",
+      "type": "CROP",
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "Pathogen responsible for contamination of spinach and salad mixes in 2006",
+      "name": "E. COLI O157:H7",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "Food safety program that identifies potential contamination in the handling process",
+      "name": "HACCP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "Good Agricultural Practices compiled to improve food safety on farms",
+      "name": "GAPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "Regulatory agency compiling guidelines for food safety",
+      "name": "FOOD AND DRUG ADMINISTRATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "United States Department of Agriculture, compiling guidelines for food safety",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "State organization inspecting certified kitchens for processed foods",
+      "name": "STATE HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "Protected structure where salad mix can be grown",
+      "name": "HOOPHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3033"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Contamination from E. coli O157:H7 negatively affected consumer enthusiasm for mass-produced salad mix",
+      "source": "E. COLI O157:H7",
+      "target": "SALAD MIX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "HACCP plans are required or utilized by some buyers to ensure safety of salad mix",
+      "source": "HACCP",
+      "target": "SALAD MIX",
+      "weight": 1.0,
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "FDA and USDA compiled GAPs guidelines to improve food safety on farms growing crops like salad mix",
+      "source": "FOOD AND DRUG ADMINISTRATION",
+      "target": "GAPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "USDA collaborates in compiling GAPs guidelines for farm food safety",
+      "source": "USDA",
+      "target": "GAPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3033"
+    },
+    {
+      "description": "Salad mix can be grown in a hoophouse",
+      "source": "SALAD MIX",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3033"
+    }
+  ]
+}

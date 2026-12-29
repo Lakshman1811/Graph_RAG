@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "name": "NITROGENOUS FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "name": "DYNAMIC ECOLOGY OF PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "name": "ELVEDEN ESTATE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "name": "LORD IVEAGH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "name": "REGENT FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2669"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NITROGENOUS FERTILISER",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "source": "WHITE CLOVER",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2669"
+    },
+    {
+      "source": "LORD IVEAGH",
+      "target": "ELVEDEN ESTATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2669"
+    }
+  ]
+}

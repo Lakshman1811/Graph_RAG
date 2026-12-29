@@ -1,0 +1,235 @@
+{
+  "entities": [
+    {
+      "description": "Earthworms and their role in soil or agricultural contexts",
+      "name": "EARTHWORMS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Erosion control methods and pastures used for preventing soil erosion",
+      "name": "EROSION CONTROL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Fairs acting as markets for agricultural goods",
+      "name": "FAIRS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farmers and agripreneurship concepts related to agriculture",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farmers markets serving as direct sales venues for farm products",
+      "name": "FARMERS MARKETS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farming practices, history, lifestyle, and production types",
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farm plans providing strategic outlines for agricultural operations",
+      "name": "FARM PLAN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farms, including family farms and small farms defined in agricultural literature",
+      "name": "FARMS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Fencing equipment used in farm management and pasture control",
+      "name": "FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Flowers cultivated within agricultural systems",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Food processing activities related to farm products",
+      "name": "FOOD PROCESSING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Fruits grown as part of farm production",
+      "name": "FRUITS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Masanobu Fukuoka, a notable figure in natural farming",
+      "name": "FUKUOKA, MASANOBU",
+      "type": "PERSON",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Fungi present in soil ecosystems",
+      "name": "FUNGI",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Goats raised as livestock enterprises",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Government agencies interacting with agricultural entities",
+      "name": "GOVERNMENT AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Government regulations affecting farming practices",
+      "name": "GOVERNMENT REGULATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Grains produced in farming systems",
+      "name": "GRAINS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Perennial grasses utilized in pastures and erosion control",
+      "name": "GRASSES, PERENNIAL",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Grazing methods and pasture management",
+      "name": "GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Greenhouses utilized for controlled-environment agriculture",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Green manure used for soil fertility enhancement",
+      "name": "GREEN MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Hairy vetch used as a cover crop or green manure",
+      "name": "HAIRY VETCH",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Hand tools used in agricultural labor and management",
+      "name": "HAND TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Herbs grown in agricultural settings",
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Hogs raised as farm livestock",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Insects managed or utilized on farms",
+      "name": "INSECTS",
+      "type": "CROP",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Irrigation techniques applied in farming",
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Knowledge as a resource and goal in farming",
+      "name": "KNOWLEDGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Labor management and family labor resources on farms",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1989"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers apply a farm plan to manage their operations.",
+      "source": "FARMERS",
+      "target": "FARM PLAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farms are the primary locations where farming and agricultural production take place.",
+      "source": "FARMS",
+      "target": "FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farmers markets serve as direct sales channels for products grown on farms.",
+      "source": "FARMERS MARKETS",
+      "target": "FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Green manure is applied to soil to improve conditions and fertility.",
+      "source": "GREEN MANURE",
+      "target": "FUNGI",
+      "weight": 1.0,
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Hairy vetch functions as a green manure in agricultural systems.",
+      "source": "HAIRY VETCH",
+      "target": "GREEN MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Perennial grasses are managed under grazing systems.",
+      "source": "GRASSES, PERENNIAL",
+      "target": "GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1989"
+    },
+    {
+      "description": "Farmers manage labor resources, including family labor, on their farms.",
+      "source": "FARMERS",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1989"
+    }
+  ]
+}

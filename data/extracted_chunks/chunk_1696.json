@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "A finite fossil fuel resource subject to depletion and future replacement",
+      "name": "PETROLEUM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "The concept focusing on whether resources needed to continue a practice are foreseeably at hand",
+      "name": "RESOURCE SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "The concept emphasizing how ecosystems are reproduced or changed through natural cycles and balance",
+      "name": "ECOLOGICAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Author and editor referenced in the context regarding agricultural productivity and food self-sufficiency",
+      "name": "DOUGLASS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Primary producers in ecosystems that undergo growth and make protein available for herbivores",
+      "name": "PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Animals that consume plants and serve as food for carnivores",
+      "name": "HERBIVORES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Predators that keep herbivore populations in check to maintain ecosystem balance",
+      "name": "CARNIVORES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Ecologist whose work on the elimination of predators and deer populations is cited",
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Wildlife species whose population explodes when predators are removed, leading to over-browsing",
+      "name": "DEER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Predator species whose elimination destroys the integrity of the wildlife ecosystem",
+      "name": "WOLVES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1696"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Plants undergo a period of growth making protein available for herbivores",
+      "source": "PLANTS",
+      "target": "HERBIVORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Herbivores provide food for carnivores",
+      "source": "HERBIVORES",
+      "target": "CARNIVORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Carnivores keep herbivores from browsing plants too extensively",
+      "source": "CARNIVORES",
+      "target": "PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Aldo Leopold recognized that the killing of wolves destroyed the integrity of the wildlife ecosystem",
+      "source": "ALDO LEOPOLD",
+      "target": "WOLVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "With no wolves to prey on them, the deer population explodes and over-browses plant life",
+      "source": "WOLVES",
+      "target": "DEER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1696"
+    },
+    {
+      "description": "Unchecked deer populations browse too heavily on available plant life",
+      "source": "DEER",
+      "target": "PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1696"
+    }
+  ]
+}

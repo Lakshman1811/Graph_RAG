@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "A grazing management method aimed at increasing pasture yields and efficiency",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_942"
+    },
+    {
+      "description": "A specific system of rotational grazing studied for its effect on pasture yields",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_942"
+    },
+    {
+      "description": "Trials referenced regarding the yield increases from rotational grazing",
+      "name": "BELTSVILLE TRIALS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_942"
+    },
+    {
+      "description": "Researchers whose experiments in 1952 demonstrated that rotational grazing doubles pasture yield compared to continuous grazing",
+      "name": "GRUNDAGE AND PETERSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_942"
+    },
+    {
+      "description": "A rotational grazing method utilizing daily moves and specific paddock management",
+      "name": "SCHUPPLI ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_942"
+    },
+    {
+      "description": "Advocate of the rotation system with daily moves, originating from Switzerland",
+      "name": "SCHUPPLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_942"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grundage and Petersen conducted experiments showing that rotational grazing increases pasture yields significantly compared to continuous grazing",
+      "source": "GRUNDAGE AND PETERSEN",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_942"
+    },
+    {
+      "description": "Schuppli advocated for and explained the details of the Schuppli rotation system involving daily moves",
+      "source": "SCHUPPLI",
+      "target": "SCHUPPLI ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_942"
+    }
+  ]
+}

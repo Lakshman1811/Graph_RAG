@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "MOLOVINSKY",
+      "type": "PERSON, EXPERTATOR, OR COMMENTATOR IN THE TEXT WHO DISCUSSES FARM-TO-TABLE D.C. COOPERATIVE OPERATIONS, WHOLE-ANIMAL SYSTEMS, AND RESTAURANT-FARMER RELATIONS",
+      "source_chunk": "chunk_1415"
+    },
+    {
+      "name": "FARM TO TABLE D.C. COOPERATIVE",
+      "type": "ORGANIZATION, A COOPERATIVE BUYING GROUP CONNECTING FARMERS AND RESTAURANTS USING A WHOLE-ANIMAL SYSTEM",
+      "source_chunk": "chunk_1415"
+    },
+    {
+      "name": "GRASS-FED",
+      "type": "CONCEPT, A FARMING METHOD AND DEFINITION OF 'NATURAL' LIVESTOCK RAISING PREFERRED BY THE COOPERATIVE",
+      "source_chunk": "chunk_1415"
+    },
+    {
+      "name": "WHOLE-ANIMAL SYSTEM",
+      "type": "CONCEPT, A MEAT PROCUREMENT AND CULINARY SYSTEM WHERE RESTAURANTS BUY THE ENTIRE ANIMAL INSTEAD OF SPECIFIC PARTS",
+      "source_chunk": "chunk_1415"
+    },
+    {
+      "name": "FOOD-SERVICE INDUSTRY",
+      "type": "CONCEPT, THE INDUSTRY INVOLVING RESTAURANTS AND FOOD ESTABLISHMENTS THAT COOPERATE WITH FARMERS",
+      "source_chunk": "chunk_1415"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM TO TABLE D.C. COOPERATIVE",
+      "target": "GRASS-FED",
+      "weight": 1.0,
+      "source_chunk": "chunk_1415"
+    },
+    {
+      "source": "MOLOVINSKY",
+      "target": "FARM TO TABLE D.C. COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1415"
+    },
+    {
+      "source": "FARM TO TABLE D.C. COOPERATIVE",
+      "target": "WHOLE-ANIMAL SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1415"
+    }
+  ]
+}

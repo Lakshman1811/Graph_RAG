@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPING RESOURCEOfthe PASTURENICEEONEDESCRIBEFORCATTLEFEEDINGANDGRAZINGISUSEDWHILEFRESHANDCONTANSSUBSTANCESLIKEANTIBIOTICSANDHORMONES",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "STALL FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "CONCENTRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "PROFESSOR BOUTFLOUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "ROYAL AGRICULTURAL COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "CIRENCESTER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "name": "BRETON FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2722"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "source": "BRETON FARMERS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "ROYAL AGRICULTURAL COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "source": "ROYAL AGRICULTURAL COLLEGE",
+      "target": "CIRENCESTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2722"
+    },
+    {
+      "source": "PROFESSOR BOUTFLOUR",
+      "target": "CONCENTRATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2722"
+    }
+  ]
+}

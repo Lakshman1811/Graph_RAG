@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Mammals known to scratch at hive entrances and eat bees, causing damage to colonies",
+      "name": "SKUNK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Honeybee colonies kept in apiaries for honey production and pollination",
+      "name": "BEE HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Insects that populate hives and are preyed upon by skunks and raccoons",
+      "name": "BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Mammals known to damage apiaries by ripping apart frames of comb for snacks",
+      "name": "RACCOON",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "A location where bee hives and apiary equipment are kept",
+      "name": "BEE YARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Protective device made of plywood and nails used to deter skunks and raccoons",
+      "name": "SKUNK BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Carpet installation materials used as an alternative to skunk boards to deter pests",
+      "name": "CARPET GRIPPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3740"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Skunks attack bee hives by scratching entrances, swatting, and eating bees",
+      "source": "SKUNK",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Skunks feed on bees that come out of the hive",
+      "source": "SKUNK",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Raccoons cause damage in the apiary by targeting stored supers and frames of comb",
+      "source": "RACCOON",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Skunk boards are placed in front of hives to discourage skunks and raccoons",
+      "source": "SKUNK BOARD",
+      "target": "SKUNK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Skunk boards are used to protect bee hives from pests",
+      "source": "SKUNK BOARD",
+      "target": "BEE HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3740"
+    },
+    {
+      "description": "Carpet grippers serve as a similar approach to skunk boards for deterring pests",
+      "source": "CARPET GRIPPER",
+      "target": "SKUNK BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3740"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Joel Salatin, who reported on the expansion and operations of Polyface Farm",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Polyface Farm, a sustainable agricultural enterprise operating under unique contract models",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Mobile chicken coop used by Polyface to house layer hens",
+      "name": "EGG MOBILE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Layer hens raised by Polyface for egg production",
+      "name": "LAYER HEN",
+      "type": "CROP",
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Shelters used for raising broiler chickens",
+      "name": "BROILER SHELTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Cows raised on Polyface farm, rotated through pastures",
+      "name": "POLYFACE COW",
+      "type": "CROP",
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Pigs raised by the contract farmer in her third year",
+      "name": "PIG",
+      "type": "CROP",
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Dairy cows raised by the new farmer for his private dairy herd",
+      "name": "DAIRY COW",
+      "type": "CROP",
+      "source_chunk": "chunk_1350"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Salatin reports on the expansion and business models of Polyface",
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Polyface utilizes Eggmobiles to house layer hens managed by contract farmers",
+      "source": "POLYFACE",
+      "target": "EGG MOBILE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Layer hens are housed in Eggmobiles",
+      "source": "EGG MOBILE",
+      "target": "LAYER HEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Polyface owns chickens, including layer hens and broilers raised in broiler shelters",
+      "source": "POLYFACE",
+      "target": "BROILER SHELTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "Polyface owns and rotates Polyface cows through pastures",
+      "source": "POLYFACE",
+      "target": "POLYFACE COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1350"
+    },
+    {
+      "description": "The contract farmer transitioned from raising broilers to raising pigs in her third year",
+      "source": "BROILER SHELTER",
+      "target": "PIG",
+      "weight": 1.0,
+      "source_chunk": "chunk_1350"
+    }
+  ]
+}

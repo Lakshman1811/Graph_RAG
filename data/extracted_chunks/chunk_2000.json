@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "The foundational concept and moral ideal discussed in the text regarding long-term human survival and ecological balance",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2000"
+    },
+    {
+      "description": "The practice and industry of cultivating soil, producing crops, and raising livestock, closely tied to historical sustainability",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2000"
+    },
+    {
+      "description": "Third president of the United States and emblematic progenitor of agrarian ideals and sustainability thinking",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2000"
+    },
+    {
+      "description": "Historical ideals related to farms, farming, and agrarian life used to frame sustainability",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2000"
+    },
+    {
+      "description": "The cultivation of land and management of farms, providing metaphors for societal survival",
+      "name": "FARMS AND FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2000"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson drew upon forgotten agrarian ideals to resolve his own sustainability crisis and serves as an emblematic figure for sustainability advocates",
+      "source": "THOMAS JEFFERSON",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2000"
+    },
+    {
+      "description": "Past societies linked questions of sustainability closely to debates and practices concerning agriculture",
+      "source": "AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2000"
+    },
+    {
+      "description": "Thomas Jefferson is identified as the emblematic progenitor of agrarian ideals",
+      "source": "THOMAS JEFFERSON",
+      "target": "AGRARIAN IDEALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2000"
+    },
+    {
+      "description": "Agrarian ideals are derived from farms and farming practices",
+      "source": "AGRARIAN IDEALS",
+      "target": "FARMS AND FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2000"
+    }
+  ]
+}

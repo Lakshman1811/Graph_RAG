@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "The sun as a primary free energy and power source for agricultural operations",
+      "name": "SUN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Practices using plants to nourish soil, improve yields, and replace commercial fertilizers",
+      "name": "CROP ROTATIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Commercial chemical products used for soil nourishment",
+      "name": "COMMERCIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Water resources including rain and snow providing free hydration for crops and livestock",
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Process by leguminous plants that eliminates the need for added nitrogen",
+      "name": "NITROGEN FIXATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Organic matter such as green manure, pasture, and crop waste used as fuel for microbial activity",
+      "name": "ORGANIC MATTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Free-living bacteria that fix atmospheric nitrogen into the soil",
+      "name": "AZOTOBACTERS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Animal waste used in raw or compost form to enrich soil",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Wind utilized as a renewable free energy source to generate power",
+      "name": "WIND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Plants such as clover, lespedeza, and alfalfa known for higher protein content and feed value",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Common forage plants compared against legumes",
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4330"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Crop rotations utilize plants to nourish the soil without requiring commercial fertilizers",
+      "source": "CROP ROTATIONS",
+      "target": "COMMERCIAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Organic matter acts as fuel for microbial activity in the soil",
+      "source": "ORGANIC MATTER",
+      "target": "AZOTOBACTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Legumes such as clover, lespedeza, and alfalfa provide higher protein content than grasses",
+      "source": "LEGUMES",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4330"
+    },
+    {
+      "description": "Nitrogen fixation from leguminous plants eliminates the need for adding artificial nitrogen",
+      "source": "NITROGEN FIXATION",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4330"
+    }
+  ]
+}

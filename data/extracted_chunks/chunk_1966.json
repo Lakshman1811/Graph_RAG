@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "A method of gaining farming experience through employment on an active farm",
+      "name": "APPRENTICESHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Urban agricultural space acquired by clearing vacant land",
+      "name": "VACANT LOT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "General term for fruits, vegetables, and other edible plant yields",
+      "name": "PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Cereal grain widely cultivated in traditional agriculture",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Cereal grain widely cultivated in traditional agriculture",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Legume crop commonly grown in traditional agriculture",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Livestock raised for meat and dairy in traditional agriculture",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Multibirth livestock raised in traditional agriculture with short gestation periods",
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Multibirth livestock raised in traditional agriculture with short gestation periods",
+      "name": "SHEEP",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Livestock raised in environmentally controlled housing, affecting seasonal cycles",
+      "name": "POULTRY",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Conventional farming focusing on major commodities like corn, wheat, soybeans, and livestock",
+      "name": "TRADITIONAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Fundamental components comprising the financial risk of farming",
+      "name": "LAND, LABOR, AND MACHINERY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1966"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Vacant lots in the city can be used to grow produce rent-free after clearing",
+      "source": "VACANT LOT",
+      "target": "PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Traditional agriculture includes the cultivation of corn, wheat, and soybeans",
+      "source": "TRADITIONAL AGRICULTURE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Traditional agriculture includes the cultivation of wheat",
+      "source": "TRADITIONAL AGRICULTURE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Traditional agriculture includes the cultivation of soybeans",
+      "source": "TRADITIONAL AGRICULTURE",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Traditional agriculture includes raising cattle, hogs, and sheep",
+      "source": "TRADITIONAL AGRICULTURE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Traditional agriculture includes raising hogs",
+      "source": "TRADITIONAL AGRICULTURE",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Traditional agriculture includes raising sheep",
+      "source": "TRADITIONAL AGRICULTURE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    },
+    {
+      "description": "Environmentally controlled housing has impacted seasonal cycles for hogs and poultry",
+      "source": "HOGS",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1966"
+    }
+  ]
+}

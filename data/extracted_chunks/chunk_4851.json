@@ -1,0 +1,109 @@
+{
+  "chunk_id": "chunk_4851",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "STOCK",
+      "type": "ANIMAL",
+      "description": "Livestock grazed on pastures and rotated through paddocks",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP",
+      "description": "Cereal crop whose sowing time is determined by comparative phenology",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "BEET",
+      "type": "CROP",
+      "description": "Crop whose sowing time is guided by chestnut-tree bud development",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "description": "Fertilizer applied to pastures to accelerate grass growth and extend the grazing season",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "WILD CHERRY-TREES",
+      "type": "CROP",
+      "description": "Wild plants used as phenological indicators to time the start of grazing rotations",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "WILD PRIMROSES",
+      "type": "CROP",
+      "description": "Wild plants used as a phenological indicator for sowing oats",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "CHESTNUT-TREE",
+      "type": "CROP",
+      "description": "Tree whose budding is used as a phenological indicator for sowing beet",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "description": "A grazing management method involving multiple paddocks, short occupation periods, and rest periods to optimize pasture growth and stock feeding.",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "COMPARATIVE PHENOLOGY",
+      "type": "CONCEPT",
+      "description": "The science of determining the timing of farming operations based on the development and seasonal changes of wild, natural plants.",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "HAY-MAKING",
+      "type": "CONCEPT",
+      "description": "The process of cutting and drying grass or other forage to be used as animal fodder.",
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "name": "ENSILAGE",
+      "type": "PRODUCT",
+      "description": "Fermented, high-moisture stored fodder resulting from the preservation of cut green vegetation in a silo.",
+      "source_chunk": "chunk_4851"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WILD PRIMROSES",
+      "target": "OATS",
+      "description": "The flowering of wild primroses serves as the phenological indicator for sowing oats",
+      "weight": 1.0,
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "source": "CHESTNUT-TREE",
+      "target": "BEET",
+      "description": "The bursting of chestnut-tree buds serves as the phenological indicator for sowing beet",
+      "weight": 1.0,
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "WILD CHERRY-TREES",
+      "description": "The application of nitrogen determines whether grazing starts when wild cherries barely start to bud or when they begin to flower",
+      "weight": 1.0,
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "source": "COMPARATIVE PHENOLOGY",
+      "target": "RATIONAL GRAZING",
+      "description": "Comparative phenology aids in determining the optimal timing for operations such as the start of rational grazing.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4851"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "RATIONAL GRAZING",
+      "description": "Nitrogen is applied to paddocks in rational grazing to accelerate the first spurt of grass growth and extend the grazing season.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4851"
+    }
+  ]
+}

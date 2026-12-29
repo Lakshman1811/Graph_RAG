@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Plant material used as bedding for animal shelters",
+      "name": "STRAW",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_4552"
+    },
+    {
+      "description": "Feed made from hay bales sometimes used to construct shelters",
+      "name": "HAY BALES",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_4552"
+    },
+    {
+      "description": "Small livestock including sheep, hogs, and poultry mentioned in the text",
+      "name": "SMALL LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4552"
+    },
+    {
+      "description": "Trees that provide natural shelter, bedding, and protection for calving or lambing",
+      "name": "CEDAR GROVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4552"
+    },
+    {
+      "description": "Fenced-in shelter required when facing predator problems",
+      "name": "PREDATOR-PROOF POULTRY SHELTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4552"
+    },
+    {
+      "description": "Agricultural animals raised on pasture",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4552"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Animal shelters are well bedded with straw",
+      "source": "STRAW",
+      "target": "SMALL LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4552"
+    },
+    {
+      "description": "Cedar groves provide excellent natural shelter for calving or lambing livestock",
+      "source": "CEDAR GROVE",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4552"
+    },
+    {
+      "description": "Predator-proof shelters are essential for poultry when facing predator problems",
+      "source": "PREDATOR-PROOF POULTRY SHELTERS",
+      "target": "SMALL LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4552"
+    }
+  ]
+}

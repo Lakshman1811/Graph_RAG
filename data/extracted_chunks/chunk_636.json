@@ -1,0 +1,150 @@
+{
+  "entities": [
+    {
+      "description": "Co-founder of Chipotle and leader committed to sustainable food sourcing",
+      "name": "STEVE ELLS",
+      "type": "PERSON",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Individual involved in the relationship and food sourcing at Chipotle",
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Farmer who collaborated with Chipotle",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "National restaurant chain known for its food sourcing collaboration with Polyface",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Farm collaborating with Chipotle",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Small organic farm in Washington's Cascade Mountains that grew into a major corporate organic food grower",
+      "name": "CASCADIAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Owner of Cascadian Farm and later vice president and global sustainability officer for General Mills",
+      "name": "GENE KAHN",
+      "type": "PERSON",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Author who wrote about Gene Kahn in 2001",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Major food corporation that acquired Cascadian Farm through Welch's",
+      "name": "GENERAL MILLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Company associated with the acquisition of Cascadian Farm",
+      "name": "WELCH'S",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "name": "WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "name": "CASCADE MOUNTAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "name": "WALMART",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "name": "ORGANIC FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_636"
+    },
+    {
+      "name": "INDUSTRIAL ORGANIC",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_636"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Petrilli credits Steve Ells for his commitment to food sourcing and empowering others at Chipotle.",
+      "source": "STEVE ELLS",
+      "target": "PETRILLI",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Chipotle worked together with Polyface farm to satisfy each other's needs in the food industry.",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Gene Kahn founded Cascadian Farm, which grew into a major corporate organic food grower.",
+      "source": "GENE KAHN",
+      "target": "CASCADIAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Michael Pollan wrote about Gene Kahn and his role in the organic community in 2001.",
+      "source": "MICHAEL POLLAN",
+      "target": "GENE KAHN",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "description": "Gene Kahn became the vice president and global sustainability officer for General Mills.",
+      "source": "GENE KAHN",
+      "target": "GENERAL MILLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "source": "CASCADIAN FARM",
+      "target": "WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "source": "CASCADIAN FARM",
+      "target": "CASCADE MOUNTAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "source": "GENE KAHN",
+      "target": "WELCH'S",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    },
+    {
+      "source": "WALMART",
+      "target": "ORGANIC FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_636"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Farming and cultivation viewed as an ordinary part of the industrial economy.",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2031"
+    },
+    {
+      "description": "Greek poet who wrote Works and Days, linking farming to religious purpose and natural order.",
+      "name": "HESIOD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2031"
+    },
+    {
+      "description": "Greek god depicted as fully present in nature and the source of natural unity in Hesiod's poetry.",
+      "name": "ZEUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2031"
+    },
+    {
+      "description": "Philosophical view giving agriculture a moral significance extending beyond typical industries.",
+      "name": "AGRARIAN PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2031"
+    },
+    {
+      "description": "Advocate for more industrial farming mentioned in the text.",
+      "name": "SACHS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2031"
+    },
+    {
+      "description": "An ancient Greek poem by Hesiod depicting farming and the god Zeus.",
+      "name": "WORKS AND DAYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2031"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hesiod authored the poem Works and Days which discusses farming and its religious purpose.",
+      "source": "HESIOD",
+      "target": "WORKS AND DAYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2031"
+    },
+    {
+      "description": "Zeus is depicted in Hesiod's poetry as integrated into nature and the source of natural unity connected to farming.",
+      "source": "HESIOD",
+      "target": "ZEUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2031"
+    },
+    {
+      "description": "An agrarian philosophy gives agriculture a unique moral significance compared to the industrial view.",
+      "source": "AGRARIAN PHILOSOPHY",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2031"
+    }
+  ]
+}

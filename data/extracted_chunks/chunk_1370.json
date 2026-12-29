@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "One of the owners of Hickory Nut Gap Farm making farming and business decisions",
+      "name": "JAMIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "Co-owner of Hickory Nut Gap Farm, involved in business management and marketing",
+      "name": "AMY AGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "The family farm operated by Jamie and Amy Ager, known for grass-fed beef and sustainable practices",
+      "name": "HICKORY NUT GAP FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "A cattle breed selected by the Agers because they do well on grass and fescue",
+      "name": "SOUTH POLLS",
+      "type": "CROP",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "A type of grass common in the region where Hickory Nut Gap Farm is located",
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "College where Amy Ager worked and gained farming experience",
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "Farmers' market location in a community outside Asheville where the Agers first started selling",
+      "name": "FAIRVIEW",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "City near the farm and initial market location",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "A dairy farmer partnering with Hickory Nut Gap Farm to provide grass-fed beef",
+      "name": "SAM DOBSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "State in the United States where Dobson's farm is located and where some cattle were sourced",
+      "name": "NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1370"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jamie and Amy Ager operate Hickory Nut Gap Farm together",
+      "source": "JAMIE",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "Amy Ager works with and co-owns Hickory Nut Gap Farm alongside Jamie",
+      "source": "AMY AGER",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "Amy Ager gained experience working at the Warren Wilson College farm",
+      "source": "AMY AGER",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "Hickory Nut Gap Farm is located in an area characterized by fescue",
+      "source": "HICKORY NUT GAP FARM",
+      "target": "FESCUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "The Agers bought South Polls cattle to raise on their farm due to fescue conditions",
+      "source": "HICKORY NUT GAP FARM",
+      "target": "SOUTH POLLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "Sam Dobson provides sustainably raised grass-fed beef to Hickory Nut Gap Farm",
+      "source": "SAM DOBSON",
+      "target": "HICKORY NUT GAP FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1370"
+    },
+    {
+      "description": "Sam Dobson is located in a rural part of North Carolina away from Hickory Nut Gap Farm",
+      "source": "SAM DOBSON",
+      "target": "NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1370"
+    }
+  ]
+}

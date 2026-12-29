@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "MOWN ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "ELORN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "FINISTERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "BRITTANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "RIVER ELORN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "LANDIVISIAU",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "ANIMALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "COWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "BUTTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "name": "ZURN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4717"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELORN",
+      "target": "MOWN ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "source": "RIVER ELORN",
+      "target": "ELORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "source": "LANDIVISIAU",
+      "target": "RIVER ELORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "source": "GRASS",
+      "target": "ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "source": "GRASS",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4717"
+    },
+    {
+      "source": "COWS",
+      "target": "BUTTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4717"
+    }
+  ]
+}

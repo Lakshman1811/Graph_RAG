@@ -1,0 +1,138 @@
+{
+  "entities": [
+    {
+      "description": "The reproductive female bee responsible for laying eggs in the colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Male bees that consume honey and are expelled by the colony in autumn",
+      "name": "DRONES",
+      "type": "CROP",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Bees that care for the brood and eliminate drones in October",
+      "name": "NURSE BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "A notable apiarist and author mentioned in the text regarding bee behavior",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "A beekeeper whose writings and practices regarding hive management are referenced",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Bees hatched from the last eggs of the season that live for several months over winter",
+      "name": "WINTER BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Resinous material gathered by foragers to seal and caulk cracks in the hive",
+      "name": "PROPOLIS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Plants sought by pollen gatherers to sustain the developing brood in autumn",
+      "name": "GOLDENROD",
+      "type": "CROP",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Plants sought by pollen gatherers during the autumn season",
+      "name": "GUMWEED",
+      "type": "CROP",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Parasites that prey on weakened bees coming out of winter",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Viruses that spread through bees when pollinating almonds each spring",
+      "name": "VIRUSES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Crops pollinated by bees in the spring where viruses can spread",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "A beekeeper and friend of the narrator located in Riverton, WY",
+      "name": "LARRY KRAUSE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Location associated with Larry Krause",
+      "name": "RIVERTON, WY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Alternative feed used by some beekeepers to replace stripped honey",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2496"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nurse bees eliminate and drive drones out of the hive in early October",
+      "source": "NURSE BEES",
+      "target": "DRONES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "The queen lays the last eggs of the season that hatch into winter bees",
+      "source": "QUEEN",
+      "target": "WINTER BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Foragers gather propolis to seal and caulk cracks in the hive structure",
+      "source": "PROPOLIS",
+      "target": "TECHNOLOGY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Pollen gatherers seek goldenrod and gumweed to sustain the developing brood",
+      "source": "GOLDENROD",
+      "target": "GUMWEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Varroa mites and viruses pose threats to weakened bees coming out of winter",
+      "source": "VARROA MITES",
+      "target": "VIRUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2496"
+    },
+    {
+      "description": "Larry Krause is located in Riverton, WY and maintains hives heavy going into winter",
+      "source": "LARRY KRAUSE",
+      "target": "RIVERTON, WY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2496"
+    }
+  ]
+}

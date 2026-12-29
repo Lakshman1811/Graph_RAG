@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees that perform dances to communicate information about food sources",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Communication method used by bees to indicate the direction and distance of nectar",
+      "name": "WAG-TAIL DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Food source located by forager bees",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Home for a colony of bees",
+      "name": "HIVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Dance that indicates contaminated or poisonous food has arrived in the hive",
+      "name": "ALARM DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Dance that acts as a transition between the round and wag-tail dances",
+      "name": "SICKLE DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Solicitation dance to have other bees clean and groom the dancer",
+      "name": "CLEANING DANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Person who manages honeybee colonies and benefits from their dance communication success",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_048"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees perform the wag-tail dance to communicate information",
+      "source": "BEE",
+      "target": "WAG-TAIL DANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "The wag-tail dance conveys the direction and distance of a nectar source",
+      "source": "WAG-TAIL DANCE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Bees return to the hive to perform dances",
+      "source": "BEE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Bees perform the alarm dance inside the hive",
+      "source": "BEE",
+      "target": "ALARM DANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Bees perform the sickle dance as a communication form",
+      "source": "BEE",
+      "target": "SICKLE DANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "Bees perform the cleaning dance",
+      "source": "BEE",
+      "target": "CLEANING DANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_048"
+    },
+    {
+      "description": "The success of the bee colony and its communication benefits the beekeeper",
+      "source": "BEE",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_048"
+    }
+  ]
+}

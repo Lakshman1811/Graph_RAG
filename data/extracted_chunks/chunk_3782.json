@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Colony Collapse Disorder, a phenomenon involving the disappearance of honey bee colonies",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Researcher studying honey bee viruses and essential oil treatments",
+      "name": "DAVID",
+      "type": "PERSON",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Product used to treat hives, containing a mixture of nine different essential oils",
+      "name": "LAFORE'S ESSENTIAL OIL PATTIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Manufacturer of LaFore's Essential Oil Patties from Milton-Freewater, Oregon",
+      "name": "JEFF LAFORE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Agricultural crop requiring pollination by honey bees",
+      "name": "ALMOND GROVES",
+      "type": "CROP",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Essential oil product used in trials for bee health",
+      "name": "HONEY-B-HEALTHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Researcher from the USDA Agricultural Research Service who tested H-B-H",
+      "name": "DR. FRANK EISCHEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "United States Department of Agriculture Agricultural Research Service located in Weslaco, Texas",
+      "name": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Microscopic fungus that infects honey bees",
+      "name": "NOSEMA CERANAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Chemical drug used against Nosema ceranae",
+      "name": "FUMAGILIN-B",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Parasitic mite acting as a virus vector for honey bees",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3782"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jeff LaFore manufactured LaFore's Essential Oil Patties",
+      "source": "JEFF LAFORE",
+      "target": "LAFORE'S ESSENTIAL OIL PATTIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "LaFore's Essential Oil Patties were used in a treatment that reduced virus numbers in hives monitored by David",
+      "source": "LAFORE'S ESSENTIAL OIL PATTIES",
+      "target": "DAVID",
+      "weight": 1.0,
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Dr. Frank Eischen is associated with the USDA Agricultural Research Service",
+      "source": "DR. FRANK EISCHEN",
+      "target": "USDA AGRICULTURAL RESEARCH SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Dr. Frank Eischen used Honey-B-H in trials and found it to have value against Nosema ceranae",
+      "source": "HONEY-B-HEALTHY",
+      "target": "NOSEMA CERANAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3782"
+    },
+    {
+      "description": "Fumagilin-B was found to be more effective than Honey-B-Healthy against Nosema ceranae in trials by Dr. Eischen",
+      "source": "FUMAGILIN-B",
+      "target": "NOSEMA CERANAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3782"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Beekeeper who noted strategies for controlling varroa mites.",
+      "name": "BILL MRAZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Parasitic mite affecting honey bees.",
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Research unit that uncovered a fungal strain pathogenic to mites.",
+      "name": "ARS BENEFICIAL INSECTS RESEARCH UNIT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Research unit located in Texas.",
+      "name": "BIRU",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Location in Texas where researchers studied the fungus.",
+      "name": "WESLACO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Fungus pathogenic to varroa mites and used as a biological control.",
+      "name": "METARHIZIUM ANISOPLIAE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Active ingredient in Apistan used as a miticide.",
+      "name": "FLUVALINATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Commercial miticide containing fluvalinate.",
+      "name": "APISTAN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3703"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bill Mraz discussed the arrival and control of Varroa destructor.",
+      "source": "BILL MRAZ",
+      "target": "VARROA DESTRUCTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Researchers at the ARS Beneficial Insects Research Unit (BIRU) worked with the strain Metarhizium anisopliae.",
+      "source": "ARS BENEFICIAL INSECTS RESEARCH UNIT",
+      "target": "METARHIZIUM ANISOPLIAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "BIRU is located in Weslaco, Texas.",
+      "source": "ARS BENEFICIAL INSECTS RESEARCH UNIT",
+      "target": "WESLACO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Metarhizium anisopliae is proven to be highly pathogenic to Varroa destructor.",
+      "source": "METARHIZIUM ANISOPLIAE",
+      "target": "VARROA DESTRUCTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Fluvalinate is the active ingredient in Apistan.",
+      "source": "FLUVALINATE",
+      "target": "APISTAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3703"
+    },
+    {
+      "description": "Metarhizium anisopliae was found to be as effective as fluvalinate on non-resistant mites.",
+      "source": "METARHIZIUM ANISOPLIAE",
+      "target": "FLUVALINATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3703"
+    }
+  ]
+}

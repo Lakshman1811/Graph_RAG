@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "An organization that started as a distributor for small farmers by working with small-to-medium-sized grocery stores",
+      "name": "ASD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "Founder of ASD",
+      "name": "ANTHONY FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "A prominent farmer who discusses the need for a diversified patron portfolio and symbiotic systems",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "A major restaurant chain that purchases meat from producers like Polyface",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "A farm managed by Salatin that produces chicken, pork, and beef",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "An artisanal beef producer in Virginia that went bankrupt due to failing to sell the whole animal",
+      "name": "BUFFALO RIDGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "A location where Buffalo Ridge had ground beef stored in cold storage",
+      "name": "RICHMOND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "A location in Virginia mentioned in the context of customer reactions",
+      "name": "CHARLOTTESVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "Management representative discussing Chipotle's strategy with Polyface meat",
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4176"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anthony Flaccovento is the founder of ASD",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "ASD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "Chipotle wanted to buy chicken from Polyface, but the deal could not happen without a symbiotic system for all meat cuts",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "Chipotle successfully rounded out Polyface's portfolio for hogs by purchasing hams and shoulders",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "Buffalo Ridge went bankrupt because it failed to sell the whole animal and accumulated excess ground beef in Richmond",
+      "source": "BUFFALO RIDGE",
+      "target": "RICHMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "Salatin discusses the fate of Buffalo Ridge and its failure to sell the whole animal",
+      "source": "SALATIN",
+      "target": "BUFFALO RIDGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4176"
+    },
+    {
+      "description": "Petrilli explains Chipotle's strategy regarding flying under the radar with Polyface meat",
+      "source": "PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4176"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "A farm animal kept for milk production",
+      "name": "MILK COW",
+      "type": "CROP",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "Young cattle, typically between one and two years old",
+      "name": "YEARLING",
+      "type": "CROP",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "A forage legume crop used for grazing livestock",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "A region known for grazing practices on young clover",
+      "name": "PAYS DE CAUX",
+      "type": "LOCATION",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "A prominent agricultural figure and economist from Scotland, founder of the Board of Agriculture",
+      "name": "JOHN SINCLAIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "A famous French agronomist who translated Sinclair's work",
+      "name": "MATHIEU DE DOMBASLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "The first board established in agriculture, led by John Sinclair",
+      "name": "BOARD OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "The publication by John Sinclair containing pages on tethering",
+      "name": "CODE OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "A country in the United Kingdom mentioned for historical tether grazing practices",
+      "name": "SCOTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "An island country mentioned for historical tether grazing practices",
+      "name": "IRELAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "Farm animals used in historical tethering systems alongside cows and sheep",
+      "name": "HORSE",
+      "type": "CROP",
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "Farm animals grazed on longer tethers following cows",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_952"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Sinclair authored the Code of Agriculture",
+      "source": "JOHN SINCLAIR",
+      "target": "CODE OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "Mathieu de Dombasle translated the Code of Agriculture into French",
+      "source": "MATHIEU DE DOMBASLE",
+      "target": "CODE OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "John Sinclair established and presided over the Board of Agriculture",
+      "source": "JOHN SINCLAIR",
+      "target": "BOARD OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "Red clover is grazed by livestock in Pays de Caux",
+      "source": "PAYS DE CAUX",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "Sheep were tethered following cows in grazing systems in Scotland and Ireland",
+      "source": "SCOTLAND",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_952"
+    },
+    {
+      "description": "Horses were sometimes tethered after cows on the same fields",
+      "source": "HORSE",
+      "target": "MILK COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_952"
+    }
+  ]
+}

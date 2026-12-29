@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Agricultural production systems involving animals in the United States",
+      "name": "U.S. ANIMAL PRODUCTION SYSTEMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Financial aid provided by the government to support agricultural production",
+      "name": "GOVERNMENT SUBSIDY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Crops grown specifically to be used as animal feed",
+      "name": "FEEDSTUFFS",
+      "type": "CROP",
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Farmers who cultivate grain crops",
+      "name": "GRAIN GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Producers of livestock and animal products",
+      "name": "ANIMAL PRODUCERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Mathematical or computational representations used to predict economic viability and subsidy needs",
+      "name": "ECONOMIC MODELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Mathematical or computational frameworks involving biological systems",
+      "name": "BIOLOGICAL MODELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "The welfare and well-being of animals in livestock farming",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1742"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Government subsidies are paid to producers of feedstuffs rather than directly to animal producers in U.S. animal production systems.",
+      "source": "GOVERNMENT SUBSIDY",
+      "target": "FEEDSTUFFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Subsidies given to grain growers allow animal producers to maintain low feed costs.",
+      "source": "GRAIN GROWERS",
+      "target": "ANIMAL PRODUCERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1742"
+    },
+    {
+      "description": "Economic models are used to predict the amount of subsidy needed to maintain economic viability for animal production systems.",
+      "source": "ECONOMIC MODELS",
+      "target": "GOVERNMENT SUBSIDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1742"
+    }
+  ]
+}

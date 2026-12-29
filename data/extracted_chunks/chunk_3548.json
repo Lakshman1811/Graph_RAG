@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "BEE SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "name": "BEE VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "name": "FUEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "name": "BELLOWS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "name": "SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3548"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEE SMOKER",
+      "target": "FUEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "source": "BEE SMOKER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "source": "BELLOWS",
+      "target": "BEE SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "source": "HIVE TOOL",
+      "target": "SUPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3548"
+    },
+    {
+      "source": "BEE SMOKER",
+      "target": "SUPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3548"
+    }
+  ]
+}

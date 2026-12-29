@@ -1,0 +1,231 @@
+{
+  "entities": [
+    {
+      "description": "A parasitic mite species known to infest bee colonies",
+      "name": "VARROA JACOBSONI",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "An Asian bee species that serves as a host for mites",
+      "name": "ASIAN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "European bee colonies affected by mites",
+      "name": "EUROPEAN COLONIES",
+      "type": "CROP",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "A digital tool used to take photos of mites",
+      "name": "DIGITAL CAMERA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "A portable computer used for uploading images",
+      "name": "LAPTOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "A laboratory located in Australia for genetic testing",
+      "name": "LABORATORY IN AUSTRALIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "A specific population of Java mites identified in the samples",
+      "name": "JAVA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Another varroa mite species mentioned in relation to viruses and problems for bees",
+      "name": "VARROA DESTRUCTOR",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Researcher analyzing varroa and jacobsoni mites",
+      "name": "ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Geographical region where Java mites originated or were sourced",
+      "name": "NEW GUINEA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Species name for the Asian honey bee",
+      "name": "APIS CERANA",
+      "type": "CROP",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Geographical region where the Asian honey bee spread",
+      "name": "IRIAN JAYA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Territory where the Asian honey bee spread",
+      "name": "PAPUA NEW GUINEA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Island where the Asian honey bee spread",
+      "name": "NEW BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Islands where the Asian honey bee spread",
+      "name": "SOLOMON ISLANDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Location in northeastern Australia where an Asian bee swarm was found",
+      "name": "CAIRNS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Continent where surveillance teams searched for swarms",
+      "name": "AUSTRALIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Local biosecurity authorities in Queensland",
+      "name": "QUEENSLAND BIOSECURITY OFFICIALS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Technique used to capture, mark, release, and track foraging Asian bees back to their nests",
+      "name": "BEELINING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Feeding stations used to lure foraging Asian bees during beelining",
+      "name": "SUGAR FEEDING STATIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2363"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anderson retrieved Varroa jacobsoni from an Asian bee colony",
+      "source": "ANDERSON",
+      "target": "ASIAN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Anderson compared Varroa jacobsoni from Asian bees to those that infested European colonies",
+      "source": "VARROA JACOBSONI",
+      "target": "EUROPEAN COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Anderson shipped a sample of Varroa jacobsoni to a laboratory in Australia for genetic testing",
+      "source": "VARROA JACOBSONI",
+      "target": "LABORATORY IN AUSTRALIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Genetic testing revealed the samples were a population of Java mites",
+      "source": "VARROA JACOBSONI",
+      "target": "JAVA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Varroa jacobsoni mites began reproducing in European colonies",
+      "source": "VARROA JACOBSONI",
+      "target": "EUROPEAN COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Varroa destructor and jacobsoni mites could carry unfamiliar viruses affecting bees",
+      "source": "VARROA DESTRUCTOR",
+      "target": "VARROA JACOBSONI",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Anderson notes that the mite will get out of New Guinea on the Asian honey bee",
+      "source": "NEW GUINEA",
+      "target": "ASIAN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "The Asian honey bee has spread across Irian Jaya and Papua New Guinea",
+      "source": "ASIAN BEE",
+      "target": "IRIAN JAYA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "The Asian honey bee spread to Papua New Guinea",
+      "source": "ASIAN BEE",
+      "target": "PAPUA NEW GUINEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "The Asian honey bee spread to New Britain",
+      "source": "ASIAN BEE",
+      "target": "NEW BRITAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "The Asian honey bee spread to the Solomon Islands",
+      "source": "ASIAN BEE",
+      "target": "SOLOMON ISLANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "A beekeeper in Cairns removed an Apis cerana swarm from a yacht",
+      "source": "CAIRNS",
+      "target": "APIS CERANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Queensland biosecurity officials responded to the Apis cerana emergency in Australia",
+      "source": "QUEENSLAND BIOSECURITY OFFICIALS",
+      "target": "AUSTRALIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Queensland biosecurity officials tested for Apis cerana DNA",
+      "source": "QUEENSLAND BIOSECURITY OFFICIALS",
+      "target": "APIS CERANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    },
+    {
+      "description": "Beelining uses sugar feeding stations to lure foraging Asian bees",
+      "source": "BEELINING",
+      "target": "SUGAR FEEDING STATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2363"
+    }
+  ]
+}

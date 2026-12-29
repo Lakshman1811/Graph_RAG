@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Technique involving the management of pasture grazing based on the time factor.",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "The plant life and vegetation found in pastures.",
+      "name": "FLORA",
+      "type": "CROP",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Tillage practice involving the turning of soil that can destroy soil structure.",
+      "name": "PLOUGHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Soil organisms and earthworms that contribute to soil aeration and structure.",
+      "name": "LILLIPUTIAN PLOUGHMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Author and researcher mentioned in the text regarding pasture management.",
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Association where Voisin presented a paper in 1951.",
+      "name": "FRENCH ANIMAL HUSBANDRY ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "The interaction and relationship between grazing animals and pastures.",
+      "name": "COW-PASTURE COMPLEX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Director of the Netherlands Ministry of Agriculture who proposed European research cooperation.",
+      "name": "MR. FRANKENA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Government body in the Netherlands involved in agriculture.",
+      "name": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4954"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing principles help diagnose and prevent deterioration and disorders in pasture flora.",
+      "source": "RATIONAL GRAZING",
+      "target": "FLORA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Ploughing is described as a surgical operation that destroys valuable soil structure and kills lilliputian ploughmen.",
+      "source": "PLOUGHING",
+      "target": "LILLIPUTIAN PLOUGHMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4954"
+    },
+    {
+      "description": "Mr. Frankena holds the position of Director within the Netherlands Ministry of Agriculture.",
+      "source": "MR. FRANKENA",
+      "target": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4954"
+    }
+  ]
+}

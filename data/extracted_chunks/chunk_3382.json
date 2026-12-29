@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Educational institution in Rathfarnham near Dublin operating a farm and producing food with compost.",
+      "name": "ST. COLUMBA'S COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Location near Dublin where St. Columba's College is situated.",
+      "name": "RATHFARNHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "City referenced in the context of St. Columba's College location.",
+      "name": "DUBLIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Agricultural system utilized at St. Columba's College farm made from animal and vegetable residues.",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Organization operating a bacon factory in Winsford, Cheshire.",
+      "name": "CO-OPERATIVE WHOLESALE SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Location of the Co-operative Wholesale Society's bacon factory.",
+      "name": "WINSFORD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "County where Winsford is located.",
+      "name": "CHESHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Manager of the Winsford bacon factory interested in nutritional problems and responsible for the vegetable garden initiative.",
+      "name": "MR. GEORGE WOOD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Agricultural crop grown using factory waste compost for canteen meals.",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Nutritious bread provided to workers at the Winsford factory canteen.",
+      "name": "WHOLE-WHEAT BREAD",
+      "type": "CROP",
+      "source_chunk": "chunk_3382"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "St. Columba's College is located in Rathfarnham, near Dublin.",
+      "source": "ST. COLUMBA'S COLLEGE",
+      "target": "RATHFARNHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "St. Columba's College utilizes compost made from animal and vegetable residues on its farm.",
+      "source": "ST. COLUMBA'S COLLEGE",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "The Co-operative Wholesale Society operates a bacon factory at Winsford in Cheshire.",
+      "source": "CO-OPERATIVE WHOLESALE SOCIETY",
+      "target": "WINSFORD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Mr. George Wood is the manager of the Winsford factory who initiated nutritional improvements.",
+      "source": "MR. GEORGE WOOD",
+      "target": "WINSFORD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3382"
+    },
+    {
+      "description": "Potatoes are grown on the land transformed by compost at the Winsford factory for canteen meals.",
+      "source": "POTATOES",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3382"
+    }
+  ]
+}

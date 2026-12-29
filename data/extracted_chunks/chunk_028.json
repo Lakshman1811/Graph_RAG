@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "NECTAR",
+      "type": "CROP_PRODUCT_OR_RESOURCEINSECT_RESOURCE",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP_PRODUCT_OR_RESOURCE",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CROP_PRODUCT_OR_RESOURCEINSECT_RESOURCE",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CROP_PRODUCT_OR_RESOURCE",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "WATER",
+      "type": "RESOURCE",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "BROOD FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "WORKER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "ROYAL JELLY",
+      "type": "CROP_PRODUCT_OR_RESOURCE",
+      "source_chunk": "chunk_028"
+    },
+    {
+      "name": "DRONE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_028"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NECTAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_028"
+    },
+    {
+      "source": "FLOWERS",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_028"
+    },
+    {
+      "source": "FLOWERS",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_028"
+    },
+    {
+      "source": "WATER",
+      "target": "BROOD FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_028"
+    },
+    {
+      "source": "PROPOLIS",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_028"
+    },
+    {
+      "source": "QUEEN",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_028"
+    },
+    {
+      "source": "WORKER",
+      "target": "ROYAL JELLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_028"
+    }
+  ]
+}

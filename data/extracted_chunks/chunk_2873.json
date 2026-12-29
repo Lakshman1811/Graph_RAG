@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "NUC",
+      "type": "TECHNOLOGY\", ",
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "A single-story hive ready to accept a nucleus colony and transport it.",
+      "name": "SINGLE-STORY HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "A laying queen bee who is already an accepted member of the nucleus colony.",
+      "name": "LAYING QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "Surplus honey that a strong functioning colony has a good chance of producing in the first season.",
+      "name": "SURPLUS HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "Pathogens and infectious agents that may be contained in functioning colonies with comb.",
+      "name": "DISEASE ORGANISMS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "An established colony of bees that has been in existence for at least one season.",
+      "name": "ESTABLISHED COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "A natural cluster of bees captured by a beekeeper to start new colonies.",
+      "name": "SWARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "Package bees used as a comparative baseline for starting new colonies.",
+      "name": "PACKAGE BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2873"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A nuc is transported home using a single-story hive.",
+      "source": "NUC",
+      "target": "SINGLE-STORY HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "A nuc features a laying queen as part of its functioning colony structure.",
+      "source": "NUC",
+      "target": "LAYING QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "A nuc has the potential to produce surplus honey in its first season.",
+      "source": "NUC",
+      "target": "SURPLUS HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "A nuc may potentially contain disease organisms due to being a functioning colony with comb.",
+      "source": "NUC",
+      "target": "DISEASE ORGANISMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2873"
+    },
+    {
+      "description": "A captured swarm can be treated much the same as package bees for starting new colonies.",
+      "source": "SWARM",
+      "target": "PACKAGE BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2873"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "entities": [
+    {
+      "name": "TWO-WHEELED TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4630"
+    },
+    {
+      "name": "WALK-BEHIND TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4630"
+    },
+    {
+      "name": "PROCESSING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4630"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4630"
+    },
+    {
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_4630"
+    },
+    {
+      "name": "RABBITS",
+      "type": "CROP",
+      "source_chunk": "chunk_4630"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4630"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TWO-WHEELED TRACTOR",
+      "target": "WALK-BEHIND TILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4630"
+    },
+    {
+      "source": "USDA",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4630"
+    }
+  ]
+}

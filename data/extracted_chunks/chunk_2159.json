@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Ancient Greek philosopher who contributed to the concept of political dialogue",
+      "name": "SOCRATES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Ancient Greek philosopher following Socrates who emphasized dialogue and transcendent truth",
+      "name": "PLATO",
+      "type": "PERSON",
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Philosopher whose presumption that all values are expressions of individual interests was criticized",
+      "name": "HOBBES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Philosopher who criticized Hobbes and argued that some values bind individuals into a community",
+      "name": "JEAN-JACQUES ROUSSEAU",
+      "type": "PERSON",
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Book written by Jean-Jacques Rousseau in 1762 arguing about the social contract and community formation",
+      "name": "THE SOCIAL CONTRACT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "The symbolic, unifying role and importance of farming that matters for sustainability",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "A common interest involving the preservation and advancement of a shared fate regarding food availability",
+      "name": "FOOD SECURITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Nation acting as an agent in determining other nations' ability to feed their peoples in global markets",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2159"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Plato followed Socrates and insisted that political dialogue implies an overarching form or right answer",
+      "source": "SOCRATES",
+      "target": "PLATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Jean-Jacques Rousseau criticized Hobbes's presumption that all values can be defined as expressions of individual interests",
+      "source": "JEAN-JACQUES ROUSSEAU",
+      "target": "HOBBES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Jean-Jacques Rousseau authored the book The Social Contract",
+      "source": "JEAN-JACQUES ROUSSEAU",
+      "target": "THE SOCIAL CONTRACT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "Agriculture holds symbolic value and matters for sustainability and common goods like food security",
+      "source": "AGRICULTURE",
+      "target": "FOOD SECURITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2159"
+    },
+    {
+      "description": "The United States plays a significant role in global markets concerning agriculture and determining other nations' food access",
+      "source": "UNITED STATES",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2159"
+    }
+  ]
+}

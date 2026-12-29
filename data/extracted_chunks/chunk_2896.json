@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "The primary sweet liquid collected by bees from flowers to make honey",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "An enclosure or structure used to house honeybee colonies",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "An additional box placed on top of a beehive for honey storage",
+      "name": "HONEY SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "The individual honeybees residing inside the hive",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "The structural wax built by honeybees inside frames",
+      "name": "COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "Natural wax produced by bees, stimulated by incoming nectar",
+      "name": "WAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "Artificial base sheet placed in frames for bees to build comb upon",
+      "name": "FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2896"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The incoming nectar stimulates wax production and comb drawing in the hive",
+      "source": "NECTAR",
+      "target": "WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "Bees build comb using wax inside the hive and supers",
+      "source": "WAX",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "Beekeepers place honey supers on top of the hive during the nectar flow",
+      "source": "HONEY SUPER",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "Bees populate and expand within the hive and supers",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2896"
+    },
+    {
+      "description": "Foundation is placed in supers for bees to draw out into comb",
+      "source": "FOUNDATION",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2896"
+    }
+  ]
+}

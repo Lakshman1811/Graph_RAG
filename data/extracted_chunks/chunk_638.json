@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "A farm known for its sustainable practices and bioregional food production model",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Rising cost of fuel affecting transportation of food over long distances",
+      "name": "OIL PRICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Agricultural system characterized by centralization, globalization, and aggregation",
+      "name": "INDUSTRIALIZED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Food produced and consumed within a local or bioregional area",
+      "name": "LOCAL FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Person who envisioned bioregional food clusters and co-leads Polyface Farm",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Network of local food systems proposed by Joel Salatin",
+      "name": "BIOREGIONAL FOOD CLUSTERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Book that became a surprise bestseller and brought attention to sustainable agriculture and Polyface",
+      "name": "THE OMNIVORE'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Specific farm operated by Joel Salatin and his family",
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Major restaurant chain mentioned in the context of potential business expansion for Polyface",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_638"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rising oil prices increased the cost of long-distance food transport, making Polyface meat and local food relatively less expensive",
+      "source": "OIL PRICES",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Joel Salatin developed the vision of bioregional food clusters to change the dynamics of decision making in agriculture",
+      "source": "JOEL SALATIN",
+      "target": "BIOREGIONAL FOOD CLUSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "The success of The Omnivore's Dilemma prompted Joel Salatin and his family to answer questions and develop specific business practices for Polyface Farm",
+      "source": "THE OMNIVORE'S DILEMMA",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_638"
+    },
+    {
+      "description": "Polyface Farm developed specific ethics-based business practices to stay true to its core values and avoid conventional models like Chipotle expansion pressures",
+      "source": "POLYFACE FARM",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_638"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "The practice of planning and combining measures for optimum net farm income and resource conservation",
+      "name": "BALANCED FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "An essential resource in farming involving worker hours",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "An on-farm resource provided by the operator for improving procedures",
+      "name": "KNOWLEDGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "A chemical fertilizer applied to corn for plant growth",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "A major field crop grown on well-drained soils",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "A field crop grown on good, level, well-drained soils",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "Crops grown on good, level soils alongside field crops",
+      "name": "VEGETABLES AND HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_4645"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Balanced farming requires the combination and management of labor along with other resources",
+      "source": "BALANCED FARMING",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "Side-dressing corn with nitrogen at a specific height is more efficient than applying it at planting time",
+      "source": "CORN",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "Knowledge improves operational procedures and net income in balanced farming",
+      "source": "BALANCED FARMING",
+      "target": "KNOWLEDGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "Corn, soybeans, vegetables, and herbs are optimized by growing on good, level, well-drained soils",
+      "source": "BALANCED FARMING",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4645"
+    },
+    {
+      "description": "Soybeans are among the field crops grown on good, level soils to optimize land resources",
+      "source": "BALANCED FARMING",
+      "target": "SOYBEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4645"
+    }
+  ]
+}

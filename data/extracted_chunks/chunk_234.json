@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "CORNMEAL",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "MARKETING",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "TRADITIONAL AGRICULTURE",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "ALTERNATIVE AGRICULTURE",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "DIRECT MARKETING",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "VALUE-ADDED PRODUCTS",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "U.S. ROUTE 7",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    },
+    {
+      "name": "VERMONT",
+      "type": "CROP,CONCEPT,ORGANIZATION,PERSON,LOCATION,TECHNOLOGY,CHEMICAL,DISEASE",
+      "source_chunk": "chunk_234"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn can be processed into cornmeal to increase its gross revenues and value.",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_234"
+    },
+    {
+      "description": "Alternative agriculture utilizes direct marketing and value-added products to increase profits compared to traditional agriculture.",
+      "source": "ALTERNATIVE AGRICULTURE",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_234"
+    },
+    {
+      "description": "Value-added products are a core component of alternative agriculture strategies.",
+      "source": "ALTERNATIVE AGRICULTURE",
+      "target": "VALUE-ADDED PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_234"
+    },
+    {
+      "description": "Traditional agriculture relies on selling raw commodities like corn at elevators rather than utilizing direct marketing.",
+      "source": "TRADITIONAL AGRICULTURE",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_234"
+    },
+    {
+      "description": "Roadside displays along U.S. Route 7 in Vermont are used for direct marketing of products like pumpkins.",
+      "source": "U.S. ROUTE 7",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_234"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Colony Collapse Disorder, a phenomenon characterized by the mass die-off of honey bees and delayed scavenging by pests",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Common pests that invade hives, including wax moths, small hive beetles, wasps, and hornets",
+      "name": "WAX MOTHS",
+      "type": "CROP",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Common pests that invade hives, including wax moths, small hive beetles, wasps, and hornets",
+      "name": "SMALL HIVE BEETLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Insects that suffer from Colony Collapse Disorder and are prone to diseases",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "A recognizable honey bee disease mentioned in the text",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "A potential candidate for causing CCD, primarily originating from industrial agriculture",
+      "name": "TOXIC CHEMICAL CONTAMINATION",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "A sector responsible for primary chemical contamination affecting bees",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Academic institution that conducted research identifying 46 different pesticides in bee pollen in 2007",
+      "name": "PENN STATE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Chemicals and breakdown products found in bee pollen samples",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3792"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees are dying from diseases and suffer from CCD",
+      "source": "CCD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Toxic chemical contamination is evaluated as a potential cause for CCD and delayed scavenging",
+      "source": "TOXIC CHEMICAL CONTAMINATION",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Industrial agriculture is the primary cause of toxic chemical contamination affecting bees",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "TOXIC CHEMICAL CONTAMINATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Penn State University conducted research identifying pesticides in bee pollen",
+      "source": "PENN STATE UNIVERSITY",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3792"
+    },
+    {
+      "description": "Pesticides are found in bee pollen samples collected from hives",
+      "source": "PESTICIDES",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3792"
+    }
+  ]
+}

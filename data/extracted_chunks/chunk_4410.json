@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "name": "BERRIES",
+      "type": "CROP dakota style, seasonal crop requiring hand labor and driving distance attraction for customers",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "SNAP BEANS",
+      "type": "CROP local market vegetable",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "PUMPKINS",
+      "type": "CROP seasonal income crop and heavy feeder",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "INDIAN CORN",
+      "type": "CROP seasonal income crop and heavy feeder",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP used in livestock integration with hogs",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY season extenders for early and late crops",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "TUNNELS",
+      "type": "TECHNOLOGY inexpensive alternative to greenhouses requiring more labor",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "CLOCHES",
+      "type": "TECHNOLOGY season extender technology",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "HOGS",
+      "type": "LIVESTOCK animal partner for corn, grazing stalks and fertilizing pasture",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "CONVENTIONAL FARMING",
+      "type": "CONCEPT high-volume farming with low profit margin",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT low-input direct market farming",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "NATURAL FARMING",
+      "type": "CONCEPT farming method avoiding artificial inputs like antibiotics and chemical pesticides",
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT certified farming avoiding synthetic pesticides and additives",
+      "source_chunk": "chunk_4410"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BERRIES",
+      "target": "SNAP BEANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "source": "CORN",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4410"
+    },
+    {
+      "source": "GREENHOUSES",
+      "target": "TUNNELS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4410"
+    }
+  ]
+}

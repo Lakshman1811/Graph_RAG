@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "A tool used to measure power consumption of electrical devices",
+      "name": "POWER MEASUREMENT TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "Equipment used for heating purposes in agricultural or packing areas",
+      "name": "ELECTRIC HEATER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "Farm vehicle used for various agricultural tasks",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "Floral crops grown for the cut flower business",
+      "name": "LILIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "State located in the United States providing specific agricultural tax benefits",
+      "name": "WISCONSIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "State located in the United States providing specific agricultural tax benefits",
+      "name": "MICHIGAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "State located in the United States providing specific agricultural tax benefits",
+      "name": "NEW YORK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "Country where significant agricultural land conversion occurs annually",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3137"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A power measurement tool can be used to determine the operational cost of an electric heater in a packing shed",
+      "source": "POWER MEASUREMENT TOOL",
+      "target": "ELECTRIC HEATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "Lilies can be grown as a crop within the context of a cut flower farming business",
+      "source": "LILIES",
+      "target": "CUT FLOWER BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "Wisconsin, Michigan, and New York are states where farmers can claim state income tax breaks to offset local property taxes",
+      "source": "WISCONSIN",
+      "target": "PROPERTY TAXES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "Michigan provides tax benefits to farmers",
+      "source": "MICHIGAN",
+      "target": "PROPERTY TAXES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3137"
+    },
+    {
+      "description": "New York provides tax benefits to farmers",
+      "source": "NEW YORK",
+      "target": "PROPERTY TAXES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3137"
+    }
+  ]
+}

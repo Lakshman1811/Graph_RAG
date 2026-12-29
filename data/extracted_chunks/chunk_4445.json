@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "description": "Machinery used for agricultural operations in the example",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4445"
+    },
+    {
+      "description": "Energy source consumed by the tractor during operation",
+      "name": "FUEL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4445"
+    },
+    {
+      "description": "Lubricating products used for machinery maintenance",
+      "name": "LUBE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4445"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The tractor consumes fuel during operation",
+      "source": "TRACTOR",
+      "target": "FUEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4445"
+    },
+    {
+      "description": "The tractor requires lubrication for maintenance",
+      "source": "TRACTOR",
+      "target": "LUBE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4445"
+    }
+  ]
+}

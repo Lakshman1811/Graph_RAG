@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Honey produced and harvested in its liquid or extracted form.",
+      "name": "EXTRACTED HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "Honey produced and sold inside its original beeswax comb.",
+      "name": "COMB HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "A resinous mixture collected by honey bees from tree buds, used as cement in the hive.",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "Natural wax secreted by honey bees used to build honeycomb structures.",
+      "name": "WAX",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "A hive box placed on top of the brood chamber for bees to store surplus honey.",
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "Frames containing embedded wire to provide structural strength during honey extraction.",
+      "name": "WIRED FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "Thin, unwired comb foundation used specifically for producing comb honey.",
+      "name": "COMB FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2922"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers often use supers placed on a colony to produce comb honey.",
+      "source": "SUPER",
+      "target": "COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "Comb foundation is utilized within supers to facilitate the production of comb honey.",
+      "source": "COMB FOUNDATION",
+      "target": "COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "Excess propolis can cause quality issues on or within the comb wax during late-season production.",
+      "source": "PROPOLIS",
+      "target": "WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_2922"
+    },
+    {
+      "description": "Beekeepers can set up supers with wired foundation specifically for producing extracted honey.",
+      "source": "WIRED FOUNDATION",
+      "target": "EXTRACTED HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2922"
+    }
+  ]
+}

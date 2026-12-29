@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "A farmer and leader in the Navajo grassroots food movement, passionate about traditional farming, culture, and ceremonies.",
+      "name": "ROSE MARIE WILLIAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "A vegetable plant that should not be planted near melons to prevent squash bugs.",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "A crop that can lose its flavor if planted too close to squash due to squash bugs.",
+      "name": "MELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Pests that move from squash to melons and steal their flavor.",
+      "name": "SQUASH BUGS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Insects that are eradicated by burning horse or cow manure in metal cans to smoke them out.",
+      "name": "GRASSHOPPERS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Organic fertilizer used in metal cans and burned to create smoke to eradicate grasshoppers.",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "A grassroots food movement led by Rose Marie Williams providing traditional foods and teaching traditional farming methods.",
+      "name": "NAVAJO GRASSROOTS FOOD MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Location of Rose Marie Williams's farm stand that routinely sells out of traditional Navajo foods.",
+      "name": "TUBA CITY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Livestock raised by Williams, usually presold for ceremonial purposes well in advance.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "A staple food used for food and ceremonial purposes in Navajo traditions.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "The governing territory and community where Williams teaches traditional farming through workshops and chapter houses.",
+      "name": "NAVAJO NATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4116"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rose Marie Williams advises never to plant squash near melons because squash bugs move to the melons.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Melons can have their flavor stolen by squash bugs if planted near squash.",
+      "source": "SQUASH",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Squash bugs migrate from squash plants to melons.",
+      "source": "SQUASH BUGS",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Grasshoppers are eradicated by burning manure in metal cans to smoke them out.",
+      "source": "GRASSHOPPERS",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Rose Marie Williams leads the Navajo grassroots food movement.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "NAVAJO GRASSROOTS FOOD MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Rose Marie Williams's farm stand is located in Tuba City.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "TUBA CITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Rose Marie Williams raises sheep that are sold for ceremonial purposes.",
+      "source": "ROSE MARIE WILLIAMS",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    },
+    {
+      "description": "Corn and melons are utilized as food and for ceremonial purposes within the tradition.",
+      "source": "CORN",
+      "target": "MELONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4116"
+    }
+  ]
+}

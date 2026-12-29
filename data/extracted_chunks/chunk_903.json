@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT-TECHNOLOGY MANAGEMENT PARADIGM IN GRAZING SYSTEM ANALYSIS",
+      "source_chunk": "chunk_903"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_903"
+    },
+    {
+      "name": "PADDOCK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_903"
+    },
+    {
+      "name": "GROUP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_903"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_903"
+    },
+    {
+      "name": "PERIOD OF OCCUPATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_903"
+    },
+    {
+      "name": "RATIONAL GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_903"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PERIOD OF STAY",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_903"
+    },
+    {
+      "source": "PADDOCK",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_903"
+    },
+    {
+      "source": "GROUP",
+      "target": "REST PERIOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_903"
+    },
+    {
+      "source": "CATTLE",
+      "target": "GROUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_903"
+    },
+    {
+      "source": "PERIOD OF OCCUPATION",
+      "target": "PERIOD OF STAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_903"
+    }
+  ]
+}

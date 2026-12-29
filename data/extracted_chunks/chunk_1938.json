@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Galvanized wire used for wrapping braces and tension wires in farm fencing",
+      "name": "GALVANIZED WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Tool used for stretching woven wire during fence installation",
+      "name": "FENCE STRETCHER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Tractor used to stretch woven wire for farm fencing",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Clamps used on woven wire fences during construction",
+      "name": "FENCE CLAMPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Modern tool recommended for farms used for managing records, budgets, and communication",
+      "name": "COMPUTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Author of 'Good Fences for Your Farm'",
+      "name": "CARL SCHENEMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Author of 'Good Fences for Your Farm'",
+      "name": "ALBERT HAGAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Institution publishing the circular on farm fences",
+      "name": "UNIVERSITY OF MISSOURI EXTENSION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "An electronic mail system used by farmers to communicate and gather information",
+      "name": "E-MAIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Internet-based bulletin board for sheep farming information",
+      "name": "SHEEP-L",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Internet-based bulletin board for grazing information",
+      "name": "GRAZE-L",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Global computer network providing access to useful agricultural information",
+      "name": "INTERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1938"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Carl Scheneman co-authored the publication Good Fences for Your Farm",
+      "source": "CARL SCHENEMAN",
+      "target": "UNIVERSITY OF MISSOURI EXTENSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Albert Hagan co-authored the publication Good Fences for Your Farm",
+      "source": "ALBERT HAGAN",
+      "target": "UNIVERSITY OF MISSOURI EXTENSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "A tractor can be used as an alternative to a fence stretcher to stretch woven wire",
+      "source": "TRACTOR",
+      "target": "FENCE STRETCHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Computers utilize the internet to download information and access resources",
+      "source": "COMPUTER",
+      "target": "INTERNET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Farmers use e-mail and bulletin boards like Sheep-L for communication",
+      "source": "E-MAIL",
+      "target": "SHEEP-L",
+      "weight": 1.0,
+      "source_chunk": "chunk_1938"
+    },
+    {
+      "description": "Farmers use e-mail and bulletin boards like Graze-L for communication",
+      "source": "E-MAIL",
+      "target": "GRAZE-L",
+      "weight": 1.0,
+      "source_chunk": "chunk_1938"
+    }
+  ]
+}

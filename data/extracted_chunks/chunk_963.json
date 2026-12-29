@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "A rotational grazing management framework mentioned in the text involving periods of stay and blocks.",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_963"
+    },
+    {
+      "description": "A grazing management practice where pasture areas are divided and rationed.",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_963"
+    },
+    {
+      "description": "Vegetation used as pasture for livestock grazing.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_963"
+    },
+    {
+      "description": "A metaphorical representation used in the text to explain the rate of pasture consumption and rotation.",
+      "name": "TART",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_963"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "In the Hohenheim system, untoward acceleration is caused by the reduction of the period of stay.",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_963"
+    },
+    {
+      "description": "In rationed grazing, untoward acceleration occurs through the reduction of the number of blocks of pasture at rest.",
+      "source": "RATIONED GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_963"
+    }
+  ]
+}

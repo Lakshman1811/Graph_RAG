@@ -1,0 +1,154 @@
+{
+  "entities": [
+    {
+      "name": "POWDERED SUGAR",
+      "type": "CHEMICAL / MATERIALALLY USED PRODUCT (SUGAR COATING IN BEEKEEPING NOT STRICTLY CHEMICAL IN USUAL AGRONOMY SENSE, BUT FITS SUBSTANCE CATEGORY OR CONCEPT/MATERIAL CATEGORY WELL; LET'S USE MATERIAL/SUBSTANCE, OR CONCEPT AS AVAILABLE IN SCHEMA: CHEMICAL OR CONCEPT. LET'S USE CHEMICAL OR MATERIAL, OR JUST CONCEPT). LET'S USE CONCEPT OR CHEMICAL - WAIT, SCHEMA MENTIONED CHEMICAL, SO CHEMICAL IS APPROPRIATE FOR SUGAR/SUBSTANCES USED IN TREATMENT OR TESTING IF NO BETTER FIT, OR JUST CONCEPT. LET'S USE CHEMICAL OR CONCEPT. LET'S USE CONCEPT FOR SUGAR DUSTING METHOD OR CHEMICAL.) LET'S USE CHEMICAL FOR POWDERED SUGAR AS IT'S A SUBSTANCE USED IN TREATMENT/TESTING. WAIT, SCHEMA SAYS CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, CROP, TECHNOLOGY, DISEASE. LET'S USE CHEMICAL FOR POWDERED SUGAR AND ETHER, AND DISEASE FOR VARROA MITES, TECHNOLOGY FOR STICKY BOARD TRAP / HARDWARE CLOTH, ORGANIZATION FOR RESEARCHERS, CROP FOR BEES (OR ANIMAL/INSECT, LET'S USE CONCEPT OR CROP FOR HONEYBEES - 'CROP' OR 'CONCEPT' OR 'ORGANISM', LET'S USE CROP FOR HONEYBEES AS MANAGED AGRICULTURAL ORGANISMS OR CONCEPT). LET'S ASSIGN CAREFULLY.",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Powdered confectioners' sugar used to coat bees in order to dislodge mites during monitoring procedures.",
+      "name": "POWDERED SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Parasitic mites that infest bee colonies and are monitored using various techniques like sugar dusting or sticky boards.",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Managed insect hosts that are dusted with sugar or monitored for mite infestations.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Chemical substance previously used alongside alcohol and ether for mite monitoring.",
+      "name": "ETHER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Alcohol used as an alternative additive in traditional mite testing methods.",
+      "name": "ALCOHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Hardware cloth used as a screen to separate bees from mites and sugar during the testing process.",
+      "name": "HARDWARE CLOTH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Fine nylon mesh used to separate sugar from mites to make varroa more visible for counting.",
+      "name": "NYLON MESH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Toxic chemical strips sold under specific trade names used in trials to evaluate efficacy against mites.",
+      "name": "APISTAN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Another brand of toxic chemical strips used in trials to test mite control efficacy.",
+      "name": "CHECKMITE+",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "A device placed on the bottom of a hive to catch varroa mites that drop naturally or via treatments.",
+      "name": "STICKY BOARD TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Vegetable oil used to coat the face of sticky boards to trap falling mites.",
+      "name": "VEGETABLE OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3662"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Powdered sugar is used to coat bees to dislodge varroa mites from their bodies during monitoring.",
+      "source": "POWDERED SUGAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Powdered sugar dusting causes varroa mites to be dislodged from bees.",
+      "source": "POWDERED SUGAR",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Varroa mites are parasitic pests that infest bees.",
+      "source": "VARROA MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Ether is used as an alternative testing substance compared to powdered sugar for monitoring mite levels.",
+      "source": "ETHER",
+      "target": "POWDERED SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Alcohol was traditionally added in tests alongside ether for monitoring varroa mites.",
+      "source": "ALCOHOL",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Hardware cloth acts as a screen to separate bees from mites and loose sugar.",
+      "source": "HARDWARE CLOTH",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Nylon mesh is placed over containers to separate sugar from varroa mites.",
+      "source": "NYLON MESH",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Apistan chemical strips are tested on hives to evaluate their efficacy against mites.",
+      "source": "APISTAN",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "CheckMite+ chemical strips are used in trials to test their effectiveness against varroa mites.",
+      "source": "CHECKMITE+",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Sticky board traps are used to catch varroa mites that drop to the bottom of the hive.",
+      "source": "STICKY BOARD TRAP",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    },
+    {
+      "description": "Vegetable oil is used to coat sticky boards to effectively trap mites.",
+      "source": "VEGETABLE OIL",
+      "target": "STICKY BOARD TRAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3662"
+    }
+  ]
+}

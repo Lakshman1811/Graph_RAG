@@ -1,0 +1,79 @@
+{
+  "entities": [
+    {
+      "name": "CATTLE",
+      "type": "CROP/LIVESTOCK animal category referenced in the text for grazing systems and livestock management.",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "KENTUCKY BLUEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "PERENNIAL RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "MANAGEMENT-INTENSIVE GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "SOD PASTURES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "EROSION CONTROL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4352"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "KENTUCKY BLUEGRASS",
+      "target": "SOD PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "source": "PERENNIAL RYEGRASS",
+      "target": "SOD PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4352"
+    },
+    {
+      "source": "SOD PASTURES",
+      "target": "EROSION CONTROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4352"
+    }
+  ]
+}

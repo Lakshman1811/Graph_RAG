@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Plants grown for food, fiber, or income, subject to weather conditions",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1814"
+    },
+    {
+      "description": "Farm animals such as goats, vulnerable to weather conditions",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1814"
+    },
+    {
+      "description": "Farming practices and lifestyle centered around rural environments",
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1814"
+    },
+    {
+      "description": "Farming that sustains itself, a continuous cycle preserving land, farmer, livestock, and crops while remaining profitable",
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1814"
+    },
+    {
+      "description": "The practice of combining entrepreneurship with agriculture, guided by sustainability and profitability",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1814"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sustainable farming ensures the replenishment and continuation of crops and livestock",
+      "source": "SUSTAINABLE FARMING",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1814"
+    },
+    {
+      "description": "Sustainable farming replenishes livestock and enables the farm to continue operating",
+      "source": "SUSTAINABLE FARMING",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1814"
+    },
+    {
+      "description": "Agripreneurship incorporates sustainable farming as a core guiding principle",
+      "source": "AGRIPRENEURSHIP",
+      "target": "SUSTAINABLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1814"
+    }
+  ]
+}

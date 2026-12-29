@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "An individual who needed a new garden, inspiring his friends to start a larger agricultural project",
+      "name": "LAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "A stained glass artist with special needs who helped form the group to find Lam a new garden and later an urban farm",
+      "name": "DERECK CUNNINGHAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "An environmental lawyer with expertise in land conservation who structured the land-purchase deal for the urban farm",
+      "name": "VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "The family owning the property with abandoned greenhouses and a history of growing roses",
+      "name": "SCHENKEL FAMILY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "The property featuring abandoned greenhouses and roses, selected to become an urban farm",
+      "name": "SCHENKEL PROPERTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "The agricultural project created by the four friends on the Schenkel property to help disadvantaged people",
+      "name": "URBAN FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "City government that completed an initial assessment of the Schenkel site and a neighboring manufacturing site",
+      "name": "CITY OF LYNCHBURG",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "Chemical contaminants identified by the city's preliminary data on the sites",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "Heavy metal contaminant found on the site during the initial assessment",
+      "name": "LEAD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "Contaminant found in barrels on the neighboring manufacturing site",
+      "name": "PAINT SOLVENT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "A chemical once considered a miracle drug for delousing and killing mosquitoes, mentioned in the context of historical pesticide use",
+      "name": "DDT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "A disease carried by mosquitoes, referenced alongside historical use of DDT",
+      "name": "MALARIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1215"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dereck Cunningham is one of the four friends who teamed up to provide Lam with a larger garden.",
+      "source": "DERECK CUNNINGHAM",
+      "target": "LAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "Van Ness and his partners toured the Schenkel property to establish an urban farm.",
+      "source": "VAN NESS",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "The Schenkel family owned the Schenkel property featuring greenhouses and roses.",
+      "source": "SCHENKEL FAMILY",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "Van Ness and his partners transformed the Schenkel property into an urban farm.",
+      "source": "URBAN FARM",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "The City of Lynchburg assessed the Schenkel site and found contamination including pesticides and lead.",
+      "source": "CITY OF LYNCHBURG",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "The Schenkel property was found to be contaminated by pesticides.",
+      "source": "PESTICIDES",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "The Schenkel property was found to be contaminated by lead.",
+      "source": "LEAD",
+      "target": "SCHENKEL PROPERTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    },
+    {
+      "description": "DDT is discussed as a chemical historically used for killing mosquitoes that carried malaria.",
+      "source": "DDT",
+      "target": "MALARIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1215"
+    }
+  ]
+}

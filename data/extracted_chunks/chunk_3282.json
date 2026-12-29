@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "DENUDATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "MINERAL PARTICLES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "SOIL WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "PHOSPHATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "WEATHERING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "SOIL EROSION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "HOLBEACH MARSH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "THE WASH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "WEILAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "NENE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "name": "OUSE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3282"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SOIL WATER",
+      "target": "CARBON DIOXIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "source": "WEATHERING",
+      "target": "MINERAL PARTICLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3282"
+    },
+    {
+      "source": "WEATHERING",
+      "target": "DENUDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3282"
+    }
+  ]
+}

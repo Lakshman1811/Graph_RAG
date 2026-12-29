@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "QUEEN BEE",
+      "type": "CROP/LIVESTOCK insect category or biological entity, here LIVESTOCK/ORGANISM conceptually in beekeeping context - let's use ORGANISM or LIVESTOCK or CONCEPT, wait, instructions say CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let us use CONCEPT or ORGANISM. Let's use CONCEPT/ORGANISM. Actually, let's use ORGANISM or CONCEPT. The prompt mentions CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use CONCEPT for general biological entities if specific isn't listed, or map to CROP/LIVESTOCK functionally. Let's use CONCEPT or CROP for bees as they are agricultural livestock. Let's use CONCEPT since livestock isn't explicitly in the suggested list, but 'CROP' is. Wait, bees are livestock. Let's classify under CONCEPT or ORGANIZATION? No, let's use CONCEPT for bees and queen bee, or ORGANISM if allowed, but type must be one of the typical ones. Let's use CONCEPT.",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "WORKER BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "PRO HEALTH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "HONEY-B-HEALTHY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "LEMONGRASS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "SPEARMINT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "MANN LAKE LTD.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "MINNESOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3540"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PRO HEALTH",
+      "target": "MANN LAKE LTD.",
+      "weight": 1.0,
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "source": "PRO HEALTH",
+      "target": "LEMONGRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "source": "PRO HEALTH",
+      "target": "SPEARMINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "source": "HONEY-B-HEALTHY",
+      "target": "LEMONGRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "source": "HONEY-B-HEALTHY",
+      "target": "SPEARMINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "source": "MANN LAKE LTD.",
+      "target": "MINNESOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3540"
+    },
+    {
+      "source": "WORKER BEES",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3540"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "A forage legume crop mentioned in the text for yield comparison purposes",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "A cereal crop compared against pasture production",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Region in France where rationally managed pastures were observed to produce high yields",
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Region including North-West Europe referenced in the agricultural comparisons",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "A scientific method of managing livestock grazing to improve pasture yields",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Research institution in Germany studying grassland yields",
+      "name": "GRASSLAND RESEARCH STATION AT CLEVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Director of the North Rhine-Westphalia Grassland Research Station at Cleves and author of a book on pasture yield calculations",
+      "name": "DR. SCHÜTZHOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Root crop used in the yield and cereal unit comparisons by Dr. Schützhold",
+      "name": "BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Measurement unit used by Dr. Schützhold to calculate and compare crop and pasture production",
+      "name": "CEREAL UNIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1027"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dr. Schützhold serves as the Director of the Grassland Research Station at Cleves",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "GRASSLAND RESEARCH STATION AT CLEVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Dr. Schützhold calculated the cereal units and maximum yields for wheat and beet",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Dr. Schützhold calculated the cereal units and maximum yields for beet alongside wheat",
+      "source": "DR. SCHÜTZHOLD",
+      "target": "BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1027"
+    },
+    {
+      "description": "Rational grazing principles are noted to give rise to pasture yield improvements in Normandy and similar regions",
+      "source": "RATIONAL GRAZING",
+      "target": "NORMANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1027"
+    }
+  ]
+}

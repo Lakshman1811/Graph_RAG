@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Small hive beetles, a pest affecting bee hives and honey production",
+      "name": "SMALL HIVE BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3729"
+    },
+    {
+      "description": "Pests that are opportunistic scavengers similar to small hive beetles",
+      "name": "WAX MOTHS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3729"
+    },
+    {
+      "description": "Pheromone released by honey bees when under stress or alarm",
+      "name": "HONEY BEE ALARM PHEROMONE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3729"
+    },
+    {
+      "description": "Apis mellifera, insects that produce honey and are impacted by small hive beetles",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3729"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Small hive beetles are similar to wax moths in their opportunistic scavenging behavior on weak or dead hives",
+      "source": "SMALL HIVE BEETLES",
+      "target": "WAX MOTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3729"
+    },
+    {
+      "description": "Small hive beetles are attracted to the honey bee alarm pheromone",
+      "source": "SMALL HIVE BEETLES",
+      "target": "HONEY BEE ALARM PHEROMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3729"
+    },
+    {
+      "description": "Honey bees produce the honey bee alarm pheromone when under stress or during alarming management techniques",
+      "source": "HONEY BEE",
+      "target": "HONEY BEE ALARM PHEROMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3729"
+    }
+  ]
+}

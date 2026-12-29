@@ -1,0 +1,146 @@
+{
+  "entities": [
+    {
+      "description": "Joel Salatin, a pioneer of sustainable agriculture and innovator of farming systems",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "A portable commercial henhouse developed by Salatin",
+      "name": "EGGMOBILE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "A portable commercial henhouse improving upon the Eggmobile",
+      "name": "FEATHERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "An improved portable commercial henhouse model",
+      "name": "MILLENNIUM FEATHERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "An agricultural publication quoted in the text",
+      "name": "STOCKMAN GRASS FARMER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Farm operated by Joel Salatin and team",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Journalist who reported on Salatin's experiments",
+      "name": "MARK NEUZIL",
+      "type": "PERSON",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Livestock raised for meat and eggs, rotated through pastures",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Livestock utilized in pasture rotation systems alongside chickens",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Livestock raised on the farm and used to turn compost",
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Livestock experimented with by Salatin but later removed",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Poultry experimented with for fly control",
+      "name": "DUCKS",
+      "type": "CROP",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Feed used for livestock that Polyface displaced using acorns",
+      "name": "GMO-FREE GRAIN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Perennial tree crop used to finish pigs and lower feed costs",
+      "name": "ACORN FINISHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1344"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin created and tinkered with the Eggmobile over the years",
+      "source": "JOEL SALATIN",
+      "target": "EGGMOBILE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "The Eggmobile was followed by the Feathernet and Millennium Feathernet",
+      "source": "EGGMOBILE",
+      "target": "FEATHERNET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "The Millennium Feathernet is a later development building on the Feathernet",
+      "source": "FEATHERNET",
+      "target": "MILLENNIUM FEATHERNET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Joel Salatin gave an interview/information to the Stockman Grass Farmer",
+      "source": "JOEL SALATIN",
+      "target": "STOCKMAN GRASS FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Mark Neuzil reported on Salatin's experiments with sheep and ducks",
+      "source": "MARK NEUZIL",
+      "target": "JOEL SALATIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Polyface pigs are used to turn the farm's compost",
+      "source": "POLYFACE",
+      "target": "PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Polyface used acorn finishing to displace the cost of GMO-free grain",
+      "source": "POLYFACE",
+      "target": "ACORN FINISHING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    },
+    {
+      "description": "Acorn finishing successfully displaces the cost of GMO-free grain",
+      "source": "ACORN FINISHING",
+      "target": "GMO-FREE GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1344"
+    }
+  ]
+}

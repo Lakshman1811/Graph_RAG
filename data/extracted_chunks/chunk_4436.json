@@ -1,0 +1,161 @@
+{
+  "entities": [
+    {
+      "description": "Livestock species raised for meat and products that require equipment and housing.",
+      "name": "RABBITS",
+      "type": "CROP",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Aquatic animals raised that require specific equipment similar to poultry.",
+      "name": "FISH",
+      "type": "CROP",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Farm animals including chickens and others mentioned in the context of poultry equipment.",
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Farm machinery used for wrapping products during processing.",
+      "name": "WRAPPING MACHINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Equipment used for processing and containing agricultural products.",
+      "name": "CONTAINERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Machinery and infrastructure used to contain and manage farm animals.",
+      "name": "FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Farm animals such as hogs and cattle contained by perimeter and interior fences.",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Agricultural vehicle used for mowing on both sides of fences for maintenance.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Agricultural system involving the rotation of crops and seasonal pastures using temporary fencing.",
+      "name": "CROP ROTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Fencing utilizing electrical current, high-tensile wire, and fast-pulse chargers for temporary grazing control.",
+      "name": "ELECTRICAL FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Traditional wire fencing commonly used for perimeters and interiors.",
+      "name": "BARBED WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Durable wire fencing often used on farm perimeters.",
+      "name": "WOVEN WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Specialized heavy fencing required for containing elk on farms.",
+      "name": "ELK FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "name": "WOOD OR VINYL FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Fencing panels suitable for small livestock.",
+      "name": "HOG PANELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Wire mesh netting necessary to contain poultry.",
+      "name": "CHICKEN WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Machinery used for baling hay on farms.",
+      "name": "HAY BALERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Machinery used for wrapping hay.",
+      "name": "HAY WRAPPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Heavy agricultural machinery used for harvesting grain crops.",
+      "name": "COMBINES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4436"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rabbits require some of the equipment listed for poultry.",
+      "source": "RABBITS",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Fish require some of the equipment listed for poultry.",
+      "source": "FISH",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Fencing is used to protect, manage, and move livestock.",
+      "source": "FENCING",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Tractors are used to mow on both sides of fences for easy access and maintenance.",
+      "source": "TRACTOR",
+      "target": "FENCING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Temporary inside fencing is utilized for crop rotations and seasonal pastures.",
+      "source": "ELECTRICAL FENCING",
+      "target": "CROP ROTATIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4436"
+    },
+    {
+      "description": "Chicken wire is specifically used to contain poultry.",
+      "source": "CHICKEN WIRE",
+      "target": "POULTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4436"
+    }
+  ]
+}

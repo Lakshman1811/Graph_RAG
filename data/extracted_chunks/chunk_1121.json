@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "An organization committed to managing the land at Troy Gardens",
+      "name": "COMMUNITY GROUNDWORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1121"
+    },
+    {
+      "description": "An organization that holds a conservation easement on the greenspace",
+      "name": "CENTER FOR RESILIENT CITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1121"
+    },
+    {
+      "description": "A protected 26-acre area of greenspace",
+      "name": "TROY GARDENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1121"
+    },
+    {
+      "description": "An advisory council that created guiding principles for its coalition",
+      "name": "TROY GARDENS ADVISORY COUNCIL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1121"
+    },
+    {
+      "description": "A community project and organization in Virginia known for its successful partnerships",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1121"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Community GroundWorks manages the land at Troy Gardens",
+      "source": "COMMUNITY GROUNDWORKS",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1121"
+    },
+    {
+      "description": "The Center for Resilient Cities holds a conservation easement on Troy Gardens to protect the land",
+      "source": "CENTER FOR RESILIENT CITIES",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1121"
+    },
+    {
+      "description": "The Troy Gardens Advisory Council created guiding principles for the Troy Gardens coalition",
+      "source": "TROY GARDENS ADVISORY COUNCIL",
+      "target": "TROY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1121"
+    }
+  ]
+}

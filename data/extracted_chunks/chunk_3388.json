@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Chemical fertilizer used as a substitute in the nitrogen cycle",
+      "name": "SULPHATE OF AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Organic matter used to cure virus troubles and restore plant health",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Crop affected by virus troubles that can be cured with compost",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Crop affected by virus troubles that can be cured with compost",
+      "name": "RASPBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Crop affected by virus troubles that can be cured with compost",
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Crop affected by virus troubles that can be cured with compost",
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Biological cycle involving proteins in green leaves and soil",
+      "name": "NITROGEN CYCLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "The foundation of plant health and disease resistance",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Historical period that resulted in a huge human population and agricultural challenges",
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3388"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The introduction of sulphate of ammonia as a substitute in the nitrogen cycle leads to disease outbreaks",
+      "source": "SULPHATE OF AMMONIA",
+      "target": "NITROGEN CYCLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Growing affected strawberries in freshly prepared compost cures virus troubles",
+      "source": "COMPOST",
+      "target": "STRAWBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Growing affected raspberries in freshly prepared compost cures virus troubles",
+      "source": "COMPOST",
+      "target": "RASPBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Growing affected tobacco in freshly prepared compost cures virus troubles",
+      "source": "COMPOST",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Growing affected sugar-cane in freshly prepared compost cures virus troubles",
+      "source": "COMPOST",
+      "target": "SUGAR-CANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3388"
+    },
+    {
+      "description": "Soil fertility provides a direct explanation of the relation between plant health and disease",
+      "source": "SOIL FERTILITY",
+      "target": "STRAWBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3388"
+    }
+  ]
+}

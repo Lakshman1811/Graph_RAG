@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "MITE TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "STICKY PAPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "METHYL PALMITATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "DRONE BROOD CULLING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3688"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MITE TRAP",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "source": "MITE TRAP",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "source": "STICKY PAPER",
+      "target": "MITE TRAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "source": "METHYL PALMITATE",
+      "target": "STICKY PAPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "source": "METHYL PALMITATE",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "source": "USDA",
+      "target": "METHYL PALMITATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3688"
+    },
+    {
+      "source": "HIVE TOOL",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3688"
+    }
+  ]
+}

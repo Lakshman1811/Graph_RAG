@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "VARROA",
+      "type": "DISEASE/PEST ZONE PARASITE / PEST AND DISEASES CATEGORY FOR HONEYBEES OR VARROA MITES (GENERICALLY REFERS TO VARROA MITES OR MITE INFESTATIONS). ADJUSTED NAME: VARROA MITE",
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Honey bees that are managed within hives by beekeepers.",
+      "name": "BEES",
+      "type": "CROP/ANIMAL",
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "A person who raises and cares for honey bees.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Active, high-impact, emergency treatments that remove over 70 percent of mites within a hive quickly.",
+      "name": "HIGH-IMPACT TREATMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Passive, low-impact, mechanical or cultural actions that affect 5 to 30 percent of mites over long periods.",
+      "name": "LOW-IMPACT TREATMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Chemical treatments used to control varroa mites.",
+      "name": "CHEMOTHERAPY TREATMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Diagnostic tools and techniques used to measure mite populations, such as sticky boards or roll methods.",
+      "name": "SAMPLING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "The main product gathered from hives that can be affected by treatments or mite damage.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3669"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers must make final decisions regarding when and how to treat for varroa mites.",
+      "source": "BEEKEEPER",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "High-impact treatments are utilized to remove varroa mites from bee colonies.",
+      "source": "HIGH-IMPACT TREATMENTS",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Low-impact treatments are used to control varroa mite loads and keep them low between high-impact treatments.",
+      "source": "LOW-IMPACT TREATMENTS",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Sampling is used to detect and measure mite levels in bee colonies.",
+      "source": "SAMPLING",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3669"
+    },
+    {
+      "description": "Chemotherapy treatments are considered when mite levels adversely affect the honey harvest or hive survival.",
+      "source": "CHEMOTHERAPY TREATMENTS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3669"
+    }
+  ]
+}

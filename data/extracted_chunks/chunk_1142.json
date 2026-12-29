@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Volunteer manager of the South End/Lower Roxbury's second largest community garden on Worcester Street",
+      "name": "CAROL BONNAR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1142"
+    },
+    {
+      "description": "The second largest community garden on Worcester Street in South End/Lower Roxbury",
+      "name": "WORCESTER STREET GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1142"
+    },
+    {
+      "description": "Land trust managing community gardens in South End/Lower Roxbury",
+      "name": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1142"
+    },
+    {
+      "description": "Plants brought by Haitian gardeners from their homeland to the community garden",
+      "name": "SEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_1142"
+    },
+    {
+      "description": "Cultivation methods mandated by community gardens requiring no synthetic chemicals",
+      "name": "ORGANIC METHODS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1142"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Carol Bonnar acts as the volunteer manager for the Worcester Street garden",
+      "source": "CAROL BONNAR",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1142"
+    },
+    {
+      "description": "Haitian gardeners bring seeds from their homeland to cultivate in the Worcester Street garden",
+      "source": "SEEDS",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1142"
+    },
+    {
+      "description": "South End/Lower Roxbury land trust oversees 16 gardens including those with multiple plot issues",
+      "source": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1142"
+    }
+  ]
+}

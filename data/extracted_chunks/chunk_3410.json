@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "Wild plants considered a nuisance in beds and crops",
+      "name": "WEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Decomposed organic matter used to fertilize gardens and fields",
+      "name": "COMPOST",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Country where roadside growth and organic waste management is discussed",
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Local governing bodies responsible for road clearance and waste management",
+      "name": "LOCAL AUTHORITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Cultivated areas benefiting from compost application",
+      "name": "GARDENS AND FIELDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Abundant autumn fall of leaves in towns used as organic matter",
+      "name": "FALLEN LEAVES",
+      "type": "ORGANIC WASTE",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Soil that is depleted of nutrients and requires high amounts of compost",
+      "name": "RUN-DOWN LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Sustainable gardening method relying on natural organic materials",
+      "name": "ORGANIC GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Area where seedlings are grown and fertility must be built up",
+      "name": "NURSERY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3410"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Roadside grass and weeds are processed into compost to enrich gardens and fields",
+      "source": "COMPOST",
+      "target": "GARDENS AND FIELDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Fallen leaves in towns should be returned to gardens bordering roads as organic matter",
+      "source": "FALLEN LEAVES",
+      "target": "GARDENS AND FIELDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Run-down land rapidly consumes and requires high amounts of compost",
+      "source": "COMPOST",
+      "target": "RUN-DOWN LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3410"
+    },
+    {
+      "description": "Practitioners of organic gardening utilize compost to improve crop vigour and soil fertility",
+      "source": "ORGANIC GARDENING",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3410"
+    }
+  ]
+}

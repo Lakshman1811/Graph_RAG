@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "description": "An individual working with farmers and emphasizing the importance of marketing and relationship-building.",
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4195"
+    },
+    {
+      "description": "An organization that produced the local food guide and assists with developing and expanding local farmers markets.",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4195"
+    },
+    {
+      "description": "A demonstration market managed by ASAP in downtown Asheville.",
+      "name": "ASHEVILLE CITY MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4195"
+    },
+    {
+      "description": "ASAP program director with experience in small business development helping new and existing farmers.",
+      "name": "PETER MARKS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4195"
+    },
+    {
+      "description": "System used for federal and state food assistance programs enabling users to access cash benefits through debit cards.",
+      "name": "ELECTRONIC BENEFIT TRANSFER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4195"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ASAP began to help develop and expand local farmers markets after producing the local food guide.",
+      "source": "ASAP",
+      "target": "ASHEVILLE CITY MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4195"
+    },
+    {
+      "description": "Peter Marks heads up the initiative at ASAP helping new and existing farmers build their capacity.",
+      "source": "PETER MARKS",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4195"
+    }
+  ]
+}

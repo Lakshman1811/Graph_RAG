@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "name": "LIVESTOCK FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "name": "ANIMAL RIGHTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "name": "HUMAN WELL-BEING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1743"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUSTAINABILITY",
+      "target": "FUNCTIONAL INTEGRITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "source": "ANIMAL WELFARE",
+      "target": "FUNCTIONAL INTEGRITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "source": "LIVESTOCK FARMING",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1743"
+    },
+    {
+      "source": "ANIMAL RIGHTS",
+      "target": "ANIMAL WELFARE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1743"
+    }
+  ]
+}

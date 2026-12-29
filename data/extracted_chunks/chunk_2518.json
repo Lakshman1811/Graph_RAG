@@ -1,0 +1,79 @@
+{
+  "entities": [
+    {
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "BUFFALO",
+      "type": "CROP",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "ELEPHANT",
+      "type": "CROP",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "GRASSLANDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "GRASS PRODUCTIVITY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "NORMANDY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2518"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VOISIN",
+      "target": "GRASS PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "source": "COWS",
+      "target": "GRASSLANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2518"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASSLANDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2518"
+    }
+  ]
+}

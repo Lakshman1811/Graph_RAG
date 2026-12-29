@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "System of managing pastures by dividing them into paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Fences areas of land used for grazing livestock",
+      "name": "PADDOCKS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Nutrient used to accelerate the initial growth of grass in paddocks",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "A type of nitrogenous fertilizer used for grassland application",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "A nitrogenous fertilizer that also destroys certain weeds and is alkaline",
+      "name": "CYANAMIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Unwanted plants in pastures, such as buttercup",
+      "name": "WEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "A specific genus of weeds commonly known as buttercup",
+      "name": "RANUNCULUS",
+      "type": "CROP",
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Fertilizers containing nitrogen used to promote plant growth",
+      "name": "NITROGENOUS FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_930"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen is used to accelerate the initial growth of the paddocks",
+      "source": "NITROGEN",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Nitrate of lime is applied to specific paddocks to accelerate grass growth",
+      "source": "NITRATE OF LIME",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Cyanamide is a nitrogenous fertiliser that has the advantage of destroying certain weeds",
+      "source": "CYANAMIDE",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Ranunculus represents a type of weed destroyed by cyanamide",
+      "source": "CYANAMIDE",
+      "target": "RANUNCULUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_930"
+    },
+    {
+      "description": "Ranunculus is classified as a weed found in pastures",
+      "source": "RANUNCULUS",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_930"
+    }
+  ]
+}

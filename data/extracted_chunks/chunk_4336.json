@@ -1,0 +1,119 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPING/PLANTANTION",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "HAY",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "CROP ROTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "LEGUME",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "SOD CROP",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "NITROGEN FIXING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "GRAIN",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "DIVERSIFIED FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "HOG",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROPING",
+      "source_chunk": "chunk_4336"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CROP ROTATIONS",
+      "target": "LEGUME",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "source": "CROP ROTATIONS",
+      "target": "SOD CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "source": "LEGUME",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "source": "LEGUME",
+      "target": "NITROGEN FIXING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "source": "SOD CROP",
+      "target": "NITROGEN FIXING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "source": "CROP ROTATIONS",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "source": "DIVERSIFIED FARM",
+      "target": "HOG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    },
+    {
+      "source": "DIVERSIFIED FARM",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4336"
+    }
+  ]
+}

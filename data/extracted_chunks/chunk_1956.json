@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Human resource required for farm operations and management",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1956"
+    },
+    {
+      "description": "Products derived from raising crops such as vegetables",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1956"
+    },
+    {
+      "description": "Farm animals raised for various purposes including income and chores",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1956"
+    },
+    {
+      "description": "Poultry raised for egg collection on the farm",
+      "name": "CHICKEN",
+      "type": "CROP",
+      "source_chunk": "chunk_1956"
+    },
+    {
+      "description": "Farm equipment used in agricultural operations",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1956"
+    },
+    {
+      "description": "Cultural group known for specific lifestyle and traditional farming practices",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1956"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Raising vegetables often requires peak harvest labor and sometimes hired help to ensure product quality",
+      "source": "VEGETABLES",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1956"
+    },
+    {
+      "description": "Children can perform simple farm tasks like collecting chicken eggs",
+      "source": "CHICKEN",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1956"
+    },
+    {
+      "description": "Managing livestock and machinery safely requires proper instruction and supervision for children",
+      "source": "LIVESTOCK",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1956"
+    }
+  ]
+}

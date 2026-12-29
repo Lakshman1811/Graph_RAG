@@ -1,0 +1,128 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances and nutrients applied annually to the experimental areas",
+      "name": "COMPLETE FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Agricultural method involving the turning under of herbage",
+      "name": "METHOD 4",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Agricultural method involving the application of fertiliser to the surface without touching the herbage",
+      "name": "METHOD 1",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Agricultural method where the turf layer was lifted",
+      "name": "METHOD 2",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Agricultural method where the turf layer was lifted, similar to Method 2",
+      "name": "METHOD 3",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Researcher who emphasises the benefits of surface application of fertiliser",
+      "name": "SCHULZE",
+      "type": "PERSON",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Small animals inhabiting the soil that transport surface fertiliser downwards",
+      "name": "MICRO-FAUNA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "The underground plant organs of pasture grasses concentrated in the upper soil layer",
+      "name": "GRASS ROOTS",
+      "type": "CROP",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Author of the concept that the brain of a grass must be found in its roots",
+      "name": "DARWIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Book or work in preparation concerning soil structure and root development",
+      "name": "DYNAMIC ECOLOGY OF PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "name": "OLD PERMANENT PASTURE",
+      "type": "CROP_LANDSCAPE",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "name": "FORAGE PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_809"
+    },
+    {
+      "name": "MINERAL ELEMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_809"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Schulze considers Method 1 to give the best results for pasture yield ten years later",
+      "source": "SCHULZE",
+      "target": "METHOD 1",
+      "weight": 1.0,
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Method 1 involves the surface application of fertiliser without disturbing the soil or turf",
+      "source": "METHOD 1",
+      "target": "COMPLETE FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Micro-fauna are responsible for transporting surface-applied fertiliser downwards into the soil",
+      "source": "MICRO-FAUNA",
+      "target": "COMPLETE FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Schulze concludes that deep applications of fertiliser are unnecessary for improving pasture yield",
+      "source": "SCHULZE",
+      "target": "COMPLETE FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_809"
+    },
+    {
+      "description": "Darwin compared the brain of a tree and grass to its root system",
+      "source": "DARWIN",
+      "target": "GRASS ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_809"
+    },
+    {
+      "source": "GRASS ROOTS",
+      "target": "OLD PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_809"
+    },
+    {
+      "source": "METHOD 1",
+      "target": "OLD PERMANENT PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_809"
+    }
+  ]
+}

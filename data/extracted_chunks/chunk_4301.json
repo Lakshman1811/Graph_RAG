@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "description": "Author of the book 'Making Your Small Farm Profitable'",
+      "name": "RON MACHER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Wife of Ron Macher mentioned in the dedication",
+      "name": "JOANNE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Children of Ron Macher mentioned in the dedication",
+      "name": "JEAN AND JEFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Publisher of the book",
+      "name": "VERSA PRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Concept covering agricultural business and entrepreneurship",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Agricultural practices focusing on soil health, crop rotation, and cover crops",
+      "name": "GOOD FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Essential element for plants provided by legumes",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Crops like beans and peas that fix nitrogen in the soil",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Marketing strategy focusing on specialized markets",
+      "name": "NICHE MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Historical crops grown by natives of the Western Hemisphere",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Historical crops grown by natives of the Western Hemisphere",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4301"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ron Macher authored the book 'Making Your Small Farm Profitable'",
+      "source": "RON MACHER",
+      "target": "AGRIPRENEURSHIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4301"
+    },
+    {
+      "description": "Legumes are associated with nitrogen fixation in soil management",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4301"
+    }
+  ]
+}

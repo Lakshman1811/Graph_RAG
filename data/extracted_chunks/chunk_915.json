@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "name": "LEGUMES",
+      "type": "CROPTINGUISHABLE_CROP_OR_PLANT_FAMILY_OR_CONCEPT_DEPENDING_ON_SCHEMA_BUT_WILL_USE_CROP_OR_CONCEPT_HERE_LET_S_USE_CROP_OR_CONCEPT_WAIT_SCHEMA_ SAYS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_WILL_USE_CROP_FOR_LEGUMES_OR_CONCEPT_LET_S_USE_CONCEPT_TO_BE_SAFE_OR_CROP_WHICH_IS_IN_SCHEMA_I_WILL_USE_CROP",
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Legumes used for temporary swards in a rational rotation to provide winter feed.",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Chemical fertilizers containing nitrogen, called upon to aid in equalizing production in certain continental regions.",
+      "name": "NITROGENOUS FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Geographical region corresponding approximately to Hypothesis A rest periods.",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Geographical region corresponding approximately to Hypothesis B rest periods.",
+      "name": "CONTINENTAL REGIONS IN EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Geographical region corresponding approximately to Hypothesis C rest periods.",
+      "name": "SOUTHERN EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "A farm setting associated with specific equipment like single unit racks and heavy racks.",
+      "name": "VOISIN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Quadripod equipment used on Voisin Farm for holding mown herbage.",
+      "name": "VOISIN'S QUADRIPOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_915"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hypothesis A corresponds more or less to the average rest period employed in North-West Europe.",
+      "source": "NORTH-WEST EUROPE",
+      "target": "CONTINENTAL REGIONS IN EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Case B seems to require the aid of nitrogenous fertilisers to equalise production.",
+      "source": "NITROGENOUS FERTILIZERS",
+      "target": "CONTINENTAL REGIONS IN EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_915"
+    },
+    {
+      "description": "Voisin's quadripod is associated with Voisin Farm as shown in the sketches and photos.",
+      "source": "VOISIN FARM",
+      "target": "VOISIN'S QUADRIPOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_915"
+    }
+  ]
+}

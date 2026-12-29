@@ -1,0 +1,100 @@
+{
+  "entities": [
+    {
+      "description": "State extension services providing information on commercial vegetable production.",
+      "name": "STATE EXTENSION SERVICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Vegetables grown for commercial purposes.",
+      "name": "COMMERCIAL VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Company offering seeds and fact sheets on micromix and microgreens production.",
+      "name": "JOHNNY'S SELECTED SEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Young crops harvested for their tender greens.",
+      "name": "MICROGREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Regulatory body providing guides on microbial food safety for fresh produce.",
+      "name": "FDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "University producing food safety guides for growers.",
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Online community of farmers sharing information about scale-appropriate tools.",
+      "name": "FARM HACK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Organization hosting Farm Hack and supporting farmers in their early careers.",
+      "name": "NATIONAL YOUNG FARMERS COALITION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Popular brand of walk-behind tractors used on market farms.",
+      "name": "BCS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Supplier offering BCS tractors and compatible implements.",
+      "name": "EARTH TOOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Company specializing in scale-appropriate equipment from around the world.",
+      "name": "FERRARI TRACTOR",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3163"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Johnny's Selected Seeds provides a fact sheet on micromix production and seeds suitable for microgreens.",
+      "source": "JOHNNY'S SELECTED SEEDS",
+      "target": "MICROGREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "National Young Farmers Coalition hosts the Farm Hack online community.",
+      "source": "NATIONAL YOUNG FARMERS COALITION",
+      "target": "FARM HACK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "Earth Tools provides a range of implements and possibilities for BCS tractors.",
+      "source": "EARTH TOOLS",
+      "target": "BCS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3163"
+    },
+    {
+      "description": "State extension services are the best place to find information about commercial vegetable production.",
+      "source": "STATE EXTENSION SERVICES",
+      "target": "COMMERCIAL VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3163"
+    }
+  ]
+}

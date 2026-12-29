@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A farmer seeking to retire and sell his business",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "Miller's trusted manager who runs day-to-day operations and loves bees",
+      "name": "RYAN ELISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "Location in the United States where Ryan Elison came to work for Miller",
+      "name": "IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "A rural community experiencing loss of its youth and future",
+      "name": "GACKLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "State where Wessel would soon be heading",
+      "name": "IOWA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "State mentioned in relation to the colony collapsing",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "Insects kept and managed in the context of farming operations",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2479"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ryan Elison works as Miller's trusted manager and runs much of the day-to-day operations.",
+      "source": "RYAN ELISON",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "Ryan Elison came to work in Idaho ten years ago.",
+      "source": "RYAN ELISON",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "Ryan Elison fell in love with bees while working for Miller.",
+      "source": "RYAN ELISON",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2479"
+    },
+    {
+      "description": "John Miller is characterized as a romantic who keeps bees in Gackle.",
+      "source": "MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2479"
+    }
+  ]
+}

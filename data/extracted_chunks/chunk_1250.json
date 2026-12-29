@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT-ORGANIZATION-INITIATIVE-PROGRAMMING-OR-FOOD-SYSTEMS-APPROACH-CONNECTING-LOCAL-FARMS-WITH-SCHOOLS-TO-PROVIDE-FRESH-FOODS-AND-EDUCATIONAL-INITIATIVES-WHILE-SUPPORTING-FARMERS-INCOMES",
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "name": "CHILDHOOD OBESITY EPIDEMIC",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "name": "NATIONAL FARM TO SCHOOL NETWORK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "name": "SCHOOLCHILDREN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1250"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM TO SCHOOL",
+      "target": "SCHOOLCHILDREN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "source": "FARM TO SCHOOL",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "source": "NATIONAL FARM TO SCHOOL NETWORK",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1250"
+    },
+    {
+      "source": "CHILDHOOD OBESITY EPIDEMIC",
+      "target": "SCHOOLCHILDREN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1250"
+    }
+  ]
+}

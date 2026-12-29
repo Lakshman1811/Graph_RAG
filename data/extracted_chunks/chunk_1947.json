@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Machinery used for agricultural operations such as pulling implements and carrying out field work",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "Agricultural equipment attached to or pulled by a tractor",
+      "name": "IMPLEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "General tools, machinery, and apparatus used in farming operations",
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "The overarching practice and decision-making process required to run a successful agricultural operation",
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "The capacity of soil to sustain agricultural plant growth and maintain productivity",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "Agricultural operations focused on milk production, noted as being labor intensive",
+      "name": "DAIRY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "Livestock raised in a small lot on the property, suitable for small-scale production",
+      "name": "HOG",
+      "type": "CROP",
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "A garden area located on a south slope, benefiting from early seasonal conditions",
+      "name": "GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1947"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farm management provides the necessary oversight and decision-making to maintain soil fertility and overall farm sustainability",
+      "source": "FARM MANAGEMENT",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "Tractors are a specific type of equipment that require careful inspection of tires, engines, and parts",
+      "source": "TRACTOR",
+      "target": "EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1947"
+    },
+    {
+      "description": "Implements are tested and used alongside tractors and other equipment during agricultural operations",
+      "source": "IMPLEMENT",
+      "target": "EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1947"
+    }
+  ]
+}

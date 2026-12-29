@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "DIG",
+      "type": "ORGANIZATIONINIZATON",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "RAMSIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "YEAR-ROUND CREW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "LUCY HARRIS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "SEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "SUMMER CREWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "COLLARD PLANT",
+      "type": "CROP",
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1240"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RAMSIER",
+      "target": "DIG",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "source": "DIG",
+      "target": "FOOD PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "source": "DIG",
+      "target": "YEAR-ROUND CREW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "source": "LUCY HARRIS",
+      "target": "SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "source": "SEEDS",
+      "target": "YEAR-ROUND CREW",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "source": "YEAR-ROUND CREW",
+      "target": "SUMMER CREWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "source": "RAMSIER",
+      "target": "COLLARD PLANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    },
+    {
+      "source": "DIG",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1240"
+    }
+  ]
+}

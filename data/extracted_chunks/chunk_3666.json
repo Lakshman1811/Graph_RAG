@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Honeybee colonies managed by beekeepers, susceptible to mite infestations and colony collapse.",
+      "name": "HONEYBEE COLONIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Parasitic pests that affect honeybee colonies, causing severe damage and disease.",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Specific parasitic mites affecting honeybees, which are the main target of treatments and monitoring.",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Traditional or harsh chemical treatments used by a minority of beekeepers to control mites.",
+      "name": "HARD CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Mild or organic treatments used to manage mite levels without harsh side effects or quick resistance development.",
+      "name": "SOFT CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Organic treatments used to control varroa mites that typically do not lead to quick genetic resistance.",
+      "name": "ORGANIC MITE TREATMENTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Low-impact passive controls constantly kept in place to help maintain a healthy hive.",
+      "name": "LOW-IMPACT PASSIVE CONTROLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Emergency high-impact controls called for when mite levels become dangerously high to avoid hive collapse.",
+      "name": "HIGH-IMPACT CONTROLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Equipment used for sampling and counting mite levels in hives.",
+      "name": "MITE-MONITORING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3666"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Hard chemicals are used by some beekeepers specifically to control mites in honeybee colonies.",
+      "source": "HARD CHEMICALS",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Soft chemicals are used as treatments against mites in bee hives.",
+      "source": "SOFT CHEMICALS",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Varroa mites infest honeybee colonies and require management or treatment.",
+      "source": "VARROA",
+      "target": "HONEYBEE COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Organic mite treatments are applied to control varroa mite populations.",
+      "source": "ORGANIC MITE TREATMENTS",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3666"
+    },
+    {
+      "description": "Low-impact passive controls are utilized to help maintain healthy honeybee hives.",
+      "source": "LOW-IMPACT PASSIVE CONTROLS",
+      "target": "HONEYBEE COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3666"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure known for agrarian ideals and functional integrity in society",
+      "name": "JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "Historical period marked by political tensions and the Reign of Terror in France",
+      "name": "FRANCE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "Contemporary historian who quotes Jefferson's letters",
+      "name": "GARRY WILLS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "Jefferson's ward to whom he wrote a letter in 1787",
+      "name": "PETER CARR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "Political philosophy articulated through agrarian ideals by Jefferson",
+      "name": "JEFFERSONIAN DEMOCRACY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "An approach focused on resource sufficiency and straight-line rationality",
+      "name": "INDUSTRIAL PHILOSOPHY OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1751"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jefferson served as an ambassador to France prior to the Reign of Terror",
+      "source": "JEFFERSON",
+      "target": "FRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "Garry Wills quotes a passage from a letter written by Jefferson to Peter Carr",
+      "source": "GARRY WILLS",
+      "target": "JEFFERSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "Jefferson wrote a letter to his ward Peter Carr discussing moral cases",
+      "source": "JEFFERSON",
+      "target": "PETER CARR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1751"
+    },
+    {
+      "description": "Jefferson articulated Jeffersonian democracy through an appeal to agrarian ideals",
+      "source": "JEFFERSON",
+      "target": "JEFFERSONIAN DEMOCRACY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1751"
+    }
+  ]
+}

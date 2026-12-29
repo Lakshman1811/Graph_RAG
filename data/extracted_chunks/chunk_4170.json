@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "A farm known for its sustainable and local food production practices, led by Joel Salatin",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "A person, visionary farmer, and leader of Polyface Farm",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Fossil fuel that drives transportation and food trucking costs",
+      "name": "OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Food produced and consumed within a local region, promoted as sustainable",
+      "name": "LOCAL FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "A book that became a surprise best seller and brought attention to sustainable agriculture and Polyface",
+      "name": "THE OMNIVORE'S DILEMMA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "A major restaurant chain mentioned as a potential customer for Polyface",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Financial district symbol representing conventional, industrialized, and aggregated business models",
+      "name": "WALL STREET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Visionary concept by Joel Salatin for localized food systems and economies",
+      "name": "BIOREGIONAL FOOD CLUSTERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4170"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin leads and develops business practices for Polyface Farm",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Rising oil prices increase the relative cost and competitiveness of local food compared to long-distance trucked-in food",
+      "source": "OIL",
+      "target": "LOCAL FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "The success of The Omnivore's Dilemma prompted Joel Salatin and his family at Polyface to answer questions and develop specific business practices",
+      "source": "THE OMNIVORE'S DILEMMA",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Polyface developed business practices to prevent going the way of Wall Street's conventional business model",
+      "source": "POLYFACE",
+      "target": "WALL STREET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Joel Salatin envisions bioregional food clusters as localized engines supporting economies and communities",
+      "source": "JOEL SALATIN",
+      "target": "BIOREGIONAL FOOD CLUSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4170"
+    },
+    {
+      "description": "Chipotle is mentioned as a potential restaurant customer that Polyface might supply if approached organically without aggressive sales targets",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4170"
+    }
+  ]
+}

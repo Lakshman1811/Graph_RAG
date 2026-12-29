@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination in urban settings",
+      "name": "BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "Individuals who raise and maintain bee colonies, especially in urban environments",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "A setup or location where beehives are kept, specifically within an urban area",
+      "name": "URBAN APIARY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "A specific honey bee subspecies known to be gentle and act as key pollinators",
+      "name": "EUROPEAN HONEY BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "A natural behavior of bees leaving a colony to start a new one, which needs to be controlled in urban settings",
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "A management technique used to calm bees and prevent them from becoming defensive",
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "A spray used alongside smoke to prevent bees from becoming defensive",
+      "name": "SUGAR SYRUP SPRAY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3623"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers manage and maintain urban apiaries to keep beekeeping discreet and successful",
+      "source": "BEEKEEPER",
+      "target": "URBAN APIARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "Beekeepers utilize techniques such as smoke and sugar syrup spray to manage bee behavior",
+      "source": "BEEKEEPER",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "Beekeepers use sugar syrup spray as part of hive management",
+      "source": "BEEKEEPER",
+      "target": "SUGAR SYRUP SPRAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "Urban apiaries house bees and honey bee colonies in city environments",
+      "source": "URBAN APIARY",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "European honey bees play a vital role as pollinators",
+      "source": "EUROPEAN HONEY BEE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3623"
+    },
+    {
+      "description": "Bee colonies exhibit swarming behavior, which urban beekeepers must control",
+      "source": "BEE",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3623"
+    }
+  ]
+}

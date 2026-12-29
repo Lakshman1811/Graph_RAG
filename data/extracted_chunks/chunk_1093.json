@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Founder of Seattle Urban Farm Company, experienced in garden installation and farm management.",
+      "name": "COLIN MCCRATE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1093"
+    },
+    {
+      "description": "An agricultural business specializing in garden installations and urban farming.",
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1093"
+    },
+    {
+      "description": "A business partner or contributor sharing insights on farm and business management systems.",
+      "name": "HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_1093"
+    },
+    {
+      "description": "Urban agricultural spaces installed on the roofs of buildings, particularly popular among restaurants.",
+      "name": "ROOFTOP GARDENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1093"
+    },
+    {
+      "description": "Commercial entities such as restaurants and developments that partner for longer-term garden projects.",
+      "name": "COMMERCIAL BUSINESSES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1093"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colin McCrate is associated with Seattle Urban Farm Company as a key founder and speaker providing industry lessons.",
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1093"
+    },
+    {
+      "description": "Seattle Urban Farm Company expanded its service offerings to include commercial businesses to diversify its customer base.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "COMMERCIAL BUSINESSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1093"
+    },
+    {
+      "description": "Commercial businesses such as restaurants show particular interest in rooftop gardens as a selling point.",
+      "source": "COMMERCIAL BUSINESSES",
+      "target": "ROOFTOP GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1093"
+    },
+    {
+      "description": "Halm collaborates on lessons learned regarding record-keeping and systematizing operations for agricultural and garden businesses.",
+      "source": "HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1093"
+    }
+  ]
+}

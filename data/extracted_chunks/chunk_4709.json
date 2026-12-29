@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”,       ",
+      "source_chunk": "chunk_4709"
+    },
+    {
+      "description": "A region mentioned for its prevailing climatic conditions affecting grass growth rates",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4709"
+    },
+    {
+      "description": "Author cited regarding rational grazing and grass rest periods",
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4709"
+    },
+    {
+      "description": "A grazing management method requiring specific rest periods for grass between rotations",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4709"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "North-West Europe is a region where the average relationship of grass growth being twice as slow in August compared to May is observed",
+      "source": "NORTH-WEST EUROPE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4709"
+    },
+    {
+      "description": "Rational grazing requires the rest period for grass between successive rotations to be adjusted based on seasonal growth rates",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4709"
+    },
+    {
+      "description": "Voisin is cited regarding the proper rest periods for grass management in May and August",
+      "source": "VOISIN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4709"
+    }
+  ]
+}

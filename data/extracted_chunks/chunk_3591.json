@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Insects that consume tea and honey, requiring proper feeding and environmental conditions",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "A disease affecting bees that can cause them to stop eating",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Essential oil mix used as a feeding stimulant, immune booster, and to prevent fermentation",
+      "name": "PRO HEALTH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Manufacturer of the Pro Health essential oil mix",
+      "name": "MANN LAKE LTD.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Essential oil available through independent distributors used to prevent fermentation and mold growth",
+      "name": "HONEY-B-HEALTHY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Disease that honey sources must be free from to prevent infection in bees",
+      "name": "AMERICAN FOULBROOD DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Feeder that replaces a frame in or next to the brood nest to provide feed close to the bees",
+      "name": "DIVISION BOARD FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Chemical compound previously found in formulas, now often excluded",
+      "name": "SODIUM LAURYL SULFATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3591"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mann Lake Ltd. manufactures the Pro Health essential oil mix used for bees",
+      "source": "MANN LAKE LTD.",
+      "target": "PRO HEALTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Nosema is a disease that can prevent bees from eating",
+      "source": "NOSEMA",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Pro Health is used as a feeding stimulant and to prevent fermentation in bee tea",
+      "source": "PRO HEALTH",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Honey-B-Healthy is used to prevent fermentation and mold growth in bee tea",
+      "source": "HONEY-B-HEALTHY",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Division board feeders are placed in hives to provide feed near the bees",
+      "source": "DIVISION BOARD FEEDER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3591"
+    },
+    {
+      "description": "Honey sources must be checked to ensure they are free from American foulbrood disease before feeding bees",
+      "source": "AMERICAN FOULBROOD DISEASE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3591"
+    }
+  ]
+}

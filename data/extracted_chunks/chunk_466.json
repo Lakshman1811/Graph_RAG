@@ -1,0 +1,141 @@
+{
+  "entities": [
+    {
+      "description": "Co-founder of Greensgrow, leading the urban farm through challenging beginnings and expansion efforts.",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Co-founder of Greensgrow who left after three years of intense stress.",
+      "name": "SEREDUK",
+      "type": "PERSON",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "An urban farm located in a neighborhood in Kensington, Philadelphia, providing local food and operating nurseries and markets.",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "A method of growing plants using mineral nutrient solutions in water, without soil, initially attempted by Corboy and Sereduk.",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "A government agency that awarded Greensgrow a $50,000 Sustainable Development Challenge Grant.",
+      "name": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Grant awarded to Greensgrow to assist in developing a replicable model.",
+      "name": "SUSTAINABLE DEVELOPMENT CHALLENGE GRANT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Fuel produced by Greensgrow for its farm vehicles.",
+      "name": "BIODIESEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Managed by Greensgrow to produce honey.",
+      "name": "BEEHIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Neighborhood in Philadelphia serving as the home base for Greensgrow.",
+      "name": "KENSINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Crops grown easily from June through October, prompting the need for season extension strategies.",
+      "name": "GREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Business venture started by Corboy to extend the income season and contribute significantly to early-year revenue.",
+      "name": "NURSERY BUSINESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Community Supported Agriculture program operated by Greensgrow.",
+      "name": "CSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_466"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy and Sereduk co-founded Greensgrow and started growing hydroponic lettuce together.",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Sereduk was a co-founder with Corboy before leaving the operation after three years.",
+      "source": "SEREDUK",
+      "target": "CORBOY",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "The U.S. Environmental Protection Agency awarded the Sustainable Development Challenge Grant to Greensgrow.",
+      "source": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Greensgrow manages beehives to produce honey.",
+      "source": "GREENSGROW",
+      "target": "BEEHIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Greensgrow produces biodiesel for use in its own farm vehicles.",
+      "source": "GREENSGROW",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Greensgrow is located and has its home base in the Kensington city block.",
+      "source": "GREENSGROW",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Greensgrow grows greens as part of its urban farming operations.",
+      "source": "GREENSGROW",
+      "target": "GREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "Corboy started a nursery business as a diversification strategy to generate income outside of the standard growing season.",
+      "source": "CORBOY",
+      "target": "NURSERY BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    },
+    {
+      "description": "The nursery business provides a significant percentage of Greensgrow's income early in the year.",
+      "source": "NURSERY BUSINESS",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_466"
+    }
+  ]
+}

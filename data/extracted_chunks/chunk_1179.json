@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Farming equipment shared by farmers to reduce startup costs",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Facilities shared among farmers participating in the incubator program",
+      "name": "GREENHOUSE SPACE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Former executive director of the Intervale Center who highlights the social benefits and mentoring aspects of the incubator program",
+      "name": "GLENN MCRAE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "An organization providing land, equipment, and a community model for incubator farmers",
+      "name": "INTERVALE CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "A berry farm operating as one of the farms within the Intervale",
+      "name": "ADAM'S BERRY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Farmer who runs Adam's Berry Farm and discusses land costs and shared equipment benefits",
+      "name": "ADAM HAUSMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Perennial crops cultivated at Adam's Berry Farm",
+      "name": "BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Shared equipment used by perennial fruit farmers to reduce costs",
+      "name": "WALK-IN FREEZERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1179"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Glenn McRae served as the executive director of the Intervale Center",
+      "source": "GLENN MCRAE",
+      "target": "INTERVALE CENTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Adam Hausman runs Adam's Berry Farm, which is one of the farms located at the Intervale",
+      "source": "ADAM HAUSMAN",
+      "target": "ADAM'S BERRY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Adam's Berry Farm is located and operates within the Intervale Center model",
+      "source": "ADAM'S BERRY FARM",
+      "target": "INTERVALE CENTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Adam Hausman cultivates berries at his farm located in the Intervale",
+      "source": "ADAM HAUSMAN",
+      "target": "BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1179"
+    },
+    {
+      "description": "Adam Hausman utilizes shared walk-in freezers to help manage equipment costs",
+      "source": "ADAM HAUSMAN",
+      "target": "WALK-IN FREEZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1179"
+    }
+  ]
+}

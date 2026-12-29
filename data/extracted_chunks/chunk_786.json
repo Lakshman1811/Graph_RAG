@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "The biological pattern of growth characterized by an S-shaped curve representing slow initial growth, rapid intermediate growth, and a final slowing phase.",
+      "name": "SIGMOID GROWTH CURVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "The period encompassing early slow growth, central rapid growth, and final slow growth in organisms.",
+      "name": "GRAND PERIOD OF GROWTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "Plant life that undergoes re-growth following defoliation or grazing.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "Cellular structures containing chlorophyll responsible for photosynthesis in plants.",
+      "name": "GREEN CELLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "The biological process by which green cells furnish building material for plant growth.",
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "The removal of grass foliage by animal grazing.",
+      "name": "DEFOLIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_786"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The re-growth of grass follows a sigmoid shape, which is a specific instance of the universal sigmoid growth curve.",
+      "source": "GRASS",
+      "target": "SIGMOID GROWTH CURVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "Grass utilizes photosynthesis within green cells to furnish building material during its rapid growth phase.",
+      "source": "GREEN CELLS",
+      "target": "PHOTOSYNTHESIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "Defoliation triggers the subsequent curve of re-growth in grass.",
+      "source": "DEFOLIATION",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_786"
+    },
+    {
+      "description": "The grand period of growth is made up of three distinct stages that define the sigmoid growth curve.",
+      "source": "GRAND PERIOD OF GROWTH",
+      "target": "SIGMOID GROWTH CURVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_786"
+    }
+  ]
+}

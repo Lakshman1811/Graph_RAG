@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK insect managed for honey production and pollination purposes in agriculture",
+      "source_chunk": "chunk_3668"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE/PARASITE external parasitic mite that attacks and weakens honey bee colonies",
+      "source_chunk": "chunk_3668"
+    },
+    {
+      "name": "GOLDENROD",
+      "type": "CROP plant species that provides late-season nectar for honey production",
+      "source_chunk": "chunk_3668"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION geographic region where specific honey harvest practices take place",
+      "source_chunk": "chunk_3668"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT agricultural product harvested from beehives",
+      "source_chunk": "chunk_3668"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3668"
+    },
+    {
+      "source": "GOLDENROD",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3668"
+    },
+    {
+      "source": "VERMONT",
+      "target": "GOLDENROD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3668"
+    }
+  ]
+}

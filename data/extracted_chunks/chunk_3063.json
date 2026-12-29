@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "An inner tunnel structure built inside an unheated hoophouse to extend the growing season.",
+      "name": "INNER TUNNEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "An unheated protective structure used for growing crops in warmer simulated climate zones.",
+      "name": "HOOPHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Crops that are grown using trellises inside a hoophouse, representing internal weight on the structure.",
+      "name": "TRELISSED TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Structural components that make up the roof of a high tunnel.",
+      "name": "BOWS OR ARCHES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Pipes that run the length of the roof to provide stability to the greenhouse structure.",
+      "name": "PURLINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "A specific brand or type of tunnel known for offering good value in cost per square foot.",
+      "name": "HAYGROVE TUNNELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "A geographic region in the United States noted for specific greenhouse anchoring practices.",
+      "name": "NORTHEAST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "A geographic region in the United States where high winds and drought can affect greenhouse post stability.",
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3063"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An inner tunnel is built inside a hoophouse to further extend the growing climate.",
+      "source": "INNER TUNNEL",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Trellised tomatoes represent weight inside the hoophouse that the structure must be strong enough to support.",
+      "source": "TRELISSED TOMATOES",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Bows or arches are one of the main components that determine the structural strength of a greenhouse.",
+      "source": "BOWS OR ARCHES",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Purlins are components used along the roof to add strength and stability to greenhouses and cold frames.",
+      "source": "PURLINS",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Haygrove tunnels are a specific type of tunnel structure designed as three-season structures.",
+      "source": "HAYGROVE TUNNELS",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Growers in the Northeast use specific post-driving depths to anchor their greenhouses.",
+      "source": "NORTHEAST",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3063"
+    },
+    {
+      "description": "Growers in the Midwest often need concrete footings to keep greenhouse posts anchored against high winds and drought.",
+      "source": "MIDWEST",
+      "target": "HOOPHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3063"
+    }
+  ]
+}

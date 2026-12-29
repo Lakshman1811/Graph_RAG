@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Beekeeper who leads a bachelor life during the summer in North Dakota and manages a large honey-producing outfit",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "State in the United States known for honey production and agricultural landscapes",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "State where Jan stays and where Miller spends part of his year",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Insects managed by beekeepers for honey production and pollination",
+      "name": "HONEY BEES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Another prominent beekeeper whose brand appears on hives in Jamestown",
+      "name": "ZAC BROWNING",
+      "type": "PERSON",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Pest that affects beehives, mentioned in relation to a local bee sharecropper",
+      "name": "HIVE BEETLE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Town in North Dakota mentioned along the highway route",
+      "name": "GACKLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Town in North Dakota where hives bear Zac Browning's brand",
+      "name": "JAMESTOWN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Town in North Dakota where Miller's local nemesis operates",
+      "name": "MEDINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "County in North Dakota where population trends were temporarily halted",
+      "name": "KIDDER COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Wife of Miller who prefers to stay in California",
+      "name": "JAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2461"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller spends his summers in North Dakota tending to his bee yards and vegetable garden",
+      "source": "MILLER",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Miller maintains honey bees in North Dakota during the summer months",
+      "source": "MILLER",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Jan stays in California while Miller operates in North Dakota",
+      "source": "JAN",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Zac Browning owns hives located in Jamestown",
+      "source": "ZAC BROWNING",
+      "target": "JAMESTOWN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "Miller commingles his hives with those of Zac Browning",
+      "source": "MILLER",
+      "target": "ZAC BROWNING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "North Dakota vies with California as the nation's top honey producer",
+      "source": "NORTH DAKOTA",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2461"
+    },
+    {
+      "description": "A local bee sharecropper in Medina lets his hives go rotten with hive beetle",
+      "source": "HIVE BEETLE",
+      "target": "MEDINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2461"
+    }
+  ]
+}

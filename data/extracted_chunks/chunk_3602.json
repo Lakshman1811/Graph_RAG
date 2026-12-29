@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Natural material used for tying down hive covers and later as smoker fuel",
+      "name": "JUTE",
+      "type": "CROP",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Natural material used for securing hive covers",
+      "name": "HEMP",
+      "type": "CROP",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Location where the bear population has doubled since the first edition of Natural Beekeeping",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Predator that visits bee yards and is discouraged by strapping hives",
+      "name": "BEAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Honey bees managed in hives for honey production and pollination",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Book mentioned regarding natural beekeeping methods",
+      "name": "NATURAL BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Material used to insulate the inner cover and prevent moisture freezing",
+      "name": "INSULATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Mesh or hardware cloth bottom used on hives instead of solid boards to allow drainage",
+      "name": "SCREENED BOTTOM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "By-product of honey bee respiration that creates moisture within the hive",
+      "name": "HONEY BEE RESPIRATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3602"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jute and hemp are natural materials used to tie down hives which can be reused as smoker fuel",
+      "source": "JUTE",
+      "target": "HEMP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "The bear population in Vermont impacts beekeeping and bee yards",
+      "source": "VERMONT",
+      "target": "BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3602"
+    },
+    {
+      "description": "Honey bee respiration produces moisture inside the hive during winter",
+      "source": "HONEY BEE",
+      "target": "HONEY BEE RESPIRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3602"
+    }
+  ]
+}

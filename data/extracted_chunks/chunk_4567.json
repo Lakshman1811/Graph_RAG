@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "description": "Person mentioned in the text giving an example of a short-term goal",
+      "name": "SHEILA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Fruit crop mentioned in the context of planting goals",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Livestock raised in a mixed farming operation",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Livestock used in diversified farming and feeding examples",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Grain crop used as feed for livestock",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Agricultural market niche focused on organic products",
+      "name": "ORGANIC MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Farming practices and management focused on ecological and economic sustainability",
+      "name": "SUSTAINABLE FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Farm equipment used in agricultural operations",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "The overall health, fertility, and quality of agricultural soil",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4567"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sheila plans to plant blueberries as an example of a short-term goal",
+      "source": "SHEILA",
+      "target": "BLUEBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Hogs eating homegrown corn is an example of utilizing diversity to reduce feed expenditures",
+      "source": "HOGS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4567"
+    },
+    {
+      "description": "Improving soil fertility is tied to reducing input costs and healthier soil requirements",
+      "source": "SOIL FERTILITY",
+      "target": "SUSTAINABLE FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4567"
+    }
+  ]
+}

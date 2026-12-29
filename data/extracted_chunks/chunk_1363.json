@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "An organization that acts as a distributor for small farmers and worked its way up from small grocery stores to larger chains.",
+      "name": "ASD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Founder of ASD, quoted regarding the learning experience of working with smaller grocery stores.",
+      "name": "ANTHONY FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "A major restaurant chain that purchases specific cuts of meat from farms like Polyface.",
+      "name": "CHIPOTLE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "A farm managed by Salatin that produces livestock and deals with whole-animal sales and distribution challenges.",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Farmer and co-manager of Polyface, who discusses the importance of a symbiotic patron chain and whole-animal sales.",
+      "name": "SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "An artisanal beef producer in Virginia that went bankrupt due to failing to sell the whole animal.",
+      "name": "BUFFALO RIDGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "A location in Virginia where Buffalo Ridge stored unsold meat.",
+      "name": "RICHMOND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "A location where Chipotle customers noticed a difference in the food and asked what was being done differently.",
+      "name": "CHARLOTTESVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "A menu item featured by Chipotle made using Polyface meat.",
+      "name": "POLYFACE CARNITAS BURRITO",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Management representative at Chipotle who explained the strategy of flying under the radar with Polyface meat.",
+      "name": "PETRILLI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1363"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anthony Flaccovento is the founder of ASD and discusses the early experiences of the distribution system.",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "ASD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Salatin discusses the business challenges and needs of Polyface regarding customer portfolios and meat cuts.",
+      "source": "SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Chipotle wanted to buy Polyface chicken, but the lack of a symbiotic system prevented the partnership.",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Chipotle successfully rounded out Polyface's portfolio for hogs by purchasing specific cuts like hams and shoulders.",
+      "source": "CHIPOTLE",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Buffalo Ridge went bankrupt because they failed to sell the whole animal and accumulated a large amount of ground beef in cold storage.",
+      "source": "BUFFALO RIDGE",
+      "target": "RICHMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Customers in Charlottesville asked questions about the new Polyface carnitas burrito at Chipotle.",
+      "source": "CHARLOTTESVILLE",
+      "target": "POLYFACE CARNITAS BURRITO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1363"
+    },
+    {
+      "description": "Petrilli explains Chipotle's strategy regarding flying under the radar with Polyface meat.",
+      "source": "PETRILLI",
+      "target": "CHIPOTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1363"
+    }
+  ]
+}

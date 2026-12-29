@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure who taught about paddock grazing intervals in 1777",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "An agricultural system focusing on stocking density and seasonal grass growth",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Chemical element often confused with protein in animal nutrition studies",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Nutritional component identified as a limiting factor in animal rations at the beginning of the twentieth century",
+      "name": "PROTEIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Disorder in livestock caused by bad grazing practices and ploughing up of pastures",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Disorder in livestock associated with unbalanced feeding and pasture management",
+      "name": "TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Scientific congress whose proceedings completely ignored grazing management",
+      "name": "INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Congress whose 1954 report had only one paper dealing with pasture management",
+      "name": "EUROPEAN GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4951"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "James Anderson taught about paddock grazing intervals in 1777",
+      "source": "JAMES ANDERSON",
+      "target": "HOHENHEIM SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Scientific studies led to the conclusion that protein was the limiting factor in animal nutrition",
+      "source": "PROTEIN",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4951"
+    },
+    {
+      "description": "Badly rationed grazing and pasture practices produce bloat and tetany",
+      "source": "BLOAT",
+      "target": "TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4951"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "name": "P2O5",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "K2O",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "CAO",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "PHOSPHORIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "SCHULZE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "FORAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "name": "PLOUGHING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2550"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "P2O5",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "source": "K2O",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "source": "CAO",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "source": "FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "source": "FERTILISER",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "source": "SCHULZE",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2550"
+    },
+    {
+      "source": "PLOUGHING",
+      "target": "FERTILISER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2550"
+    }
+  ]
+}

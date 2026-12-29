@@ -1,0 +1,154 @@
+{
+  "entities": [
+    {
+      "description": "Perennial crops such as berries and fruit trees requiring substantial up-front investments",
+      "name": "FRUIT TREES AND BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Shared agricultural equipment used by farmers",
+      "name": "WALK-IN FREEZERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "An agricultural location hosting multiple farms, a community, and events",
+      "name": "INTERVALE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Farmer who utilizes the Intervale and engages in equipment sharing and mutual aid",
+      "name": "MCRAE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Manager of the Intervale Community Farm who emphasizes the importance of a peer community",
+      "name": "ANDY JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Community farm managed by Andy Jones within the Intervale",
+      "name": "INTERVALE COMMUNITY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Nearby city providing proximity and residents who interact with the farms",
+      "name": "BURLINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Organization hosting events and activities like outdoor parties and talks",
+      "name": "INTERVALE CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Restaurant providing fresh, oven-baked pizza for Intervale events",
+      "name": "AMERICAN FLATBREAD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Association mentioned as giving talks at the Intervale Center",
+      "name": "VERMONT BEEKEEPERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Facility at the Intervale that accepts organic waste from Burlington for composting",
+      "name": "INTERVALE COMPOST PRODUCTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Organic waste processed by the composting facility",
+      "name": "ORGANIC WASTE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3993"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "McRae cultivates perennial fruit crops that represent substantial up-front investments at the Intervale",
+      "source": "MCRAE",
+      "target": "FRUIT TREES AND BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "McRae benefits from sharing equipment such as walk-in freezers",
+      "source": "MCRAE",
+      "target": "WALK-IN FREEZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Andy Jones runs the Intervale Community Farm located within the Intervale",
+      "source": "ANDY JONES",
+      "target": "INTERVALE COMMUNITY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "source": "INTERVALE COMMUNITY FARM",
+      "target": "INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "The Intervale is located in close proximity to the city of Burlington",
+      "source": "INTERVALE",
+      "target": "BURLINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "The Intervale Center hosts events and community activities",
+      "source": "INTERVALE CENTER",
+      "target": "INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "American Flatbread provides food including fresh pizza for events hosted by the Intervale Center",
+      "source": "AMERICAN FLATBREAD",
+      "target": "INTERVALE CENTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "The Vermont Beekeepers Association gives talks at events hosted by the Intervale Center",
+      "source": "VERMONT BEEKEEPERS ASSOCIATION",
+      "target": "INTERVALE CENTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Intervale Compost Products operates a composting facility at the Intervale",
+      "source": "INTERVALE COMPOST PRODUCTS",
+      "target": "INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Intervale Compost Products accepts and processes organic waste from Burlington",
+      "source": "INTERVALE COMPOST PRODUCTS",
+      "target": "ORGANIC WASTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    },
+    {
+      "description": "Organic waste originates from the city of Burlington",
+      "source": "BURLINGTON",
+      "target": "ORGANIC WASTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3993"
+    }
+  ]
+}

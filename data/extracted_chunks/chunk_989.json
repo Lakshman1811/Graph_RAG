@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Rectangular sections of land used for grazing livestock",
+      "name": "PADDOCKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Material used to enclose and divide pastures and paddocks",
+      "name": "FENCING WIRE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Systematic management of livestock grazing to improve pasture productivity",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Locations where animals can drink water within pastures",
+      "name": "WATERING POINTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Containers used to hold drinking water for livestock",
+      "name": "TROUGHS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Pastures established on cultivated or arable land for a limited time",
+      "name": "TEMPORARY PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Grazing system utilizing a single wire to control animal access",
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_989"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elongated paddocks require a greater length of fencing wire compared to square paddocks",
+      "source": "PADDOCKS",
+      "target": "FENCING WIRE",
+      "weight": 1.0,
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Rational grazing involves dividing pastures into multiple paddocks with access to water",
+      "source": "RATIONAL GRAZING",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Watering points provide drinking access for animals within paddocks during rational grazing",
+      "source": "PADDOCKS",
+      "target": "WATERING POINTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Troughs are used at watering points or moved between paddocks to hold water for livestock",
+      "source": "WATERING POINTS",
+      "target": "TROUGHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_989"
+    },
+    {
+      "description": "Temporary pastures on arable land often utilize rationed grazing systems with single wires",
+      "source": "TEMPORARY PASTURES",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_989"
+    }
+  ]
+}

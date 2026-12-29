@@ -1,0 +1,170 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE/PEST ORGANIZATION/ORGANISM (PEST PARASITE NOTED AS MITES OR VARROA MITES IN TEXT - USING PARASITE/PEST CONCEPT AS DISEASE/PEST CATEGORY CATEGORY OR RELEVANT TAXONOMY IN AGRICULTURE SCHEMA: PEST/DISEASE CATEGORY FOR VARROA MITES - NORMALIZED TO VARROA MITES CITED EXTENSIVELY AS HONEY BEE PARASITES). TEXT USES VARROA MITES, MITES. ENTITY CATEGORY: DISEASE/PEST CATEGORY OR CONCEPT OR GENERAL ORGANISM. LET'S USE DISEASE/PEST OR CONCEPT. LET'S USE CONCEPT OR PEST CATEGORY. THE SCHEMA HAS 'DISEASE'. LET'S USE 'DISEASE'. BETTER YET, 'PEST' OR 'DISEASE'. LET'S CATEGORIZE AS 'DISEASE' OR 'PEST' (MAPPED TO DISEASE AS IT IS A PARASITIC PEST CAUSING DISEASE IN HONEY BEES). LET'S USE 'PEST/DISEASE'. WAIT, THE SCHEMA EXAMPLE SAYS 'DISEASE'. LET'S USE 'DISEASE' OR 'ORGANISM'. LET'S USE 'DISEASE'. DESCRIPTION: Parasitic mites that infest honey bee colonies and are the target of various control methods like screened bottom boards and smoke treatments.",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "ORGANISM/CROP/LIVESTOCK (USING CONCEPT OR CROP/LIVESTOCK CATEGORY FOR BEES - LET'S USE 'ORGANISM' OR 'LIVESTOCK' OR 'CONCEPT'). LET'S USE 'CONCEPT' OR 'ORGANISM'. TEXT REFERS TO HONEY BEES AS HOSTS FOR MITES.",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "SCREENED BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "BLACK WALNUT",
+      "type": "CROP",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "CEDAR",
+      "type": "CROP",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "GRAPEFRUIT",
+      "type": "CROP",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "CREOSOTE BUSH",
+      "type": "CROP",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "SUMAC SEED HEADS",
+      "type": "CROP",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "AMERICAN SPIRIT TOBACCO COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "DR. FRANK A. EISCHEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "USDA-ARS HONEY BEE RESEARCH LABORATORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "DIOXIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "BENZENE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "name": "HEAVY METALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3679"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SCREENED BOTTOM BOARD",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "SMOKE",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "TOBACCO",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "BLACK WALNUT",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "CEDAR",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "GRAPEFRUIT",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "CREOSOTE BUSH",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "SUMAC SEED HEADS",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "AMERICAN SPIRIT TOBACCO COMPANY",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "DR. FRANK A. EISCHEN",
+      "target": "USDA-ARS HONEY BEE RESEARCH LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "DR. FRANK A. EISCHEN",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "DIOXIN",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "BENZENE",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    },
+    {
+      "source": "HEAVY METALS",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3679"
+    }
+  ]
+}

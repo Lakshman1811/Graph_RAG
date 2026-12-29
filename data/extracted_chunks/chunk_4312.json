@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "An individual starting an agricultural business",
+      "name": "AGRIPRENEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "Domesticated animals raised on a farm, such as cows or pigs",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "Housing structures specifically for raising pigs",
+      "name": "HOG HOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "Housing structures specifically for raising poultry",
+      "name": "POULTRY HOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "A cereal grain commonly planted in farming",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "Operating a farm as a primary and sole source of income and occupation",
+      "name": "FULL-TIME FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "Operating a farm while simultaneously maintaining an off-farm job",
+      "name": "PART-TIME FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4312"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Agriprenuers must evaluate their skills in handling livestock",
+      "source": "AGRIPRENEUR",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "Full-time farming involves managing livestock like calves and piglets",
+      "source": "FULL-TIME FARMING",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4312"
+    },
+    {
+      "description": "Part-time farming provides financial security while learning to farm",
+      "source": "PART-TIME FARMING",
+      "target": "AGRIPRENEUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4312"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE/PESTATURE BASIC CONCEPT OR PARASITE NOT YET DEFINED, LET'S USE PEST OR DISEASE AS A BROAD CATEGORY OR CONCEPT, OR AS REQUESTED: DISEASE/PEST - PEST IN GENERAL BUT THE SCHEMA ALLOWS DISEASE. LET'S USE PEST AS IT MIGHT FIT BETTER, OR DISEASE. THE PROMPT SAYS: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. LET'S USE DISEASE FOR PARASITES/PESTS IF APPROPRIATE OR CONCEPT. LET'S USE DISEASE CATEGORY FOR MITES AS THEY ARE PATHOGENS/PARASITES OF BEES OR PEST/DISEASE. LET'S USE DISEASE FOR VARROA MITE AND TRACHEAL MITE SINCE THEY CAUSE COLONY LOSSES LIKE A DISEASE SPREAD.]WAIT, LET'S FOLLOW SCHEMA: 'CROP', 'TECHNOLOGY', 'CHEMICAL', 'ORGANIZATION', 'PERSON', 'LOCATION', 'CONCEPT', 'DISEASE'. LET'S ASSIGN DISEASE TO VARROA MITE AND TRACHEAL MITE OR CONCEPT. LET'S USE DISEASE.\nWAIT, LET'S WRITE CORRECT JSON WITHOUT ANY NEWLINES OUTSIDE AND STRICTLY FORMATTED.",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "VARROA JACOBSONII",
+      "type": "DISEASE",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_124"
+    },
+    {
+      "name": "MIGRATORY BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_124"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA JACOBSONII",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    },
+    {
+      "source": "TRACHEAL MITE",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    },
+    {
+      "source": "TRACHEAL MITE",
+      "target": "ENGLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    },
+    {
+      "source": "TRACHEAL MITE",
+      "target": "MEXICO",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    },
+    {
+      "source": "TRACHEAL MITE",
+      "target": "EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    },
+    {
+      "source": "MIGRATORY BEEKEEPERS",
+      "target": "TRACHEAL MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    },
+    {
+      "source": "TRACHEAL MITE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_124"
+    }
+  ]
+}

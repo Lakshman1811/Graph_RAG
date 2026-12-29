@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A farmer who leases city land to grow organic vegetables and runs Gladheart Farms.",
+      "name": "PORTERFIELD",
+      "type": "PERSON",
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "An organization that supports local food systems and helped broker relationships for urban farming.",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "The governing body that passed a resolution allowing unused city land to be farmed.",
+      "name": "ASHEVILLE CITY COUNCIL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "Porterfield's farm located on city land producing organic vegetables.",
+      "name": "GLADHEART FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "Crops grown organically by Porterfield on city land.",
+      "name": "ORGANIC VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "A distribution model used by Porterfield to sell vegetables directly to consumers.",
+      "name": "CSA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "A farm stand set up by Gladheart Farms at a retirement or assisted living community.",
+      "name": "TAILGATE MARKETS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_452"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Porterfield was helped by the Appalachian Sustainable Agriculture Project to negotiate hurdles and build local support.",
+      "source": "PORTERFIELD",
+      "target": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "The Asheville city council unanimously passed a resolution allowing Porterfield and Gladheart Farms to farm unused city land.",
+      "source": "ASHEVILLE CITY COUNCIL",
+      "target": "GLADHEART FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "Gladheart Farms grows and sells organic vegetables.",
+      "source": "GLADHEART FARMS",
+      "target": "ORGANIC VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_452"
+    },
+    {
+      "description": "The Appalachian Sustainable Agriculture Project brokered the relationship for Gladheart Farms to set up farm stands at assisted living communities.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "GLADHEART FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_452"
+    }
+  ]
+}

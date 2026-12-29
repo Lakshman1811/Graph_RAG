@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Person involved in biodiesel production and purification",
+      "name": "RICHTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "By-product of biodiesel production",
+      "name": "GLYCERIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Renewable fuel produced from used restaurant oil",
+      "name": "BIODIESEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Organization or urban farm involved in recycling and crop production",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Key person at Greensgrow discussing crops and educational programs",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Location mentioned in the context of restaurant oil quality",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Crop variety grown at Greensgrow",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Tall crop grown at Greensgrow for educational purposes",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Community Supported Agriculture market associated with Greensgrow",
+      "name": "CSA MARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4002"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Richter collects and purifies glycerin from Greensgrow's biodiesel production",
+      "source": "RICHTER",
+      "target": "GLYCERIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Richter produces biodiesel using used restaurant oil",
+      "source": "RICHTER",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Greensgrow is involved in biodiesel recycling and production",
+      "source": "GREENSGROW",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Corboy is associated with Greensgrow and its agricultural activities",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Greensgrow raises heirloom tomatoes as part of its crop selection",
+      "source": "GREENSGROW",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "Greensgrow cultivates corn to show visitors how it grows",
+      "source": "GREENSGROW",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4002"
+    },
+    {
+      "description": "The CSA market acquires produce from multiple producers",
+      "source": "CSA MARKET",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4002"
+    }
+  ]
+}

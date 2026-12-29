@@ -1,0 +1,177 @@
+{
+  "entities": [
+    {
+      "description": "Fossil fuels whose reserves are waning, costly, and precious, which the food system aims to depend less upon.",
+      "name": "PETROLEUM AND NATURAL GAS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Individuals who produce food and must stay in business for a sustainable food system to function.",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "A grassroots movement exploring and creating a new paradigm of agricultural sustainability.",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "An agricultural movement from the last half of the twentieth century focused on efficiency, productivity, pesticides, and hybrids.",
+      "name": "GREEN REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Chemical agents used to kill pests, mentioned in the context of the Green Revolution.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Chemical agents used to kill weeds, mentioned in the context of the Green Revolution.",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Chemical inputs used to enhance crop growth during the Green Revolution.",
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Insects that spread malaria, which were targeted by interventions mentioned in the text.",
+      "name": "MOSQUITOES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "A crop pest specifically cited as a target during the Green Revolution.",
+      "name": "POTATO BUGS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "A cotton pest specifically cited as a target during the Green Revolution.",
+      "name": "COTTON BOLL WEEVILS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "name": "MALARIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "name": "HYBRIDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "name": "WONDER SEEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "name": "DRUGS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_601"
+    },
+    {
+      "name": "FARM LANDSCAPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_601"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The grassroots food movement aims to transition the food system away from dependence on petroleum and natural gas reserves.",
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "PETROLEUM AND NATURAL GAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "A sustainable food system requires farmers who can stay in business.",
+      "source": "FARMERS",
+      "target": "GRASSROOTS FOOD MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "The Green Revolution utilized pesticides, herbicides, and fertilizers to increase agricultural productivity.",
+      "source": "GREEN REVOLUTION",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "The Green Revolution utilized herbicides as part of its technological package.",
+      "source": "GREEN REVOLUTION",
+      "target": "HERBICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "The Green Revolution utilized fertilizers to enhance food production.",
+      "source": "GREEN REVOLUTION",
+      "target": "FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Pesticides were used during the Green Revolution to beat back disease-spreading mosquitoes.",
+      "source": "PESTICIDES",
+      "target": "MOSQUITOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Pesticides were used during the Green Revolution to control potato bugs.",
+      "source": "PESTICIDES",
+      "target": "POTATO BUGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "description": "Pesticides were used during the Green Revolution to control cotton boll weevils.",
+      "source": "PESTICIDES",
+      "target": "COTTON BOLL WEEVILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "source": "MOSQUITOES",
+      "target": "MALARIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "source": "GREEN REVOLUTION",
+      "target": "HYBRIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "source": "GREEN REVOLUTION",
+      "target": "WONDER SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "source": "GREEN REVOLUTION",
+      "target": "DRUGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    },
+    {
+      "source": "GREEN REVOLUTION",
+      "target": "FARM LANDSCAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_601"
+    }
+  ]
+}

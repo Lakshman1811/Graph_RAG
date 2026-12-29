@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALS AND FERTILIZERS",
+      "source_chunk": "chunk_921"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_921"
+    },
+    {
+      "name": "MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_921"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICALS AND FERTILIZERS",
+      "source_chunk": "chunk_921"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_921"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_921"
+    },
+    {
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_921"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MANAGEMENT",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_921"
+    },
+    {
+      "source": "MANAGEMENT",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_921"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_921"
+    },
+    {
+      "source": "NITRATE OF LIME",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_921"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_921"
+    }
+  ]
+}

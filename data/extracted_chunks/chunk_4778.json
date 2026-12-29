@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/LIVESTOCK ANIMAL or ANIMAL, but let us use LIVESTOCK or ANIMAL. Wait, type can be ANIMAL or LIVESTOCK. Let us use ANIMAL as category, or LIVESTOCK. Let's use ANIMAL since category is free-form string in prompt description: CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let us use LIVESTOCK or ANIMAL. Let us use ANIMAL.",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "FINISTERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "name": "ELORN VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4778"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "source": "COW",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "source": "BULLOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4778"
+    },
+    {
+      "source": "ELORN VALLEY",
+      "target": "FINISTERE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4778"
+    }
+  ]
+}

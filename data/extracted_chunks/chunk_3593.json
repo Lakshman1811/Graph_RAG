@@ -1,0 +1,53 @@
+{
+  "entities": [
+    {
+      "name": "SUGAR CANDY",
+      "type": "TECHNOLOGY\", \"description\": \"Emergency bee feed made from sugar, used especially during winter.",
+      "source_chunk": "chunk_3593"
+    },
+    {
+      "name": "QUEEN CANDY",
+      "type": "TECHNOLOGY\", \"description\": \"Emergency feed made by combining honey and powdered sugar into a stiff consistency.\"",
+      "source_chunk": "chunk_3593"
+    },
+    {
+      "name": "SYRUP",
+      "type": "TECHNOLOGY\", \"description\": \"Liquid bee feed made of sugar, water, and tartaric acid.\"",
+      "source_chunk": "chunk_3593"
+    },
+    {
+      "name": "TARTARIC ACID",
+      "type": "CHEMICAL\", \"description\": \"Acid added to sugar and water syrup to invert the sugar.\"",
+      "source_chunk": "chunk_3593"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP\", \"description\": \"Natural product collected and transformed by honey bees from plant nectar.\"",
+      "source_chunk": "chunk_3593"
+    },
+    {
+      "name": "POWDERED SUGAR",
+      "type": "TECHNOLOGY\", \"description\": \"Sugar used in making queen candy and inverted sugar dough.\"",
+      "source_chunk": "chunk_3593"
+    },
+    {
+      "name": "BULK FEEDING",
+      "type": "CONCEPT\", \"description\": \"Simple method of feeding bees using an open bulk container in the bee yard.\"",
+      "source_chunk": "chunk_3593"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TARTARIC ACID",
+      "target": "SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3593"
+    },
+    {
+      "source": "HONEY",
+      "target": "QUEEN CANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3593"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "CROPS",
+      "type": "CROP_GROUPID_0192837465SFDGHJMNBVCXZAWEQIUYT_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP_CROP",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Cultivated plants grown for agricultural purposes, influenced by soil health.",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Domesticated farm animals nourished by the earth's produce.",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "The soil quality and fertility, noted to affect both plants and human consumers.",
+      "name": "FERTILE SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Degraded or poorly managed soil that negatively impacts crops, livestock, and potentially human health.",
+      "name": "IMPOVERISHED SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Human beings, whose health and nutrition are linked to the consumption of soil produce.",
+      "name": "HUMAN HEALTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Human beings as a species, responsible for agricultural practices and food consumption.",
+      "name": "HOMO SAPIENS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Artificial chemicals used as fertilizers in agricultural practices.",
+      "name": "CHEMICAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Methods used to preserve food, including canning, dehydration, and freezing, affecting general nutrition.",
+      "name": "FOOD PRESERVATION PROCESSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "The relationship and effects between the quality of land and the health outcomes of plants and animals.",
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3372"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Crops and livestock are nourished by what the earth's green carpet produces, making them dependent on soil quality.",
+      "source": "FERTILE SOIL",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Livestock are nourished by the produce of the soil and are influenced by its fertility or impoverishment.",
+      "source": "FERTILE SOIL",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "The produce of impoverished soil affects the men and women who consume it, linking soil condition to human health.",
+      "source": "IMPOVERISHED SOIL",
+      "target": "HUMAN HEALTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Homo sapiens utilize food preservation processes such as canning, dehydration, and freezing which influence general nutrition.",
+      "source": "HOMO SAPIENS",
+      "target": "FOOD PRESERVATION PROCESSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Soil fertility has a clear relation to the health of crops and livestock.",
+      "source": "SOIL FERTILITY",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3372"
+    },
+    {
+      "description": "Soil fertility is directly related to the health outcomes of livestock.",
+      "source": "SOIL FERTILITY",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3372"
+    }
+  ]
+}

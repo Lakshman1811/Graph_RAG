@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "PADDOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "name": "GRAZING ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "name": "PERIOD OF STAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "name": "GRASS YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "name": "ANIMAL OUTPUT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4906"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PERIOD OF STAY",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "source": "REST PERIOD",
+      "target": "PADDOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "source": "PERIOD OF STAY",
+      "target": "ANIMAL OUTPUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4906"
+    },
+    {
+      "source": "PADDOCK",
+      "target": "GRASS YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4906"
+    }
+  ]
+}

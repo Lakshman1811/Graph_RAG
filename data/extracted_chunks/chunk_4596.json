@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Business organizations formed by growers for marketing and selling products",
+      "name": "COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "An older co-op model mentioned in contrast to New Generation cooperatives",
+      "name": "MISSOURI FARMERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Rural electric co-op model representing traditional cooperative structures",
+      "name": "RURAL ELECTRIC CO-OPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "A modern cooperative model that sets strict limits on the number of members",
+      "name": "NEW GENERATION COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Agricultural products cultivated for income",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Farm animals raised for direct marketing and income",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Products that have undergone processing or enhancement to increase value",
+      "name": "VALUE-ADDED PRODUCTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "The foundational records required to calculate production expenses and profits",
+      "name": "FARM RECORDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Expenses incurred during the cultivation and raising of agricultural products",
+      "name": "COSTS OF PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Purchased fertilizers used as an input cost for crop production",
+      "name": "PURCHASED FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4596"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Missouri Farmers Association is an example of an older co-op model compared with newer structures",
+      "source": "MISSOURI FARMERS ASSOCIATION",
+      "target": "COOPERATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Rural electric co-ops represent a traditional cooperative model",
+      "source": "RURAL ELECTRIC CO-OPS",
+      "target": "COOPERATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "New Generation cooperatives are a specific type of cooperative model",
+      "source": "NEW GENERATION COOPERATIVES",
+      "target": "COOPERATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Costs of production include expenses related to growing crops",
+      "source": "CROPS",
+      "target": "COSTS OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Costs of production include expenses related to raising livestock",
+      "source": "LIVESTOCK",
+      "target": "COSTS OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Accurate farm records are essential for determining the costs of production",
+      "source": "FARM RECORDS",
+      "target": "COSTS OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4596"
+    },
+    {
+      "description": "Purchased fertilizers are a documented input component within crop costs of production",
+      "source": "PURCHASED FERTILIZERS",
+      "target": "COSTS OF PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4596"
+    }
+  ]
+}

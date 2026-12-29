@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural farm animal that grazes on swards, using its jaws, teeth, muscular pad, and tongue.",
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_2571"
+    },
+    {
+      "description": "A researcher or professor who observed the grazing and jaw movement mechanics of cows.",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2571"
+    },
+    {
+      "description": "A patch of grass or pasture that cows graze upon.",
+      "name": "SWARD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2571"
+    },
+    {
+      "description": "A specialized device perfected by Professor Johnstone-Wallace for recording the movements of a cow's jaws.",
+      "name": "DEVICE FOR RECORDING JAW MOVEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2571"
+    },
+    {
+      "description": "A harness placed on the back of a grazing cow used in conjunction with monitoring or recording methods.",
+      "name": "HARNESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2571"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Johnstone-Wallace observed the grazing habits, jaw movements, and bite rates of cows.",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2571"
+    },
+    {
+      "description": "Cows graze on swards of varying quality and height, affecting their bite rate and intake mechanics.",
+      "source": "COW",
+      "target": "SWARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2571"
+    },
+    {
+      "description": "Professor Johnstone-Wallace perfected a device designed for recording the jaw movements of cows.",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "DEVICE FOR RECORDING JAW MOVEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2571"
+    },
+    {
+      "description": "A harness is placed on the back of the grazing cow for observational or recording purposes.",
+      "source": "HARNESS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2571"
+    }
+  ]
+}

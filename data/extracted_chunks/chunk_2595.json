@@ -1,0 +1,84 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised for milk production and pasture grazing",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Vegetation consumed by grazing cows, whose composition affects nutritive elements",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Dairy product produced by cows",
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Male bovine used for breeding",
+      "name": "BULL",
+      "type": "CROP",
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Young female bovine",
+      "name": "HEIFER",
+      "type": "CROP",
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Structured method of managing pasture and grazing livestock",
+      "name": "RATIONAL GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2595"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows graze on grass to harvest nutritive elements and produce milk",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Cows produce milk as a result of grazing and nutrition",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Bulls are used to serve cows to produce heifers",
+      "source": "BULL",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Breeding cows with bulls produces heifers",
+      "source": "BULL",
+      "target": "HEIFER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "Heifers grow up to become cows under normal conditions",
+      "source": "HEIFER",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2595"
+    },
+    {
+      "description": "A rational grazing system dictates how cows graze and harvest grass",
+      "source": "RATIONAL GRAZING SYSTEM",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2595"
+    }
+  ]
+}

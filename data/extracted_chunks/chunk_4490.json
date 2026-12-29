@@ -1,0 +1,202 @@
+{
+  "entities": [
+    {
+      "description": "Plants valued for their medicinal, culinary, or aromatic properties",
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Domesticated pigs raised on a farm",
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Plants adapted to growing in water or very wet soil",
+      "name": "HYDROPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Small arthropods, some of which are deterred by windbreaks",
+      "name": "INSECTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Risk management tool for farms",
+      "name": "INSURANCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Application of controlled amounts of water to plants",
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Information and understanding acquired through experience or education",
+      "name": "KNOWLEDGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Human effort used in agricultural production",
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Agricultural property evaluated for farming potential",
+      "name": "LAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Plants of the pea family used for nitrogen fixation, green manure, or cover crops",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Chemical element vital for plant growth, associated with legumes",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "The daily living and working style associated with farming",
+      "name": "LIFESTYLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Farm animals raised to produce commodities such as meat, milk, and fiber",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Mechanical devices and tools used in farming operations",
+      "name": "MACHINERY AND EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Small animal mammals found in agricultural contexts",
+      "name": "MAMMALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Administration and control of farm operations and resources",
+      "name": "MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Organic matter used as fertilizer, often derived from animal dung",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Plans and cartographic representations used for farm navigation and planning",
+      "name": "MAPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Approaches and plans for selling agricultural products",
+      "name": "MARKETING STRATEGIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Plants adapted to moderate moisture conditions",
+      "name": "MESOPHYTES",
+      "type": "CROP",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Localized climate of a small specific place, created or managed",
+      "name": "MICROCLIMATES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "A soil order of grassland soils",
+      "name": "MOLLISOLS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Financial resources and monetary reserves",
+      "name": "MONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Small internal combustion or electric engines used on the farm",
+      "name": "MOTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "The process of cutting grass or pasture",
+      "name": "MOWING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Symbiotic association between a fungus and plant roots",
+      "name": "MYCORRHIZA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Earthworms such as Lumbricus terrestris beneficial to soil",
+      "name": "NIGHT CRAWLERS",
+      "type": "CROP",
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "The loss of potential gain from other alternatives when one alternative is chosen",
+      "name": "OPPORTUNITY COST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4490"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Legumes are connected to nitrogen through nitrogen fixation and enrichment",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Legumes can be utilized as green manure or cover crops",
+      "source": "LEGUMES",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Livestock require feed and proper feeding management during crop rotations",
+      "source": "LIVESTOCK",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4490"
+    },
+    {
+      "description": "Management principles apply to the oversight and handling of farm labor",
+      "source": "MANAGEMENT",
+      "target": "LABOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4490"
+    }
+  ]
+}

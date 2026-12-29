@@ -1,0 +1,112 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural farm managed by Joel Salatin, known for its autonomous collaborators, lack of advertising, and sustainable farming practices.",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Co-owner and prominent figure at Polyface Farm who advocates for autonomous collaborators, incentivized earnings, and sustainable growth.",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Farming operations that generate excess waste which farmland cannot metabolize, violating ecological carrying capacity.",
+      "name": "CONCENTRATED ANIMAL FEEDING OPERATIONS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Animal waste managed on-farm by Polyface to support healthy land, animals, and community instead of hauling it off-farm.",
+      "name": "ANIMAL MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "A business growth strategy favored by Polyface that avoids huge cash infusions and relies on local relationships and sustainable practices.",
+      "name": "ORGANIC GROWTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "A marketing approach rejected by Polyface in favor of word of mouth and customer recommendations.",
+      "name": "ADVERTISING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "The principle that a healthy farm must manage its own waste in productive ways and support the ecology of its local community.",
+      "name": "ECOLOGICAL CARRYING CAPACITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "name": "INITIAL PUBLIC OFFERINGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_640"
+    },
+    {
+      "name": "WORD OF MOUTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_640"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin leads Polyface and shapes its philosophy regarding autonomous collaborators, organic growth, and sustainable farming.",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Polyface relies on organic growth rather than huge cash infusions or initial public offerings.",
+      "source": "POLYFACE",
+      "target": "ORGANIC GROWTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Polyface strictly avoids advertising, depending entirely on word of mouth from its customers.",
+      "source": "POLYFACE",
+      "target": "ADVERTISING",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Polyface designs its farming practices to stay within the ecological carrying capacity by managing animal manure on-farm.",
+      "source": "POLYFACE",
+      "target": "ECOLOGICAL CARRYING CAPACITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Concentrated animal feeding operations violate ecological carrying capacity by generating excess waste that must be hauled off-farm.",
+      "source": "CONCENTRATED ANIMAL FEEDING OPERATIONS",
+      "target": "ECOLOGICAL CARRYING CAPACITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    },
+    {
+      "description": "Polyface devises creative solutions for managing animal manure on-farm to support healthy land and animals.",
+      "source": "POLYFACE",
+      "target": "ANIMAL MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "INITIAL PUBLIC OFFERINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "WORD OF MOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_640"
+    }
+  ]
+}

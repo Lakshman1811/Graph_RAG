@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "The practice of applying entrepreneurial skills and strategic thinking to agriculture",
+      "name": "AGRIPRENEURSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4316"
+    },
+    {
+      "description": "A traditional farming approach focused mainly on physical labor rather than strategic business thinking",
+      "name": "CONVENTIONAL FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4316"
+    },
+    {
+      "description": "An edible fungus cultivated by some farmers on logs",
+      "name": "SHIITAKE MUSHROOM",
+      "type": "CROP",
+      "source_chunk": "chunk_4316"
+    },
+    {
+      "description": "A region in the United States mentioned as the location for a shiitake mushroom farming operation",
+      "name": "SOUTHERN MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4316"
+    },
+    {
+      "description": "Farms that produce a single product over large areas",
+      "name": "MONOCULTURE FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4316"
+    },
+    {
+      "description": "Farms that raise a wide variety of different products",
+      "name": "DIVERSIFIED FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4316"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An agripreneur differs from a conventional farmer by prioritizing strategic thought and planning over purely physical labor",
+      "source": "AGRIPRENEURSHIP",
+      "target": "CONVENTIONAL FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4316"
+    },
+    {
+      "description": "Farmers in southern Missouri successfully cultivate shiitake mushrooms starting with a small number of logs",
+      "source": "SOUTHERN MISSOURI",
+      "target": "SHIITAKE MUSHROOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4316"
+    }
+  ]
+}

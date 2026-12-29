@@ -1,0 +1,116 @@
+{
+  "entities": [
+    {
+      "description": "A major cereal grain and traditional commodity crop used for food, feed, and processing",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "A milled product derived from corn, yielding higher gross profit compared to raw corn",
+      "name": "CORNMEAL",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Specialized agricultural markets targeting specific consumer demands or unique products",
+      "name": "NICHE MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Traditional bulk agricultural commodities including corn, wheat, and beans",
+      "name": "COMMODITY CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Synthetic or chemical agents used to kill unwanted plants, often avoided in organic farming",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Chemical substances used to kill pests",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Medicinal compounds used in livestock production, frequently excluded in natural farming",
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Hormones used to stimulate animal growth",
+      "name": "GROWTH HORMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Farming practices utilizing organic or natural inputs without synthetic chemicals",
+      "name": "ORGANIC FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Alternative grain variety used for decorative purposes",
+      "name": "INDIAN CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Alternative crop grown for decorative and high-profit purposes",
+      "name": "CUT FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Soybean variety cultivated for specific food processing like tofu",
+      "name": "TOFU SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Specialized crop type including white corn",
+      "name": "WHITE CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Specialty crop type cultivated for popping",
+      "name": "POPCORN",
+      "type": "CROP",
+      "source_chunk": "chunk_238"
+    },
+    {
+      "name": "MEDICINAL HERBS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_238"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corn can be processed and sold as cornmeal to vastly increase profit margins and net income per acre",
+      "source": "CORN",
+      "target": "CORNMEAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Alternative farming methods such as organic or natural production lead directly to attractive niche markets for consumers",
+      "source": "ORGANIC FARMING",
+      "target": "NICHE MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_238"
+    },
+    {
+      "description": "Traditional commodity crops like corn do not lend themselves easily to direct marketing without alternative processing or niche strategies",
+      "source": "COMMODITY CROPS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_238"
+    }
+  ]
+}

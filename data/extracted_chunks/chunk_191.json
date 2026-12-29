@@ -1,0 +1,161 @@
+{
+  "entities": [
+    {
+      "description": "Chemical fertilizers used in conventional farming that are restricted prior to organic certification",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Sprays used for weeds and pests, restricted for organic certification",
+      "name": "WEED AND PEST SPRAYS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Certification requiring land to be free of chemical inputs for a specific period",
+      "name": "ORGANIC CERTIFICATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "The foundation for a farm's productivity, success, and sustainability",
+      "name": "LIVING, HEALTHY SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Agricultural technique used to increase soil fertility",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Technique involving the addition of organic matter to improve soil",
+      "name": "APPLICATION OF ORGANIC MATTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Location in Santa Cruz, California, demonstrating soil improvement using organic methods",
+      "name": "4-ACRE STUDENT GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "City and state where the Student Garden is located",
+      "name": "SANTA CRUZ, CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Macronutrients nitrogen, phosphorus, and potassium often added by farmers",
+      "name": "N-P-K",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Common crop often grown in rotation by farmers",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Common crop often grown in rotation by farmers",
+      "name": "SOYBEAN",
+      "type": "CROP",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALंदैतान्द्त",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_191"
+    },
+    {
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_191"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Land must not have had chemical fertilizers used on it for 3 years or more to achieve organic certification",
+      "source": "ORGANIC CERTIFICATION",
+      "target": "CHEMICAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Land must not have had weed and pest sprays used on it for 3 years or more to achieve organic certification",
+      "source": "ORGANIC CERTIFICATION",
+      "target": "WEED AND PEST SPRAYS",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Crop rotation is a technique used to increase soil fertility and achieve a living, healthy soil",
+      "source": "CROP ROTATION",
+      "target": "LIVING, HEALTHY SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Application of organic matter is a technique used to increase soil fertility",
+      "source": "APPLICATION OF ORGANIC MATTER",
+      "target": "LIVING, HEALTHY SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "The 4-Acre Student Garden is located in Santa Cruz, California",
+      "source": "4-ACRE STUDENT GARDEN",
+      "target": "SANTA CRUZ, CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "The 4-Acre Student Garden used organic methods to create excellent fertile soil from clay",
+      "source": "4-ACRE STUDENT GARDEN",
+      "target": "LIVING, HEALTHY SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Farmers add N-P-K to make their corn and soybean rotation work",
+      "source": "N-P-K",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "description": "Farmers add N-P-K to make their corn and soybean rotation work",
+      "source": "N-P-K",
+      "target": "SOYBEAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "source": "N-P-K",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "source": "N-P-K",
+      "target": "PHOSPHORUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    },
+    {
+      "source": "N-P-K",
+      "target": "POTASSIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_191"
+    }
+  ]
+}

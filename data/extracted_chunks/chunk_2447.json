@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees and queen bees bred, shipped, and managed for pollination and honey production",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Famed innovator who first experimented with shipping bees in the 1880s",
+      "name": "A. I. ROOT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Entity mandated by postal code to deliver bees through the mail",
+      "name": "U.S. POSTAL SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Light, shippable honey substitutes used to feed bees during transport",
+      "name": "SUGAR SYRUPS AND SOFT CANDY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Epicenter of queen-rearing in North America located in the upper tip of the Central Valley around Chico",
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Queen-rearing operation providing queens to Miller",
+      "name": "HEITKAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Commercial beekeeping operation providing queens to Miller",
+      "name": "C. F. KOEHNEN & SONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Founder of the Koehnen outfit, formerly a commercial catfisherman",
+      "name": "C. F. KOEHNEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Beekeeper who sources all of his new queens from the Central Valley",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2447"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A. I. Root conducted experiments in the 1880s showing that honey bees and queens could survive on sugar syrups and soft candy during shipping.",
+      "source": "A. I. Root",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "A. I. Root convinced the U.S. Postal Service to handle live bees.",
+      "source": "A. I. Root",
+      "target": "U.S. Postal Service",
+      "weight": 1.0,
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "The U.S. Postal Service is required by postal code to deliver honey bees through the mail.",
+      "source": "U.S. Postal Service",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Heitkam provides half of the new queens acquired by Miller.",
+      "source": "Heitkam",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "C. F. Koehnen & Sons provides new queens to Miller.",
+      "source": "C. F. Koehnen & Sons",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "C. F. Koehnen founded the C. F. Koehnen & Sons outfit.",
+      "source": "C. F. Koehnen",
+      "target": "C. F. Koehnen & Sons",
+      "weight": 1.0,
+      "source_chunk": "chunk_2447"
+    },
+    {
+      "description": "Queen-rearing operations like Heitkam and C. F. Koehnen & Sons are based in the Central Valley.",
+      "source": "CENTRAL VALLEY",
+      "target": "HEITKAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2447"
+    }
+  ]
+}

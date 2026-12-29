@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "name": "SCREENED BOTTOM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "name": "SCREENED BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "name": "STICKY BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "name": "WOODEN BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3678"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SCREENED BOTTOM",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "source": "SCREENED BOTTOM BOARD",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "source": "STICKY BOARD",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3678"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3678"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "USDA scientist who developed an early queen-rearing process",
+      "name": "W. J. Nolan",
+      "type": "PERSON",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "USDA scientist known as the father of modern queen-rearing who discovered the valve fold",
+      "name": "HARRY LAIDLAW",
+      "type": "PERSON",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "United States Department of Agriculture, employer of scientists working on bee-rearing",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Honey bees that are gentle, produce more brood and honey, and dominate the American beekeeping industry",
+      "name": "ITALIAN BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Mean-tempered black bees originally brought to the United States and northern Europe",
+      "name": "BLACK BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Early convert and importer of Italian bees into the United States",
+      "name": "LORENZO LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "European subspecies of honey bees known for extreme gentleness and wintering-over capacity",
+      "name": "CARNIOLAN",
+      "type": "CROP",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Parasitic mite that affects honey bees and resists Carniolan resistance",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Hybrid bee breed developed by a Benedictine monk",
+      "name": "BUCKFAST",
+      "type": "CROP",
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Benedictine monk who bred and patented the Buckfast hybrid bee",
+      "name": "BROTHER ADAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2451"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Harry Laidlaw was a scientist working for the USDA",
+      "source": "HARRY LAIDLAW",
+      "target": "USDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "W. J. Nolan was a scientist working for the USDA",
+      "source": "W. J. NOLAN",
+      "target": "USDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Lorenzo Langstroth successfully imported Italian bees into the United States",
+      "source": "LORENZO LANGSTROTH",
+      "target": "ITALIAN BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Brother Adam bred the Buckfast hybrid bee",
+      "source": "BROTHER ADAM",
+      "target": "BUCKFAST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2451"
+    },
+    {
+      "description": "Carniolan bees are susceptible to the varroa mite",
+      "source": "CARNIOLAN",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2451"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees that forage for nectar, pollen, and can be encouraged to rob honey from other hives",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "A microscopic bacterium used as a biological control agent against wax worms",
+      "name": "BACILLUS THURINGIENSIS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "A commercial product manufactured by Vita containing Bt used for wax moth control",
+      "name": "B401 (CERTAN)",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Company that manufactures the B401 product for wax moth control",
+      "name": "VITA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Pests that infest empty supers and comb, controlled by Bt or paradichlorobenzene",
+      "name": "WAX MOTHS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Larvae of wax moths that damage drawn comb and are targeted by B401",
+      "name": "WAX WORMS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "A synthetic chemical approved by the EPA for wax moth protection but disallowed in organic production",
+      "name": "PARADICHLOROBENZENE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Natural alternative used by some beekeepers to repel wax moths in storage",
+      "name": "TOBACCO LEAVES",
+      "type": "CROP",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Regulatory agency that approved paradichlorobenzene for honeycomb protection",
+      "name": "US ENVIRONMENTAL PROTECTION AGENCY (EPA)",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Program with a national list that excludes paradichlorobenzene from organic production",
+      "name": "NATIONAL ORGANIC PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3727"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "B401 (Certan) is a commercial product manufactured by Vita that utilizes Bacillus thuringiensis.",
+      "source": "VITA",
+      "target": "B401 (CERTAN)",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "B401 contains Bacillus thuringiensis as its active agent to control wax worms.",
+      "source": "B401 (CERTAN)",
+      "target": "BACILLUS THURINGIENSIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Bacillus thuringiensis is used to control wax worms, which are the larval form of wax moths.",
+      "source": "BACILLUS THURINGIENSIS",
+      "target": "WAX WORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Wax worms develop from wax moths, both of which damage honeycomb equipment.",
+      "source": "WAX MOTHS",
+      "target": "WAX WORMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Paradichlorobenzene is a chemical alternative to Bacillus thuringiensis for protecting honeycombs from wax moths.",
+      "source": "PARADICHLOROBENZENE",
+      "target": "WAX MOTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "The US Environmental Protection Agency approved paradichlorobenzene for honeycomb protection.",
+      "source": "US ENVIRONMENTAL PROTECTION AGENCY (EPA)",
+      "target": "PARADICHLOROBENZENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "The National Organic Program excludes paradichlorobenzene from its national list for organic production.",
+      "source": "NATIONAL ORGANIC PROGRAM",
+      "target": "PARADICHLOROBENZENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    },
+    {
+      "description": "Beekeepers use tobacco leaves placed between supers to repel wax moths.",
+      "source": "TOBACCO LEAVES",
+      "target": "WAX MOTHS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3727"
+    }
+  ]
+}

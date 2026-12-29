@@ -1,0 +1,39 @@
+{
+  "entities": [
+    {
+      "name": "EUTROPHICATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2249"
+    },
+    {
+      "description": "Environmental issue related to nutrient enrichment in water bodies, linked to ecological models and pollutant thresholds.",
+      "name": "ACIDIFICATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2249"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2249"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2249"
+    },
+    {
+      "name": "FOOD STAMPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2249"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Eutrophication and acidification are related to nutrient cycling ecological models.",
+      "source": "EUTROPHICATION",
+      "target": "ACIDIFICATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2249"
+    }
+  ]
+}

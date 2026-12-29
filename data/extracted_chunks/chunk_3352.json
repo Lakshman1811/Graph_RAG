@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "EELWORM",
+      "type": "DISEASE/PESTATION/ORGANISM (PESTATION/DISEASE/ORGANISM depending on schema, DISEASE used here for pests in context as plant parasite), representing the pest infesting crops like potatoes and vegetables.",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY/ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "SOUTHERN RHODESIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "S. D. TIMSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "E. C. HOLMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL/TECHNOLOGY",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "name": "WITCHWEED DEMONSTRATION FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3352"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COMPOST",
+      "target": "EELWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "source": "S. D. TIMSON",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "source": "E. C. HOLMES",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "source": "COMPOST",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "source": "COMPOST",
+      "target": "FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3352"
+    },
+    {
+      "source": "EELWORM",
+      "target": "POTATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3352"
+    }
+  ]
+}

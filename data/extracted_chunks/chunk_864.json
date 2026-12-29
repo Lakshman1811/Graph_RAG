@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Farm animal raised for milk and meat",
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Domestic ruminant animals including sheep, cattle, and goats",
+      "name": "DOMESTIC ANIMALS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Ruminant farm animals studied in Swedish research",
+      "name": "SHEEP",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Cattle studied for their forage preferences",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Domestic animal noted for having the least exacting tastes regarding plant species",
+      "name": "GOAT",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "A group of Swedish researchers who studied animal tastes for different grasses in 1747",
+      "name": "SWEDISH BOTANISTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Author who reported the Swedish experiments on plant palatability",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Researcher from Nottingham University who carried out work on the palatability index",
+      "name": "PROFESSOR IVINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Institution where Professor Ivins conducted research",
+      "name": "NOTTINGHAM UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Co-worker of Dr. Klapp who provided a complete index of palatability",
+      "name": "BARBARA MOTT",
+      "type": "PERSON",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Researcher associated with Barbara Mott",
+      "name": "DR. KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Plant species consumed by domestic animals in palatability studies",
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Plant material harvested by animals used as a measure of palatability",
+      "name": "FORAGE PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_864"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Swedish botanists studied the tastes of domestic animals for different grasses in 1747",
+      "source": "SWEDISH BOTANISTS",
+      "target": "DOMESTIC ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "James Anderson reported the Swedish experiments on plant palatability for animal species",
+      "source": "JAMES ANDERSON",
+      "target": "SWEDISH BOTANISTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Professor Ivins carried out remarkable work on the palatability index at Nottingham University",
+      "source": "PROFESSOR IVINS",
+      "target": "NOTTINGHAM UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Barbara Mott worked alongside Dr. Klapp to provide an index of palatability",
+      "source": "BARBARA MOTT",
+      "target": "DR. KLAPP",
+      "weight": 1.0,
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Sheep consumed a specific number of grass species in the historical study",
+      "source": "SHEEP",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Cattle consumed a specific subset of grass species offered to them",
+      "source": "CATTLE",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_864"
+    },
+    {
+      "description": "Goats ate the highest number of grass species among the domestic animals studied",
+      "source": "GOAT",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_864"
+    }
+  ]
+}

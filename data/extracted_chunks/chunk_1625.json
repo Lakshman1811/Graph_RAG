@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "name": "SELLARS",
+      "type": "PERSON\", \"description\": \"Philosopher whose approach to linguistic competency, ethics, and values is discussed in the text",
+      "source_chunk": "chunk_1625"
+    },
+    {
+      "name": "WHOOPING CRANE SOCIETY",
+      "type": "ORGANIZATION\", \"description\": \"A community of people dedicated to whooping cranes whose shared linguistic practices illustrate intrinsic environmental values",
+      "source_chunk": "chunk_1625"
+    },
+    {
+      "name": "WHOOPING CRANES",
+      "type": "CROP\", \"description\": \"Endangered birds whose conservation represents an intrinsic value within their specific linguistic community",
+      "source_chunk": "chunk_1625"
+    },
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT\", \"description\": \"A commitment discussed in relation to environmental values and community conversation",
+      "source_chunk": "chunk_1625"
+    },
+    {
+      "name": "INTRINSIC VALUES",
+      "type": "CONCEPT\", \"description\": \"Values that can be asserted within a linguistic community without challenge or need for justification",
+      "source_chunk": "chunk_1625"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WHOOPING CRANE SOCIETY",
+      "target": "WHOOPING CRANES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1625"
+    },
+    {
+      "source": "SELLARS",
+      "target": "INTRINSIC VALUES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1625"
+    }
+  ]
+}

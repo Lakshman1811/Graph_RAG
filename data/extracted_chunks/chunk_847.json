@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Livestock animal kept for milk production and studied for its energy requirements at pasture.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_847"
+    },
+    {
+      "description": "Feed component used as a standard measure of energy value in livestock nutrition.",
+      "name": "STARCH EQUIVALENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_847"
+    },
+    {
+      "description": "Nutrient requirement for cows at pasture mentioned in nutritional tables.",
+      "name": "DIGESTIBLE CRUDE PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_847"
+    },
+    {
+      "description": "Expert and author quoted regarding the lack of exact measurements of energy expended by grazing animals.",
+      "name": "ALLAN FRASER",
+      "type": "PERSON",
+      "source_chunk": "chunk_847"
+    },
+    {
+      "description": "Grass vegetation harvested by grazing livestock.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_847"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The energy expenditure of the cow during harvesting is evaluated in terms of starch equivalent.",
+      "source": "COW",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_847"
+    },
+    {
+      "description": "Allan Fraser comments on the lack of exact measurements concerning the energy expended by the cow in grazing.",
+      "source": "ALLAN FRASER",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_847"
+    },
+    {
+      "description": "The cow expends energy in the course of harvesting and grazing grass.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_847"
+    },
+    {
+      "description": "Tables outline the requirements of digestible crude protein for cows at pasture.",
+      "source": "COW",
+      "target": "DIGESTIBLE CRUDE PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_847"
+    }
+  ]
+}

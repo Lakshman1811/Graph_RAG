@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "A long-term agricultural experiment station mentioned in the text regarding wheat growing and artificial manures",
+      "name": "ROTHAMSTED",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "A specific agricultural trial plot at Rothamsted used for growing wheat",
+      "name": "BROADBALK",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "A cereal crop grown and studied in the Rothamsted and Broadbalk trials",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "Synthetic fertilizers whose cumulative effects and introduction into general practice are criticized in the text",
+      "name": "ARTIFICIAL MANURES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "A chemical fertilizer manufactured from plants originally used for explosives after the first world war",
+      "name": "SULPHATE OF AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "A person who asked about the source of seed sown on the experimental plots",
+      "name": "MR. BROADBENT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "The political entity whose agriculture the author discusses in relation to artificial manures",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "Chemical nutrients nitrogen, phosphorus, and potassium heavily promoted by agricultural authorities",
+      "name": "NPK",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3274"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Broadbalk is a trial associated with the Rothamsted Annual Reports and experiments",
+      "source": "ROTHAMSTED",
+      "target": "BROADBALK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "Wheat was grown in the Broadbalk experiment plots",
+      "source": "BROADBALK",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "Artificial manures were tested and applied in the Broadbalk experiment",
+      "source": "BROADBALK",
+      "target": "ARTIFICIAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3274"
+    },
+    {
+      "description": "Sulphate of ammonia is identified as a type of artificial fertilizer that flooded the market after the war",
+      "source": "SULPHATE OF AMMONIA",
+      "target": "ARTIFICIAL MANURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3274"
+    }
+  ]
+}

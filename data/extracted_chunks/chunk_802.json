@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Chemical element used as a fertilizer component in agricultural experiments",
+      "name": "PHOSPHORIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Chemical compound used as a potash fertilizer in the study",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Nutrient used in agricultural fertilizers to promote grass growth",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Specific nitrogenous fertilizer employed in the study, also known as Kalkammonsalpeter",
+      "name": "NITRATE OF LIME AND AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Author of an excellent study on the influence of fertilizers on grass growth",
+      "name": "ZÜRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Vegetation evaluated for daily re-growth and total annual yield in response to fertilizers",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Fertilizer treatment combining phosphoric acid and potash",
+      "name": "PK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Fertilizer treatment combining nitrogen, phosphoric acid, and potash",
+      "name": "NPK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_802"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Zürn authored the study that illustrated the influence of fertilizers on grass growth",
+      "source": "ZÜRN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Phosphoric acid was applied as part of fertilizer treatments to influence grass yield",
+      "source": "PHOSPHORIC ACID",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Potash was applied to influence the vigour of grass growth",
+      "source": "POTASH",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Nitrogenous fertilisers increased the vigour of grass growth and total annual yield",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "Nitrate of lime and ammonia was the specific nitrogenous fertiliser employed in the treatments",
+      "source": "NITRATE OF LIME AND AMMONIA",
+      "target": "NITROGENOUS FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "The phospho-potassic fertiliser PK increased the yield of grass by 33 percent",
+      "source": "PK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_802"
+    },
+    {
+      "description": "The combined use of NPK fertilizers brought about an increase of 70 percent in grass yield",
+      "source": "NPK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_802"
+    }
+  ]
+}

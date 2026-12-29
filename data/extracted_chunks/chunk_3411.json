@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "ORGANIC GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "name": "SEEDLINGS",
+      "type": "CROP",
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "name": "RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "name": "SALAD CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "name": "CHINESE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3411"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COMPOST",
+      "target": "SEEDLINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "source": "COMPOST",
+      "target": "SALAD CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "source": "CHINESE AGRICULTURE",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3411"
+    },
+    {
+      "source": "HUMUS",
+      "target": "SEEDLINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3411"
+    }
+  ]
+}

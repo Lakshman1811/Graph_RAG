@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees being installed into a new hive",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Syrup used to feed the bees",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Structure where bees are kept and installed",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Tool used for prying the lid from the package",
+      "name": "STANDARD HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Tool used to remove the syrup can",
+      "name": "PLIERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Tool used for puncturing the plug of sugar candy or as a cutting tool",
+      "name": "JACKKNIFE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Device used to produce smoke to calm or move bees",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Protective clothing worn while handling bees, including a veil",
+      "name": "PROTECTIVE GEAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Container used to provide syrup to the bees",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Sugar candy used to plug the queen cage",
+      "name": "SUGAR CANDY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "Cage holding the queen bee",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_071"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "SYRUP is fed to BEES using a FEEDER",
+      "source": "SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "STANDARD HIVE TOOL is used to pry the lid from the package and open the HIVE",
+      "source": "STANDARD HIVE TOOL",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "PLIERS are used to remove the syrup can from the package",
+      "source": "PLIERS",
+      "target": "FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "JACKKNIFE is used for puncturing the plug of SUGAR CANDY",
+      "source": "JACKKNIFE",
+      "target": "SUGAR CANDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "SMOKER is used optionally to calm or move BEES",
+      "source": "SMOKER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "PROTECTIVE GEAR is worn by the beekeeper while handling BEES",
+      "source": "PROTECTIVE GEAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_071"
+    },
+    {
+      "description": "SUGAR CANDY acts as a plug inside the QUEEN CAGE",
+      "source": "SUGAR CANDY",
+      "target": "QUEEN CAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_071"
+    }
+  ]
+}

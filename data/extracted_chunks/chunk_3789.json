@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Major river providing water diverted for irrigation purposes",
+      "name": "COLORADO RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "State in the US producing a large percentage of the world's almonds",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "Major crop grown extensively in California",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "United States Department of Agriculture, source of official figures on honey bee hives",
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "Pollinators required in large numbers for almond crop production",
+      "name": "HONEY BEE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "Farmers who grow almonds and require pollination services",
+      "name": "ALMOND GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3789"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Water is diverted from the Colorado River for the irrigation of crops in California",
+      "source": "COLORADO RIVER",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "California produces over 70 percent of the world's almond crop on hundreds of thousands of acres",
+      "source": "CALIFORNIA",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "Almond growers in California require millions of honey bee hives for pollination during bloom time",
+      "source": "ALMOND GROWERS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3789"
+    },
+    {
+      "description": "The USDA provides official figures regarding the number of honey bee hives in the United States",
+      "source": "USDA",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3789"
+    }
+  ]
+}

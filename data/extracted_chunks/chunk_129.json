@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITE",
+      "type": "ORGANISM / PEST / DISEASE VECTOR DESCRIPTION MISSING OR IMPLIED AS PARASITE IN TEXT BUT FITS PEST/DISEASE OR CHEMICAL/ANIMAL CONCEPT CATEGORY - LET'S USE ANIMAL/PEST OR CONCEPT OR DIESASE? TEXT SAYS 'VARROA MITE' OR 'ADULT FEMALE MITES'. LET'S USE VARROA MITE AS ANIMAL/PEST ENTITY TYPE CONCEPT/PEST/DISEASE. LET'S CATEGORIZE AS PEST OR ANIMAL IN TEXT, BUT PEST/DISEASE FITS WELL. LET'S JUST USE DISEASE/PEST OR PEST. ACTUALLY 'PEST' OR 'PARASITE' OR PEST/DISEASE OR INSECT/ARTHROPOD. LET'S USE PEST AS IT IS A STANDARD AGRICULTURAL CATEGORY. WAIT, THE PROMPT SUGGESTS CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE, ETC. LET'S USE DISEASE/PEST OR PEST OR CONCEPT OR ANIMAL.",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "APIS MELLIFERA",
+      "type": "CROP / INSECT / ANIMAL / HOST IN TEXT (HONEY BEE)",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "DRONE BROOD",
+      "type": "CONCEPT / STAGE OF HONEY BEE DEVELOPMENT",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "WORKER CELLS",
+      "type": "CONCEPT / STRUCTURE",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "HEMOLYMPH",
+      "type": "CHEMICAL / BIOLOGICAL FLUID",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "AFRICAN BEE",
+      "type": "CROP / INSECT / ANIMAL / RACE OF APIS MELLIFERA",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "CAPE BEE",
+      "type": "CROP / INSECT / ANIMAL / RACE OF APIS MELLIFERA",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "BROOD CELL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "APIS MELLIFERA SCUTELLATA",
+      "type": "CROP",
+      "source_chunk": "chunk_129"
+    },
+    {
+      "name": "APIS MELLIFERA CAPENSIS",
+      "type": "CROP",
+      "source_chunk": "chunk_129"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITE",
+      "target": "BROOD CELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_129"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "DRONE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_129"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "HEMOLYMPH",
+      "weight": 1.0,
+      "source_chunk": "chunk_129"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_129"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "APIS MELLIFERA SCUTELLATA",
+      "weight": 1.0,
+      "source_chunk": "chunk_129"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "APIS MELLIFERA CAPENSIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_129"
+    }
+  ]
+}

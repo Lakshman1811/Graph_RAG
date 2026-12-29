@@ -1,0 +1,214 @@
+{
+  "chunk_id": "chunk_2365",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "COUMAPHOS",
+      "type": "CHEMICAL",
+      "description": "A chemical compound rushed to market and used by beekeepers to fight mites, though it negatively impacted bee fertility and queen lifespan.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "description": "The agency responsible for approving compounds like coumaphos.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "MITES",
+      "type": "PEST_DISEASE",
+      "description": "Parasites affecting bees that beekeepers attempt to control with chemicals and pesticides.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "BEES",
+      "type": "ANIMAL",
+      "description": "Managed insects kept by beekeepers for honey production and pollination, heavily impacted by pesticides and mites.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON",
+      "description": "A beekeeper who applied coumaphos and experienced negative effects on his bee colonies.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "KEVIN WARD",
+      "type": "PERSON",
+      "description": "A beekeeper friend of Miller who produces star thistle honey and jokes about the efficacy of coumaphos.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "STAR THISTLE HONEY",
+      "type": "PRODUCT",
+      "description": "High-quality honey produced by Kevin Ward.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "description": "Lethal chemicals used in industrial agriculture that harm birds, wild insects, and managed bees.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "METHYL PARATHION",
+      "type": "CHEMICAL",
+      "description": "A lethal chemical sprayed on crops starting in the 1950s and 1960s.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "FURADAN",
+      "type": "CHEMICAL",
+      "description": "A lethal insecticide sprayed on crops that causes high mortality in bees when drifted over hives.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "WILD INSECTS",
+      "type": "ANIMAL",
+      "description": "Non-managed insects killed by the widespread spraying of agricultural pesticides.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "BIRDS",
+      "type": "ANIMAL",
+      "description": "Wildlife negatively affected and killed by indiscriminate pesticide spraying.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "CROPS",
+      "type": "CROP",
+      "description": "Plants sprayed with insecticides and pesticides by farmers.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "TRACY",
+      "type": "LOCATION",
+      "description": "A location near where alfalfa fields were sprayed with Furadan affecting Miller's hives.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "description": "A state where farmers are required to inform beekeepers when treating crops with insecticides, and where Miller experienced pesticide drift.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "VARROA MITE",
+      "type": "PEST_DISEASE",
+      "description": "A destructive parasitic mite whose onslaught forced beekeepers to use chemical treatments.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "TERRAMYCIN",
+      "type": "CHEMICAL",
+      "description": "An antibiotic historically used by beekeepers to treat American foulbrood before the varroa mite era.",
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "name": "AMERICAN FOULBROOD",
+      "type": "PEST_DISEASE",
+      "description": "A bee disease treated historically with Terramycin.",
+      "source_chunk": "chunk_2365"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COUMAPHOS",
+      "target": "EPA",
+      "description": "Coumaphos was in the process of approval by the EPA before being rushed to market.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "COUMAPHOS",
+      "target": "MITES",
+      "description": "Coumaphos was effective against mites.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "COUMAPHOS",
+      "target": "BEES",
+      "description": "Coumaphos was harsh on bees, causing lower fertility and shorter lifespans in queens.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "MILLER",
+      "target": "COUMAPHOS",
+      "description": "Miller applied coumaphos to his hives to control mites despite its negative side effects.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "KEVIN WARD",
+      "target": "STAR THISTLE HONEY",
+      "description": "Kevin Ward produces star thistle honey.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "BIRDS",
+      "description": "Pesticides killed birds through indiscriminate spraying in industrial agriculture.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "WILD INSECTS",
+      "description": "Pesticides killed wild insects through indiscriminate spraying.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "PESTICIDES",
+      "target": "BEES",
+      "description": "Pesticides killed managed bees when foragers were caught in sprays or brought back contaminated nectar.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "METHYL PARATHION",
+      "target": "CROPS",
+      "description": "Methyl parathion was sprayed on crops starting in the 1950s and 1960s.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "FURADAN",
+      "target": "CROPS",
+      "description": "Furadan was sprayed on crops such as alfalfa near Tracy, California.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "FURADAN",
+      "target": "MILLER",
+      "description": "Drift from Furadan sprayed on alfalfa fields affected Miller's hives, causing high bee mortality.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "CALIFORNIA",
+      "target": "FURADAN",
+      "description": "California is the location where Miller's hives were exposed to Furadan drift from nearby alfalfa fields.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "BEES",
+      "description": "The onslaught of the varroa mite forced beekeepers to dose their hives with chemicals to prevent massive colony losses.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    },
+    {
+      "source": "TERRAMYCIN",
+      "target": "AMERICAN FOULBROOD",
+      "description": "Terramycin was used by beekeepers as an antibiotic to treat American foulbrood.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2365"
+    }
+  ]
+}

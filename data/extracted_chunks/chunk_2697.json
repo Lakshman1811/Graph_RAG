@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural grazing technique involving controlled access to pasture",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2697"
+    },
+    {
+      "description": "An older grazing management practice compared to rationed grazing",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2697"
+    },
+    {
+      "description": "Technology sometimes associated specifically with rationed grazing",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2697"
+    },
+    {
+      "description": "Traditional fence technology used in rotational grazing systems",
+      "name": "FIXED FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2697"
+    },
+    {
+      "description": "Geographical region mentioned regarding the specific application of rationed grazing",
+      "name": "NORTH-WEST OF EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2697"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Authors previously used rotational grazing as a term before shifting to the more fashionable expression rationed grazing",
+      "source": "RATIONAL GRAZING",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2697"
+    },
+    {
+      "description": "Some agricultural practitioners distinguish rationed grazing from rotational grazing by the use of electric fences",
+      "source": "RATIONED GRAZING",
+      "target": "ELECTRIC FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2697"
+    },
+    {
+      "description": "Rotational grazing is often associated with the use of fixed fences rather than electric fences",
+      "source": "ROTATIONAL GRAZING",
+      "target": "FIXED FENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2697"
+    },
+    {
+      "description": "In the North-West of Europe, rationed grazing is typically applied through the rationing of fresh and previously grazed grass",
+      "source": "NORTH-WEST OF EUROPE",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2697"
+    }
+  ]
+}

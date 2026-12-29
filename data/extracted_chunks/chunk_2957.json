@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "name": "VARROA JACOBSONII",
+      "type": "DISEASE GENERAL PARASITE or ORGANISM (PEST/PARASITE depending on schema, lets use DISEASE/PEST loosely as pest or parasite, or just DISEASE/ORGANISM. Let's use PEST or INSECT/PARASITE, but category lists DISEASE, CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT. Let's use CONCEPT or DISEASE for Varroa mite since it infests honey bees as a parasite.) let's use DISEASE for Varroa mite or PEST/PARASITE. Let's use DISEASE as closest, or CONCEPT. Let's use DISEASE for Varroa jacobsonii since it is an external parasite that infests honey bees causing issues.) Wait, the schema allows DISEASE, let's use DISEASE for Varroa jacobsonii as a parasite/disease agent, or CONCEPT. Let's use CONCEPT for general biological terms, but let's use DISEASE for Varroa jacobsonii, ACARAPIS WOODII, AMERICAN FOULBROOD.",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "VARROA JACOBSONII",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "ACARAPIS WOODII",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "AMERICAN APITHERAPY SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "APISTAN/FLUVALINATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "name": "BEESWAX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2957"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA JACOBSONII",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2957"
+    },
+    {
+      "source": "APISTAN/FLUVALINATE",
+      "target": "VARROA JACOBSONII",
+      "weight": 1.0,
+      "source_chunk": "chunk_2957"
+    }
+  ]
+}

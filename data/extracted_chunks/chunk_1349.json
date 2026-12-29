@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "JOEL SALATIN",
+      "type": "PERSON\", \"description\": \"Agricultural pioneer and co-owner of Polyface Farm who discusses food clusters, overhead efficiency, and models for supporting new farmers",
+      "source_chunk": "chunk_1349"
+    },
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION\", \"description\": \"The farm and brand operated by Joel Salatin and his family, known for sustainable farming methods and expanding to feed thousands of families and businesses",
+      "source_chunk": "chunk_1349"
+    },
+    {
+      "name": "VIRGINIA",
+      "type": "LOCATION\", \"description\": \"State where Polyface and potential food clusters are located\"",
+      "source_chunk": "chunk_1349"
+    },
+    {
+      "name": "FOOD CLUSTERS",
+      "type": "CONCEPT\", \"description\": \"A proposed model for local food systems consisting of centralized commercial kitchens, marketing showrooms, accounting, and dining spaces to support small farmers\"",
+      "source_chunk": "chunk_1349"
+    },
+    {
+      "name": "EGGOBILES",
+      "type": "TECHNOLOGY\", \"description\": \"Movable chicken coops used in Model A and Polyface methods to house layer hens\"",
+      "source_chunk": "chunk_1349"
+    },
+    {
+      "name": "BROILER SHELTERS",
+      "type": "TECHNOLOGY\", \"description\": \"Shelters used for raising broiler chickens in the farming models described\"",
+      "source_chunk": "chunk_1349"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1349"
+    },
+    {
+      "source": "JOEL SALATIN",
+      "target": "FOOD CLUSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1349"
+    },
+    {
+      "source": "POLYFACE",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1349"
+    }
+  ]
+}

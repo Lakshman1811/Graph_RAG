@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Volunteer manager of the South End/Lower Roxbury community garden on Worcester Street",
+      "name": "CAROL BONNAR",
+      "type": "PERSON",
+      "source_chunk": "chunk_3955"
+    },
+    {
+      "description": "The second largest community garden in South End/Lower Roxbury, located on Worcester Street",
+      "name": "WORCESTER STREET GARDEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3955"
+    },
+    {
+      "description": "Land trust managing 16 gardens in the South End/Lower Roxbury area",
+      "name": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3955"
+    },
+    {
+      "description": "Cultivation methods required by community gardens, avoiding synthetic chemicals",
+      "name": "ORGANIC METHODS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3955"
+    },
+    {
+      "description": "Cultivation methods that do not use chemical sprays",
+      "name": "NO-SPRAY METHODS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3955"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Carol Bonnar serves as the volunteer manager of the Worcester Street garden.",
+      "source": "CAROL BONNAR",
+      "target": "WORCESTER STREET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3955"
+    },
+    {
+      "description": "The Worcester Street garden is one of the gardens managed under the South End/Lower Roxbury land trust.",
+      "source": "WORCESTER STREET GARDEN",
+      "target": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3955"
+    },
+    {
+      "description": "Community gardens typically require gardeners to use organic or no-spray methods.",
+      "source": "WORCESTER STREET GARDEN",
+      "target": "ORGANIC METHODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3955"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "entities": [
+    {
+      "description": "Insects that are exposed to smoke and targeted for mite control while avoiding harm",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Parasitic pests affecting bees that are targeted by smoke treatments and inert powders",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "A physical method used to confuse and irritate mites and deliver potential parasiticides",
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Toxic compound found in wood fire smoke",
+      "name": "DIOXIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Toxic compound found in wood fire smoke",
+      "name": "BENZENE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Toxic compounds found in wood fire smoke",
+      "name": "HEAVY METALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Product harvested from hives that can absorb off-flavors and chemical constituents from heavy smoke",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Standard equipment used to generate and direct smoke into a beehive",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Plant leaves used as smoker fuel to help control varroa mites",
+      "name": "TOBACCO LEAVES",
+      "type": "CROP",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Plant leaves used as smoker fuel to help control varroa mites",
+      "name": "BLACK WALNUT LEAVES",
+      "type": "CROP",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Varroa mite control technique using screened bottom boards and smoker fuel materials",
+      "name": "VARROA CONTROL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Plant known for strong smoke that may have deleterious effects on bees",
+      "name": "CREOSOTE BUSH",
+      "type": "CROP",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Benign powdery substance used to coat bees to increase mite drop",
+      "name": "CONFECTIONERS' SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Benign powdery substance used to coat bees to increase mite drop",
+      "name": "WHEAT FLOUR",
+      "type": "CROP",
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Technique utilizing inert, powdery substances with a particle size between 5 and 15 microns to coat bees",
+      "name": "DOWDA METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3680"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Smoke acts physically to confuse and irritate mites while carrying potentially parasiticidal compounds",
+      "source": "SMOKE",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Smoke from a simple wood fire contains toxic compounds such as dioxin, benzene, and heavy metals",
+      "source": "SMOKE",
+      "target": "DIOXIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Smoke from a simple wood fire contains toxic compounds such as dioxin, benzene, and heavy metals",
+      "source": "SMOKE",
+      "target": "BENZENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Smoke from a simple wood fire contains toxic compounds such as dioxin, benzene, and heavy metals",
+      "source": "SMOKE",
+      "target": "HEAVY METALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Heavy smoke can impart an off-flavor to honey stored in the comb due to chemical constituents migrating",
+      "source": "SMOKE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "A smoker is filled with burning material and used to direct copious amounts of smoke into hives",
+      "source": "SMOKER",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Tobacco leaves can be used as smoker fuel during hive inspections to offer varroa control",
+      "source": "TOBACCO LEAVES",
+      "target": "VARROA CONTROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "Black walnut leaves can be used as smoker fuel during hive inspections to offer varroa control",
+      "source": "BLACK WALNUT LEAVES",
+      "target": "VARROA CONTROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "The creosote bush produces strong smoke that may have deleterious effects on bees",
+      "source": "CREOSOTE BUSH",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "The Dowda method utilizes confectioners' sugar or wheat flour to coat bees and increase mite drop",
+      "source": "DOWDA METHOD",
+      "target": "CONFECTIONERS' SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    },
+    {
+      "description": "The Dowda method utilizes wheat flour to coat bees and increase mite drop",
+      "source": "DOWDA METHOD",
+      "target": "WHEAT FLOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3680"
+    }
+  ]
+}

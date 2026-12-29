@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Vegetation consumed by grazing animals, which can contain high levels of non-protein nitrogen",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Farm animals that consume grass and can experience digestive disturbances from young grass",
+      "name": "ANIMAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Researcher from the Pasture Research Laboratory in Pennsylvania who studied nitrogen in grass",
+      "name": "SULLIVAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Research facility in Pennsylvania focusing on pastures",
+      "name": "PASTURE RESEARCH LABORATORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Nitrogenous compounds in young grass that are not proteins",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Domestic bovine livestock used for grazing and harvesting grass",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Researcher referenced for work on grass composition at different stages of grazing",
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4748"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sullivan is associated with the Pasture Research Laboratory in Pennsylvania",
+      "source": "SULLIVAN",
+      "target": "PASTURE RESEARCH LABORATORY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Sullivan analyzed the percentage of non-protein nitrogen in young grass",
+      "source": "SULLIVAN",
+      "target": "NON-PROTEIN NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Young grass contains non-protein nitrogen that can represent half the total nitrogen",
+      "source": "GRASS",
+      "target": "NON-PROTEIN NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Feeding exclusively on young grass with high non-protein nitrogen causes serious digestive disturbances in animals",
+      "source": "GRASS",
+      "target": "ANIMAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "Geith's work provides the basis for approximate grass composition as grazing advances",
+      "source": "GEITH",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4748"
+    },
+    {
+      "description": "The cow harvests or eats the grass in pastures or stalls",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4748"
+    }
+  ]
+}

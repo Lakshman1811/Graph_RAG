@@ -1,0 +1,40 @@
+{
+  "entities": [
+    {
+      "name": "INSULATING BOARD",
+      "type": "TECHNOLOGY\", \"description\": \"A board used for insulating hives to manage moisture and temperature.",
+      "source_chunk": "chunk_095"
+    },
+    {
+      "name": "FIBERGLASS-TYPE INSULATION",
+      "type": "TECHNOLOGY\", \"description\": \"Alternative insulation material used by some beekeepers in supers without frames.",
+      "source_chunk": "chunk_095"
+    },
+    {
+      "name": "HAY",
+      "type": "MATERIAL\", \"description\": \"Natural material sometimes used for insulation, though prone to absorbing moisture.",
+      "source_chunk": "chunk_095"
+    },
+    {
+      "name": "STRAW",
+      "type": "MATERIAL\", \"description\": \"Natural material sometimes used for insulation that tends to hold moisture.",
+      "source_chunk": "chunk_095"
+    },
+    {
+      "name": "LEAVES",
+      "type": "MATERIAL\", \"description\": \"Natural material used for hive insulation that can absorb and hold large amounts of moisture.",
+      "source_chunk": "chunk_095"
+    },
+    {
+      "name": "TAR PAPER",
+      "type": "TECHNOLOGY\", \"description\": \"Material traditionally wrapped around hives for winter insulation and secured with tape or rope.",
+      "source_chunk": "chunk_095"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP\", \"description\": \"Insects kept in hives, requiring proper insulation, ventilation, and food stores during winter and spring.\" \n    },\n    {\n      \"name\": \"NECTAR\",\n      \"type\": \"CHEMICAL\",\n      \"description\": \"Natural food source consumed in large quantities by bees during winter brood rearing.\"\n    },\n    {\n      \"name\": \"POLLEN\",\n      \"type\": \"CHEMICAL\",\n      \"description\": \"Nutritional substance consumed by bees to support population increase and brood rearing.\"\n    }\n  ],\n  \"relationships\": [\n    {\n      \"source\": \"HAY\",\n      \"target\": \"BEES\",\n      \"weight\": 1.0,\n      \"description\": \"Hay is used as insulation for bee hives but can hold moisture which defeats the insulation purpose.\"\n    },\n    {\n      \"source\": \"STRAW\",\n      \"target\": \"BEES\",\n      \"weight\": 1.0,\n      \"description\": \"Straw is utilized for hive insulation but tends to absorb large amounts of moisture.\"\n    },\n    {\n      \"source\": \"LEAVES\",\n      \"target\": \"BEES\",\n      \"weight\": 1.0,\n      \"description\": \"Leaves are applied as hive insulation material though they absorb and retain moisture harmful to the hive.\"\n    },\n    {\n      \"source\": \"TAR PAPER\",\n      \"target\": \"BEES\",\n      \"weight\": 1.0,\n      \"description\": \"Tar paper is wrapped around hives as a method of winter insulation for protecting bees in extreme areas.\"\n    },\n    {\n      \"source\": \"NECTAR\",\n      \"target\": \"BEES\",\n      \"weight\": 1.0,\n      \"description\": \"Large quantities of nectar are consumed by bees during the winter and brood rearing period.\"\n    },\n    {\n      \"source\": \"POLLEN\",\n      \"target\": \"BEES\",\n      \"weight\": 1.0,\n      \"description\": \"Pollen is consumed by bees to support the increasing adult population and brood rearing.\"\n    }\n  ]\n} ",
+      "source_chunk": "chunk_095"
+    }
+  ],
+  "relationships": []
+}

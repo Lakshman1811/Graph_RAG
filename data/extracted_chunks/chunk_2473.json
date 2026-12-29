@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "A beekeeper and business partner who operates in California and North Dakota",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "John Miller's brother and former business partner who operates in Idaho",
+      "name": "JAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "A family business involving apiculture and honey production managed by the Miller brothers",
+      "name": "FAMILY BEEKEEPING BUSINESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "A chemical ingredient fed to bees in medicated syrup to prevent nosema",
+      "name": "FUMAGILLIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "A parasitic disease affecting bees",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "A deadly new strain of nosema spreading through hives",
+      "name": "NOSEMA CERANAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "An apiary where John Miller tests various miticides and monitors mites",
+      "name": "FRANKENSTEIN YARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "A parasitic mite that invades bee hives and is monitored by John Miller",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "Various chemical treatments tested by John Miller in his apiary to control mites",
+      "name": "MITICIDES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2473"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller and Jay worked as partners in the family beekeeping business",
+      "source": "JOHN MILLER",
+      "target": "FAMILY BEEKEEPING BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "Jay worked as a partner in the family beekeeping business managing operations in Idaho",
+      "source": "JAY",
+      "target": "FAMILY BEEKEEPING BUSINESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "Fumagillin is used as a medication in syrup to help prevent nosema in bees",
+      "source": "FUMAGILLIN",
+      "target": "NOSEMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "Nosema ceranae is identified as a deadly new strain of nosema",
+      "source": "NOSEMA CERANAE",
+      "target": "NOSEMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "John Miller spends time in the Frankenstein yard monitoring varroa mites and testing miticides",
+      "source": "JOHN MILLER",
+      "target": "FRANKENSTEIN YARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2473"
+    },
+    {
+      "description": "Miticides are tested by John Miller at the Frankenstein yard to control varroa mite incursions",
+      "source": "MITICIDES",
+      "target": "VARROA MITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2473"
+    }
+  ]
+}

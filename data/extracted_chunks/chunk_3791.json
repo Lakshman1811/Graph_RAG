@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees that are managed and transported for crop pollination",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Individuals who manage and maintain bee colonies",
+      "name": "BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Chemical substances used to kill unwanted plants that diminish pollinator food sources",
+      "name": "HERBICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Chemical substances applied to kill target insect species that also harm beneficial bugs",
+      "name": "INSECTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Colony Collapse Disorder, a phenomenon involving the mysterious mass loss of honey bee colonies",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Pests such as Galleria mellonella that invade weakened hives",
+      "name": "WAX MOTHS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Aethina tumida, common pests that invade collapsed beehives",
+      "name": "SMALL HIVE BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3791"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers manage and expose honey bees to stressful industrialized agricultural conditions",
+      "source": "BEEKEEPERS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Liberal herbicide use diminishes natural food sources for pollinators",
+      "source": "HERBICIDES",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Wholesale application of insecticides contributes to the stress and loss of honey bees",
+      "source": "INSECTICIDES",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Multiple factors including diseases, stress, and chemicals contribute to Colony Collapse Disorder in honey bees",
+      "source": "CCD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Wax moths act as hive invaders during the later stages of colony collapse associated with CCD",
+      "source": "WAX MOTHS",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3791"
+    },
+    {
+      "description": "Small hive beetles show a slower-than-normal invasion of hives suffering from CCD",
+      "source": "SMALL HIVE BEETLES",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3791"
+    }
+  ]
+}

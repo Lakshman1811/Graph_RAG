@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey, live in hives, and defend their colonies; subject to beekeeping management practices.",
+      "name": "BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "A person who raises and cares for bees for honey and pollination.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "A tool or substance used to calm bees during hive inspections by disrupting their communication.",
+      "name": "SMOKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "The natural home where bees live, store honey, and raise brood.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "A sweet liquid collected by bees from flowers to make honey.",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "Fine powdery powder produced by the male part of a flower, collected by bees.",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "A state in northeastern United States mentioned as a location for beekeeping apiaries.",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "A location where multiple beehives are kept by a beekeeper.",
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3551"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers use smoke to distract bees and disrupt their communication during hive inspections.",
+      "source": "BEEKEEPER",
+      "target": "SMOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "Smoke is applied to hives to manage bee behavior and prevent them from stinging.",
+      "source": "SMOKE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "Bees inhabit and defend the hive, responding to environmental conditions and the application of smoke.",
+      "source": "BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "Beekeepers manage and care for bees in apiaries located in regions like Vermont.",
+      "source": "BEEKEEPER",
+      "target": "APIARY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "Apiaries in Vermont are positioned to receive sunshine, affecting the mood and behavior of the bees.",
+      "source": "APIARY",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "Foraging bees collect nectar and pollen to bring back to the hive.",
+      "source": "BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3551"
+    },
+    {
+      "description": "Bees gather pollen from flowers and store it inside the hive.",
+      "source": "BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3551"
+    }
+  ]
+}

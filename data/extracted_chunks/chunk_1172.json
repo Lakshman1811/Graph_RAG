@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "An organization that connected Porterfield with distributors for organic produce wholesale.",
+      "name": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "A farm run by Porterfield that distributes organic produce and transformed a former bank and warehouse into an organic commercial distribution center.",
+      "name": "GLADHEART FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "An urban farm in Philadelphia founded by Mary Seton Corboy, known for local produce distribution and avoiding overcapitalization.",
+      "name": "GREENSGROW FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "An urban farmer and co-founder of Greensgrow Farm who emphasizes identifying customers early and avoiding overcapitalization.",
+      "name": "MARY SETON CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "A farmer who operates Gladheart Farms, focusing on organic produce wholesale and distribution in western North Carolina.",
+      "name": "PORTERFIELD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "A region in western North Carolina where organic cultivation is challenging and most organic farms sell retail.",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "A city in Pennsylvania where Greensgrow Farm is located.",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "A method of growing plants using mineral nutrient solutions in water, used by Greensgrow Farm for lettuce.",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1172"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Appalachian Sustainable Agriculture Project connected Porterfield with distributors for his organic produce business.",
+      "source": "APPALACHIAN SUSTAINABLE AGRICULTURE PROJECT",
+      "target": "PORTERFIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "Gladheart Farms was established and operated by Porterfield to distribute organic products.",
+      "source": "PORTERFIELD",
+      "target": "GLADHEART FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "Mary Seton Corboy is associated with Greensgrow Farm in Philadelphia as its founder.",
+      "source": "MARY SETON CORBOY",
+      "target": "GREENSGROW FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "Greensgrow Farm is located in the city of Philadelphia.",
+      "source": "GREENSGROW FARM",
+      "target": "PHILADELPHIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "Porterfield operates Gladheart Farms and distributes produce in the Asheville region.",
+      "source": "PORTERFIELD",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1172"
+    },
+    {
+      "description": "Greensgrow Farm utilized hydroponic lettuce equipment as part of its early farming operations.",
+      "source": "GREENSGROW FARM",
+      "target": "HYDROPONIC LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1172"
+    }
+  ]
+}

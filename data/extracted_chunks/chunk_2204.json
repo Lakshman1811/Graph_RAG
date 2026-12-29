@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "name": "PETROLEUM",
+      "type": "TECHNOLOGYCFINITE RESOURCE RESOURCE CROP ETC - Wait, let us stick to simple types like TECHNOLOGY or RESOURCE or CHEMICAL. Let's use CHEMICAL or RESOURCE. Let's use RESOURCE as concept/resource, but the instruction lists CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, CONCEPT, DISEASE. Let's use CHEMICAL for petroleum since it's a hydrocarbon, or CONCEPT. Let's use RESOURCE or CONCEPT. Let's stick to valid category like CHEMICAL for petroleum or simply CONCEPT. Let's use CONCEPT for energy consumption and petroleum as CHEMICAL or CONCEPT. Let's use CONCEPT for PETROLEUM or CHEMICAL.",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "A finite fossil fuel resource that will eventually be exhausted and needs to be replaced by other resources.",
+      "name": "PETROLEUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "The practice of using less energy or conserving resources.",
+      "name": "CONSERVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "A view of sustainability stating that a practice is sustainable if the resources needed to continue it are foreseeably at hand.",
+      "name": "RESOURCE SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "An ecological concept stressing the reproduction and continuity of ecosystems through natural cycles and balance among elements.",
+      "name": "ECOLOGICAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Vegetation in an ecosystem that undergoes a period of growth and provides protein for herbivores.",
+      "name": "PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Animals that feed on plants and whose numbers grow based on available protein.",
+      "name": "HERBIVORES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Animals that prey on herbivores, keeping them from over-browsing plants.",
+      "name": "CARNIVORES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "A specific conservationist and ecologist who recognized the negative impacts of eliminating predators like wolves.",
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Predatory animals whose elimination by humans destroyed the integrity of the wildlife ecosystem by causing a deer population explosion.",
+      "name": "WOLVES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Animals that experience a population explosion when predators like wolves are eliminated, leading to over-browsing of plant life.",
+      "name": "DEER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2204"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Petroleum is a finite resource that requires gradual replacement to achieve a sustainable energy pattern.",
+      "source": "PETROLEUM",
+      "target": "CONSERVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Plants make protein available for herbivores as part of natural ecosystem cycles.",
+      "source": "PLANTS",
+      "target": "HERBIVORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Carnivores keep herbivores from browsing plants so extensively that they fail to reproduce.",
+      "source": "CARNIVORES",
+      "target": "HERBIVORES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Aldo Leopold recognized the ecological consequences of eliminating wolves from the wildlife ecosystem.",
+      "source": "ALDO LEOPOLD",
+      "target": "WOLVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "The killing of wolves led to a population explosion of deer due to a lack of predation.",
+      "source": "WOLVES",
+      "target": "DEER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2204"
+    },
+    {
+      "description": "Deer browse too heavily on plant life when their population explodes due to the absence of predators.",
+      "source": "DEER",
+      "target": "PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2204"
+    }
+  ]
+}

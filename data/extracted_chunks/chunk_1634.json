@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "name": "FOOD CONSUMPTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1634"
+    },
+    {
+      "name": "ENVIRONMENTAL COMMUNITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1634"
+    },
+    {
+      "name": "DIETARY PRACTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1634"
+    },
+    {
+      "name": "AUTONOMY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1634"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOOD CONSUMPTION",
+      "target": "ENVIRONMENTAL COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1634"
+    },
+    {
+      "source": "DIETARY PRACTICE",
+      "target": "ENVIRONMENTAL COMMUNITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1634"
+    },
+    {
+      "source": "AUTONOMY",
+      "target": "DIETARY PRACTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1634"
+    }
+  ]
+}

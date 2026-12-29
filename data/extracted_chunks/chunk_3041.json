@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "VIOLAS",
+      "type": "CROP daketa and others mentioned in text as edible flowers packed in clamshells with a mixture of nasturtiums",
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "name": "NASTURTIUMS",
+      "type": "CROP",
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "name": "SQUASH BLOSSOMS",
+      "type": "CROP",
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "name": "CUCUMBER BEETLE",
+      "type": "PEST",
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "name": "CUT FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3041"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SQUASH BLOSSOMS",
+      "target": "CUCUMBER BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "source": "CUT FLOWERS",
+      "target": "BROCCOLI",
+      "weight": 1.0,
+      "source_chunk": "chunk_3041"
+    },
+    {
+      "source": "VIOLAS",
+      "target": "NASTURTIUMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3041"
+    }
+  ]
+}

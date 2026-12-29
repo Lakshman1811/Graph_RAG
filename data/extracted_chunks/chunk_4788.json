@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Research station set up in West Virginia in 1949 to study pastures and plants under actual grazing conditions",
+      "name": "MIDDLEBURG",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "State in the United States where the Middleburg research station is located",
+      "name": "WEST VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Livestock used in palatability and preference trials at the station",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Grasses studied in the palatability trials, also known as orchard grass",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "A type of grass evaluated in the pasture preference trials",
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "A type of grass included in the cafeteria trials",
+      "name": "SMOOTH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "A grass species ranked in the pure stand palatability trials",
+      "name": "TIMOTHY",
+      "type": "CROP",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "A grass species evaluated in the pure stand trials",
+      "name": "BROME GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Legume species mixed with grasses in the preference trials",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Experimental setups comprising either one species only or a simple mixture of species used to observe cow preferences",
+      "name": "COW CAFETERIAS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Experiments conducted to determine the palatability and dietary preferences of grazing animals",
+      "name": "PALATABILITY TRIALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4788"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Middleburg research station is located in West Virginia",
+      "source": "MIDDLEBURG",
+      "target": "WEST VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Cow cafeterias were established at Middleburg to study pasture plant palatability",
+      "source": "MIDDLEBURG",
+      "target": "COW CAFETERIAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Palatability trials were conducted to evaluate different plant species like Cocksfoot and Fescue",
+      "source": "PALATABILITY TRIALS",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Cows were used in palatability trials to determine their dietary preferences",
+      "source": "COW",
+      "target": "PALATABILITY TRIALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Cocksfoot and white clover were tested together in mixtures within cow cafeterias",
+      "source": "WHITE CLOVER",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4788"
+    },
+    {
+      "description": "Cow cafeterias were used to test the dietary preferences of cows regarding cocksfoot, fescue, and other grasses",
+      "source": "COW CAFETERIAS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4788"
+    }
+  ]
+}

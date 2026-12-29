@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "description": "A vegetable crop mentioned in the context of recipes and farming tips",
+      "name": "OKRA",
+      "type": "CROP",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Electronic devices used for farm management, word processing, and income tracking",
+      "name": "COMPUTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "A farmer who offers guidelines for tool and equipment usage",
+      "name": "STEVE SALT",
+      "type": "PERSON",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Inexpensive and reliable tools used for up to about a half acre of crops",
+      "name": "HUMAN-POWERED TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Hand-operated tools such as hand hoes, wheel hoes, and push plows",
+      "name": "HAND HOES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Machinery that can handle from one-half to 2 acres or more",
+      "name": "TWO-WHEEL WALK-BEHIND TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Tractors used alongside two-wheel tractors for operations ranging from 10 to 80 acres or more",
+      "name": "FOUR-WHEEL RIDE-ON TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "An 8-horsepower tilling machine used on an 80-acre farm",
+      "name": "BCS TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "A 23.5-horsepower tractor used on an 80-acre farm",
+      "name": "FORD TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Livestock raised on the farm, fed with early-season hand-picked corn",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4634"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmer Steve Salt provides guidelines regarding the usage of tools and equipment like human-powered tools and tractors",
+      "source": "STEVE SALT",
+      "target": "HUMAN-POWERED TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Farmer Steve Salt offers recommendations on utilizing two-wheel walk-behind tractors for farm sizes between half an acre and two acres",
+      "source": "STEVE SALT",
+      "target": "TWO-WHEEL WALK-BEHIND TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "The author utilizes a BCS tiller on their 80-acre farm",
+      "source": "BCS TILLER",
+      "target": "FORD TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_4634"
+    },
+    {
+      "description": "Hogs are fed with corn that is hand-picked early in the season",
+      "source": "HOGS",
+      "target": "COMPUTERS",
+      "weight": 0.1,
+      "source_chunk": "chunk_4634"
+    }
+  ]
+}

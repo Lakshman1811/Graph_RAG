@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "name": "MILK PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "name": "LIVE-WEIGHT GAIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4946"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LIVE-WEIGHT GAIN",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "source": "MILK PRODUCTION",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4946"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4946"
+    }
+  ]
+}

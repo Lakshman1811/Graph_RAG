@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Planting material used in trays for crop establishment",
+      "name": "TRANSPLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Tool recommended for preventing hand strain during planting",
+      "name": "RIGHT-ANGLE TROWEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Tool used for watering transplants immediately after planting",
+      "name": "HOSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Tool with a soft flow breaker used to deliver water to transplants",
+      "name": "HOSE WAND",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Mechanical implement pulled behind a tractor used for planting large areas",
+      "name": "MECHANICAL TRANSPLANTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Farm vehicle used to pull mechanical transplanters",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Protective covering used for early-season crop production acting like mini greenhouses",
+      "name": "LOW TUNNELS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Irrigation system required on the bed before using low tunnels",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Layer used to prevent the growth of weeds under low tunnels",
+      "name": "BLACK MULCH FILM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3090"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "A right-angle trowel is used as a hand tool to open holes for transplants while preventing hand strain",
+      "source": "RIGHT-ANGLE TROWEL",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "A hose and hose wand are used to water transplants immediately after they are placed in the soil",
+      "source": "HOSE WAND",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Mechanical transplanters are pulled behind tractors to plant large areas of crops",
+      "source": "MECHANICAL TRANSPLANTER",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Mechanical transplanters hold and plant large quantities of transplants",
+      "source": "MECHANICAL TRANSPLANTER",
+      "target": "TRANSPLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Low tunnels are used for early-season crops in combination with drip irrigation and black mulch film",
+      "source": "LOW TUNNELS",
+      "target": "DRIP IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3090"
+    },
+    {
+      "description": "Black mulch film is used under low tunnels to prevent the growth of weeds",
+      "source": "LOW TUNNELS",
+      "target": "BLACK MULCH FILM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3090"
+    }
+  ]
+}

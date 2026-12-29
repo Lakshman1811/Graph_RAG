@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Soil type containing up to 70 percent sand, characterized by good drainage and lower nutrient content.",
+      "name": "SANDY SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1839"
+    },
+    {
+      "description": "Soil type containing at least 35 percent clay, characterized by poor drainage and tight particle packing.",
+      "name": "CLAY SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1839"
+    },
+    {
+      "description": "Ideal soil type consisting of a mixture of sand, silt, and clay, combining good aeration, drainage, and water retention.",
+      "name": "LOAM SOILS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1839"
+    },
+    {
+      "description": "Essential amendment that improves sandy soils by helping retain moisture and nutrients.",
+      "name": "ORGANIC MATTER",
+      "type": "SUBSTANCE",
+      "source_chunk": "chunk_1839"
+    },
+    {
+      "description": "Microscopic organisms living in the soil that benefit from proper soil care and suffer when worked too wet.",
+      "name": "MICROBIAL LIFE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1839"
+    },
+    {
+      "description": "Machinery used to work the ground and plow fields.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1839"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Organic matter is beneficial for improving sandy soils.",
+      "source": "ORGANIC MATTER",
+      "target": "SANDY SOILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1839"
+    },
+    {
+      "description": "Working clay soils or loam soils when they are too wet damages soil structure and harms beneficial microbial life.",
+      "source": "MICROBIAL LIFE",
+      "target": "CLAY SOILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1839"
+    }
+  ]
+}

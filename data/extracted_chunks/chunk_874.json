@@ -1,0 +1,35 @@
+{
+  "entities": [
+    {
+      "name": "PROFESSOR L. SALTONSTALL",
+      "type": "PERSON\", \"description\": \"A professor from the University of Cornell who corresponded about bullock grazing experiments in 1951.",
+      "source_chunk": "chunk_874"
+    },
+    {
+      "name": "UNIVERSITY OF CORNELL",
+      "type": "ORGANIZATION\", \"description\": \"An academic institution in the U.S.A. associated with Professor L. Saltonstall.",
+      "source_chunk": "chunk_874"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "CROP\", \"description\": \"An animal used in feeding and grazing experiments to study herbage selection and nitrogen content in the rumen.",
+      "source_chunk": "chunk_874"
+    },
+    {
+      "name": "RUMEN",
+      "type": "CONCEPT\", \"description\": \"Part of the animal's digestive system where herbage was collected via a fistula before digestive processes.",
+      "source_chunk": "chunk_874"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL\", \"description\": \"An element used as an indicator of protein content in the herbage collected from the rumen.",
+      "source_chunk": "chunk_874"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CONCEPT\", \"description\": \"A nutrient component in the diet chosen by grazing animals.\" 1.0 }, { \"name\": \"WATER CONTENT\", \"type\": \"CONCEPT\", \"description\": \"An optimum characteristic sought by animals in their food.\" 1.0 }, { \"name\": \"FIBRE\", \"type\": \"CONCEPT\", \"description\": \"A dietary component evaluated alongside water content and protein.\" 1.0 }, { \"name\": \"PROGRESSIVE DEFOLIATION\", \"type\": \"CONCEPT\", \"description\": \"The gradual process by which an animal eats or reduces parts of a plant, impacting re-growth rates.\" 1.0 }, { \"name\": \"MOWER\", \"type\": \"TECHNOLOGY\", \"description\": \"Equipment with a blade used for cutting grass, compared with the work of animal teeth.\" 1.0 } ], \"relationships\": [ { \"source\": \"PROFESSOR L. SALTONSTALL\", \"target\": \"UNIVERSITY OF CORNELL\", \"description\": \"Professor L. Saltonstall is affiliated with the University of Cornell.\", \"weight\": 1.0 }, { \"source\": \"BULLOCK\", \"target\": \"RUMEN\", \"description\": \"Herbage eaten by the bullock was collected in its rumen via a fistula.\", \"weight\": 1.0 }, { \"source\": \"BULLOCK\", \"target\": \"NITROGEN\", \"description\": \"The bullock at grass chose a diet richer in nitrogen compared to stall-fed animals.\", \"weight\": 1.0 }, { \"source\": \"PROGRESSIVE DEFOLIATION\", \"target\": \"MOWER\", \"description\": \"Progressive defoliation by animals is compared to the cutting action of a mower blade.\", \"weight\": 1.0 } ] }",
+      "source_chunk": "chunk_874"
+    }
+  ],
+  "relationships": []
+}

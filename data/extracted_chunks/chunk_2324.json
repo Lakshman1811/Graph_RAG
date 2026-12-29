@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "description": "Beekeeper mentioned in the text who manages hives across multiple states for pollination and honey production",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Region in California where orchards are treated with agricultural pesticides",
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Chemicals used in agriculture applied in orchards",
+      "name": "AGRICULTURAL PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Location in California where hives are shipped in late March",
+      "name": "NEWCASTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "State where hives are shipped to pollinate pink lady apples",
+      "name": "WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Apple variety pollinated by bees in Washington",
+      "name": "PINK LADY APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Crop located around Stockton visited by bees",
+      "name": "CHERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Location in California near where cherry crops are grown",
+      "name": "STOCKTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Summer home location for Miller in North Dakota where honey season takes place",
+      "name": "GACKLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "State where bees are shipped for the summer honey season",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Season dedicated to honey production starting on June 20",
+      "name": "HONEY SEASON",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "First crop of the honey-producing season whose flow coincides with mosquito hatch",
+      "name": "YELLOW SWEET CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Crop that usually blooms a few days after yellow sweet clover",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Clover variety that peaks ten days after yellow sweet clover",
+      "name": "WHITE SWEET CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Crop mentioned as part of the late summer floral sources after clover and alfalfa",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Spring crop whose sowing time helps Miller determine supplementary feed needs for bees",
+      "name": "SPRING WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2324"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller ships hives to Washington to pollinate pink lady apples",
+      "source": "MILLER",
+      "target": "PINK LADY APPLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Miller ships hives to Stockton to pollinate cherries",
+      "source": "MILLER",
+      "target": "CHERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Miller ships his bees to Gackle, North Dakota for the honey season",
+      "source": "MILLER",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "Yellow sweet clover blooms a few days before alfalfa",
+      "source": "YELLOW SWEET CLOVER",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2324"
+    },
+    {
+      "description": "White sweet clover peaks ten days after yellow sweet clover",
+      "source": "WHITE SWEET CLOVER",
+      "target": "YELLOW SWEET CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2324"
+    }
+  ]
+}

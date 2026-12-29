@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Essential oils used to treat various bee ailments and symptoms",
+      "name": "ESSENTIAL OILS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Harmful parasitic mites affecting honey bees",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Colony Collapse Disorder, a syndrome affecting bee hives",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Honey bees as the primary agricultural insect of study",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Natural food source for bees made from nectar",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Natural food source collected by bees from flowering plants",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Dietary substitutes fed to bees instead of natural honey and pollen",
+      "name": "ARTIFICIAL FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Sugar and corn syrup used to make syrups for bees",
+      "name": "CORN SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Protein supplement used in artificial diets for bees",
+      "name": "SOY FLOUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3783"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Essential oils are used to confound varroa mites",
+      "source": "ESSENTIAL OILS",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Combined stress factors bring on symptoms of CCD in honey bees",
+      "source": "CCD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Honey bees consume honey and pollen as natural food",
+      "source": "HONEY BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Honey bees collect pollen from plants",
+      "source": "HONEY BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Artificial feeding utilizes corn syrup as a substitute for natural food",
+      "source": "ARTIFICIAL FEEDING",
+      "target": "CORN SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3783"
+    },
+    {
+      "description": "Artificial feeding utilizes soy flour in protein patties",
+      "source": "ARTIFICIAL FEEDING",
+      "target": "SOY FLOUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3783"
+    }
+  ]
+}

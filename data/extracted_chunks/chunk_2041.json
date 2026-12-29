@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Third President of the United States, author of Notes on the State of Virginia, and architect of the Louisiana Purchase, who favored an agrarian society over manufacturing.",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "A major land acquisition by the United States in 1803, supported by Jefferson to promote farming and citizenship over industrial development.",
+      "name": "LOUISIANA PURCHASE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Primary economic activity favored by Jefferson for cultivating virtue, patriotism, and political loyalty in citizens.",
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Economic sector opposed by Jefferson's agrarian philosophy in favor of land ownership and agriculture.",
+      "name": "INDUSTRIAL DEVELOPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Historian who wrote 'Nature's Metropolis', detailing the ecological history of Chicago and the Midwest.",
+      "name": "WILLIAM CRONON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Book by William Cronon detailing the ecological and economic history of Chicago and the Midwest in relation to agriculture.",
+      "name": "NATURE'S METROPOLIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Infrastructure that transformed agriculture by entangling it in an industrial web to channel inexpensive food to growing urban areas.",
+      "name": "RAILROADS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Major corporations working in concert with railroads and capitalists to assure the availability of cheap food during the late nineteenth and early twentieth centuries.",
+      "name": "GRAIN COMPANIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Raw agricultural harvest shipped from west to east by railroads during the late nineteenth century.",
+      "name": "GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Geographical region centered around Chicago, examined in William Cronon's historical work.",
+      "name": "MIDWEST",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2041"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson supervised and strongly supported the Louisiana Purchase based on his agrarian philosophy.",
+      "source": "THOMAS JEFFERSON",
+      "target": "LOUISIANA PURCHASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Thomas Jefferson favored farming and agrarian life over industrial development.",
+      "source": "THOMAS JEFFERSON",
+      "target": "FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Thomas Jefferson opposed industrial development in favor of expanding agricultural land and farming.",
+      "source": "THOMAS JEFFERSON",
+      "target": "INDUSTRIAL DEVELOPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "William Cronon authored 'Nature's Metropolis', which covers the ecological and agricultural history of Chicago and the Midwest.",
+      "source": "WILLIAM CRONON",
+      "target": "NATURE'S METROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Railroads facilitated the transportation of grain from the west to the east, connecting agriculture to the industrial web.",
+      "source": "RAILROADS",
+      "target": "GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "Grain companies worked in concert with railroads to dominate agricultural politics and secure cheap food supplies.",
+      "source": "GRAIN COMPANIES",
+      "target": "RAILROADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2041"
+    },
+    {
+      "description": "William Cronon's work explores the historical agricultural developments in the Midwest.",
+      "source": "NATURE'S METROPOLIS",
+      "target": "MIDWEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_2041"
+    }
+  ]
+}

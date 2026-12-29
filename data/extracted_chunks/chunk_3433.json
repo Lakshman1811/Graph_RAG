@@ -1,0 +1,147 @@
+{
+  "entities": [
+    {
+      "description": "Colonel Sir Edward Hearle Cole, owner of the Coleyana estate in the Montgomery District.",
+      "name": "COLONEL SIR EDWARD HEARLE COLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "An agricultural estate in the Montgomery District owned by Sir Edward Hearle Cole.",
+      "name": "COLEYANA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "The Montgomery District where Sir Edward Hearle Cole's estate is located.",
+      "name": "MONTGOMERY DISTRICT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Freshly prepared organic matter used as fertilizer to improve crop yield and quality.",
+      "name": "FRESHLY PREPARED HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "A crop grown on soils whose fertility requires restoration and maintenance.",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "A country in the Southern Hemisphere experiencing soil exhaustion and erosion due to chemical fertilizers.",
+      "name": "NEW ZEALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Artificial chemical products used on pastures, leading to soil exhaustion.",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "A specific type of chemical fertilizer used excessively in New Zealand pastures.",
+      "name": "SUPERPHOSPHATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "An environmental problem caused by deforestation and chemical fertilizer use in New Zealand.",
+      "name": "SOIL EROSION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "An organization formed to encourage soil fertilization using humus from vegetable and animal wastes.",
+      "name": "NEW ZEALAND HUMIC COMPOST CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "President of the New Zealand Humic Compost Club.",
+      "name": "DR. CHAPMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Honorary Secretary of the New Zealand Humic Compost Club.",
+      "name": "MR. T. W. M. ASHBY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "A magazine published every two months by the New Zealand Humic Compost Club.",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3433"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colonel Sir Edward Hearle Cole owns the estate at Coleyana in the Montgomery District.",
+      "source": "COLONEL SIR EDWARD HEARLE COLE",
+      "target": "COLEYANA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Coleyana is located within the Montgomery District.",
+      "source": "COLEYANA",
+      "target": "MONTGOMERY DISTRICT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Sir Edward uses freshly prepared humus to improve the yield and fibre quality of his cotton crop.",
+      "source": "FRESHLY PREPARED HUMUS",
+      "target": "COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Excessive use of chemical fertilizers like superphosphates in New Zealand led to rapid soil exhaustion and soil erosion.",
+      "source": "CHEMICAL FERTILIZERS",
+      "target": "SOIL EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Superphosphates are a specific type of chemical fertilizer used in New Zealand.",
+      "source": "SUPERPHOSPHATES",
+      "target": "CHEMICAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Dr. Chapman guides the new movement as the President of the New Zealand Humic Compost Club.",
+      "source": "DR. CHAPMAN",
+      "target": "NEW ZEALAND HUMIC COMPOST CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "Mr. T. W. M. Ashby serves as the Honorary Secretary guiding the New Zealand Humic Compost Club.",
+      "source": "MR. T. W. M. ASHBY",
+      "target": "NEW ZEALAND HUMIC COMPOST CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "The New Zealand Humic Compost Club publishes a magazine named Compost every two months.",
+      "source": "NEW ZEALAND HUMIC COMPOST CLUB",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    },
+    {
+      "description": "The New Zealand Humic Compost Club was formed in New Zealand to combat soil exhaustion and malnutrition.",
+      "source": "NEW ZEALAND HUMIC COMPOST CLUB",
+      "target": "NEW ZEALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3433"
+    }
+  ]
+}

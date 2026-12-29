@@ -1,0 +1,145 @@
+{
+  "entities": [
+    {
+      "description": "City in Michigan mentioned as an example of urban gardening adaptation",
+      "name": "FLINT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Organization that transformed abandoned yards into block gardens in Flint",
+      "name": "FLINT URBAN GARDENING AND LAND USE CORPORATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Individual whose model inspired urban gardening projects",
+      "name": "BARKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Individual who started the Kitchen Garden Project in Olympia, Washington",
+      "name": "RICHARD DOSS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "City in Washington where Richard Doss initiated the Kitchen Garden Project",
+      "name": "OLYMPIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "College attended by Richard Doss",
+      "name": "EVERGREEN COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "College-based approach and project started by Richard Doss to give away gardens",
+      "name": "KITCHEN GARDEN PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Successful nonprofit organization grown out of the Kitchen Garden Project under Doss's direction",
+      "name": "GARDEN-RAISED BOUNTY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "City where Barker previously worked and faced stressful conditions",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Region where Barker relocated for a slower and safer life",
+      "name": "SOUTHERN OREGON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Portland nonprofit that evolved from the Home Gardening Project",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Original project founded by Barker in Portland",
+      "name": "HOME GARDENING PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Vegetable crop mentioned as part of Barker's gardening materials",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Vegetable crop mentioned as part of Barker's gardening materials",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Vegetable crop mentioned as part of Barker's gardening materials",
+      "name": "EGGPLANT",
+      "type": "CROP",
+      "source_chunk": "chunk_3893"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Richard Doss is a successful offshoot effort inspired by Barker",
+      "source": "BARKER",
+      "target": "RICHARD DOSS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Richard Doss started the Kitchen Garden Project while at Evergreen College",
+      "source": "RICHARD DOSS",
+      "target": "KITCHEN GARDEN PROJECT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "The Kitchen Garden Project follows Barker's original model",
+      "source": "KITCHEN GARDEN PROJECT",
+      "target": "BARKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Under Doss's direction, the Kitchen Garden Project grew into Garden-Raised Bounty",
+      "source": "RICHARD DOSS",
+      "target": "GARDEN-RAISED BOUNTY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "After Barker passed the torch, the Home Gardening Project evolved into Growing Gardens",
+      "source": "HOME GARDENING PROJECT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Barker operated the Home Gardening Project in Portland",
+      "source": "BARKER",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3893"
+    },
+    {
+      "description": "Barker relocated to southern Oregon to escape the stress and PTSD from Portland",
+      "source": "BARKER",
+      "target": "SOUTHERN OREGON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3893"
+    }
+  ]
+}

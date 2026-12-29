@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "description": "An organization focused on building networks, supporting innovation, and facilitating collaboration with Appalachian Ohio businesses.",
+      "name": "ACENET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "A region in Ohio targeted by ACEnet for regional economic development and primary services.",
+      "name": "APPALACHIAN OHIO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "A sister organization of ACEnet that provides qualified applicants with access to capital.",
+      "name": "ACENET VENTURES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "A shared-use facility featuring a commercial kitchen, packing room, storage warehouse, and thermal processing room.",
+      "name": "FOOD MANUFACTURING & COMMERCIAL KITCHEN FACILITY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "An umbrella brand created by ACEnet to help small business clients gain access to larger retail markets and distribution.",
+      "name": "FOOD WE LOVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "Director of programming at ACEnet who estimates economic impacts and annual product sales.",
+      "name": "LESLIE SCHALLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "Location of the ACEnet facility that hosted numerous artisan and food-manufacturing businesses.",
+      "name": "ATHENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1400"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "ACEnet operates in Appalachian Ohio to create a strong, sustainable regional economy.",
+      "source": "ACENET",
+      "target": "APPALACHIAN OHIO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "ACEnet Ventures is a sister organization of ACEnet providing access to capital.",
+      "source": "ACENET VENTURES",
+      "target": "ACENET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "ACEnet provides access to the Food Manufacturing & Commercial Kitchen Facility for its clients.",
+      "source": "ACENET",
+      "target": "FOOD MANUFACTURING & COMMERCIAL KITCHEN FACILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "ACEnet created the umbrella brand Food We Love to assist clients with distribution into larger retail markets.",
+      "source": "ACENET",
+      "target": "FOOD WE LOVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "Leslie Schaller serves as the director of programming at ACEnet.",
+      "source": "LESLIE SCHALLER",
+      "target": "ACENET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "The Athens facility houses the Food Manufacturing & Commercial Kitchen Facility.",
+      "source": "ATHENS",
+      "target": "FOOD MANUFACTURING & COMMERCIAL KITCHEN FACILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1400"
+    },
+    {
+      "description": "ACEnet operates the facility located in Athens.",
+      "source": "ACENET",
+      "target": "ATHENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1400"
+    }
+  ]
+}

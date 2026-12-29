@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Insects critical for pollination and maintaining ecosystems, currently facing threats like colony collapse disorder.",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "An environmental phenomenon affecting honey bees and leading to sudden colony losses.",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "A new disease affecting bats with a white nose fungus, causing sudden die-offs.",
+      "name": "WHITE NOSE FUNGUS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "Mammals experiencing sudden die-offs in New York state and infected by white nose fungus.",
+      "name": "BAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "Insects such as bees, moths, butterflies, birds, and bats that are experiencing a dramatic decline in population.",
+      "name": "POLLINATOR",
+      "type": "CROP",
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "The hypothesis suggesting that the Earth's biosphere can be viewed as a superorganism.",
+      "name": "GAIA HYPOTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "Scientist associated with the Gaia hypothesis regarding the Earth's biosphere.",
+      "name": "JAMES LOVELOCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_3795"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colony collapse disorder is a critical issue affecting honey bees and causing widespread concern.",
+      "source": "COLONY COLLAPSE DISORDER",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "Bats are suffering from a sudden die-off associated with the white nose fungus disease.",
+      "source": "WHITE NOSE FUNGUS",
+      "target": "BAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3795"
+    },
+    {
+      "description": "James Lovelock proposed the Gaia hypothesis, which views the Earth's biosphere as a superorganism.",
+      "source": "JAMES LOVELOCK",
+      "target": "GAIA HYPOTHESIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3795"
+    }
+  ]
+}

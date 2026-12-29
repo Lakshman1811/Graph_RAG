@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "COMPOST",
+      "type": "CROP/TECHNOLOGY PRODUCTALSO CONCEPT AND ORGANIC FERTILIZER SUBSTITUTE OR RECYCLING OUTPUT IN AGRICULTURE AND MUNICIPAL SANITATION CONTEXTS.",
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "name": "DEPARTMENT OF LABOUR",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "name": "FACTORY ACT",
+      "type": "TECHNOLOGY/POLICY OR LEGISLATIVE FRAMEWORK",
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "name": "ARTIFICIAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "name": "KAROO MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "name": "URBAN COMPOSTING PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "name": "LOCAL AUTHORITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3470"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DEPARTMENT OF LABOUR",
+      "target": "FACTORY ACT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "source": "ARTIFICIAL FERTILIZERS",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "source": "KAROO MANURE",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3470"
+    },
+    {
+      "source": "LOCAL AUTHORITIES",
+      "target": "URBAN COMPOSTING PROCESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3470"
+    }
+  ]
+}

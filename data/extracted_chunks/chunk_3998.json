@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "description": "Co-founder of Greensgrow, leading the urban farm and driving its growth and diversification strategies.",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Co-founder of Greensgrow who left after three years of high stress.",
+      "name": "SEREDUK",
+      "type": "PERSON",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "An urban farm located in a rough neighborhood in Kensington, Philadelphia, producing fresh local food, operating a nursery, garden shop, farmers' market, and managing various sustainability initiatives.",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "The neighborhood in Philadelphia where Greensgrow is located.",
+      "name": "KENSINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "United States agency that awarded Greensgrow a $50,000 Sustainable Development Challenge Grant.",
+      "name": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "A grant awarded to Greensgrow by the U.S. Environmental Protection Agency to help develop a replicable model.",
+      "name": "SUSTAINABLE DEVELOPMENT CHALLENGE GRANT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "A soilless growing method initially used by the founders to grow lettuce in an urban environment.",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "A fuel made by Greensgrow for use in its farm vehicles.",
+      "name": "BIODIESEL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Community Supported Agriculture program run by Greensgrow providing fresh food to hundreds of households.",
+      "name": "GREENSGROW CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Crops grown easily from June through October, forming part of Greensgrow's agricultural output.",
+      "name": "GREENS",
+      "type": "CROP",
+      "source_chunk": "chunk_3998"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy co-founded and leads Greensgrow, guiding its expansion and operational strategies.",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Sereduk co-founded Greensgrow with Corboy before leaving after three years.",
+      "source": "SEREDUK",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "The U.S. Environmental Protection Agency provided a Sustainable Development Challenge Grant to Greensgrow.",
+      "source": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "SUSTAINABLE DEVELOPMENT CHALLENGE GRANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Greensgrow received the Sustainable Development Challenge Grant from the U.S. Environmental Protection Agency.",
+      "source": "U.S. ENVIRONMENTAL PROTECTION AGENCY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Greensgrow is located in the Kensington neighborhood.",
+      "source": "GREENSGROW",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Greensgrow operates a CSA program that distributes fresh food to households.",
+      "source": "GREENSGROW",
+      "target": "GREENSGROW CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Greensgrow produces and utilizes biodiesel for its farm vehicles.",
+      "source": "GREENSGROW",
+      "target": "BIODIESEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "Greensgrow grows greens during the season from June through October.",
+      "source": "GREENSGROW",
+      "target": "GREENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    },
+    {
+      "description": "The founders initially attempted to grow hydroponic lettuce in a rough urban neighborhood.",
+      "source": "CORBOY",
+      "target": "HYDROPONIC LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3998"
+    }
+  ]
+}

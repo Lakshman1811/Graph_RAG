@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances and treatments often used in conventional beekeeping to treat hive issues",
+      "name": "TOXIC CHEMICALS AND ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Apiculture that adheres to organic standards and land stewardship principles",
+      "name": "ORGANIC APICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Conventional farming model that emphasizes short-term profit and chemical usage over land stewardship",
+      "name": "INDUSTRIAL AGRICULTURAL MODEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Philosophy prioritizing land stewardship, renewal, and sustainability",
+      "name": "ORGANIC PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Beekeepers who practice organic methods and prioritize honey bee health",
+      "name": "ORGANIC APICULTURIST",
+      "type": "PERSON",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Important insect species essential for pollination and honey production",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Pesticides derived from petrochemicals used heavily in large-scale agribusiness",
+      "name": "PETROCHEMICAL-BASED PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Large farming enterprises that rely on industrial models and petrochemicals",
+      "name": "AGRIBUSINESSES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Wild or native pollinators whose populations have declined due to environmental contamination",
+      "name": "NATURAL POLLINATORS",
+      "type": "CROP",
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Beekeepers who transport their colonies across locations to provide pollination services",
+      "name": "MIGRATORY BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_3844"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Conventional beekeepers face choices regarding their use of toxic chemicals and antibiotics in the hive",
+      "source": "TOXIC CHEMICALS AND ANTIBIOTICS",
+      "target": "ORGANIC APICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Organic apiculturists work in the honey bee's best interests rather than exploiting them",
+      "source": "ORGANIC APICULTURIST",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Agribusinesses rely on petrochemical-based pesticides which lead to environmental degradation and pollinator decline",
+      "source": "AGRIBUSINESSES",
+      "target": "PETROCHEMICAL-BASED PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "The use of pesticides by industrial farms has eliminated most of the natural pollinators",
+      "source": "PETROCHEMICAL-BASED PESTICIDES",
+      "target": "NATURAL POLLINATORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3844"
+    },
+    {
+      "description": "Due to the elimination of natural pollinators, farmers have become totally reliant on migratory beekeepers",
+      "source": "NATURAL POLLINATORS",
+      "target": "MIGRATORY BEEKEEPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3844"
+    }
+  ]
+}

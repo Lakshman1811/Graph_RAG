@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "EARTHWORMS",
+      "type": "CROP_ORGANISM_ANIMAL",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "NODULE BACTERIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "ARTIFICIAL MINERAL FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "ORGANIC FERTILIZER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "SMOOTH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "name": "CORNELL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2554"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "EARTHWORMS",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "source": "NODULE BACTERIA",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "SMOOTH-STALKED MEADOW GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "source": "WHITE CLOVER",
+      "target": "SMOOTH-STALKED MEADOW GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    },
+    {
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2554"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure whose vision of agriculture and virtue is discussed in the text",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "Modern agricultural critic whose views on the modern agricultural university and farm technology are referenced",
+      "name": "WENDELL BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "An ideal emphasizing virtues like solidarity and self-reliance through farming",
+      "name": "YEOMAN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "Alternative food system model aimed at revitalizing agricultural community connections",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "Movement emphasizing traditional, local food cultures",
+      "name": "SLOW FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "Consumers focused on eating locally produced food",
+      "name": "LOCALVORES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "A comprehensive objective for the agrifood system encompassing social and environmental dimensions",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1671"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Wendell Berry interprets or references Thomas Jefferson's vision of agriculture in his critiques",
+      "source": "WENDELL BERRY",
+      "target": "THOMAS JEFFERSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "Community-supported agriculture is cited as an alternative emerging in the food system that revitalizes the moral purpose and virtues of agriculture",
+      "source": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "target": "YEOMAN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1671"
+    },
+    {
+      "description": "The historical ideal of yeoman agriculture models key virtues that contribute to the broader social goal of sustainability",
+      "source": "YEOMAN AGRICULTURE",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1671"
+    }
+  ]
+}

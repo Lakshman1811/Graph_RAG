@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Any cultivated plant grown as food or produce",
+      "name": "CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "Marketplaces where farmers sell their produce directly to consumers",
+      "name": "FARMERS MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "Retail markets operated directly on the farm property",
+      "name": "ON-FARM MARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "A rural grocery store selling food from many small local producers located on the Olympic Peninsula of Washington",
+      "name": "THE CHIMACUM CORNER FARMSTAND",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "Geographical region in Washington mentioned as the location for the Chimacum Corner Farmstand",
+      "name": "OLYMPIC PENINSULA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "State in the United States where the Olympic Peninsula is located",
+      "name": "WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "A small-scale farm stand relying on customer honesty for payment without an attendant",
+      "name": "HONOR-PAY STAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "Resource or organization mentioned at the end of the text related to direct farm marketing",
+      "name": "NORTH AMERICAN FARMERS DIRECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3001"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Chimacum Corner Farmstand is located in the Olympic Peninsula of Washington",
+      "source": "THE CHIMACUM CORNER FARMSTAND",
+      "target": "OLYMPIC PENINSULA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "The Olympic Peninsula is located in the state of Washington",
+      "source": "OLYMPIC PENINSULA",
+      "target": "WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3001"
+    },
+    {
+      "description": "On-farm markets serve as a location or format for selling various crops and farm products",
+      "source": "ON-FARM MARKET",
+      "target": "CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3001"
+    }
+  ]
+}

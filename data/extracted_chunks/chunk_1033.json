@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "MR. FRANKENA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "IRAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "PALESTINE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "name": "FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1033"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MR. FRANKENA",
+      "target": "NETHERLANDS MINISTRY OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1033"
+    },
+    {
+      "source": "FERTILIZERS",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1033"
+    }
+  ]
+}

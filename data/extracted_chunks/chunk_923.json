@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "name": "RED CLOVER",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Cereal crop grown as a cover crop or nurse crop for young clover",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Fungal pathogen that attacks clover and whose attacks are reduced by soil compression",
+      "name": "SCLEROTINIA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Region in France known for its Breton peasants who prefer soiling to grazing",
+      "name": "FINISTÈRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Valley where peasants produce high yields of grass annually from irrigated old permanent pastures",
+      "name": "ELORN VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Country representing mechanised agricultural methods",
+      "name": "U.S.A.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Agricultural machine used to cut herbage",
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Equipment used to load cut forage onto a trailer",
+      "name": "FORAGE ELEVATOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Machine that cuts, chops, and blows herbage simultaneously for green feeding",
+      "name": "HAY CHOPPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Farm vehicle used to transport harvested forage",
+      "name": "TRAILER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Farm vehicle used to pull trailers and power agricultural equipment",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_923"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Young clover is sown out under oats as a companion or nurse crop",
+      "source": "OATS",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "The act of grazing compresses the soil, which reduces attacks by Sclerotinia",
+      "source": "SCLEROTINIA",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Peasants of the Finistère region inhabit the area including the Elorn valley and practice soiling",
+      "source": "FINISTÈRE",
+      "target": "ELORN VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "The hay chopper is utilized in the U.S.A. for the mechanisation of soiling",
+      "source": "U.S.A.",
+      "target": "HAY CHOPPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "The hay chopper functions as a pick-up to collect forage previously cut by a mower",
+      "source": "MOWER",
+      "target": "HAY CHOPPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Chopped forage from the hay chopper is blown into a specially constructed trailer attached behind it",
+      "source": "HAY CHOPPER",
+      "target": "TRAILER",
+      "weight": 1.0,
+      "source_chunk": "chunk_923"
+    },
+    {
+      "description": "Tractors provide power to operate trailers with moving bottoms used in forage transport",
+      "source": "TRACTOR",
+      "target": "TRAILER",
+      "weight": 1.0,
+      "source_chunk": "chunk_923"
+    }
+  ]
+}

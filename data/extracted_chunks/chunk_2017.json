@@ -1,0 +1,253 @@
+{
+  "entities": [
+    {
+      "name": "GIANT PANDA",
+      "type": "CROP/SPECIES/WILDLIFE_SPECIES",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "An endangered animal species whose fate is discussed in debates over environmental values and conservation.",
+      "name": "GIANT PANDA",
+      "type": "SPECIES",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "PINCHOT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A historical figure, leader of the U.S. Forest Service and governor of Pennsylvania, associated with anthropocentric conservation and the wise use of nature.",
+      "name": "PINCHOT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "MUIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A historical figure representing ecocentric preservationist philosophy, often contrasted with Pinchot.",
+      "name": "MUIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "U.S. FOREST SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A United States government agency where Pinchot served as a leader.",
+      "name": "U.S. FOREST SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A state where Pinchot served as governor.",
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "CORNWALL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A location where Cathedral Pines is situated.",
+      "name": "CORNWALL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "CONNECTICUT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A state in the United States where Cornwall and Cathedral Pines are located.",
+      "name": "CONNECTICUT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "CATHEDRAL PINES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A natural preserve in Cornwall, Connecticut, featured in Michael Pollan's book 'Second Nature' that suffered storm damage in 1989.",
+      "name": "CATHEDRAL PINES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Author of the book 'Second Nature' who recounts the story of Cathedral Pines.",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "SECOND NATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A book written by Michael Pollan detailing environmental stories such as the one at Cathedral Pines.",
+      "name": "SECOND NATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "ANTHROPOCENTRIC CONSERVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "An environmental philosophy focusing on the conservation and wise use of nature for the benefit of future human generations.",
+      "name": "ANTHROPOCENTRIC CONSERVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "ECOCENTRIC PRESERVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "ECOCENTRIC PRESERVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "An environmental philosophy emphasizing the intrinsic value of nature independent of human valuation.",
+      "name": "ECOCENTRIC PRESERVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "THERMAL POLLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "A form of pollution that along with urban encroachment and energy consumption threatens large land areas and wildlife.",
+      "name": "THERMAL POLLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "URBAN ENCROACHMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "The expansion of urban areas that threatens large land areas and wildlife.",
+      "name": "URBAN ENCROACHMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "name": "ENERGY CONSUMPTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Human use of energy that impacts large land areas and ecosystems.",
+      "name": "ENERGY CONSUMPTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2017"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Pinchot served as a leader of the U.S. Forest Service.",
+      "source": "PINCHOT",
+      "target": "U.S. FOREST SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Pinchot served as governor of Pennsylvania.",
+      "source": "PINCHOT",
+      "target": "PENNSYLVANIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Michael Pollan authored the book 'Second Nature'.",
+      "source": "MICHAEL POLLAN",
+      "target": "SECOND NATURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Michael Pollan's book 'Second Nature' recounts the story of Cathedral Pines.",
+      "source": "SECOND NATURE",
+      "target": "CATHEDRAL PINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Cathedral Pines is located in Cornwall, Connecticut.",
+      "source": "CATHEDRAL PINES",
+      "target": "CORNWALL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Cornwall is located in the state of Connecticut.",
+      "source": "CORNWALL",
+      "target": "CONNECTICUT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Pinchot represents anthropocentric conservation philosophies.",
+      "source": "PINCHOT",
+      "target": "ANTHROPOCENTRIC CONSERVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Muir represents ecocentric preservation philosophies.",
+      "source": "MUIR",
+      "target": "ECOCENTRIC PRESERVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Pinchot and Muir are compared as representing two opposing ways of understanding environmental values.",
+      "source": "PINCHOT",
+      "target": "MUIR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Urban encroachment threatens endangered species and natural habitats.",
+      "source": "URBAN ENCROACHMENT",
+      "target": "GIANT PANDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2017"
+    },
+    {
+      "description": "Thermal pollution impacts large land areas and ecosystem processes affecting wildlife.",
+      "source": "THERMAL POLLUTION",
+      "target": "CATHEDRAL PINES",
+      "weight": 0.5,
+      "source_chunk": "chunk_2017"
+    }
+  ]
+}

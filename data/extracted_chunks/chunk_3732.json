@@ -1,0 +1,135 @@
+{
+  "entities": [
+    {
+      "description": "Small hive beetle, a pest affecting honey bee colonies",
+      "name": "SMALL HIVE BEETLE",
+      "type": "PEST",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "European honey bees, a species of honey bee that can exhibit absconding behavior",
+      "name": "EUROPEAN HONEY BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "African Cape honey bees, honey bees known for specific traits imitated by European honey bees",
+      "name": "AFRICAN CAPE HONEY BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Homemade traps utilizing beer, vinegar, or mineral oil to catch beetles",
+      "name": "HOMEMADE TRAPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Hanging trap baited with fruit such as cantaloupe to control beetles",
+      "name": "HANGING TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "The first commercially available trap specifically for use against the small hive beetle",
+      "name": "WEST BEETLE TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Organization based in Hamilton, Illinois, providing recommendations for trap maintenance",
+      "name": "DADANT & SONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Mites that can fall into the West Beetle Trap and perish along with beetles",
+      "name": "VARROA MITES",
+      "type": "PEST",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Researcher at Clemson University who developed a commercially available trap",
+      "name": "DR. MIKE HOOD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "University in South Carolina associated with Dr. Mike Hood",
+      "name": "CLEMSON UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Commercially available trap developed by Dr. Mike Hood that attaches to an empty frame",
+      "name": "HOOD SMALL HIVE BEETLE TRAP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3732"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "European honey bees imitate African Cape honey bees by absconding when beetle populations grow high",
+      "source": "EUROPEAN HONEY BEES",
+      "target": "AFRICAN CAPE HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Homemade traps are used to control small hive beetles by drowning them",
+      "source": "HOMEMADE TRAPS",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Hanging traps use fruit like cantaloupe to catch small hive beetles",
+      "source": "HANGING TRAP",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "The West Beetle Trap is a commercially available device designed specifically to capture and kill small hive beetles",
+      "source": "WEST BEETLE TRAP",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Dadant & Sons recommend checking and performing periodic cleanings of the West Beetle Trap",
+      "source": "DADANT & SONS",
+      "target": "WEST BEETLE TRAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Varroa mites fall into the West Beetle Trap and perish alongside the beetles",
+      "source": "VARROA MITES",
+      "target": "WEST BEETLE TRAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Dr. Mike Hood of Clemson University developed the Hood Small Hive Beetle Trap",
+      "source": "DR. MIKE HOOD",
+      "target": "HOOD SMALL HIVE BEETLE TRAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "Dr. Mike Hood is affiliated with Clemson University",
+      "source": "DR. MIKE HOOD",
+      "target": "CLEMSON UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    },
+    {
+      "description": "The Hood Small Hive Beetle Trap is used to target and control small hive beetles",
+      "source": "HOOD SMALL HIVE BEETLE TRAP",
+      "target": "SMALL HIVE BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3732"
+    }
+  ]
+}

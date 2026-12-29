@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "BEE STING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2818"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2818"
+    },
+    {
+      "name": "ANAPHYLACTIC SHOCK",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2818"
+    },
+    {
+      "name": "STING KIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2818"
+    },
+    {
+      "name": "VENOM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2818"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "BEE STING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2818"
+    },
+    {
+      "source": "BEE STING",
+      "target": "ANAPHYLACTIC SHOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2818"
+    },
+    {
+      "source": "VENOM",
+      "target": "ANAPHYLACTIC SHOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2818"
+    }
+  ]
+}

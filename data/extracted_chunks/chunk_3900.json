@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Location in Portland featuring backyard chicken coops on a self-guided tour",
+      "name": "EAST PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "Nonprofit organization that benefits from fundraising and focuses on community gardening",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "Association offering training in starting sustainable community gardens",
+      "name": "AMERICAN COMMUNITY GARDENING ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "Organization providing training in starting youth-based community farms",
+      "name": "FOOD PROJECT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "Person quoted regarding the role of food in binding people together and executive perspective on gardening",
+      "name": "BLETHEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "City in Oregon where Growing Gardens operates and home gardens are installed",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "Executive director of Growing Gardens",
+      "name": "DEBRA LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_3900"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The self-guided tour raised funds for Growing Gardens",
+      "source": "EAST PORTLAND",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "Debra Lippoldt serves as the executive director of Growing Gardens",
+      "source": "DEBRA LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3900"
+    },
+    {
+      "description": "Growing Gardens is a nonprofit based and operating in Portland",
+      "source": "GROWING GARDENS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3900"
+    }
+  ]
+}

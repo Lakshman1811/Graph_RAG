@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "name": "ANIMAL PRODUCTION SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "name": "PHOSPHORUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "name": "EUTROPHICATION",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "name": "WATER SUPPLY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2248"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MANURE",
+      "target": "WATER SUPPLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "source": "MANURE",
+      "target": "EUTROPHICATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "EUTROPHICATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2248"
+    },
+    {
+      "source": "PHOSPHORUS",
+      "target": "EUTROPHICATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2248"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An activity involving the management and care of bee colonies",
+      "name": "BEEKEEPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3798"
+    },
+    {
+      "description": "Insects kept by beekeepers, significantly influenced by their surrounding environment",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3798"
+    },
+    {
+      "description": "The natural surroundings and conditions that influence and are influenced by bee colonies",
+      "name": "ENVIRONMENT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3798"
+    },
+    {
+      "description": "The physical structure where honey bees are kept and managed",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3798"
+    },
+    {
+      "description": "Wild and cultivated vegetation that provides forage and resources for bees",
+      "name": "PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3798"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeeping serves as a gateway that allows humans to reconnect with the natural world and plants",
+      "source": "BEEKEEPING",
+      "target": "PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3798"
+    },
+    {
+      "description": "The surrounding environment has a huge influence on the colony of honey bees",
+      "source": "ENVIRONMENT",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3798"
+    },
+    {
+      "description": "Honey bees and their colonies inhabit hives and interact with conditions both inside and outside the hive",
+      "source": "HONEY BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3798"
+    },
+    {
+      "description": "Beekeepers observing bees naturally pay more attention to plants in the area",
+      "source": "BEEKEEPING",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3798"
+    }
+  ]
+}

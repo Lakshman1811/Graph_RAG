@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees managed in hives for pollination and honey production",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Parasitic mites that affect honey bee health and colony survival",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Internal parasites affecting the respiratory system of honey bees",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Pests that invade honey bee hives and damage combs and honey",
+      "name": "SMALL HIVE BEETLES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Bacterial disease affecting honey bee brood",
+      "name": "FOUL-BROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Chemicals used to treat agricultural pests or diseases that can contaminate hives",
+      "name": "PESTICIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Medications that can cause contamination issues in honey bee colonies",
+      "name": "ANTIBIOTIC",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Small established colonies of honey bees used by beginners to start beekeeping",
+      "name": "NUCLEUS COLONIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Fully established bee colonies purchased as a single unit",
+      "name": "COMPLETE HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3537"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Complete hives and nucleus colonies are susceptible to infestations by varroa mites",
+      "source": "VARROA MITES",
+      "target": "COMPLETE HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Nucleus colonies are susceptible to tracheal mite infestations",
+      "source": "TRACHEAL MITES",
+      "target": "NUCLEUS COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Small hive beetles pose a risk of infestation to both complete hives and nucleus colonies",
+      "source": "SMALL HIVE BEETLES",
+      "target": "COMPLETE HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Pesticide contamination can affect honey bees and their colonies",
+      "source": "PESTICIDE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3537"
+    },
+    {
+      "description": "Antibiotic residues can contaminate honey bee colonies",
+      "source": "ANTIBIOTIC",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3537"
+    }
+  ]
+}

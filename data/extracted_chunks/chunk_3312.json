@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "INDORE PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "name": "TEA",
+      "type": "CROP",
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "name": "FINLAY AND DUNCAN ESTATES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "name": "MYCORRHIZAL RELATIONSHIP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "name": "DR. M. C. RAYNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "name": "INSECT AND FUNGOUS PESTS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3312"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "INDORE PROCESS",
+      "target": "TEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "source": "COMPOST",
+      "target": "TEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "source": "FINLAY AND DUNCAN ESTATES",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "source": "HUMUS",
+      "target": "MYCORRHIZAL RELATIONSHIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "source": "MYCORRHIZAL RELATIONSHIP",
+      "target": "TEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "source": "HUMUS",
+      "target": "TEA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3312"
+    },
+    {
+      "source": "COMPOST",
+      "target": "INSECT AND FUNGOUS PESTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3312"
+    }
+  ]
+}

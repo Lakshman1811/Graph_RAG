@@ -1,0 +1,135 @@
+{
+  "entities": [
+    {
+      "description": "An organization that implements gardening activities, after-school clubs, and school-based programs to connect youth and parents with gardening and healthy food.",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Programs utilized by Growing Gardens to engage with parents, explore needs, answer questions, and hear suggestions.",
+      "name": "ACTIVE PARENT PROGRAMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Existing school structures used as a platform for garden club programs involving hands-on physical activities for students.",
+      "name": "AFTER-SCHOOL CLUBS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Educational garden programs for children that include planting seeds, composting, harvesting vegetables, and identifying insects.",
+      "name": "GARDEN CLUB PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "An individual associated with Growing Gardens who is quoted regarding the success of the garden clubs.",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "School-based programs developed by Growing Gardens following the success of garden clubs.",
+      "name": "SUMMER GARDEN CAMPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "School-based programs developed by Growing Gardens following the success of garden clubs.",
+      "name": "SCHOOL GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Summer workshops focused on planting seeds, planning a dinner garden, harvesting vegetables, and worms.",
+      "name": "PARENT-CHILD WORKSHOPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "A program involving youth where children want to have a garden at home.",
+      "name": "YOUTH GROW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "A gardening program that reserved spaces for parents at schools where Growing Gardens conducted after-school programs.",
+      "name": "HOME GARDENING PROGRAM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "A location where parents and teachers requested services from Growing Gardens.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1085"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growing Gardens utilizes active parent programs to meet with parents and understand their needs.",
+      "source": "GROWING GARDENS",
+      "target": "ACTIVE PARENT PROGRAMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Growing Gardens piggybacks onto existing after-school clubs to serve as a platform for the garden club program.",
+      "source": "GROWING GARDENS",
+      "target": "AFTER-SCHOOL CLUBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Growing Gardens implements garden club programs featuring hands-on physical activities for children.",
+      "source": "GROWING GARDENS",
+      "target": "GARDEN CLUB PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Lippoldt speaks about the popularity and success of the garden clubs.",
+      "source": "LIPPOLDT",
+      "target": "GARDEN CLUB PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Success with garden clubs led Growing Gardens to develop summer garden camps.",
+      "source": "GARDEN CLUB PROGRAM",
+      "target": "SUMMER GARDEN CAMPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Success with garden clubs led Growing Gardens to develop school gardens.",
+      "source": "GARDEN CLUB PROGRAM",
+      "target": "SCHOOL GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Growing Gardens synergizes connections between youth in Youth Grow after-school clubs and their parents.",
+      "source": "YOUTH GROW",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Growing Gardens reserved spaces in its home gardening program for parents at schools with after-school programs.",
+      "source": "GROWING GARDENS",
+      "target": "HOME GARDENING PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    },
+    {
+      "description": "Parents and teachers at schools in Portland expressed high demand for Growing Gardens' services.",
+      "source": "PORTLAND",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1085"
+    }
+  ]
+}

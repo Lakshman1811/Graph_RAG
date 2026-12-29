@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "Individual coordinating the Farm to Table D.C. cooperative and helping businesses buy and distribute local food",
+      "name": "MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "A cooperative coordinated by Molovinsky that connects local restaurants with farmers",
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "A multilocation restaurant in the Washington metropolitan area being assisted by Molovinsky",
+      "name": "HARRY'S TAP ROOM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "A meat distributor that buys whole animals from Maryland and Virginia farms and distributes cuts individually",
+      "name": "CAPITAL MEAT COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "A large food distributor for the Baltimore region that ventured into local beef",
+      "name": "SAVAL FOODS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "A farm cooperative in southwest Virginia offering naturally grown beef",
+      "name": "GRAYSON NATURAL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_694"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Molovinsky serves as the coordinator for the Farm to Table D.C. cooperative",
+      "source": "MOLOVINSKY",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "Molovinsky assists Harry's Tap Room in learning to source organic and naturally raised ingredients",
+      "source": "MOLOVINSKY",
+      "target": "HARRY'S TAP ROOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "Capital Meat Company buys whole animals from Maryland and Virginia farms",
+      "source": "CAPITAL MEAT COMPANY",
+      "target": "MOLOVINSKY",
+      "weight": 0.5,
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "Saval Foods offers naturally grown beef from Grayson Natural",
+      "source": "SAVAL FOODS",
+      "target": "GRAYSON NATURAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_694"
+    },
+    {
+      "description": "Molovinsky is expanding his efforts to help other businesses like Harry's Tap Room and distributors buy and distribute local food",
+      "source": "MOLOVINSKY",
+      "target": "SAVAL FOODS",
+      "weight": 0.8,
+      "source_chunk": "chunk_694"
+    }
+  ]
+}

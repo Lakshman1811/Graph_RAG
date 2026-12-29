@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Livestock animal whose sensory activities and grazing behaviour are analyzed in the text",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Sensory organ and primary experience guiding the cow in food selection",
+      "name": "SMELL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Sensory activity used by cows alongside touch, sight, and smell",
+      "name": "TASTE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Sensory activity helping cows avoid prickly plants",
+      "name": "SIGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Sensory activity involved in food evaluation",
+      "name": "TOUCH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Undesirable prickly plant avoided by cows using sight",
+      "name": "THISTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Spoiled forage rejected by cows due to smell",
+      "name": "MOULDY FORAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Rotten silage rejected by cows using their sense of smell",
+      "name": "ROTTEN SILAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Concept described by Stapledon concerning the animal's instinct to harvest suitable rations",
+      "name": "APPETITE INSTINCT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Researcher who described the appetite instinct in animals",
+      "name": "STAPLEDON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Behavioral pursuit identified as a key motivator for cattle when selecting rations",
+      "name": "RUMINATION PLEASURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Grass found on a very young pasture or mature sward selected by cattle",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4783"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The cow relies on smell as the principal sensory experience guiding food selection",
+      "source": "COW",
+      "target": "SMELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "The cow uses taste, touch, sight, and smell to guide her selection of grass",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Sight helps the cow avoid prickly plants like thistles",
+      "source": "SIGHT",
+      "target": "THISTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "The cow sniffs mouldy forage and rotten silage with disgust using her sense of smell",
+      "source": "SMELL",
+      "target": "MOULDY FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "Stapledon described the appetite instinct which relates to how animals harvest rations",
+      "source": "STAPLEDON",
+      "target": "APPETITE INSTINCT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4783"
+    },
+    {
+      "description": "The cow tends to create rations that allow her to find the maximum pleasure in rumination",
+      "source": "COW",
+      "target": "RUMINATION PLEASURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4783"
+    }
+  ]
+}

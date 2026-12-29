@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Appalachian Sustainable Development, an organization involved in marketing local organic produce, farmer profiles, and distribution models",
+      "name": "ASD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "Appalachian Sustainable Development, fully named organization referenced in the text",
+      "name": "APPALACHIAN SUSTAINABLE DEVELOPMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "Former director of Appalachian Sustainable Development who provides insights on produce marketing, distribution, and community support",
+      "name": "ANTHONY FLACCOVENTO",
+      "type": "PERSON",
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "A CSA partnering with ASD to provide an outlet for seconds and share supply chains",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "A for-profit model with a social conscience mentioned as an alternative approach for agricultural distribution",
+      "name": "ORGANIC VALLEY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "Another for-profit model with a social conscience mentioned alongside Organic Valley",
+      "name": "COUNTRY NATURAL BEEF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "Locally grown organic food and vegetables distributed by ASD and partner organizations",
+      "name": "ORGANIC PRODUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "Community Supported Agriculture model providing weekly baskets and local food distribution",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1394"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anthony Flaccovento served as the director of Appalachian Sustainable Development and shares perspectives on its operations",
+      "source": "ANTHONY FLACCOVENTO",
+      "target": "ASD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "ASD maintains a mutually beneficial partnership with Lynchburg Grows to exchange produce such as seconds and balance supply",
+      "source": "ASD",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "ASD sells its locally grown organic produce to larger supermarket chains and smaller grocers",
+      "source": "ASD",
+      "target": "ORGANIC PRODUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1394"
+    },
+    {
+      "description": "Anthony Flaccovento compares ASD's nonprofit distribution model to for-profit models with a social conscience like Organic Valley and Country Natural Beef",
+      "source": "ORGANIC VALLEY",
+      "target": "COUNTRY NATURAL BEEF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1394"
+    }
+  ]
+}

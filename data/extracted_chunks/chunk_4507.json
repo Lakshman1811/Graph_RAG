@@ -1,0 +1,59 @@
+{
+  "entities": [
+    {
+      "name": "AGRIPRENEUR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "name": "HOG HOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "name": "POULTRY HOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "name": "FULL-TIME FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "name": "PART-TIME FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4507"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AGRIPRENEUR",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "source": "AGRIPRENEUR",
+      "target": "FULL-TIME FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4507"
+    },
+    {
+      "source": "AGRIPRENEUR",
+      "target": "PART-TIME FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4507"
+    }
+  ]
+}

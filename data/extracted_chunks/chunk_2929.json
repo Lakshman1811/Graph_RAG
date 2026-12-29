@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "A serious honeybee disease caused by a bacterium, often requiring drastic measures like burning or treatment if caught early.",
+      "name": "AMERICAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Honeybees that may be infected with diseases such as American foulbrood.",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Chemical substance used as a fumigant to kill bees in infected hives.",
+      "name": "GASOLINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Equipment housing honeybees, including bodies, supers, bottoms, and covers.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Tool used by beekeepers to scrape equipment and hive parts.",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Tool used to scorch inner surfaces of hive parts for sterilization.",
+      "name": "PROPANE TORCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Chemical substance used in boiling water to sterilize beekeeping equipment.",
+      "name": "LYE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "A honeybee disease considered less serious than American foulbrood, caused by a bacterium.",
+      "name": "EUROPEAN FOULBROOD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2929"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "American foulbrood is a disease that affects and infects bees and their colonies.",
+      "source": "AMERICAN FOULBROOD",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Gasoline is used to kill bees in infected hives during the destruction process.",
+      "source": "GASOLINE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Hives contain bees and harbor equipment that can be infected by American foulbrood.",
+      "source": "HIVE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Hive tools are used for scraping hive parts and must be sterilized with a torch.",
+      "source": "HIVE TOOL",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Propane torches are used to scorch and sterilize inner surfaces of hive parts.",
+      "source": "PROPANE TORCH",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "Lye water is used for boiling and sterilizing beekeeping equipment.",
+      "source": "LYE",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2929"
+    },
+    {
+      "description": "European foulbrood is compared to American foulbrood as another bacterial disease affecting larvae and colonies.",
+      "source": "EUROPEAN FOULBROOD",
+      "target": "AMERICAN FOULBROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2929"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "entities": [
+    {
+      "name": "BEET",
+      "type": "CROPIZED",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "ARABLE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "SEMI-RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "IMPROVED RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "DR. SCHÜTZHOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "DOG",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "STRIP GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4950"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DR. SCHÜTZHOLD",
+      "target": "IMPROVED RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "source": "DR. SCHÜTZHOLD",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "source": "IMPROVED RATIONAL GRAZING",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "source": "DOG",
+      "target": "STRIP GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4950"
+    },
+    {
+      "source": "JAMES ANDERSON",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4950"
+    }
+  ]
+}

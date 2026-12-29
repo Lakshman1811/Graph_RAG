@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "A researcher whose work relates risk in food choices to magical thinking",
+      "name": "FISCHLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "A bacterium associated with food scares and undercooked meat contamination",
+      "name": "E. COLI O157:H7",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "A fast-food restaurant chain affected by a 1993 food safety incident",
+      "name": "JACK IN THE BOX",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "United States government agency involved in food safety initiatives",
+      "name": "U.S. DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "United States government agency responsible for protecting and promoting public health through food safety",
+      "name": "FOOD AND DRUG ADMINISTRATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "Crops modified using genetic engineering techniques, viewed differently in Europe and America",
+      "name": "GENETICALLY ENGINEERED CROPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "A disease that is regarded as a specter of decay and pollution in Europe",
+      "name": "MAD COW DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "French anthropologist known for his 1925 book The Gift",
+      "name": "MARCEL MAUSS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "A book written in 1925 analyzing gifting practices and nonmarket methods of redistribution",
+      "name": "THE GIFT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1629"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fischler claims that an aphorism about food choice can be taken literally to explain food scares and risk preferences",
+      "source": "FISCHLER",
+      "target": "E. COLI O157:H7",
+      "weight": 1.0,
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "The E. coli O157:H7 outbreak led to a drop-off in business for Jack in the Box",
+      "source": "E. COLI O157:H7",
+      "target": "JACK IN THE BOX",
+      "weight": 1.0,
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "U.S. Department of Agriculture initiated food safety actions to limit the risk from E. coli O157:H7",
+      "source": "U.S. DEPARTMENT OF AGRICULTURE",
+      "target": "E. COLI O157:H7",
+      "weight": 1.0,
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "Food and Drug Administration initiated food safety actions to limit the risk from E. coli O157:H7",
+      "source": "FOOD AND DRUG ADMINISTRATION",
+      "target": "E. COLI O157:H7",
+      "weight": 1.0,
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "Fischler grounds his claim about magical thinking and food on the work of Marcel Mauss",
+      "source": "FISCHLER",
+      "target": "MARCEL MAUSS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1629"
+    },
+    {
+      "description": "Marcel Mauss is the author of the 1925 book The Gift",
+      "source": "MARCEL MAUSS",
+      "target": "THE GIFT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1629"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "name": "ORGANIC BEEKEEPING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "name": "CONVENTIONAL APICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "name": "ORGANIC AGRICULTURAL MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "name": "CHEMICAL-RESISTANT MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3559"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ORGANIC BEEKEEPING",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "source": "CONVENTIONAL APICULTURE",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "source": "ORGANIC BEEKEEPING",
+      "target": "CHEMICAL-RESISTANT MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "source": "ORGANIC BEEKEEPING",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3559"
+    },
+    {
+      "source": "ORGANIC AGRICULTURAL MOVEMENT",
+      "target": "ORGANIC BEEKEEPING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3559"
+    }
+  ]
+}

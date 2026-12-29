@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "description": "A fruit crop that thrives in acid soil",
+      "name": "BLUEBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "A legume crop that prefers sweeter soils",
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "A legume crop that prefers sweeter soils",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "Tree crops grown in wooded areas",
+      "name": "TREE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "Apples in high demand due to superior flavor",
+      "name": "HEIRLOOM APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "An irrigation method mentioned for watering crops",
+      "name": "FLOOD IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "An irrigation method used for watering crops",
+      "name": "SOAKER HOSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "An irrigation method for delivering water efficiently",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "An irrigation system used for crops",
+      "name": "SPRINKLERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "Department providing releases for raising certain animals",
+      "name": "CONSERVATION DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4407"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Blueberries grow best in acid soil as part of farm support considerations",
+      "source": "BLUEBERRIES",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "Clover prefers sweeter soils",
+      "source": "CLOVER",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4407"
+    },
+    {
+      "description": "Alfalfa prefers sweeter soils",
+      "source": "ALFALFA",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4407"
+    }
+  ]
+}

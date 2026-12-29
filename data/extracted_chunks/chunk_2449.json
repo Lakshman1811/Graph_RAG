@@ -1,0 +1,113 @@
+{
+  "entities": [
+    {
+      "description": "Person mentioned in the text visiting the grafting shed and producing new queens",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Person accompanying Miller to see the grafting shed",
+      "name": "JAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Facility where queen bees are produced through grafting",
+      "name": "GRAFTING SHED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Parasitic mite affecting bee populations and driving demand for new queens",
+      "name": "VARROA MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Colony collapse disorder impacting bee populations globally",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Crop often associated with intensive beekeeping services and pollination demand",
+      "name": "ALMONDS",
+      "type": "CROP",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Country where half the hives now go through twice the number of queens",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Ancient Roman poet who wrote about bees being born from rotting meat",
+      "name": "VIRGIL",
+      "type": "PERSON",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "British beekeeping authority who concluded that the hive ruler was female",
+      "name": "CHARLES BUTLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Dutch biologist who determined that the queen laid all the eggs in the hive",
+      "name": "JAN SWAMMERDAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Blind French scientist who discovered that queen bees are fertilized on the wing",
+      "name": "FRANÇOIS HUBER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Sighted servant who helped François Huber in his scientific discoveries",
+      "name": "FRANÇOIS BURNENS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2449"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller takes Jan to visit his grafting shed",
+      "source": "MILLER",
+      "target": "JAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Miller uses the grafting shed to produce new queens",
+      "source": "MILLER",
+      "target": "GRAFTING SHED",
+      "weight": 1.0,
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "Varroa mites and CCD create increased demand for queen bees in the United States",
+      "source": "VARROA MITES",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "CCD contributes to the loss of bees and drives demand for queen replacement",
+      "source": "CCD",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2449"
+    },
+    {
+      "description": "François Burnens assisted François Huber in his scientific observations of bees",
+      "source": "FRANÇOIS HUBER",
+      "target": "FRANÇOIS BURNENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2449"
+    }
+  ]
+}

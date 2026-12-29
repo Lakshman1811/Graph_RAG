@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Essential inputs for farming including land, labor, and machinery",
+      "name": "FARMING INPUTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "People who operate farms and produce food",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "The broad industry encompassing farming, food production, and agricultural business",
+      "name": "AGRICULTURE INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Farms that utilize sustainable practices and contribute to community and society",
+      "name": "SMALL SUSTAINABLE FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "The country where the text discusses the increase of small farms",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Regional wine product mentioned as an example of localized agriculture",
+      "name": "OZARK WINES",
+      "type": "CROP",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Regional ham product mentioned as an example of localized agriculture",
+      "name": "BOONE COUNTY HAMS",
+      "type": "CROP",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Regional apple product mentioned as an example of localized agriculture",
+      "name": "WASHINGTON APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Digital tools used by small farmers to share and gain knowledge globally",
+      "name": "COMPUTERS AND THE INTERNET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4662"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers feed the population and are part of the agriculture industry",
+      "source": "FARMERS",
+      "target": "AGRICULTURE INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Small sustainable farms represent a growing sector of agriculture in the United States",
+      "source": "SMALL SUSTAINABLE FARMS",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Small sustainable farms produce regional products like Ozark wines, Boone County hams, and Washington apples",
+      "source": "SMALL SUSTAINABLE FARMS",
+      "target": "OZARK WINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Small sustainable farms produce regional products like Boone County hams",
+      "source": "SMALL SUSTAINABLE FARMS",
+      "target": "BOONE COUNTY HAMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Small sustainable farms produce regional products like Washington apples",
+      "source": "SMALL SUSTAINABLE FARMS",
+      "target": "WASHINGTON APPLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4662"
+    },
+    {
+      "description": "Small farmers use computers and the internet to share and gain knowledge",
+      "source": "COMPUTERS AND THE INTERNET",
+      "target": "SMALL SUSTAINABLE FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4662"
+    }
+  ]
+}

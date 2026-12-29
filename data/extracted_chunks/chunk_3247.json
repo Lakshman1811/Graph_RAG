@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Historical agricultural tool used in the Middle Ages featuring an iron share, a coulter, and a wooden mould board",
+      "name": "HEAVY MOULD BOARD PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Light agricultural tool used by Celts and Italians, ineffective on heavy soils",
+      "name": "LIGHT SCRATCH PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Historical farming system of the Middle Ages characterized by open fields and strip cultivation",
+      "name": "OPEN-FIELD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Organic fertilizer derived from farmyard livestock, inadequate during the Middle Ages",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Major cereal crop grown in England and other regions during the Middle Ages with notably low yields",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Historical region where wheat-growing land suffered complete exhaustion and sterility",
+      "name": "MESOPOTAMIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Historical region where Roman wheat-growing land became sterile and transformed into desert due to over-cropping and over-irrigation",
+      "name": "NORTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Geographical area with a moist, temperate climate protecting against total soil sterility",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Country where the heavy mould board plough extended cropped areas and medieval wheat yields were studied",
+      "name": "ENGLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Researcher who investigated the yield of wheat for the years 1200 to 1450 using estate records",
+      "name": "SIR WILLIAM BEVERIDGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Organic matter in soil depleted rapidly by the action of the soil-inverting plough",
+      "name": "SOIL HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3247"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The heavy mould board plough enabled the extension of the cropped area in England by cultivating heavy soils",
+      "source": "HEAVY MOULD BOARD PLOUGH",
+      "target": "ENGLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "The use of the soil-inverting plough led to the oxidation of soil humus faster than it could be recreated in the open-field system",
+      "source": "HEAVY MOULD BOARD PLOUGH",
+      "target": "SOIL HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "The open-field system suffered from failure, which is proven by the low yield of wheat",
+      "source": "OPEN-FIELD SYSTEM",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Sir William Beveridge investigated the yield of wheat in England from 1200 to 1450",
+      "source": "SIR WILLIAM BEVERIDGE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Wheat-growing land in Mesopotamia experienced complete exhaustion and became sterile",
+      "source": "MESOPOTAMIA",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3247"
+    },
+    {
+      "description": "Roman wheat-growing regions in North Africa suffered from soil sterility and transformation into desert",
+      "source": "NORTH AFRICA",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3247"
+    }
+  ]
+}

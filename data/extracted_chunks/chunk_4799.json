@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "name": "CATTLE",
+      "type": "CROP, ANIMAL, LIVESTOCK",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "DUNG",
+      "type": "CHEMICAL, ORGANIC MATTER",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "URINE",
+      "type": "CHEMICAL, ORGANIC MATTER",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "DR. ALFRED G. ETTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "MALVERN CLOPTON FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "CLARKSVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "POTASSIUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "LIQUID MANURE",
+      "type": "CHEMICAL, ORGANIC MATTER",
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "name": "RUMINANT",
+      "type": "CROP, ANIMAL",
+      "source_chunk": "chunk_4799"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CATTLE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "CATTLE",
+      "target": "DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "CATTLE",
+      "target": "URINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "DR. ALFRED G. ETTER",
+      "target": "MALVERN CLOPTON FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "MALVERN CLOPTON FARM",
+      "target": "CLARKSVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "CLARKSVILLE",
+      "target": "MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "URINE",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "URINE",
+      "target": "POTASSIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    },
+    {
+      "source": "CATTLE",
+      "target": "LIQUID MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4799"
+    }
+  ]
+}

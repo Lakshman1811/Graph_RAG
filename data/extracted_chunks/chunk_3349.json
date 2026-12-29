@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Organic fertilizer made from decomposed organic matter",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "An agronomist and pioneer of organic farming",
+      "name": "SIR ALBERT HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Plant family known for forming nitrogen-fixing root nodules and mycorrhizal associations",
+      "name": "LEGUME",
+      "type": "CROP",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "A major staple tuber crop studied extensively in the text",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Location in British India where potato drying and irrigation studies took place",
+      "name": "QUETTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Agricultural research station in Quetta where potatoes were grown",
+      "name": "QUETTA EXPERIMENT STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Farms near Spalding where green-manuring and potato investigations were conducted",
+      "name": "SPALDING FARMS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Chemical compounds used as dustings to control potato blight",
+      "name": "COPPER SALTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "A common fungal disease affecting potatoes in damp weather",
+      "name": "BLIGHT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "A common parasitic pest/disease affecting potatoes in South Lincolnshire",
+      "name": "EELWORM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "A potato variety noted for being more susceptible to blight",
+      "name": "KING EDWARD",
+      "type": "CROP",
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "A potato variety noted for having better resistance to blight compared to King Edward",
+      "name": "MAJESTIC",
+      "type": "CROP",
+      "source_chunk": "chunk_3349"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sir Albert Howard explained that compost acts as an inoculant and contributes humus",
+      "source": "SIR ALBERT HOWARD",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Compost application before planting increases the seed yield of legumes",
+      "source": "COMPOST",
+      "target": "LEGUME",
+      "weight": 1.0,
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Potatoes were successfully grown at the Quetta Experiment Station with controlled irrigation",
+      "source": "QUETTA EXPERIMENT STATION",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Copper salts were used as dustings to keep potato blight at bay",
+      "source": "COPPER SALTS",
+      "target": "BLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Potato blight was observed to be much more prevalent on the King Edward variety than on Majestic",
+      "source": "KING EDWARD",
+      "target": "BLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3349"
+    },
+    {
+      "description": "Majestic potato variety showed more resistance to blight than King Edward",
+      "source": "MAJESTIC",
+      "target": "BLIGHT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3349"
+    }
+  ]
+}

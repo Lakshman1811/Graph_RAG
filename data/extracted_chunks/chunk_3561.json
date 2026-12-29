@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROPETIC_ORGANISM",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "SYNTHETIC CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "ORGANIC STANDARDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "GENETICALLY MODIFIED SEED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "CONVENTIONAL FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "ORGANIC CERTIFICATION AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3561"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ORGANIC STANDARDS",
+      "target": "SYNTHETIC CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "source": "ORGANIC STANDARDS",
+      "target": "ANTIBIOTICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "source": "CONVENTIONAL FARMS",
+      "target": "CHEMICAL FERTILIZERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "source": "CONVENTIONAL FARMS",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "source": "CONVENTIONAL FARMS",
+      "target": "GENETICALLY MODIFIED SEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3561"
+    },
+    {
+      "source": "ORGANIC CERTIFICATION AGENCIES",
+      "target": "ORGANIC STANDARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3561"
+    }
+  ]
+}

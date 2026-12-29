@@ -1,0 +1,196 @@
+{
+  "chunk_id": "chunk_4444",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "description": "Machinery and farm equipment requiring maintenance, lubrication, and cost tracking",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "PREVENTIVE MAINTENANCE",
+      "type": "CONCEPT",
+      "description": "Scheduled program of equipment checks, oil changes, and fluid analyses to prolong life",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "ENGINE OIL",
+      "type": "CHEMICAL",
+      "description": "Fluid used in machinery that needs periodic checks, draining, and replacement",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "TRANSMISSION FLUID",
+      "type": "CHEMICAL",
+      "description": "Fluid used in machinery transmissions subject to periodic changes",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "ANTIFREEZE",
+      "type": "CHEMICAL",
+      "description": "Engine coolant fluid maintained and changed as needed",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "HYDRAULIC FLUID",
+      "type": "CHEMICAL",
+      "description": "Fluid analyzed to detect abnormal equipment wear",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "FIXED COSTS",
+      "type": "CONCEPT",
+      "description": "Machinery costs including depreciation, insurance, housing, and interest that do not vary with use",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "VARIABLE COSTS",
+      "type": "CONCEPT",
+      "description": "Machinery costs including repairs, fuel, and lube that vary based on operation",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "LUBRICANTS",
+      "type": "CHEMICAL",
+      "description": "Quality lubricants used to maintain equipment gears and internal components.",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "HOSES",
+      "type": "PRODUCT",
+      "description": "Equipment components that need to be checked for leaks, oil pan seals, and connections.",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "DEPRECIATION",
+      "type": "CONCEPT",
+      "description": "Fixed cost formula calculated as new cost divided by years of useful life.",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "INSURANCE",
+      "type": "CONCEPT",
+      "description": "Average annual fixed cost calculated based on valuation and insurance rates.",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "ANNUAL HOUSING",
+      "type": "CONCEPT",
+      "description": "Fixed cost associated with storage space for machinery.",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "INTEREST RATE",
+      "type": "CONCEPT",
+      "description": "Component of fixed costs calculated from new cost and interest rate.",
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "name": "FUEL",
+      "type": "CHEMICAL",
+      "description": "Power source consumed by equipment contributing to hourly variable costs.",
+      "source_chunk": "chunk_4444"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PREVENTIVE MAINTENANCE",
+      "target": "EQUIPMENT",
+      "description": "Preventive maintenance is applied to farm equipment to prolong its operational life and detect abnormal wear early",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "ENGINE OIL",
+      "target": "EQUIPMENT",
+      "description": "Engine oil flows through equipment hoses and parts and must be checked, drained, and changed",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "TRANSMISSION FLUID",
+      "target": "EQUIPMENT",
+      "description": "Transmission fluid is used in equipment and changed when needed",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "ANTIFREEZE",
+      "target": "EQUIPMENT",
+      "description": "Antifreeze is used in equipment cooling systems and changed as needed",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "HYDRAULIC FLUID",
+      "target": "EQUIPMENT",
+      "description": "Hydraulic fluid analysis helps prolong equipment life by detecting abnormal wear",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "FIXED COSTS",
+      "target": "EQUIPMENT",
+      "description": "Fixed costs comprise components like depreciation, insurance, housing, and interest associated with owning equipment",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "VARIABLE COSTS",
+      "target": "EQUIPMENT",
+      "description": "Variable costs comprise hourly repair, fuel, and lube expenses directly tied to operating equipment",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "LUBRICANTS",
+      "target": "EQUIPMENT",
+      "description": "Quality lubricants are used to maintain equipment and prevent abnormal wear.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "HOSES",
+      "target": "EQUIPMENT",
+      "description": "Hoses are inspected as part of equipment pre-season checks for leaks.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "DEPRECIATION",
+      "target": "FIXED COSTS",
+      "description": "Annual depreciation is a component of fixed machinery costs.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "INSURANCE",
+      "target": "FIXED COSTS",
+      "description": "Average annual insurance is a component of fixed machinery costs.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "ANNUAL HOUSING",
+      "target": "FIXED COSTS",
+      "description": "Annual housing is a component of fixed machinery costs.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "INTEREST RATE",
+      "target": "FIXED COSTS",
+      "description": "Average annual interest rate is used to calculate fixed machinery costs.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    },
+    {
+      "source": "FUEL",
+      "target": "VARIABLE COSTS",
+      "description": "Hourly fuel costs contribute directly to the total hourly variable costs of machinery.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4444"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "entities": [
+    {
+      "description": "Manager of the farm who enforces guidelines such as no pesticides and no wild seeds.",
+      "name": "JENSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Chemicals banned on the farm to protect the ecosystem.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Non-native or exotic seeds that are banned to prevent invasive species.",
+      "name": "WILD EXOTIC SEEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Location in New Mexico where Navajo farmers cultivate a 1-acre plot.",
+      "name": "LEUPP",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Cereal grain grown by farmers in New Mexico.",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "State in the United States where Leupp and Fort Sumner are located.",
+      "name": "NEW MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Organization dedicated to re-engaging local communities in farming practices and culinary traditions.",
+      "name": "NLFF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Indigenous people of the Navajo Nation also known as the Diné.",
+      "name": "NAVAJO NATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "United States government that instituted the scorched earth campaign and forced internment.",
+      "name": "US GOVERNMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Location of four years of forced internment of the Diné in eastern New Mexico.",
+      "name": "FORT SUMNER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Treaty signed in 1868 that secured the release of the Diné to return to their homelands.",
+      "name": "TREATY OF 1868",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Disease resulting from extreme deviation from a traditional diet.",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Degenerative diseases associated with apathetic lifestyles and unhealthy dietary intake.",
+      "name": "DEGENERATIVE DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1291"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jensen acts as manager and enforces guidelines regarding pesticides on the farm.",
+      "source": "JENSEN",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Jensen restricts wild exotic seeds to prevent invasive species on the farm.",
+      "source": "JENSEN",
+      "target": "WILD EXOTIC SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Farmers in Leupp cultivate a wheat field.",
+      "source": "LEUPP",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Leupp is located in New Mexico.",
+      "source": "LEUPP",
+      "target": "NEW MEXICO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "NLFF focuses its mission on the Navajo Nation and indigenous farming traditions.",
+      "source": "NLFF",
+      "target": "NAVAJO NATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "The US government instituted the scorched earth campaign against the Navajo Nation.",
+      "source": "US GOVERNMENT",
+      "target": "NAVAJO NATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "The US government interned the Diné at Fort Sumner.",
+      "source": "US GOVERNMENT",
+      "target": "FORT SUMNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "The Treaty of 1868 secured the release of the Diné from Fort Sumner.",
+      "source": "TREATY OF 1868",
+      "target": "FORT SUMNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Deviation from traditional diet leads to diabetes among indigenous populations.",
+      "source": "DIABETES",
+      "target": "NAVAJO NATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    },
+    {
+      "description": "Adopting a modern diet exposes indigenous people to degenerative diseases.",
+      "source": "DEGENERATIVE DISEASES",
+      "target": "NAVAJO NATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1291"
+    }
+  ]
+}

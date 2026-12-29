@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGYTRACTOR AND ELECTRIC MOTOR PROVIDE POWER FOR FORAGE HANDLING MACHINERY AND OPERATIONS IN THE TEXT.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "ELECTRIC MOTOR",
+      "type": "TECHNOLOGYELECTRIC MOTOR PROVIDES POWER FOR FORAGE HANDLING EQUIPMENT.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "FORAGE",
+      "type": "CROPFORAGE MASS HARVESTED, DISCHARGED, AND CONSUMED BY COWS.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCKCOWS CONSUME FORAGE, GRAZE PASTURES, AND CAUSE HOOF DAMAGE TO GRASS.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "THEORY OF SATIATION",
+      "type": "CONCEPTTHEORY REGARDING HOW PRELIMINARY CHOPPING ALLOWS COWS TO EAT GREATER QUANTITIES OF GRASS.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "CONCEPTGRAZING METHOD WHERE ANIMALS REMAIN ON THE PASTURE CONTINUOUSLY.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROPSUPPLEMENTARY GRAZING CROP USED WHEN PASTURE PRODUCTION DROPS.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "VETCHES",
+      "type": "CROPSUPPLEMENTARY GRAZING CROP USED WHEN PASTURE PRODUCTION DROPS.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROPHERBAGE AND PASTURE PLANTS GRAZED BY ANIMALS AND AFFECTED BY REST PERIODS.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "REST PERIOD",
+      "type": "CONCEPTOPTIMUM TIME GIVEN TO PASTURES TO RECOVER AND ACCUMULATE RESERVES.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPTADVANCED GRAZING METHOD INCORPORATING OPTIMUM REST PERIODS AND ROTATIONS.",
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "name": "PAYS DE CAUX",
+      "type": "LOCATIONGEOGRAPHICAL REGION MENTIONED IN THE CONTEXT OF RATIONAL GRAZING.",
+      "source_chunk": "chunk_2666"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "TRACTOR",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "source": "ELECTRIC MOTOR",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "source": "COW",
+      "target": "FORAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "source": "RED CLOVER",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "source": "VETCHES",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "source": "REST PERIOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "PAYS DE CAUX",
+      "weight": 1.0,
+      "source_chunk": "chunk_2666"
+    }
+  ]
+}

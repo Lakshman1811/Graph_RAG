@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "A parasite of the honeybee showing high resistance to temperature and desiccation",
+      "name": "NOSEMA CERANAE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Insects that are hosts to Nosema parasites",
+      "name": "HONEYBEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Species of Nosema infecting honey bees",
+      "name": "NOSEMA APIS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Treatment used for caged honey bees infected with Nosema",
+      "name": "THYMOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Treatment used for caged honey bees infected with Nosema",
+      "name": "FUMAGILIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Treatment used for caged honey bees infected with Nosema",
+      "name": "HONEY-B-HEALTHY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Treatment used for caged honey bees infected with Nosema",
+      "name": "NOZEVIT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Phenomenon involving sudden and alarming colony losses experienced by beekeepers",
+      "name": "HONEY BEE COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "Essential oil studied for its antifungal activity against pathogens",
+      "name": "LEMONGRASS ESSENTIAL OIL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3861"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "NOSEMA CERANAE is identified as a parasite of the HONEYBEE",
+      "source": "NOSEMA CERANAE",
+      "target": "HONEYBEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "THYMOL is used in treatments for honey bees infected with NOSEMA APIS and NOSEMA CERANAE",
+      "source": "THYMOL",
+      "target": "NOSEMA CERANAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "FUMAGILIN is used in treatments for honey bees infected with NOSEMA CERANAE",
+      "source": "FUMAGILIN",
+      "target": "NOSEMA CERANAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "HONEY-B-HEALTHY is used in treatments for honey bees infected with NOSEMA CERANAE",
+      "source": "HONEY-B-HEALTHY",
+      "target": "NOSEMA CERANAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3861"
+    },
+    {
+      "description": "NOZEVIT is used in treatments for honey bees infected with NOSEMA CERANAE",
+      "source": "NOZEVIT",
+      "target": "NOSEMA CERANAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3861"
+    }
+  ]
+}

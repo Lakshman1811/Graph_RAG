@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "DRAFT ANIMALS",
+      "type": "TECHNOLOGYING MACHINERY OR POWER SOURCE CATEGORY CONCEPTUALIZED IN THE TEXT AS HISTORICAL FARM MACHINERY USED FOR SAVING TIME AND EFFORT IN FARMING OPERATIONS",
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "name": "COMBINES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "name": "DRAFT HORSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "name": "HORSE-DRAWN EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4626"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARMERS",
+      "target": "TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "source": "AMISH",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "source": "DRAFT HORSES",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4626"
+    },
+    {
+      "source": "TRACTORS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4626"
+    }
+  ]
+}

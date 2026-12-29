@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEES",
+      "type": "CROP_LIVESTOCK_INSECTISTICS",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "WASPS",
+      "type": "INSECT",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "HORNETS",
+      "type": "INSECT",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "BEEKEEPING ASSOCIATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "NUCLEUS HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "PACKAGE BEES",
+      "type": "CROP_LIVESTOCK_INSECTISTICS",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "BEEKEEPING EQUIPMENT SUPPLIER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "NECTAR FLOWS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "BEEKEEPING PUBLICATIONS",
+      "type": "CONCEPT-ORGANIZATION GROUP CATEGORY OR MEDIA SOURCE RELATED TO BEEKEEPING INFORMATION AND ADVERTISING OF BEES AND SUPPLIES OR EQUIPMENT SOURCES MENTIONED FREQUENTLY IN THE TEXT TO FIND NUCLEUS HIVES AND PACKAGE BEES",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "BEEKEEPERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "BEEHIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_066"
+    },
+    {
+      "name": "WEATHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_066"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPING ASSOCIATIONS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    },
+    {
+      "source": "BEEKEEPING EQUIPMENT SUPPLIER",
+      "target": "NUCLEUS HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    },
+    {
+      "source": "PACKAGE BEES",
+      "target": "BEEKEEPING EQUIPMENT SUPPLIER",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    },
+    {
+      "source": "NECTAR FLOWS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    },
+    {
+      "source": "BEEKEEPING PUBLICATIONS",
+      "target": "NUCLEUS HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    },
+    {
+      "source": "BEEKEEPING PUBLICATIONS",
+      "target": "PACKAGE BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    },
+    {
+      "source": "WEATHER",
+      "target": "NECTAR FLOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    },
+    {
+      "source": "WEATHER",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_066"
+    }
+  ]
+}

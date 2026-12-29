@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "A grazing management method where animals are moved between paddocks based on a set rotation",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "A grazing system involving the allocation of a variable area to livestock, often leading to accelerated rotation cycles",
+      "name": "RATIONED GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "An intensive pasture management system known for causing untoward acceleration in rotation under certain conditions",
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "Vegetation used as pasture or forage for livestock",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "Animals such as cattle or sheep raised for agricultural production",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "The number of animals per unit of area in a pasture",
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "A critical factor in grazing management that is often overlooked in traditional rotation systems",
+      "name": "TIME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2706"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rationed grazing can lead to an untoward acceleration of rotation shifts even more easily than rotational grazing",
+      "source": "RATIONED GRAZING",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "The Hohenheim system suffers from untoward acceleration, leading to scarcity of grass in summer",
+      "source": "HOHENHEIM SYSTEM",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2706"
+    },
+    {
+      "description": "Stocking density is adjusted by altering the number of livestock units or the area allocated",
+      "source": "STOCKING DENSITY",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2706"
+    }
+  ]
+}

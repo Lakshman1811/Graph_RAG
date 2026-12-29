@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "MINIATURE GOATS",
+      "type": "CROP/LIVESTOCK/ANIMAL",
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "name": "COUNCILMAN CONLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "name": "EVERETT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "name": "GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "name": "DAIRY GOATS",
+      "type": "CROP/LIVESTOCK/ANIMAL",
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "name": "URBAN GOATS",
+      "type": "CROP/LIVESTOCK/ANIMAL",
+      "source_chunk": "chunk_1100"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COUNCILMAN CONLIN",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "source": "GRANT",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "source": "GRANT",
+      "target": "EVERETT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1100"
+    },
+    {
+      "source": "GRANT",
+      "target": "URBAN GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1100"
+    }
+  ]
+}

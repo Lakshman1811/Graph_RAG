@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "8N FORD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "SICKLEBAR MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "MOLDBOARD PLOWING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "DISKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "CULTIVATING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "ROTARY HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "CORN PLANTING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "PICKING CORN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "SWEET CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1943"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "8N FORD",
+      "target": "SICKLEBAR MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "MISSOURI",
+      "target": "EXTENSION OFFICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "EXTENSION OFFICE",
+      "target": "MOLDBOARD PLOWING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "EXTENSION OFFICE",
+      "target": "DISKING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "EXTENSION OFFICE",
+      "target": "CULTIVATING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "EXTENSION OFFICE",
+      "target": "ROTARY HOE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "EXTENSION OFFICE",
+      "target": "CORN PLANTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "EXTENSION OFFICE",
+      "target": "PICKING CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    },
+    {
+      "source": "PICKING CORN",
+      "target": "SWEET CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1943"
+    }
+  ]
+}

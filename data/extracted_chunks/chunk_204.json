@@ -1,0 +1,217 @@
+{
+  "entities": [
+    {
+      "description": "Green-manure crops that release nitrogen affected by weather conditions like temperature and soil water.",
+      "name": "GREEN-MANURE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Chemical element released from green-manure crops or fixed by leguminous cover crops.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Microorganisms in the soil that require a pH between 6.0 and 8.0 to perform well.",
+      "name": "SOIL BACTERIA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Cover crops that take nitrogen from the air and put it into the soil while attracting beneficial insects.",
+      "name": "LEGUMINOUS COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Crops that are compatible with legumes, furnishing biomass and increasing nutrient-holding capacity.",
+      "name": "NON-LEGUMINOUS CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A cover crop variety including Berseem clover.",
+      "name": "CLOVER, BERSEEM",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A cover crop variety including crimson clover.",
+      "name": "CLOVER, CRIMSON",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A cover crop variety including red clover.",
+      "name": "CLOVER, RED",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A cover crop variety including subterranean clover.",
+      "name": "CLOVER, SUBTERRANEAN",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A cover crop variety including white and yellow sweet clover.",
+      "name": "CLOVER, SWEET",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A cover crop variety including white clover and Ladino.",
+      "name": "CLOVER, WHITE",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A leguminous cover crop option.",
+      "name": "COWPEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A leguminous cover crop option.",
+      "name": "FIELD PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A leguminous cover crop option.",
+      "name": "MEDIC",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A leguminous cover crop option known as hairy vetch.",
+      "name": "VETCH, HAIRY",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A leguminous cover crop option known as woolly-pod vetch.",
+      "name": "VETCH, WOOLLY-POD",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A non-leguminous crop compatible with legumes.",
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A non-leguminous crop compatible with legumes.",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A non-leguminous crop compatible with legumes.",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A non-leguminous crop compatible with legumes known as winter rye.",
+      "name": "RYE, WINTER",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A non-leguminous crop compatible with legumes known as annual ryegrass.",
+      "name": "RYEGRASS, ANNUAL",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A non-leguminous crop compatible with legumes.",
+      "name": "SORGHUM/SUDANGRASS HYBRIDS",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "A non-leguminous crop compatible with legumes.",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Animals fed by pasture crops in rotations.",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Agricultural practice involving legumes and non-legumes to increase organic matter and soil fertility.",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_204"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_204"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Weather and temperatures affect the nitrogen release from green-manure crops.",
+      "source": "GREEN-MANURE CROPS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Leguminous cover crops take nitrogen from the air and put it into the soil.",
+      "source": "LEGUMINOUS COVER CROPS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Non-leguminous crops are compatible with legumes and furnish biomass when planted as a mix.",
+      "source": "NON-LEGUMINOUS CROPS",
+      "target": "LEGUMINOUS COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_204"
+    },
+    {
+      "description": "Crop rotations utilizing legumes and non-legumes provide farms with the opportunity to increase organic matter and soil fertility.",
+      "source": "CROP ROTATION",
+      "target": "LEGUMINOUS COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_204"
+    },
+    {
+      "source": "CROP ROTATION",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_204"
+    },
+    {
+      "source": "CROP ROTATION",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_204"
+    },
+    {
+      "source": "PASTURE",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_204"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL livestock in agriculture context, specifically bovine used for grazing and milk production in this text chunk representing animal management and harvesting efficiency",
+      "source_chunk": "chunk_2585"
+    },
+    {
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2585"
+    },
+    {
+      "name": "KENNEDY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2585"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2585"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2585"
+    },
+    {
+      "name": "FRESH GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2585"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHNSTONE-WALLACE",
+      "target": "KENNEDY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2585"
+    },
+    {
+      "source": "JOHNSTONE-WALLACE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2585"
+    }
+  ]
+}

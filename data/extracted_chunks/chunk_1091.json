@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "Founder or representative of Seattle Urban Farm Company who discusses the business, garden planning, and chicken coops.",
+      "name": "MCCRATE",
+      "type": "PERSON",
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "An urban farming enterprise providing garden planning, installation, maintenance, and chicken coop services in Seattle.",
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "A city in Washington where the urban farm company operates and residents demand urban garden projects.",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "A co-founder or associate at Seattle Urban Farm Company involved in seasonal garden cleanups, planting, and chicken coop projects.",
+      "name": "HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "An irrigation technology used in urban gardens installed by the company.",
+      "name": "DRIP IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "Backyard structures built to house chickens, used as a complementary off-season service by the company.",
+      "name": "CHICKEN COOPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "Edible plants customized and planned by the company for families and urban gardens.",
+      "name": "VEGETABLE GARDEN",
+      "type": "CROP",
+      "source_chunk": "chunk_1091"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "McCrate speaks about the success, strategies, and challenges of the Seattle Urban Farm Company.",
+      "source": "MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "Seattle Urban Farm Company operates and serves clients located in Seattle.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "Halm works alongside McCrate at the Seattle Urban Farm Company for seasonal tasks and projects.",
+      "source": "HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "Seattle Urban Farm Company offers garden installations that include drip irrigation systems.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "DRIP IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "McCrate and Halm attempted to build backyard chicken coops to supplement their urban garden installation services.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "CHICKEN COOPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1091"
+    },
+    {
+      "description": "Seattle Urban Farm Company designs, plans, and installs vegetable gardens for clients.",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "VEGETABLE GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1091"
+    }
+  ]
+}

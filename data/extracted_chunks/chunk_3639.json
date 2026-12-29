@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "MARLA SPIVAK",
+      "type": "PERSONING_RESEARCHER_OR_EXPERT_IN_BEEKEEPING_WHO_DEVELOPED_A_REFINED_APPROACH_TO_TESTING_HYGIENIC_BEHAVIOR_USING_LIQUID_NITROGEN",
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "name": "LIQUID NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "name": "BEE BROOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "name": "HYGIENIC BEHAVIOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "name": "HYGIENIC GENE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "name": "DRONE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3639"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MARLA SPIVAK",
+      "target": "LIQUID NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "source": "LIQUID NITROGEN",
+      "target": "BEE BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "source": "QUEEN",
+      "target": "DRONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "source": "DRONE",
+      "target": "HYGIENIC GENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3639"
+    },
+    {
+      "source": "HYGIENIC GENE",
+      "target": "HYGIENIC BEHAVIOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3639"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Sweetener used to feed bees during fallow times",
+      "name": "CORN SYRUP",
+      "type": "CROP",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Insects managed by beekeepers for honey production and pollination",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Beekeeper who experienced a major truck accident hauling bees",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Brother of John Miller who was driving a truck full of bees during an accident",
+      "name": "LANE MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Location in Montana where the truck accident involving bees occurred",
+      "name": "BEAR TRAP CANYON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Geographic area in Montana",
+      "name": "BOZEMAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Highway near Bear Trap Canyon where the bee truck overturned",
+      "name": "ROUTE 287",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Man-made housing structure for honeybee colonies",
+      "name": "BEEHIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "The primary female bee in a colony responsible for egg laying",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Female bees that forage and care for the young and the queen",
+      "name": "WORKER BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2310"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller is a beekeeper who owns and manages bees and beehives",
+      "source": "JOHN MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Lane Miller was driving a truck carrying bees when he had an accident",
+      "source": "LANE MILLER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Lane Miller's accident involving bees occurred on Route 287 near Bear Trap Canyon",
+      "source": "LANE MILLER",
+      "target": "ROUTE 287",
+      "weight": 1.0,
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Route 287 is located near Bear Trap Canyon west of Bozeman",
+      "source": "ROUTE 287",
+      "target": "BEAR TRAP CANYON",
+      "weight": 1.0,
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Corn syrup is used as a supply to feed bees during fallow times",
+      "source": "CORN SYRUP",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Worker bees forage for supplies and tend to the queen bee within the colony",
+      "source": "WORKER BEES",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2310"
+    },
+    {
+      "description": "Bees inhabit and build colonies inside beehives",
+      "source": "BEES",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2310"
+    }
+  ]
+}

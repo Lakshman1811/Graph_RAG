@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "A city in Massachusetts with a high concentration of Puerto Ricans and significant public health and socio-economic challenges",
+      "name": "HOLYOKE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "A community organization in Holyoke that uses community gardens, agriculture, and cultural projects to empower residents and improve life",
+      "name": "NUESTRAS RAICES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "The first community garden established by Nuestras Raíces in 1992",
+      "name": "LA FINQUITA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "A medical facility in Holyoke that reported high diabetes mortality rates in 2010",
+      "name": "HOLYOKE HEALTH CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "Former executive director of Nuestras Raíces",
+      "name": "DANIEL ROSS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "A key individual associated with Nuestras Raíces and founder of Raíces Latinas",
+      "name": "JULIA RIVERA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "A support group founded by Julia Rivera to help women in Holyoke get support, education, and job training",
+      "name": "RAICES LATINAS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4038"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nuestras Raices operates in Holyoke to improve all aspects of life and address community challenges",
+      "source": "NUESTRAS RAICES",
+      "target": "HOLYOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "Nuestras Raices was founded to preserve La Finquita and create more community gardens",
+      "source": "NUESTRAS RAICES",
+      "target": "LA FINQUITA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "Daniel Ross served as the former executive director of Nuestras Raices",
+      "source": "DANIEL ROSS",
+      "target": "NUESTRAS RAICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "Julia Rivera is a community member and leader working with Nuestras Raices",
+      "source": "JULIA RIVERA",
+      "target": "NUESTRAS RAICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "Julia Rivera founded the support group Raices Latinas to help women in Holyoke",
+      "source": "JULIA RIVERA",
+      "target": "RAICES LATINAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4038"
+    },
+    {
+      "description": "Holyoke Health Center reported high diabetes mortality rates in Holyoke in 2010",
+      "source": "HOLYOKE HEALTH CENTER",
+      "target": "HOLYOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4038"
+    }
+  ]
+}

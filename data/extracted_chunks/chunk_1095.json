@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Domestic fowl kept in backyards for egg production and community building",
+      "name": "BACKYARD CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "The capital city of Wisconsin, which has specific ordinances regarding urban agriculture and chicken ownership",
+      "name": "MADISON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "The mayor of Madison who advocated for local food and urban agriculture",
+      "name": "MAYOR CIESLEWICZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "The practice of cultivating, processing, and distributing food in or around urban areas",
+      "name": "URBAN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "A focus on community food sustainability and local food production within Madison",
+      "name": "COMMUNITY FOOD SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "Nutritious food produced locally to improve health and affordability for residents",
+      "name": "LOCALLY PRODUCED FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "The objective to make fresh, healthy, and locally produced food affordable and accessible for all residents",
+      "name": "FOOD JUSTICE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "Mobile mini coop on wheels used to pasture chickens",
+      "name": "MOBILE MINI COOP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1095"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Madison has specific municipal ordinances that regulate the number of chickens allowed and prohibit roosters",
+      "source": "MADISON",
+      "target": "BACKYARD CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "Mayor Cieslewicz argued that backyard chickens triggered a prolonged discussion about community food sustainability in Madison",
+      "source": "MAYOR CIESLEWICZ",
+      "target": "COMMUNITY FOOD SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "Mayor Cieslewicz positions Madison as a potential leader in urban agriculture",
+      "source": "MADISON",
+      "target": "URBAN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "Backyard chickens contribute to community food sustainability and the availability of locally produced food",
+      "source": "BACKYARD CHICKENS",
+      "target": "LOCALLY PRODUCED FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "Food justice in Madison involves making locally produced food affordable and accessible",
+      "source": "MADISON",
+      "target": "FOOD JUSTICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1095"
+    },
+    {
+      "description": "Mobile mini coops are used as a technology to pasture backyard chickens",
+      "source": "MOBILE MINI COOP",
+      "target": "BACKYARD CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1095"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "A community-supported fishery connecting fishermen and consumers in North Carolina",
+      "name": "WALKING FISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Coastal community in North Carolina where Walking Fish is based",
+      "name": "BEAUFORT, NORTH CAROLINA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Founder of Walking Fish and former Duke graduate student",
+      "name": "JOSH STOLL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Owner of Beaufort's Fishtowne fish market who partnered with Josh Stoll",
+      "name": "BILL RICE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Local resident who previously ran a seafood processing company",
+      "name": "CLARK CALLAWAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Coordinator of operations for Walking Fish and wife of Clark Callaway",
+      "name": "DEBRA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Model based on community-supported agriculture that inspired the CSF",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4146"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Josh Stoll co-founded Walking Fish along with other students after meeting Bill Rice",
+      "source": "JOSH STOLL",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Bill Rice owns Fishtowne fish market and helped initiate Walking Fish with Josh Stoll",
+      "source": "BILL RICE",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Debra serves as the coordinator of operations for Walking Fish",
+      "source": "DEBRA",
+      "target": "WALKING FISH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Walking Fish operates out of the coastal community of Beaufort, North Carolina",
+      "source": "WALKING FISH",
+      "target": "BEAUFORT, NORTH CAROLINA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4146"
+    },
+    {
+      "description": "Walking Fish was spun off from the community-supported agriculture model",
+      "source": "WALKING FISH",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4146"
+    }
+  ]
+}

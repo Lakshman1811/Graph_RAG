@@ -1,0 +1,109 @@
+{
+  "entities": [
+    {
+      "description": "The primary grain crop analyzed for medieval yields",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Historian who investigated the yield of wheat from 1200 to 1450",
+      "name": "SIR WILLIAM BEVERIDGE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "A manor situated in one of seven different counties belonging to the Bishop of Winchester",
+      "name": "WARGRAVE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "The devastating disease outbreak in 1348-9 that severely affected population and agriculture",
+      "name": "BLACK DEATH",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Livestock raised on land laid down to grass after the Black Death, producing wool",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Agricultural commodity produced by sheep in Flanders and Lombardy",
+      "name": "WOOL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Traditional agricultural system of the Middle Ages",
+      "name": "MANORIAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Traditional agricultural tool that contributed to the wearing out of soil fertility",
+      "name": "MOULD BOARD PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Organic matter built up under turf during the land rest period",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3248"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sir William Beveridge investigated the yield of wheat on eight manors",
+      "source": "SIR WILLIAM BEVERIDGE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Wargrave is one of the manors investigated by Sir William Beveridge",
+      "source": "SIR WILLIAM BEVERIDGE",
+      "target": "WARGRAVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Wargrave provided records used to estimate wheat yields",
+      "source": "WARGRAVE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "The Black Death destroyed a large portion of the population, severely affecting manorial farming and labour supply",
+      "source": "BLACK DEATH",
+      "target": "MANORIAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Land unable to be ploughed was used for feeding sheep",
+      "source": "SHEEP",
+      "target": "WOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "The mould board plough contributed to the constant cropping that wore out soil fertility",
+      "source": "MOULD BOARD PLOUGH",
+      "target": "MANORIAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3248"
+    },
+    {
+      "description": "Large reserves of humus were gradually built up under the turf during the land rest period",
+      "source": "HUMUS",
+      "target": "MANORIAL FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3248"
+    }
+  ]
+}

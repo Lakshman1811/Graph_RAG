@@ -1,0 +1,90 @@
+{
+  "entities": [
+    {
+      "description": "The person responsible for managing and caring for bee colonies",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "The central female bee of a colony responsible for egg laying",
+      "name": "QUEEN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "A group of bees packaged and installed into a new hive",
+      "name": "PACKAGE COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "The structure used to house a bee colony",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "A tool used by beekeepers to produce smoke to calm bees during hive inspections",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "Food substance used to delay the release of the queen bee in her cage",
+      "name": "CANDY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "Protective gear worn by beekeepers, including a veil",
+      "name": "PROTECTIVE GEAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2887"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The beekeeper is responsible for managing the package colony and checking on the queen bee",
+      "source": "BEEKEEPER",
+      "target": "PACKAGE COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "The beekeeper uses the smoker to calm bees during hive inspections",
+      "source": "BEEKEEPER",
+      "target": "SMOKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "The queen bee is kept inside the package colony and her release is managed using candy",
+      "source": "QUEEN BEE",
+      "target": "PACKAGE COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "Candy is consumed over time to allow for the delayed release of the queen bee",
+      "source": "CANDY",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "The package colony is housed and inspected inside the hive",
+      "source": "PACKAGE COLONY",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2887"
+    },
+    {
+      "description": "The beekeeper uses protective gear such as a veil when proceeding to the hive",
+      "source": "BEEKEEPER",
+      "target": "PROTECTIVE GEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2887"
+    }
+  ]
+}

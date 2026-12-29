@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Person leading community garden initiatives and heritage Navajo food education",
+      "name": "PESHLAKAI",
+      "type": "PERSON",
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Agricultural practice used to reconnect people with local food systems and heritage",
+      "name": "COMMUNITY GARDENS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Traditional foods and agricultural practices of the Navajo people",
+      "name": "HERITAGE NAVAJO FOOD",
+      "type": "CROP",
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Platform used to record and broadcast community events to engage participants",
+      "name": "YOUTUBE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Agricultural specialist from Wisconsin who helps spark interest in composting",
+      "name": "WORM FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Geographic region where Peshlakai works on community gardening programs",
+      "name": "RESERVATION",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Geographic state mentioned as the origin of the visiting worm farmer",
+      "name": "WISCONSIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1295"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Peshlakai uses community gardens to rekindle interest in heritage Navajo food and agriculture",
+      "source": "PESHLAKAI",
+      "target": "COMMUNITY GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Community gardens are utilized to promote and educate about heritage Navajo food",
+      "source": "COMMUNITY GARDENS",
+      "target": "HERITAGE NAVAJO FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Peshlakai shares work and goals regarding community gardens across the reservation",
+      "source": "PESHLAKAI",
+      "target": "RESERVATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1295"
+    },
+    {
+      "description": "Events featuring a worm farmer from Wisconsin are hosted to spark interest in composting",
+      "source": "WORM FARMER",
+      "target": "WISCONSIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1295"
+    }
+  ]
+}

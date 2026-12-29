@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Geographic region mentioned in the context of agricultural and educational initiatives.",
+      "name": "WESTERN MASSACHUSETTS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Author and guest speaker at the 2009 Bioneers annual conference who discussed the connection between food and fossil fuels.",
+      "name": "MICHAEL POLLAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "President-elect who received a letter in 2008 from Michael Pollan regarding the industrial-food system.",
+      "name": "OBAMA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "A 30-acre farm in Orange, Massachusetts, owned by Deborah Habib and Ricky Baruc that operates off the grid and focuses on sustainable food production.",
+      "name": "SEEDS OF SOLIDARITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Co-owner of Seeds of Solidarity farm.",
+      "name": "DEBORAH HABIB",
+      "type": "PERSON",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Co-owner of Seeds of Solidarity farm.",
+      "name": "RICKY BARUC",
+      "type": "PERSON",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Nonprofit organization associated with Seeds of Solidarity that offers educational programs and garden projects.",
+      "name": "SEEDS OF SOLIDARITY EDUCATION CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "A program run by Seeds of Solidarity Education Center that inspires activism and leadership among teenagers through food cultivation.",
+      "name": "SEEDS OF LEADERSHIP GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Chemical inputs used in conventional agriculture, derived from natural gas according to Michael Pollan.",
+      "name": "CHEMICAL FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Pest control substances used in agriculture, derived from petroleum.",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "The dominant contemporary food production system characterized by high fossil-fuel energy inputs per calorie of food produced.",
+      "name": "INDUSTRIAL-FOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4143"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michael Pollan spoke at the 2009 Bioneers annual conference addressing food and fossil fuel consumption.",
+      "source": "MICHAEL POLLAN",
+      "target": "INDUSTRIAL-FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Deborah Habib and Ricky Baruc own and operate Seeds of Solidarity farm.",
+      "source": "DEBORAH HABIB",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Ricky Baruc and Deborah Habib own and operate Seeds of Solidarity farm.",
+      "source": "RICKY BARUC",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Seeds of Solidarity Education Center runs the Seeds of Leadership Garden program.",
+      "source": "SEEDS OF SOLIDARITY EDUCATION CENTER",
+      "target": "SEEDS OF LEADERSHIP GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Michael Pollan wrote a 2008 letter to President-elect Obama discussing industrial-food systems and fossil fuel usage.",
+      "source": "MICHAEL POLLAN",
+      "target": "OBAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4143"
+    },
+    {
+      "description": "Chemical fertilizers used in industrial agriculture are made from natural gas.",
+      "source": "CHEMICAL FERTILIZERS",
+      "target": "INDUSTRIAL-FOOD SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4143"
+    }
+  ]
+}

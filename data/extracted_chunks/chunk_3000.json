@@ -1,0 +1,37 @@
+{
+  "entities": [
+    {
+      "description": "City mentioned as an example of significant growth in the number of farmers markets over a seven-year period",
+      "name": "KANSAS CITY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3000"
+    },
+    {
+      "description": "Market type focused on direct-to-consumer sales of agricultural goods, which has seen a proliferation in many metro areas",
+      "name": "FARMERS MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3000"
+    },
+    {
+      "description": "A specific agricultural crop grown by farmers and sold at markets",
+      "name": "WATERMELONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3000"
+    },
+    {
+      "description": "Produce grown and certified according to organic standards, popular at markets",
+      "name": "ORGANIC PRODUCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3000"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kansas City serves as an example of a location that experienced a significant proliferation of farmers markets between 2005 and seven years later",
+      "source": "KANSAS CITY",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3000"
+    }
+  ]
+}

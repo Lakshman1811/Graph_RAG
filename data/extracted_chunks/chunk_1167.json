@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "An urban farm located in Knoxville, known for community engagement, demonstration projects, and sustainability education.",
+      "name": "BEARDSLEY COMMUNITY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "Director of the CAC's Green Thumb program who provides strategic advice on community presence and branding.",
+      "name": "JOHN HARRIS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "A program managed by the CAC involving community outreach and gardening initiatives.",
+      "name": "GREEN THUMB PROGRAM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "An academic institution that partners with Beardsley Community Farm.",
+      "name": "UNIVERSITY OF TENNESSEE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "A farm located in Asheville, North Carolina, heavily reliant on interns and volunteers.",
+      "name": "GLADHEART FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "Location in North Carolina associated with Gladheart Farms.",
+      "name": "ASHEVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "City where Beardsley Community Farm is located.",
+      "name": "KNOXVILLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "A method of composting utilizing earthworms, featured as a demonstration project at the farm.",
+      "name": "VERMICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "A system for raising aquatic organisms, featured as a demonstration project.",
+      "name": "AQUACULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1167"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Harris serves as the director of the CAC's Green Thumb program and advises on community engagement strategies.",
+      "source": "JOHN HARRIS",
+      "target": "GREEN THUMB PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "Beardsley Community Farm forms mutually beneficial partnerships with the University of Tennessee.",
+      "source": "BEARDSLEY COMMUNITY FARM",
+      "target": "UNIVERSITY OF TENNESSEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "Gladheart Farms is located in Asheville, North Carolina.",
+      "source": "GLADHEART FARMS",
+      "target": "ASHEVILLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "Beardsley Community Farm employs vermiculture as part of its sustainability demonstration projects.",
+      "source": "BEARDSLEY COMMUNITY FARM",
+      "target": "VERMICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1167"
+    },
+    {
+      "description": "Beardsley Community Farm employs aquaculture as part of its sustainability demonstration projects.",
+      "source": "BEARDSLEY COMMUNITY FARM",
+      "target": "AQUACULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1167"
+    }
+  ]
+}

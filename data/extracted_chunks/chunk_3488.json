@@ -1,0 +1,116 @@
+{
+  "entities": [
+    {
+      "name": "DAIRY CATTLE",
+      "type": "CROP/ANIMAL (LIVESTOCK TYPE 1)",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "GALLOWAY BEEF-BREEDING CATTLE",
+      "type": "CROP/ANIMAL (LIVESTOCK TYPE 2)",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "SHEEP",
+      "type": "CROP/ANIMAL (LIVESTOCK TYPE 3)",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "ROOTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "BARLEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "RYE",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "GRASS AND LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "TIMOTHY ITALIAN RYEGRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "ROUGH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "WORMS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "BACTERIAL LIFE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "name": "FERTILITY RENEWAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3488"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "DAIRY CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "source": "DAIRY CATTLE",
+      "target": "GALLOWAY BEEF-BREEDING CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "source": "GALLOWAY BEEF-BREEDING CATTLE",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "source": "WORMS",
+      "target": "FERTILITY RENEWAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3488"
+    },
+    {
+      "source": "FERTILITY RENEWAL",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3488"
+    }
+  ]
+}

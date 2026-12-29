@@ -1,0 +1,139 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "CROP/ANIMAL entomology or livestock equivalent in agriculture, or simply INSECT/ANIMAL concept. Let's use INSECT or ORGANISM or LIVESTOCK or just CONCEPT/ANIMAL. Let's use ANIMAL or BIOLOGICAL ENTITY. In agriculture context, BEES is a common entity type LIVESTOCK or CROP/ANIMAL. Let's use ANIMAL.",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "MOUSE GUARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "INSULATION BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "OUTER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "UPPER ENTRANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "LOWER ENTRANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "FIBERGLASS INSULATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "HAY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "STRAW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "LEAVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "OXYGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "MOISTURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "BUILDING BOARD",
+      "type": "TECHNOLOGY NORMALISED MATERIAL CATEGORY FOR INSULATION BOARDS USED IN BEEHIVE WINTERIZATION",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "WALLBOARD",
+      "type": "TECHNOLOGY ALTERNATIVE MATERIAL USED FOR BEEHIVE INSULATION",
+      "source_chunk": "chunk_094"
+    },
+    {
+      "name": "FIBERGLASS-TYPE INSULATION",
+      "type": "TECHNOLOGY INSULATION MATERIAL USED WITHIN A SUPER FOR BEEKEEPING WINTERIZATION",
+      "source_chunk": "chunk_094"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MOUSE GUARD",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    },
+    {
+      "source": "INSULATION BOARD",
+      "target": "INNER COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    },
+    {
+      "source": "INSULATION BOARD",
+      "target": "UPPER ENTRANCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    },
+    {
+      "source": "OUTER COVER",
+      "target": "INSULATION BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    },
+    {
+      "source": "FIBERGLASS-TYPE INSULATION",
+      "target": "OUTER COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    },
+    {
+      "source": "HAY",
+      "target": "MOISTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    },
+    {
+      "source": "STRAW",
+      "target": "MOISTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    },
+    {
+      "source": "LEAVES",
+      "target": "MOISTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_094"
+    }
+  ]
+}

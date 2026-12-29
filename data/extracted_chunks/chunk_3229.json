@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "description": "Organism that consumes humus and soil, producing nutrient-rich casts for plants.",
+      "name": "EARTHWORM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Enriched earth left behind by earthworms, conditioned for plant use and rich in humus and nutrients.",
+      "name": "WORM CASTS",
+      "type": "CROP",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Essential nutrient found in high concentrations in earthworm casts.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Essential plant food material found in worm casts and subsoil minerals.",
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Essential mineral nutrient found in worm casts and subsoil mineral content.",
+      "name": "POTASH",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Researchers from the Connecticut Experiment Station who analyzed earthworm casts.",
+      "name": "LUNT AND JACOBSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Research institution where Lunt and Jacobson obtained results regarding earthworm casts.",
+      "name": "CONNECTICUT EXPERIMENT STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Organic matter consumed by earthworms and created continually in soil.",
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Part of the soil derived from the decay of rocks, lying below the layer of humus and containing minerals.",
+      "name": "SUBSOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Chemical compound contained in soil water that acts as a weak solvent for minerals.",
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3229"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Earthworms consume humus and soil and pass them through their bodies to produce worm casts.",
+      "source": "EARTHWORM",
+      "target": "WORM CASTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Worm casts are shown by analyses to be significantly richer in nitrogen, phosphate, and potash compared to surface soil.",
+      "source": "WORM CASTS",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Worm casts contain higher amounts of phosphate compared to upper soil.",
+      "source": "WORM CASTS",
+      "target": "PHOSPHATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Worm casts contain higher amounts of potash compared to upper soil layers.",
+      "source": "WORM CASTS",
+      "target": "POTASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Lunt and Jacobson obtained results regarding the nutrient richness of earthworm casts.",
+      "source": "LUNT AND JACOBSON",
+      "target": "WORM CASTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Lunt and Jacobson are associated with the Connecticut Experiment Station.",
+      "source": "LUNT AND JACOBSON",
+      "target": "CONNECTICUT EXPERIMENT STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Earthworm casts are reported to be much richer in humus than surface soil.",
+      "source": "WORM CASTS",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "The subsoil includes a mineral content consisting of potash, phosphates, and rarer elements.",
+      "source": "SUBSOIL",
+      "target": "POTASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "The subsoil includes mineral content such as phosphates.",
+      "source": "SUBSOIL",
+      "target": "PHOSPHATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    },
+    {
+      "description": "Soil water contains carbon dioxide in solution, allowing it to act as a weak solvent for minerals.",
+      "source": "CARBON DIOXIDE",
+      "target": "SUBSOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3229"
+    }
+  ]
+}

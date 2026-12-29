@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Traditional agricultural implement mentioned as contributing to soil wear",
+      "name": "MOULD BOARD PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "Organic matter in soil built up under turf to restore fertility",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "Historic pandemic that preceded the slow regeneration of soils",
+      "name": "BLACK DEATH",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "Agricultural practice of fencing off land to manage soil condition and prevent exhaustion",
+      "name": "ENCLOSURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "Organic fertilizer produced by composting straw in cattle yards",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "Historical period marked by notable achievements potentially linked to restored agriculture",
+      "name": "TUDOR PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "Political event in England that brought the landed gentry to supremacy",
+      "name": "ENGLISH REVOLUTION OF 1688",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3249"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The mould board plough contributed to the gradual wearing out of soil fertility over time",
+      "source": "MOULD BOARD PLOUGH",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "The accumulation of humus under turf restored soil fertility",
+      "source": "HUMUS",
+      "target": "ENCLOSURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3249"
+    },
+    {
+      "description": "Enclosed farms allowed farmers to produce farmyard manure to maintain land condition",
+      "source": "ENCLOSURE",
+      "target": "FARMYARD MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3249"
+    }
+  ]
+}

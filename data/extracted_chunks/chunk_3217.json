@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "description": "The continuous biological and chemical cycle of birth, growth, maturity, death, and decay in nature.",
+      "name": "WHEEL OF LIFE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3217"
+    },
+    {
+      "description": "The academic branch of knowledge dealing with the plant kingdom, historically focused mostly on living things.",
+      "name": "BOTANY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3217"
+    },
+    {
+      "description": "The academic branch of knowledge dealing with the animal kingdom, historically focused mostly on living things.",
+      "name": "ZOOLOGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3217"
+    },
+    {
+      "description": "The overarching system that balances growth and decay to achieve permanence and stability.",
+      "name": "NATURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3217"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Botany and zoology are branches of science that deal with the vegetable and animal kingdoms.",
+      "source": "SCIENCE",
+      "target": "BOTANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3217"
+    },
+    {
+      "description": "Nature maintains its stability through the even balancing of processes like growth and decay within the Wheel of Life.",
+      "source": "NATURE",
+      "target": "WHEEL OF LIFE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3217"
+    }
+  ]
+}

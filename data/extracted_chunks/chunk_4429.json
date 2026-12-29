@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Free-range poultry raised for agricultural production and food safety.",
+      "name": "FREE-RANGE POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "Pasture hogs raised for sustainable agricultural production.",
+      "name": "PASTURE HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "Any piece of equipment or tool including hand tools that makes farming jobs easier, faster, and better.",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "Manual or mechanical equipment used for farming operations.",
+      "name": "TOOLS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A type of machinery used in farming operations.",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A type of agricultural tool used for farming.",
+      "name": "HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A type of agricultural tool used for farming.",
+      "name": "WHEELHOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A type of agricultural equipment used for tilling.",
+      "name": "TWO-WHEEL TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A chronic medical condition mentioned by the farmer.",
+      "name": "DIABETIC",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A chronic medical condition affecting heart health mentioned by the farmer.",
+      "name": "CONGESTIVE HEART FAILURES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "An agricultural publication readership mentioned in the text.",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4429"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Machinery and tools are used in farming to save time and reduce labor needs.",
+      "source": "MACHINERY",
+      "target": "TOOLS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A tractor is a specific type of machinery used on farms.",
+      "source": "TRACTOR",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A hoe is a type of tool or machinery used in agricultural tasks.",
+      "source": "HOE",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A wheelhoe is a type of machinery or tool used on the farm.",
+      "source": "WHEELHOE",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4429"
+    },
+    {
+      "description": "A two-wheel tiller is categorized as machinery used to make jobs easier.",
+      "source": "TWO-WHEEL TILLER",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4429"
+    }
+  ]
+}

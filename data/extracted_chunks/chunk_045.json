@@ -1,0 +1,163 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP/ORGANISM context equivalent (Insect/Organism in agriculture/apiculture context is valid, using ORGANISM concept or general type if allowed, let us use ORGANISM or CROP generic or CONCEPT, text says organism/bees.) Let us use ORGANISM or generic type appropriate. Type is CROP/ORGANISM/LIVESTOCK/INSECT category. Let's use ORGANISM.",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Chemical substances given off by an organism that serve as stimuli to other organisms of the same species to cause behavioral responses.",
+      "name": "PHEROMONE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Odors emitted by the queen bee that signal her presence to the colony.",
+      "name": "QUEEN PHEROMONE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Odors emitted by the brood that signal caste, developmental stages, and needs like feeding or cell capping.",
+      "name": "BROOD ODOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Odor deposited in an empty cell by a worker bee indicating it is ready for an egg.",
+      "name": "CELL MARKING ODOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Odor used at the hive entrance to distinguish colony members from strange bees or intruders.",
+      "name": "HIVE ENTRANCE ODOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Odor released during confusion to help lost bees find their way back to the hive or swarm.",
+      "name": "HOMING ODOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Odor associated with venom used to signal an intruder's location after stinging.",
+      "name": "ALARM ODOR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Communication method used by bees to convey specific information about food sources and locations.",
+      "name": "DANCE LANGUAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Plants or flowers visited by bees to collect nectar and pollen, varying in sugar content and economic value.",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "The systematic process by which bees efficiently exploit their neighborhood to find and gather nectar and pollen.",
+      "name": "FORAGING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "name": "SUGAR",
+      "type": "CHEMICAL COURSE / CONCEPTATION / NUTRIENTATOR / CHEMICAL OR COMPONENT OF NECTAR AND FLOWERS MEASURING NECTAR QUALITY FOR BEES IN FORAGING ACTIVITIES AND CONCENTRATION IN NECTAR OF FLOWERS OR CROPS USED BY BEES FOR COLONY ECONOMIC VALUE",
+      "source_chunk": "chunk_045"
+    },
+    {
+      "name": "COLONY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_045"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees produce and communicate through pheromones, which govern many aspects of their colony activities and behaviors.",
+      "source": "BEE",
+      "target": "PHEROMONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Bees use a dance language to convey specific information regarding food sources and locations.",
+      "source": "BEE",
+      "target": "DANCE LANGUAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Queen pheromones are emitted by the queen bee to signal her presence to the colony.",
+      "source": "QUEEN PHEROMONE",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Brood odors are produced by developing bees to signal their caste, developmental stages, and needs to worker bees.",
+      "source": "BROOD ODOR",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Cell marking odors are deposited by worker bees to communicate cell readiness to the queen.",
+      "source": "CELL MARKING ODOR",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Hive entrance odors help guard bees identify intruders versus colony members.",
+      "source": "HIVE ENTRANCE ODOR",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Homing odors assist lost bees or swarms in navigating back to the hive or finding a new home.",
+      "source": "HOMING ODOR",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Alarm odors are associated with venom to direct other bees toward an intruder's location.",
+      "source": "ALARM ODOR",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Bees engage in foraging activities on flowers and crops to collect nectar based on sugar concentration and economic value.",
+      "source": "BEE",
+      "target": "FLOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "description": "Foraging is the efficient process undertaken by bees to exploit neighborhood flowers and sources.",
+      "source": "BEE",
+      "target": "FORAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "source": "FLOWERS",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    },
+    {
+      "source": "SUGAR",
+      "target": "FORAGING",
+      "weight": 1.0,
+      "source_chunk": "chunk_045"
+    }
+  ]
+}

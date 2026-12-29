@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Chemical fertilizers containing nitrogen used to boost plant growth",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2548"
+    },
+    {
+      "description": "Researchers who conducted agricultural experiments on pastures in 1932",
+      "name": "WOODMAN AND UNDERWOOD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2548"
+    },
+    {
+      "description": "A chemical fertilizer evaluated in Woodman and Underwood's experiments",
+      "name": "SULPHATE OF AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2548"
+    },
+    {
+      "description": "A legume species that acts as a factory for the free production of nitrogen and is depressed by nitrogenous fertilisers under specific cutting conditions",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2548"
+    },
+    {
+      "description": "Fertilizers containing phosphorus and potassium applied to pastures",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2548"
+    },
+    {
+      "description": "A system of managing livestock grazing by rotating animals between different paddocks",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2548"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Woodman and Underwood carried out an agricultural experiment involving sulphate of ammonia in 1932",
+      "source": "WOODMAN AND UNDERWOOD",
+      "target": "SULPHATE OF AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2548"
+    },
+    {
+      "description": "Applications of nitrogenous fertiliser under experimental conditions were observed to depress white clover",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2548"
+    }
+  ]
+}

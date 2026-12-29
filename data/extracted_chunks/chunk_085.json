@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "POLLEN",
+      "type": "SUBSTANCE",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "EGGS",
+      "type": "BIOLOGICAL",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "LARVAE",
+      "type": "BIOLOGICAL",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "PUPAE",
+      "type": "BIOLOGICAL",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "SUPER",
+      "type": "TECHNOLOGYINESS/EQUIPMENT",
+      "source_chunk": "chunk_085"
+    },
+    {
+      "name": "FRAME",
+      "type": "TECHNOLOGY/EQUIPMENT",
+      "source_chunk": "chunk_085"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HIVE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_085"
+    },
+    {
+      "source": "QUEEN",
+      "target": "EGGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_085"
+    },
+    {
+      "source": "BROOD NEST",
+      "target": "LARVAE",
+      "weight": 1.0,
+      "source_chunk": "chunk_085"
+    },
+    {
+      "source": "HIVE",
+      "target": "SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_085"
+    },
+    {
+      "source": "HIVE",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_085"
+    }
+  ]
+}

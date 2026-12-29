@@ -1,0 +1,246 @@
+{
+  "entities": [
+    {
+      "name": "COVER CROP",
+      "type": "CROPTING",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "EARTHWORM",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "BACTERIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "SULFUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "AZOTOBACTER",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "HUMIC ACIDS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "RHIZOBIUM",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "LEGUMINOUS PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "PEAS",
+      "type": "CROP",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "ACTINOMYCETE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "FUNGI",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "MYCORRHIZA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "PLANT ROOTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "AEROBIC BACTERIA",
+      "type": "BACTERIA N/A - BIOLOGICAL COMMUNITY SUBGROUP CATEGORY EXAMPLES -> BACTERIA IN THE TEXT ARE DESCRIBED AS EITHER AEROBIC OR ANAEROBIC, WITH AEROBIC BEING THE MOST BENEFICIAL AS THEY NEED AIR TO LIVE",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "ANAEROBIC BACTERIA",
+      "type": "BACTERIA TYPE IDENTIFIED IN SOIL HEALTH DISCUSSIONS THAT DO NOT REQUIRE AIR TO LIVE",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "MOLD",
+      "type": "ORGANISM TYPE FALLING UNDER FUNGI CATEGORY",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "YEAST",
+      "type": "ORGANISM TYPE FALLING UNDER FUNGI CATEGORY",
+      "source_chunk": "chunk_195"
+    },
+    {
+      "name": "MUSHROOM",
+      "type": "ORGANISM TYPE FALLING UNDER FUNGI CATEGORY",
+      "source_chunk": "chunk_195"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COVER CROP",
+      "target": "EARTHWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "EARTHWORM",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "BACTERIA",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "BACTERIA",
+      "target": "SULFUR",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "AZOTOBACTER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "ORGANIC MATTER",
+      "target": "AZOTOBACTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "HUMUS",
+      "target": "AZOTOBACTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "HUMIC ACIDS",
+      "target": "AZOTOBACTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "RHIZOBIUM",
+      "target": "LEGUMINOUS PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "RHIZOBIUM",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "ORGANIC MATTER",
+      "target": "RHIZOBIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "HUMUS",
+      "target": "RHIZOBIUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "ACTINOMYCETE",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "ACTINOMYCETE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "MYCORRHIZA",
+      "target": "PLANT ROOTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "AEROBIC BACTERIA",
+      "target": "BACTERIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "ANAEROBIC BACTERIA",
+      "target": "BACTERIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "MOLD",
+      "target": "FUNGI",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "YEAST",
+      "target": "FUNGI",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    },
+    {
+      "source": "MUSHROOM",
+      "target": "FUNGI",
+      "weight": 1.0,
+      "source_chunk": "chunk_195"
+    }
+  ]
+}

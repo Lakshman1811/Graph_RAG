@@ -1,0 +1,119 @@
+{
+  "entities": [
+    {
+      "name": "TRACTOR",
+      "type": "TECHNOLOGYTRACTOR AND MACHINERY USED IN MODERN INDUSTRIAL FARMING AS PART OF THE DEVICE PARADIGM.",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "name": "LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "AGRICULTURAL PHILOSOPHER WHOSE VISION OF FARMING EMPHASIZES COMMUNITY, FAMILY-BASED AGRICULTURE, AND THE FOCAL CHARACTER OF LAND.",
+      "name": "BERRY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "GEOGRAPHIC REGION REFERENCED IN BERRY'S HISTORICAL PERSPECTIVE ON FARMING.",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "GEOGRAPHIC REGION WHERE COMMUNITY AND FAMILY-BASED FARMING STILL EXISTS.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "GEOGRAPHIC REGION WHERE COMMUNITY AND FAMILY-BASED FARMING STILL EXISTS.",
+      "name": "CANADA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "HISTORICAL AGRICULTURAL SYSTEM MENTIONED AS AN EXAMPLE WHERE LAND IS ALSO A FOCAL THING.",
+      "name": "PLANTATION AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "MODERN SYSTEM OF FARMING CRITIQUED BY BERRY, BORGMANN, AND STRONG FOR CAUSING THE DISSOLUTION OF COMMUNITY AND DISAPPEARANCE OF PLACE.",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "LITERARY WORK MENTIONED IN THE CONTEXT OF DERIVING LIBERTARIAN, EGALITARIAN, AND UTILITARIAN LESSONS.",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "THINKER WHO ALONG WITH BERRY AND STRONG URGES ATTENTION TO THE DISAPPEARANCE OF PLACE AND DISSOLUTION OF COMMUNITY.",
+      "name": "BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "THINKER WHO ALONG WITH BERRY AND BORGMANN URGES ATTENTION TO THE DISAPPEARANCE OF PLACE AND DISSOLUTION OF COMMUNITY.",
+      "name": "STRONG",
+      "type": "PERSON",
+      "source_chunk": "chunk_2109"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "BERRY HAS A SPECIFIC VISION OF FARMING CENTERED AROUND FAMILY-BASED AGRICULTURE IN NORTH AMERICA.",
+      "source": "BERRY",
+      "target": "NORTH AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "BERRY'S VISION OF FAMILY-BASED FARMING STILL EXISTS IN PARTS OF THE UNITED STATES AND CANADA.",
+      "source": "BERRY",
+      "target": "UNITED STATES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "BERRY'S VISION OF FAMILY-BASED FARMING STILL EXISTS IN PARTS OF CANADA.",
+      "source": "BERRY",
+      "target": "CANADA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "INDUSTRIAL AGRICULTURE IS CRITIQUED BY BERRY, BORGMANN, AND STRONG REGARDING ITS IMPACT ON PLACE AND COMMUNITY.",
+      "source": "BERRY",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "BORGMANN JOINS BERRY IN URGING ATTENTION TO THE DISAPPEARANCE OF PLACE AND COMMUNITY.",
+      "source": "BORGMANN",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "STRONG JOINS BERRY AND BORGMANN IN HIGHLIGHTING THE DISSOLUTION OF COMMUNITY IN INDUSTRIAL SOCIETY.",
+      "source": "STRONG",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2109"
+    },
+    {
+      "description": "IN INDUSTRIAL FARMING, LAND IS REPLACED BY A VERSION OF THE DEVICE PARADIGM THROUGH TECHNOLOGIES LIKE THE TRACTOR.",
+      "source": "TRACTOR",
+      "target": "LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2109"
+    }
+  ]
+}

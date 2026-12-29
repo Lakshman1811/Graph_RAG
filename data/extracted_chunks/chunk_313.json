@@ -1,0 +1,157 @@
+{
+  "entities": [
+    {
+      "description": "Agricultural machinery used for tilling and fieldwork",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Small-scale cultivation area",
+      "name": "GARDEN PLOT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Land used for grazing livestock",
+      "name": "PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Financial safety buffer built through careful management",
+      "name": "RESERVES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Agricultural equipment used for soil preparation",
+      "name": "TILLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Plant-based agricultural yields used for feed and sales",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Farm animals raised for utility and reserves",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Stored feed harvested from grasses",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Stored crop used for winter feed and value preservation",
+      "name": "EAR CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Stored vegetable crop",
+      "name": "POTATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "name": "MONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "name": "SAVINGS ACCOUNT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_313"
+    },
+    {
+      "name": "DEPRECIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_313"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tractors are used for tilling fields and productive labor on farms",
+      "source": "TRACTOR",
+      "target": "GARDEN PLOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Reserves include both financial assets like money and physical agricultural products",
+      "source": "RESERVES",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Reserves include livestock used to maintain farm stability and reduce replacement costs",
+      "source": "RESERVES",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Hay is baled and stored as part of crop reserves for winter and bad years",
+      "source": "CROPS",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Ear corn is saved as a reserve crop for winter feed",
+      "source": "CROPS",
+      "target": "EAR CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "description": "Potatoes are stored as part of the farm's crop reserves",
+      "source": "CROPS",
+      "target": "POTATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "source": "RESERVES",
+      "target": "MONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "source": "MONEY",
+      "target": "SAVINGS ACCOUNT",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "source": "MACHINERY",
+      "target": "DEPRECIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    },
+    {
+      "source": "TILLER",
+      "target": "DEPRECIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_313"
+    }
+  ]
+}

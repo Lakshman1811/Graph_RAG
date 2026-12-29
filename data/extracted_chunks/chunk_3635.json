@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITES",
+      "type": "DISEASE/PEST GROWTH CONSTRUCT",
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "name": "APIS MELLIFERA",
+      "type": "CROP/LIVESTOCK",
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "name": "AFRICANIZED HONEY BEE",
+      "type": "CROP/LIVESTOCK",
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "name": "RUSSIAN BREEDS",
+      "type": "CROP/LIVESTOCK",
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "name": "KIRK WEBSTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "name": "CHAMPLAIN VALLEY BEES AND QUEENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "name": "NEW HAVEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3635"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA MITES",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "source": "AFRICANIZED HONEY BEE",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "source": "RUSSIAN BREEDS",
+      "target": "VARROA MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "source": "KIRK WEBSTER",
+      "target": "CHAMPLAIN VALLEY BEES AND QUEENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "source": "CHAMPLAIN VALLEY BEES AND QUEENS",
+      "target": "NEW HAVEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3635"
+    },
+    {
+      "source": "NEW HAVEN",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3635"
+    }
+  ]
+}

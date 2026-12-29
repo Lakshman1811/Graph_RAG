@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "OXYGEN",
+      "type": "CHEMICAL / ELEMENT GAS",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "MOISTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "SHEET-COMPOSTING",
+      "type": "TECHNOLOGY / PRACTICE",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "HUMUS",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "CATCH CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "SOLAR ENERGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "NITRIFICATION",
+      "type": "CONCEPT / PROCESS",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "NITRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "NITROGEN FIXATION",
+      "type": "CONCEPT / PROCESS",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "CALCIUM CARBONATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "CHALK",
+      "type": "CHEMICAL / MINERAL",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "POWDERED LIMESTONE",
+      "type": "CHEMICAL / MINERAL",
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "name": "SUBSOILING",
+      "type": "TECHNOLOGY / PRACTICE",
+      "source_chunk": "chunk_3404"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SHEET-COMPOSTING",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "source": "SHEET-COMPOSTING",
+      "target": "OXYGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "source": "CATCH CROP",
+      "target": "SHEET-COMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "source": "CALCIUM CARBONATE",
+      "target": "NITROGEN FIXATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "source": "CHALK",
+      "target": "NITROGEN FIXATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3404"
+    },
+    {
+      "source": "POWDERED LIMESTONE",
+      "target": "NITROGEN FIXATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3404"
+    }
+  ]
+}

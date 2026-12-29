@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "description": "Raw material used as a substrate for mushroom cultivation derived from cereal crops",
+      "name": "CEREAL STRAWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Agricultural byproduct used as a raw material substrate",
+      "name": "CORNCOBS AND CORNSTALKS",
+      "type": "CROP",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Plant materials used as raw materials in cultivation",
+      "name": "COFFEE AND BANANA PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Byproduct of sugarcane processing used as a substrate",
+      "name": "SUGARCANE BAGASSE",
+      "type": "CROP",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Soybean byproduct used as a raw material or supplement",
+      "name": "SOYBEAN ROUGHAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Nutrient media used for culturing mushroom mycelium",
+      "name": "AGAR MEDIA",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Propagation material used to inoculate substrates for mushroom cultivation",
+      "name": "GRAIN SPAWN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Sawdust prepared and used for growing mushrooms",
+      "name": "SAWDUST SPAWN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Equipment used for sterilizing substrates and media",
+      "name": "AUTOCLAVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Agricultural wastes used for cultivating gourmet mushrooms",
+      "name": "AGRICULTURAL WASTE PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4992"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grain spawn is generated using specific formulas and techniques",
+      "source": "GRAIN SPAWN",
+      "target": "AUTOCLAVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4992"
+    },
+    {
+      "description": "Sawdust substrates are sterilized using an autoclave or retort",
+      "source": "SAWDUST SPAWN",
+      "target": "AUTOCLAVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4992"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "A fruit crop often sold in local markets, mentioned as an example of potential market saturation.",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "Processed berry products such as jams, jellies, or pies.",
+      "name": "PROCESSED BERRIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "A former banker from Alabama who became a successful pumpkin farmer.",
+      "name": "DWIGHT JAMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "A state in the United States where Dwight James farms and identified a pumpkin deficit.",
+      "name": "ALABAMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "A crop that was found to be imported into Alabama from other states before local production grew.",
+      "name": "PUMPKINS",
+      "type": "CROP",
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "A neighboring state exporting pumpkins to Alabama.",
+      "name": "TENNESSEE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "A distant state exporting pumpkins to Alabama.",
+      "name": "NEW MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "An association of pumpkin growers in Alabama headed by Dwight James.",
+      "name": "PUMPKIN ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_235"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dwight James is a farmer located in Alabama who started growing pumpkins.",
+      "source": "DWIGHT JAMES",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "Dwight James serves as the president of the pumpkin association in Alabama.",
+      "source": "DWIGHT JAMES",
+      "target": "PUMPKIN ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "Alabama previously imported pumpkins from Tennessee and New Mexico to meet local demand.",
+      "source": "TENNESSEE",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "New Mexico supplied pumpkins to the state of Alabama before local production filled the gap.",
+      "source": "NEW MEXICO",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "The pumpkin association promotes and markets various varieties of pumpkins in Alabama.",
+      "source": "PUMPKIN ASSOCIATION",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_235"
+    },
+    {
+      "description": "Strawberries can be processed into value-added items like jams, jellies, or pies.",
+      "source": "STRAWBERRIES",
+      "target": "PROCESSED BERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_235"
+    }
+  ]
+}

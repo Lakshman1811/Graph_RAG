@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Professor in Herefordshire studying flora evolution based on management methods",
+      "name": "PROFESSOR MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Location in the United States featuring green pastures and farm buildings",
+      "name": "MORGAN FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Grass species studied for its response to grazing frequency",
+      "name": "BENT GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Legume species studied alongside grasses in grazing and cutting experiments",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Grass species also known as Kentucky Blue Grass used in mixture experiments",
+      "name": "SMOOTH-STALKED MEADOW GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Alternative name for smooth-stalked meadow grass used in Cornell studies",
+      "name": "KENTUCKY BLUE GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Institution in the U.S. where Professor Johnstone-Wallace studied cutting effects on flora",
+      "name": "CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Researcher at Cornell who studied the effects of cutting intervals on flora evolution",
+      "name": "PROFESSOR JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2742"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor Martin Jones explains the evolution of flora as a function of management methods",
+      "source": "PROFESSOR MARTIN JONES",
+      "target": "BENT GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Professor Martin Jones explains the evolution of flora including white clover",
+      "source": "PROFESSOR MARTIN JONES",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Grazing systems influence the evolution and abundance of bent grass and white clover",
+      "source": "BENT GRASS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Professor Johnstone-Wallace studied cutting effects on a sward mixture at Cornell",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Professor Johnstone-Wallace studied the sward mixture composed of smooth-stalked meadow grass and white clover",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "SMOOTH-STALKED MEADOW GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Professor Johnstone-Wallace studied white clover as part of the sward mixture",
+      "source": "PROFESSOR JOHNSTONE-WALLACE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2742"
+    },
+    {
+      "description": "Smooth-stalked meadow grass is also known as Kentucky Blue Grass",
+      "source": "SMOOTH-STALKED MEADOW GRASS",
+      "target": "KENTUCKY BLUE GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2742"
+    }
+  ]
+}

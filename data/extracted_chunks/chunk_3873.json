@@ -1,0 +1,173 @@
+{
+  "entities": [
+    {
+      "description": "Abbreviation for nucleus colony",
+      "name": "NUC",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "A new hive of bees created by the beekeeper containing frames of bees, brood, honey, and pollen",
+      "name": "NUCLEUS COLONY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "Abbreviation for Organic Foods Production Act of 1990",
+      "name": "OFPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "The outermost cover of a modern beehive that protects it from precipitation",
+      "name": "OUTER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "The process by which unfertilized bee eggs develop into queens",
+      "name": "PARTHENOGENESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "The sound made by worker or queen bees by vibrating their wing muscles",
+      "name": "PIPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "Dust-sized particles produced by plants, collected by bees and stored as food for rearing brood",
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "The tongue of the bee",
+      "name": "PROBOSCIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "A sticky substance with antimicrobial properties composed of plant resins used by bees",
+      "name": "PROPOLIS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "A queen cage made of hardware cloth used to separate the queen while allowing her to lay eggs in a small comb",
+      "name": "PUSH-IN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "A completely developed female honey bee capable of laying eggs",
+      "name": "QUEEN",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "A small box containing a screen used to hold and transport a queen bee",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "A form of fondant used in relation to queen bees",
+      "name": "QUEEN CANDY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "The peanut-shaped cell in which a queen bee develops from egg to adult",
+      "name": "QUEEN CELL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "A device used to prevent the queen from moving between parts of the hive",
+      "name": "QUEEN EXCLUDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3873"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "NUC is an abbreviation for NUCLEUS COLONY",
+      "source": "NUC",
+      "target": "NUCLEUS COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "NUCLEUS COLONY contains pollen",
+      "source": "NUCLEUS COLONY",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "PARTHENOGENESIS enables unfertilized bee eggs to develop into queens",
+      "source": "PARTHENOGENESIS",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "PIPING is a sound made by a queen or worker bee",
+      "source": "PIPING",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "POLLEN is necessary for the rearing of brood in a colony",
+      "source": "POLLEN",
+      "target": "NUCLEUS COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "PROPOLIS is used by bees to anchor parts of the hive and provide a sterile environment",
+      "source": "PROPOLIS",
+      "target": "OUTER COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "PUSH-IN CAGE is a type of queen cage",
+      "source": "PUSH-IN CAGE",
+      "target": "QUEEN CAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "QUEEN CAGE is used to hold and transport a QUEEN",
+      "source": "QUEEN CAGE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "QUEEN CANDY is a form of fondant associated with queens",
+      "source": "QUEEN CANDY",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "QUEEN CELL is the specific cell in which a QUEEN develops",
+      "source": "QUEEN CELL",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    },
+    {
+      "description": "QUEEN EXCLUDER is a device used to restrict the movement of the QUEEN",
+      "source": "QUEEN EXCLUDER",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3873"
+    }
+  ]
+}

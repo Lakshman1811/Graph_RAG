@@ -1,0 +1,158 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP, PRODUCT, CONCEPT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "COMB HONEY",
+      "type": "CROP, PRODUCT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "EXTRACTED HONEY",
+      "type": "CROP, PRODUCT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "COMB FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "WIRED FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "WAX",
+      "type": "CHEMICAL, PRODUCT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "PROPOLIS",
+      "type": "CHEMICAL, PRODUCT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "CUT COMB HONEY",
+      "type": "CROP, PRODUCT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "SQUARE PLASTIC BOXES",
+      "type": "TECHNOLOGYING EQUIPMENT",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "BEE EQUIPMENT SUPPLIERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_113"
+    },
+    {
+      "name": "WARM KNIFE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_113"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "EXTRACTED HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "SUPER",
+      "target": "FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "FRAMES",
+      "target": "COMB FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "FRAMES",
+      "target": "WIRED FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "BEE",
+      "target": "COMB FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "BEE",
+      "target": "WAX",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "BEE",
+      "target": "PROPOLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "COMB HONEY",
+      "target": "CUT COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "CUT COMB HONEY",
+      "target": "SQUARE PLASTIC BOXES",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "BEE EQUIPMENT SUPPLIERS",
+      "target": "SQUARE PLASTIC BOXES",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    },
+    {
+      "source": "WARM KNIFE",
+      "target": "COMB HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_113"
+    }
+  ]
+}

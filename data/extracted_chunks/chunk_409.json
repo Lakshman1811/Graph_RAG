@@ -1,0 +1,123 @@
+{
+  "entities": [
+    {
+      "description": "Individual involved in planting garlic in fall cover crops",
+      "name": "ELIZABETH KEEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Baby carried on Elizabeth Keen's back",
+      "name": "COLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Crop planted by Elizabeth Keen in the fall",
+      "name": "GARLIC",
+      "type": "CROP",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Agricultural management practice involving crops planted for seasonal cover",
+      "name": "COVER CROPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Representative and speaker associated with Greensgrow Farm",
+      "name": "MARY SETON CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Location in Philadelphia mentioned in the context of urban farming and CSAs",
+      "name": "GREENSGROW FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "City where Greensgrow Farm is located",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Community Supported Agriculture model for food distribution and farming",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Agricultural system utilizing water-based mineral nutrient solutions instead of soil",
+      "name": "HYDROPONIC OPERATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Fruit mentioned as an example of produce that customers might drive to buy",
+      "name": "PEACHES",
+      "type": "CROP",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "name": "SHAREHOLDERS",
+      "type": "CONCEPT-GROUP",
+      "source_chunk": "chunk_409"
+    },
+    {
+      "name": "DROUGHT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_409"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elizabeth Keen is planting garlic as part of fall cover crops.",
+      "source": "ELIZABETH KEEN",
+      "target": "GARLIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Elizabeth Keen plants garlic in cover crops.",
+      "source": "ELIZABETH KEEN",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Mary Seton Corboy is associated with Greensgrow Farm.",
+      "source": "MARY SETON CORBOY",
+      "target": "GREENSGROW FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Greensgrow Farm is located in Philadelphia.",
+      "source": "GREENSGROW FARM",
+      "target": "PHILADELPHIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_409"
+    },
+    {
+      "description": "Mary Seton Corboy experienced a drought that ruined seed germination for her hydroponic operation.",
+      "source": "MARY SETON CORBOY",
+      "target": "HYDROPONIC OPERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_409"
+    },
+    {
+      "source": "MARY SETON CORBOY",
+      "target": "SHAREHOLDERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_409"
+    },
+    {
+      "source": "DROUGHT",
+      "target": "HYDROPONIC OPERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_409"
+    }
+  ]
+}

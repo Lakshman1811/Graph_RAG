@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Natural sweet food produced by bees, which never spoils if stored properly and is the primary product discussed for marketing and sale.",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "Organization providing practical information on honey labeling.",
+      "name": "NATIONAL HONEY BOARD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "Website belonging to the National Honey Board for honey labeling information.",
+      "name": "WWW.HONEY.COM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "Related bee product made from wax, offered to expand product variety and sales.",
+      "name": "CANDLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "Related bee product made from wax, offered to increase sales and product offerings.",
+      "name": "SOAP",
+      "type": "CROP",
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "Related bee product offered alongside honey to increase product variety.",
+      "name": "SALVES",
+      "type": "CROP",
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "By-product of beekeeping used to create various related goods like candles and soap.",
+      "name": "WAX",
+      "type": "CROP",
+      "source_chunk": "chunk_3818"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The National Honey Board website provides practical information on honey labeling.",
+      "source": "NATIONAL HONEY BOARD",
+      "target": "WWW.HONEY.COM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "Bees produce wax, which is utilized to create related bee products such as candles.",
+      "source": "WAX",
+      "target": "CANDLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3818"
+    },
+    {
+      "description": "Wax derived from beekeeping is used to manufacture soap as an extended product offering.",
+      "source": "WAX",
+      "target": "SOAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3818"
+    }
+  ]
+}

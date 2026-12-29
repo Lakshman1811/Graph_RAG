@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "JOADS",
+      "type": "PERSON/GROUP",
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "name": "STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "name": "MIGRANT LABORERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "name": "PROLETARIANS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2095"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOADS",
+      "target": "OKLAHOMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "source": "JOADS",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "source": "STEINBECK",
+      "target": "JOADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2095"
+    },
+    {
+      "source": "JOADS",
+      "target": "PROLETARIANS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2095"
+    }
+  ]
+}

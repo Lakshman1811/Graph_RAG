@@ -1,0 +1,44 @@
+{
+  "entities": [
+    {
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2709"
+    },
+    {
+      "name": "STRIP GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2709"
+    },
+    {
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2709"
+    },
+    {
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_2709"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "STRIP GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2709"
+    },
+    {
+      "source": "STRIP GRAZING",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2709"
+    },
+    {
+      "source": "ELECTRIC FENCING",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2709"
+    }
+  ]
+}

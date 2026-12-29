@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Biotech firm holding intellectual property rights for genetically modified material",
+      "name": "MONSANTO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Government regulatory agency in the United States charged with overseeing environmental rules and approvals",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Genetically modified cotton plant variety evaluated for toxicity",
+      "name": "BT-COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Pollinator insect impacted by genetic engineering technologies and chemical pesticides",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Company offering high-tech security options such as radio frequency transmitters for beehives",
+      "name": "BEE ALERT TECHNOLOGY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Location in Montana associated with Bee Alert Technology",
+      "name": "MISSOULA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Beekeeper who used a novel approach involving a lumber crayon to deter theft of honey frames",
+      "name": "DAVID FRETZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Location in Vermont associated with beekeeper David Fretz",
+      "name": "RUTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3761"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The EPA examined short-term honey bee larval toxicity before approving Bt-cotton plants for the US market.",
+      "source": "EPA",
+      "target": "BT-COTTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Bee Alert Technology of Missoula, Montana, provides high-tech security options such as radio frequency transmitters for beehives.",
+      "source": "BEE ALERT TECHNOLOGY",
+      "target": "MISSOULA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3761"
+    },
+    {
+      "description": "Beekeeper David Fretz operated in Rutland, Vermont, where he administered a novel approach to deterring theft.",
+      "source": "DAVID FRETZ",
+      "target": "RUTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3761"
+    }
+  ]
+}

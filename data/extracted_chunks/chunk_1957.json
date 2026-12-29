@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Female chickens that lay eggs and can become broody and protective",
+      "name": "HEN",
+      "type": "CROP",
+      "source_chunk": "chunk_1957"
+    },
+    {
+      "description": "Agricultural tools used for farming tasks",
+      "name": "FARM EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1957"
+    },
+    {
+      "description": "Heavy machinery used in agriculture",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1957"
+    },
+    {
+      "description": "Machinery used for cutting grass and vegetation on farms",
+      "name": "MOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1957"
+    },
+    {
+      "description": "An organization that encourages youth involvement in agriculture through traditional crops and livestock",
+      "name": "4-H PROGRAM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1957"
+    },
+    {
+      "description": "Marketplace where farmers sell their produce and goods",
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1957"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Children are advised to stay away from tractors and mowers until they are old enough to understand the dangers of farm equipment",
+      "source": "FARM EQUIPMENT",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1957"
+    },
+    {
+      "description": "Mowers are categorized as engine-powered farm equipment that can cause accidents for children",
+      "source": "FARM EQUIPMENT",
+      "target": "MOWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1957"
+    }
+  ]
+}

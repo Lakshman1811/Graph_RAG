@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "Owner of the U-pick blueberry operation in Missouri who generates high yields and develops value-added products.",
+      "name": "EARNIE BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Wife of Earnie Bohner who collaborated on developing new agricultural products.",
+      "name": "MARTHA BOHNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Location in Missouri where the U-pick blueberry operation is based.",
+      "name": "LAMPE, MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Farm operated by Earnie Bohner offering U-pick sales and value-added goods.",
+      "name": "PERSIMMON HILL BERRY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Crop cultivated and sold at Persimmon Hill Berry Farm for U-pick operations and processing.",
+      "name": "BLUEBERRY",
+      "type": "CROP",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Fungus cultivated and used for food products like shiitake mushroom sauce and dried shiitakes.",
+      "name": "SHIITAKE MUSHROOM",
+      "type": "CROP",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Dried blueberries sold at a high price point to increase gross profit.",
+      "name": "BLAZONS",
+      "type": "CROP",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Livestock mentioned as an example of entering a niche market during a price crash.",
+      "name": "HOG",
+      "type": "CROP",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Value-added product made from pork in a niche market operation.",
+      "name": "HOG SAUSAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Large corporate entities and speculators that require mechanization and high-volume marketing.",
+      "name": "CORPORATE AMERICA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4581"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Earnie Bohner owns and operates Persimmon Hill Berry Farm in Lampe, Missouri.",
+      "source": "EARNIE BOHNER",
+      "target": "PERSIMMON HILL BERRY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Earnie Bohner and Martha Bohner joined forces with a chef to develop new products from farm yields.",
+      "source": "EARNIE BOHNER",
+      "target": "MARTHA BOHNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Persimmon Hill Berry Farm is located in Lampe, Missouri.",
+      "source": "PERSIMMON HILL BERRY FARM",
+      "target": "LAMPE, MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Persimmon Hill Berry Farm produces blueberries for U-pick sales and processing.",
+      "source": "PERSIMMON HILL BERRY FARM",
+      "target": "BLUEBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Blazons are processed forms of dried blueberries yielding higher gross profits.",
+      "source": "BLAZONS",
+      "target": "BLUEBERRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Shiitake mushrooms are used to develop value-added products like mushroom sauce and dried shiitakes.",
+      "source": "SHIITAKE MUSHROOM",
+      "target": "EARNIE BOHNER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Hogs can be turned into hog sausage as part of a profitable niche market operation.",
+      "source": "HOG",
+      "target": "HOG SAUSAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    },
+    {
+      "description": "Corporate America prefers highly mechanized crops and high-volume marketing unlike niche farm operations.",
+      "source": "CORPORATE AMERICA",
+      "target": "PERSIMMON HILL BERRY FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4581"
+    }
+  ]
+}

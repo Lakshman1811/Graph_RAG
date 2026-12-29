@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Literary characters representing displaced tenant farmers facing socioeconomic transformation during the Great Depression",
+      "name": "JOADS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1587"
+    },
+    {
+      "description": "State in the United States representing the original agrarian home of the Joads",
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1587"
+    },
+    {
+      "description": "State in the United States representing the destination of migrant agricultural laborers and itinerant workers",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1587"
+    },
+    {
+      "description": "Author of the literary work depicting the socioeconomic circumstances and class transformation of the Joads",
+      "name": "STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1587"
+    },
+    {
+      "description": "Migrant agricultural workers moving west, experiencing proletarianization and loss of agrarian community structures",
+      "name": "OKIES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1587"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Joads leave Oklahoma and travel to California to enter the itinerant labor market",
+      "source": "JOADS",
+      "target": "OKLAHOMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1587"
+    },
+    {
+      "description": "The Joads arrive in California where they become proletarians and sell their labor",
+      "source": "JOADS",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1587"
+    },
+    {
+      "description": "Steinbeck depicts the socioeconomic circumstances and class transformation of the Joads",
+      "source": "STEINBECK",
+      "target": "JOADS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1587"
+    },
+    {
+      "description": "The Okies move west and face unrelenting competition for marginal jobs and loss of agrarian ideals",
+      "source": "OKIES",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1587"
+    }
+  ]
+}

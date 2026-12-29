@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A valuable legume plant that fixes nitrogen in pastures and whose development is stimulated by fertilisers",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "Fertilisers containing phosphorus and potassium used on grasslands",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "An organization that published a brochure on the Manuring of Grassland",
+      "name": "POTASH SOCIETY OF ALSACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "An essential element supplied to the soil by legumes and commercial fertilizers",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "Synthetic or commercial sources of nitrogen for agricultural use",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "A mineral nitrogenous fertilizer used on pastures",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "Pastures managed by Voisin where white clover percentages were analyzed",
+      "name": "VOISIN GRAZINGS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4737"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Phospho-potassic fertilisers stimulate the development and flourishing of white clover in pastures",
+      "source": "PHOSPHO-POTASSIC FERTILISERS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "White clover acts as a free biological source of nitrogen in the soil",
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "Nitrate of lime was applied annually as a nitrogenous fertilizer to the Voisin grazings",
+      "source": "NITRATE OF LIME",
+      "target": "VOISIN GRAZINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4737"
+    },
+    {
+      "description": "Phospho-potassic fertilisers were regularly applied alongside nitrogen to the Voisin grazings",
+      "source": "PHOSPHO-POTASSIC FERTILISERS",
+      "target": "VOISIN GRAZINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4737"
+    }
+  ]
+}

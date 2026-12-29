@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "DAIRY FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "GRASS-BASED DAIRIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "SEASONAL DAIRYING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY NORMALISED TO MACHINERY CONCEPT AND TOOLS GENERAL REF GROUP IF NOT SPECIFIC OR GENERAL CATEGORY REFERENCE USED TO COVER IMPLEMENTS AND MACHINERY ACROSS TEXT SECTIONS SUCH AS TRACTORS AND IMPLEMENTS MENTIONED FOR FARM OPERATIONS NOT COVERED DIRECTLY IN PRIOR LIST EXPLICITLY AS GENERAL GROUP EXCEPT AS MACHINERY THOUGH SPECIFIC TRACTORS MENTIONED SEPARATELY AND TOOL ENTITY ALSO AVAILABLE BELOW AS CONCEPTUAL/PHYSICAL ITEM IN GENERAL SO WE KEEP IT DISTINCT IF NEEDED BUT LET US ADD SPECIFIC ONES OR GENERAL TOOL CONCEPT SEPARATELY OR LEAVE AS UNIQUE TERM IF ANY SUCH AS POCKET CALCULATOR OR OIL AND LUBRICANTS OR EXTENSION OFFICE OR PIG LOT OR HOG HOUSE AS RELEVANT TO FARM MANAGEMENT AND MACHINERY INSPECTION AND PURCHASING TIPS.",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "OIL AND LUBRICANTS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "HOG LOT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_301"
+    },
+    {
+      "name": "PORTABLE HOG HOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_301"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FARM MANAGEMENT",
+      "target": "SOIL FERTILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_301"
+    },
+    {
+      "source": "GRASS-BASED DAIRIES",
+      "target": "DAIRY FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_301"
+    },
+    {
+      "source": "SEASONAL DAIRYING",
+      "target": "DAIRY FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_301"
+    },
+    {
+      "source": "OIL AND LUBRICANTS",
+      "target": "EXTENSION OFFICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_301"
+    },
+    {
+      "source": "HOG LOT",
+      "target": "PORTABLE HOG HOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_301"
+    }
+  ]
+}

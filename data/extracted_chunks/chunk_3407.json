@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Plantations established on subsoiled land with abundant humus and temporary leys",
+      "name": "PLANTATIONS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "Fungal associations established in nurseries to support young trees",
+      "name": "MYCORRHIZAL ASSOCIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "Commercial wood produced from tree plantations",
+      "name": "TIMBER",
+      "type": "CROP",
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "The practice of cultivating land and growing crops and livestock",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "Long term forestry rotation used to restore soil fertility",
+      "name": "FORESTRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "A composting system developed to convert vegetable and animal wastes into rich organic fertilizer",
+      "name": "INDORE PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "Rich, crumbling organic fertilizer containing plant nutrients and essential organisms",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "Decayed organic wastes prepared by farmers or gardeners",
+      "name": "ORGANIC WASTES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3407"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Plantations are used to produce marketable timber and increase income",
+      "source": "PLANTATIONS",
+      "target": "TIMBER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "Afforested areas are cleared and given back to agriculture to restore soil fertility",
+      "source": "FORESTRY",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "The Indore Process uses vegetable and animal wastes to produce compost",
+      "source": "INDORE PROCESS",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "Compost is formed from decaying organic wastes",
+      "source": "ORGANIC WASTES",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3407"
+    },
+    {
+      "description": "The Indore Process is a specific systematic method of making compost",
+      "source": "INDORE PROCESS",
+      "target": "ORGANIC WASTES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3407"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "name": "COLCHICUM",
+      "type": "CROP/PLANT/WEED/POISONOUS PLANT",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Plant found on alluvial deposits of the Lower Seine that causes serious accidents when consumed in dried forage.",
+      "name": "COLCHICUM",
+      "type": "CROP",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Domesticated ruminant animal whose grazing behavior, instincts, and preferences are discussed in relation to forage and pasture types.",
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Location mentioned along the Lower Seine where certain alluvial deposits host colchicum.",
+      "name": "LOWER SEINE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Agricultural practice or chemical input questioned regarding its effect on plant taste and animal instinct.",
+      "name": "FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Research facility in Germany where experiments on cow grazing preferences between selected and indigenous grasses were conducted.",
+      "name": "RENGEN GRASSLAND RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Location in Germany housing the grassland research station.",
+      "name": "RENGEN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Grasses and plant species naturally occurring and spontaneously re-grown in a specific locality, preferred by cows.",
+      "name": "INDIGENOUS GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Grasses specifically chosen and planted by human intervention in pastures.",
+      "name": "SELECTED GRASSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Researcher whose experiments on cow forage choices are referenced.",
+      "name": "IVINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4782"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colchicum is encountered on alluvial deposits of the Lower Seine.",
+      "source": "COLCHICUM",
+      "target": "LOWER SEINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Colchicum causes very serious accidents when ingested by animals in dried forage crops.",
+      "source": "COLCHICUM",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Cows graze on pastures and exhibit strong preferences between indigenous and selected grasses.",
+      "source": "COW",
+      "target": "INDIGENOUS GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Cows show a distinct preference for indigenous grasses over selected grasses.",
+      "source": "COW",
+      "target": "SELECTED GRASSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "The Rengen Grassland Research Station is located in Rengen and conducts pasture and grazing experiments.",
+      "source": "RENGEN GRASSLAND RESEARCH STATION",
+      "target": "RENGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "The experiment evaluating cow grazing preferences was conducted at the Rengen Grassland Research Station.",
+      "source": "RENGEN GRASSLAND RESEARCH STATION",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4782"
+    },
+    {
+      "description": "Ivins conducted experiments regarding cow forage choice and preferences.",
+      "source": "IVINS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4782"
+    }
+  ]
+}

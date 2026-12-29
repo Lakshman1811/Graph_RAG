@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "description": "Livestock enterprise involving cows and bulls for pasture and protein production",
+      "name": "BISON",
+      "type": "CROP",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "description": "Meat bird production enterprise raised from day old to 13 weeks",
+      "name": "BOBWHITE QUAIL",
+      "type": "CROP",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "description": "Broiler chicken meat production enterprise with 8-9 weeks to market",
+      "name": "CHICKENS, BROILERS",
+      "type": "CROP",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "description": "Purebred chicken enterprise focused on egg production and hatching chicks",
+      "name": "CHICKENS, PUREBRED",
+      "type": "CROP",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "description": "Dairy goat enterprise involving milk sales, culls, and replacements",
+      "name": "DAIRY GOAT",
+      "type": "CROP",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "description": "Earthworm production enterprise measured by square foot of worm bed",
+      "name": "EARTHWORMS",
+      "type": "CROP",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "description": "Elk breeding herd enterprise focused on breeding stock and velvet",
+      "name": "ELK",
+      "type": "CROP",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "name": "PROTEIN AND SALT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "name": "FEED",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "name": "LABOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "name": "NET PROFIT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_276"
+    },
+    {
+      "name": "VELVET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_276"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BISON",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    },
+    {
+      "source": "BISON",
+      "target": "PROTEIN AND SALT",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    },
+    {
+      "source": "BOBWHITE QUAIL",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    },
+    {
+      "source": "CHICKENS, BROILERS",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    },
+    {
+      "source": "CHICKENS, PUREBRED",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    },
+    {
+      "source": "DAIRY GOAT",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    },
+    {
+      "source": "DAIRY GOAT",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    },
+    {
+      "source": "ELK",
+      "target": "VELVET",
+      "weight": 1.0,
+      "source_chunk": "chunk_276"
+    }
+  ]
+}

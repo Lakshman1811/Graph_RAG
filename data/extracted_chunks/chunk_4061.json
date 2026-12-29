@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "An organization involved in programs for youth, gardening, and community agriculture",
+      "name": "SEEDS INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "A chronic health condition impacting children's life expectancy and health quality",
+      "name": "CHILDHOOD OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "A chronic health condition affecting children",
+      "name": "DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "Programs connecting schools with local farms to improve food and nutrition education",
+      "name": "FARM TO SCHOOL PROGRAMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "A grassroots movement focused on transforming food systems, nutrition, and agriculture in schools and communities",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "First Lady who planted a backyard garden at the White House and launched the Let's Move! campaign",
+      "name": "MICHELLE OBAMA",
+      "type": "PERSON",
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "Campaign launched in February 2010 to combat childhood obesity and promote health",
+      "name": "LET'S MOVE!",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "Official residence where a backyard garden was planted by Michelle Obama",
+      "name": "WHITE HOUSE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4061"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "SEEDS Inc. reports on the career aspirations of its program graduates",
+      "source": "SEEDS INC.",
+      "target": "GRASSROOTS FOOD MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "Farm to School programs are utilized by the grassroots food movement to tackle childhood obesity",
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "CHILDHOOD OBESITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "Michelle Obama launched the Let's Move! campaign to provide top-down support for addressing childhood obesity and health issues",
+      "source": "MICHELLE OBAMA",
+      "target": "LET'S MOVE!",
+      "weight": 1.0,
+      "source_chunk": "chunk_4061"
+    },
+    {
+      "description": "Michelle Obama planted a backyard garden at the White House in support of healthier food initiatives",
+      "source": "MICHELLE OBAMA",
+      "target": "WHITE HOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4061"
+    }
+  ]
+}

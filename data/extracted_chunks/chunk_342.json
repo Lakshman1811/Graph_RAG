@@ -1,0 +1,168 @@
+{
+  "entities": [
+    {
+      "description": "Amish farmers practicing traditional agriculture",
+      "name": "AMISH FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "The practice of cultivating aquatic organisms",
+      "name": "AQUACULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "A genus of free-living diazotrophic bacteria",
+      "name": "AZOTOBACTER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Microorganisms found in soil affecting soil health",
+      "name": "BACTERIA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Large mammals often raised in farming contexts",
+      "name": "BISON",
+      "type": "CROP",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Large domesticated ruminants raised for meat, dairy, or draft",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Environmental conditions affecting farm type and livestock",
+      "name": "CLIMATE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Marketing model connecting local farmers directly with consumers",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "A major cereal grain with specific water and windbreak uses",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Plants grown primarily to enrich and protect soil rather than for harvest",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "The systematic planting of different crops on the same land to improve soil health and manage pests",
+      "name": "CROP ROTATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Invertebrates crucial for soil aeration and organic matter breakdown",
+      "name": "EARTHWORMS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "BUSINESS PLAN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "CAMELIDS",
+      "type": "CROP",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "CAPITAL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "COST ANALYSIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "DEBT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "DISEASES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "FARMERS ASSOCIATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_342"
+    },
+    {
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_342"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Climate conditions directly influence farm types and operations",
+      "source": "CLIMATE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Corn is analyzed for its specific water requirements in farming contexts",
+      "source": "CORN",
+      "target": "AQUACULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_342"
+    },
+    {
+      "description": "Crop rotation serves as an essential management tool for farm operations",
+      "source": "CROP ROTATION",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_342"
+    },
+    {
+      "source": "BUSINESS PLAN",
+      "target": "CAPITAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_342"
+    },
+    {
+      "source": "CLIMATE",
+      "target": "DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_342"
+    },
+    {
+      "source": "EQUIPMENT",
+      "target": "COST ANALYSIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_342"
+    },
+    {
+      "source": "DEBT",
+      "target": "CAPITAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_342"
+    }
+  ]
+}

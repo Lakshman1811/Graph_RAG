@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "description": "Volunteer manager of South End/Lower Roxbury's second largest community garden on Worcester Street",
+      "name": "CAROL BONNAR",
+      "type": "PERSON",
+      "source_chunk": "chunk_423"
+    },
+    {
+      "description": "Location of the second largest community garden in South End/Lower Roxbury managed by Carol Bonnar",
+      "name": "WORCESTER STREET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_423"
+    },
+    {
+      "description": "Neighborhood and land trust context where multiple community gardens are established",
+      "name": "SOUTH END/LOWER ROXBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_423"
+    },
+    {
+      "description": "Land trust managing 16 gardens in the South End/Lower Roxbury area",
+      "name": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_423"
+    },
+    {
+      "description": "Cultivation practices required by most community gardens avoiding synthetic chemicals",
+      "name": "ORGANIC METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_423"
+    },
+    {
+      "name": "HAITIANS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_423"
+    },
+    {
+      "name": "SEEDS",
+      "type": "CROP",
+      "source_chunk": "chunk_423"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Carol Bonnar serves as the volunteer manager for the community garden located on Worcester Street.",
+      "source": "CAROL BONNAR",
+      "target": "WORCESTER STREET",
+      "weight": 1.0,
+      "source_chunk": "chunk_423"
+    },
+    {
+      "description": "The Worcester Street community garden is situated within the South End/Lower Roxbury area.",
+      "source": "WORCESTER STREET",
+      "target": "SOUTH END/LOWER ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_423"
+    },
+    {
+      "description": "The South End/Lower Roxbury land trust oversees gardens in the South End/Lower Roxbury region.",
+      "source": "SOUTH END/LOWER ROXBURY LAND TRUST",
+      "target": "SOUTH END/LOWER ROXBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_423"
+    },
+    {
+      "description": "Carol Bonnar manages community gardens that operate under established rules including organic methods.",
+      "source": "CAROL BONNAR",
+      "target": "ORGANIC METHOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_423"
+    },
+    {
+      "source": "HAITIANS",
+      "target": "SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_423"
+    }
+  ]
+}

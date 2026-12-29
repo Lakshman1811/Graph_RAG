@@ -1,0 +1,91 @@
+{
+  "entities": [
+    {
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "HIVE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "HONEY BOUND",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "HONEY SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "QUEEN",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "BEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "DRAWN COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "name": "FOUNDATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3803"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "source": "HIVE",
+      "target": "HONEY BOUND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "source": "HONEY BOUND",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "source": "HONEY SUPER",
+      "target": "HONEY BOUND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3803"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3803"
+    }
+  ]
+}

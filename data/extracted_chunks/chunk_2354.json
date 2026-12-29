@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "A person involved in beekeeping who observed another beekeeper transporting contraband and pests",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "Parasitic pests that infest honeybees and caused a panic in the 1980s beekeeping industry",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "A state where tracheal mites were introduced via infested bees from Florida",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "A state where the beekeeper originally brought the mite-infested bees from",
+      "name": "FLORIDA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "A state that embarked on a campaign to stave off tracheal mites by closing borders and destroying infested outfits",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "A state where Miller moved his company's outfit to avoid the tracheal mite restrictions",
+      "name": "IDAHO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "Honeybees kept by beekeepers, which eventually developed a genetic resistance to tracheal mites",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2354"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Florida beekeeper transported a truckload of bees infested with tracheal mites from Florida to North Dakota",
+      "source": "FLORIDA",
+      "target": "NORTH DAKOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "North Dakota bees were found to be infested with tracheal mites, prompting border closures by California",
+      "source": "NORTH DAKOTA",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "California closed its state borders to hives from states where tracheal mites had been confirmed",
+      "source": "CALIFORNIA",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "Miller moved his company's bee outfit to Idaho to escape the spread of tracheal mites",
+      "source": "MILLER",
+      "target": "IDAHO",
+      "weight": 1.0,
+      "source_chunk": "chunk_2354"
+    },
+    {
+      "description": "Tracheal mites parasitized and killed bee colonies everywhere, wreaking havoc on the industry",
+      "source": "TRACHEAL MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2354"
+    }
+  ]
+}

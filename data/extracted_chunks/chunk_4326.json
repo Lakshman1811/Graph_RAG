@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "description": "Land classification requiring intensive erosion control if regularly cultivated and may be excessively wet.",
+      "name": "CLASS II LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Land classification suitable for cultivation for limited periods or better used as pasture.",
+      "name": "CLASS IV LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Land classification limited to plants that can cope with extremely wet, poorly aerated, rocky soils.",
+      "name": "CLASS V LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Land classification suitable for pastureland or woodland with limited conservation practices.",
+      "name": "CLASS VI LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Land classification good for wildlife with severe limits for pasture or woods.",
+      "name": "CLASS VII LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Land classification that will not grow much of anything.",
+      "name": "CLASS VIII LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Soil areas in Wisconsin, Minnesota, Iowa, Illinois, and Missouri varying from gentle to sharply rolling hills.",
+      "name": "CLINTON-BOONE-LINDLEY AREAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Crop mentioned as an example that is not a good fit for certain soil types like Clinton-Boone-Lindley areas in large acreage.",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Livestock enterprise that takes several acres to run a cow-calf pair.",
+      "name": "COW-CALF OPERATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "High-value crops that can produce a large volume of income on ten acres if adequate water is present.",
+      "name": "VEGETABLES OR U-PICK BERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Resource essential for raising crops and livestock, and required in large amounts daily.",
+      "name": "WATER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4326"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Clinton-Boone-Lindley areas are noted as not being a good soil type on which to plant 400 acres of corn.",
+      "source": "CLINTON-BOONE-LINDLEY AREAS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Cow-calf operations require multiple acres per pair, impacting the volume of income based on soil quality.",
+      "source": "COW-CALF OPERATION",
+      "target": "CLASS II LAND",
+      "weight": 0.5,
+      "source_chunk": "chunk_4326"
+    },
+    {
+      "description": "Vegetables or U-pick berries require adequate water to produce a large volume of income on limited acreage.",
+      "source": "VEGETABLES OR U-PICK BERRIES",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4326"
+    }
+  ]
+}

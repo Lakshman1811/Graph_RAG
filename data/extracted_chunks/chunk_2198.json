@@ -1,0 +1,140 @@
+{
+  "entities": [
+    {
+      "description": "National and international associations governing or promoting biodynamic agricultural practices",
+      "name": "BIODYNAMIC AGRICULTURAL ASSOCIATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Figures associated with biodynamic agriculture, known for specific preparations and spiritual approaches to farming",
+      "name": "STEINER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Substances or inputs used to enrich soil fertility, often created on-farm by keeping animals in biodynamic systems",
+      "name": "FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Crops grown specifically to be used as feed for livestock",
+      "name": "FODDER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Pioneer of organic farming techniques who developed methods for improving soil fertility",
+      "name": "HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Scientific community and establishment that historically rejected some ideas of early organic pioneers",
+      "name": "SCIENTIFIC ESTABLISHMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Historian who commented on the plurality of opinions and approaches in agriculture",
+      "name": "FRANK UEKOETTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Early advocate for environmentally sound and ecologically enlightened farming approaches",
+      "name": "BAILEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Figure influenced by Bailey's ideas, celebrated for advocating that land has a moral status",
+      "name": "ALDO LEOPOLD",
+      "type": "PERSON",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Philosopher whose ideas on elan vital influenced the milieu of Steiner",
+      "name": "HENRI BERGSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Farming approach emphasizing organic unity, animal integration, and specific preparations",
+      "name": "BIODYNAMIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Agricultural system that generally meets organic standards and focuses on sustainable, chemical-free methods",
+      "name": "ORGANIC FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2198"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Biodynamic agricultural associations propose standards that contemporary biodynamic approaches sometimes differ from regarding Steiner's preparations.",
+      "source": "BIODYNAMIC AGRICULTURAL ASSOCIATIONS",
+      "target": "STEINER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Biodynamic associations encourage farmers to make their own fertilizer by keeping animals.",
+      "source": "BIODYNAMIC AGRICULTURAL ASSOCIATIONS",
+      "target": "FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Biodynamic farmers use fertilizer produced from growing fodder crops on land and feeding them to animals.",
+      "source": "FODDER CROPS",
+      "target": "FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Howard and Steiner developed specific techniques for improving soil fertility used by organic farmers.",
+      "source": "HOWARD",
+      "target": "STEINER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Howard and Steiner became associated with ideas rejected by the scientific establishment during their lifetimes.",
+      "source": "STEINER",
+      "target": "SCIENTIFIC ESTABLISHMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Frank Uekoetter is a historian noted in the text discussing agricultural approaches and opinions.",
+      "source": "FRANK UEKOETTER",
+      "target": "SCIENTIFIC ESTABLISHMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Bailey's ideas had a substantial influence on Aldo Leopold.",
+      "source": "BAILEY",
+      "target": "ALDO LEOPOLD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "description": "Steiner's milieu included philosophers such as Henri Bergson.",
+      "source": "STEINER",
+      "target": "HENRI BERGSON",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    },
+    {
+      "source": "STEINER",
+      "target": "BIODYNAMIC FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2198"
+    }
+  ]
+}

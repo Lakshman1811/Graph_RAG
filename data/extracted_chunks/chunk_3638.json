@@ -1,0 +1,97 @@
+{
+  "entities": [
+    {
+      "name": "DR. JOHN HARBO",
+      "type": "PERSON\", \"description\": \"Researcher who helped refine bee stocks.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "DR. ROGER HOOPINGARNER",
+      "type": "PERSON\", \"description\": \"Researcher who helped refine bee stocks.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "DR. MARLA SPIVAK",
+      "type": "PERSON\", \"description\": \"Researcher at the University of Minnesota who developed the Minnesota Hygienic stock and a refined testing approach using liquid nitrogen.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "UNIVERSITY OF MINNESOTA",
+      "type": "ORGANIZATION\", \"description\": \"Academic institution associated with Dr. Marla Spivak and the Minnesota Hygienic stock.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "MINNESOTA HYGIENIC STOCK",
+      "type": "CROP\", \"description\": \"Bee stock developed to be hygienic and resistant to hive diseases and mites.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "RUSSIAN BREED",
+      "type": "CROP\", \"description\": \"Bee breed shown to control mites through increased grooming behavior.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "VARROA",
+      "type": "DISEASE\", \"description\": \"Parasitic mite affecting honey bees.\"}",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "SUPPRESSED MITE REPRODUCTION",
+      "type": "CONCEPT\", \"description\": \"Behavioral trait initially labeled for mite-parasitized broods, later renamed to VSH.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "VARROA-SENSITIVE HYGIENE",
+      "type": "CONCEPT\", \"description\": \"Genetic trait where bees detect and remove varroa-infested brood.\"}",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP\", \"description\": \"The primary insect species being bred for disease and mite resistance.",
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "name": "LIQUID NITROGEN",
+      "type": "CHEMICAL\", \"description\": \"Substance used by Marla Spivak to freeze sealed brood for hygienic testing purposes.",
+      "source_chunk": "chunk_3638"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DR. MARLA SPIVAK",
+      "target": "UNIVERSITY OF MINNESOTA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "source": "DR. MARLA SPIVAK",
+      "target": "MINNESOTA HYGIENIC STOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "source": "DR. MARLA SPIVAK",
+      "target": "LIQUID NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "source": "RUSSIAN BREED",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "source": "MINNESOTA HYGIENIC STOCK",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3638"
+    },
+    {
+      "source": "VARROA-SENSITIVE HYGIENE",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3638"
+    }
+  ]
+}

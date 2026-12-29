@@ -1,0 +1,137 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees affected by artificial boosting of honey crops and management practices",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Chemical treatments used to control mites in beehives",
+      "name": "CHEMICAL MITE CONTROLS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Parasitic pest affecting honey bee hives",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Author and researcher from the Worldwatch Institute cited in the text",
+      "name": "BRIAN HALWEIL",
+      "type": "PERSON",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Organization associated with agricultural research and publications",
+      "name": "WORLDWATCH INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Book authored by Brian Halweil discussing local and global food systems",
+      "name": "EAT HERE: RECLAIMING HOMEGROWN PLEASURES IN A GLOBAL SUPERMARKET",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Industrial model and educational institutions promoting large-scale US agriculture since WWII",
+      "name": "US SCHOOLS OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Agricultural machinery manufacturers taking a share of food expenditures",
+      "name": "TRACTOR MAKERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Firms supplying agrochemicals that take a share of food expenditures",
+      "name": "AGROCHEMICAL FIRMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Companies providing seeds that take a portion of food expenditures",
+      "name": "SEED COMPANIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Food processing businesses that gained economic dominance over farmers",
+      "name": "FOOD PROCESSORS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Retail stores that take most of the money spent on food",
+      "name": "SUPERMARKETS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Basic agricultural grain used as an example of commodification",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Agricultural machinery used in farming whose expenses ballooned over time",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Agricultural input whose expenses ballooned alongside mechanization",
+      "name": "FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Agricultural input whose expenses increased alongside machinery costs",
+      "name": "SEED",
+      "type": "CROP",
+      "source_chunk": "chunk_3521"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chemical mite controls and other management tools can increase the vulnerability of honey bee hives to varroa and other pests.",
+      "source": "CHEMICAL MITE CONTROLS",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Brian Halweil authored the book Eat Here: Reclaiming Homegrown Pleasures in a Global Supermarket.",
+      "source": "BRIAN HALWEIL",
+      "target": "EAT HERE: RECLAIMING HOMEGROWN PLEASURES IN A GLOBAL SUPERMARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Brian Halweil is associated with the Worldwatch Institute.",
+      "source": "BRIAN HALWEIL",
+      "target": "WORLDWATCH INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Tractor makers, agrochemical firms, seed companies, food processors, and supermarkets take most of the money spent on food.",
+      "source": "TRACTOR MAKERS",
+      "target": "SUPERMARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3521"
+    },
+    {
+      "description": "Increased use of tractors, fertilizer, and seed contributed to ballooning expenses for farmers.",
+      "source": "TRACTORS",
+      "target": "FERTILIZER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3521"
+    }
+  ]
+}

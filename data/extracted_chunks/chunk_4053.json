@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "DIG",
+      "type": "ORGANIZATIONINIZATON_OR_PROGRAM",
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "An organization mentioned in relation to the Food Project model and youth employment program.",
+      "name": "SEEDS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "A person involved with DIG who discusses gang involvement and garden needs.",
+      "name": "RAMSIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "Executive director of SEEDS who comments on the hiring practices.",
+      "name": "LUCY HARRIS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "A model used by DIG to structure leadership and youth responsibility.",
+      "name": "FOOD PROJECT MODEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "A vegetable crop mentioned as an example in the garden training.",
+      "name": "COLLARD",
+      "type": "CROP",
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "A market where the youth sell the produce harvested from the garden.",
+      "name": "FARMERS' MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4053"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "DIG utilizes the Food Project model as a base for its leadership design.",
+      "source": "DIG",
+      "target": "FOOD PROJECT MODEL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "Lucy Harris serves as the executive director of SEEDS.",
+      "source": "LUCY HARRIS",
+      "target": "SEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "Ramsier speaks about the methods and approaches used within DIG regarding youth and gangs.",
+      "source": "RAMSIER",
+      "target": "DIG",
+      "weight": 1.0,
+      "source_chunk": "chunk_4053"
+    },
+    {
+      "description": "DIG crews harvest vegetables and take the produce to sell at the farmers' market.",
+      "source": "DIG",
+      "target": "FARMERS' MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4053"
+    }
+  ]
+}

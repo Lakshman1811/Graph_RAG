@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Female bovine animal used for dairy or beef production, studied for grazing and browsing behaviors.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2574"
+    },
+    {
+      "description": "Young female bovine used in studies comparing browsing aptitude and jaw movements.",
+      "name": "HEIFER",
+      "type": "CROP",
+      "source_chunk": "chunk_2574"
+    },
+    {
+      "description": "Researcher who conducted studies on herd instinct and grazing behaviors at the Ruakura Research Station.",
+      "name": "JOHN HANCOCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2574"
+    },
+    {
+      "description": "Research facility in New Zealand where studies on cow herd instincts were conducted.",
+      "name": "RUAKURA RESEARCH STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2574"
+    },
+    {
+      "description": "Behavioral tendency of cows to graze, ruminate, and rest simultaneously and as a collective group.",
+      "name": "HERD INSTINCT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2574"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Hancock carried out interesting studies on herd instinct at the Ruakura Research Station.",
+      "source": "JOHN HANCOCK",
+      "target": "RUAKURA RESEARCH STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2574"
+    },
+    {
+      "description": "John Hancock investigated the herd instinct and behavior of cows.",
+      "source": "JOHN HANCOCK",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2574"
+    },
+    {
+      "description": "Cows exhibit herd instinct by synchronizing grazing, ruminating, and resting behaviors.",
+      "source": "COW",
+      "target": "HERD INSTINCT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2574"
+    }
+  ]
+}

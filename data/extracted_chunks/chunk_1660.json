@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Philosopher who discussed sustainable and ecologically sensitive agriculture as a duty owed to nature",
+      "name": "AIKEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1660"
+    },
+    {
+      "description": "Historical agricultural and environmental disaster in the United States examined in the text",
+      "name": "AMERICAN DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1660"
+    },
+    {
+      "description": "The overall system of agricultural production and food processing influenced by individual farming choices",
+      "name": "AGRIFOOD SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1660"
+    },
+    {
+      "description": "A systemic goal understood at the level of the entire system rather than through individual conscious intentions",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1660"
+    },
+    {
+      "description": "A sports team referenced to illustrate an alternative account of goals and human feelings",
+      "name": "ATLANTA BRAVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1660"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Aiken attempted to stipulate sustainable or ecologically sensitive agriculture as a duty individual farmers owe to nature",
+      "source": "AIKEN",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1660"
+    },
+    {
+      "description": "The production choices of individual farmers are relevant to the overall sustainability of the agrifood system",
+      "source": "AGRIFOOD SYSTEM",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1660"
+    },
+    {
+      "description": "The American Dust Bowl serves as an example where individuals acting rationally collectively produce calamitous environmental consequences affecting sustainability",
+      "source": "AMERICAN DUST BOWL",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1660"
+    }
+  ]
+}

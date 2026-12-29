@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Immature bees responsible for nursing roles, transferred into newly created colonies",
+      "name": "YOUNG NURSE-AGE BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "The primary egg-laying female in a bee colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "A newly established small bee colony",
+      "name": "NUCLEUS COLONIES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "The original bee colony from which frames or bees are taken",
+      "name": "PARENT HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "A hive containing an established, laying queen",
+      "name": "QUEEN-RIGHT COLONY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "A specialized cage used for introducing a queen to a colony",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "Food source utilized by bees for feeding growing young bees",
+      "name": "POLLEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "Person who taught a system for finding the queen efficiently",
+      "name": "BILL MRAZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "An apiary organization associated with Bill Mraz",
+      "name": "CHAMPLAIN VALLEY APIARIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "Photographer of the honey bee egg and cell image",
+      "name": "STEVE PARISE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "The central area of the hive body where brood is raised and the queen is typically found",
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "A removable top cover inside the hive used for insulation and inspection",
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3646"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Young nurse-age bees are transferred into newly created colonies",
+      "source": "YOUNG NURSE-AGE BEES",
+      "target": "NUCLEUS COLONIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "Bill Mraz belongs to or is associated with Champlain Valley Apiaries",
+      "source": "BILL MRAZ",
+      "target": "CHAMPLAIN VALLEY APIARIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "Bill Mraz taught a method for finding the queen in a hive full of bees",
+      "source": "BILL MRAZ",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "Pollen is stored in cells to feed growing young bees",
+      "source": "POLLEN",
+      "target": "YOUNG NURSE-AGE BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "The brood nest is located in the center of the hive body and is where the queen is usually found",
+      "source": "QUEEN",
+      "target": "BROOD NEST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3646"
+    },
+    {
+      "description": "The inner cover is checked during hive inspection to find the queen",
+      "source": "QUEEN",
+      "target": "INNER COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3646"
+    }
+  ]
+}

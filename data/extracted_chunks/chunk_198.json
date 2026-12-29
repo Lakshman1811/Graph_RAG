@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "A crop commonly grown in rotation systems",
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "A crop used in rotation systems, often for forage",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "Plant family known for fixing nitrogen in the soil",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "A chemical element returned to the soil through legumes and rotation",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "An agricultural practice of growing different types of crops sequentially on the same land",
+      "name": "CROP ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "A short-term rotation crop often overseeded in spring",
+      "name": "RED CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "A grain crop mentioned in short-term rotation examples",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "Organic material that improves soil structure and fertility",
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_198"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Legumes are plants that fix nitrogen in the soil, supporting soil fertility during crop rotation",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "Crop rotation utilizes legumes to put nitrogen back into the soil",
+      "source": "CROP ROTATION",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "Crop rotation helps maintain and build organic matter in the soil",
+      "source": "CROP ROTATION",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_198"
+    },
+    {
+      "description": "Red clover and wheat are used together in short-term crop rotation practices",
+      "source": "RED CLOVER",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_198"
+    }
+  ]
+}

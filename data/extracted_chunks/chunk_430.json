@@ -1,0 +1,164 @@
+{
+  "entities": [
+    {
+      "description": "A facility that sells community garden produce, value-added products, and provides local jobs.",
+      "name": "COMMUNITY STORE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "An agricultural project that serves as a stepping-stone to a new community culture, sustainability, and empowerment.",
+      "name": "COMMUNITY GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "Lead coordinator for the Navajo Nation Traditional Agricultural Outreach program of DINÉ Inc.",
+      "name": "JAMESCITA PESHLAKAI",
+      "type": "PERSON",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "An organization involved in the Navajo Nation Traditional Agricultural Outreach program.",
+      "name": "DINÉ INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "A low-income community in Portland, Oregon.",
+      "name": "NEW COLUMBIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "City in Oregon where New Columbia is located.",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "Congolese immigrant and community organizer for Village Gardens.",
+      "name": "ECA ETABO WASONGOLO",
+      "type": "PERSON",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "A program run by Janus Youth.",
+      "name": "VILLAGE GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "An organization running Village Gardens and Food Works.",
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "A teen farm run by Janus Youth, which expanded into poultry production.",
+      "name": "FOOD WORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "An organization in Virginia that built community gardens slowly.",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "State where Lynchburg Grows is located.",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "name": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH PROGRAM",
+      "type": "ORGANIZATIONERIZED_PROGRAM",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "name": "POULTRY PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "name": "FOOD WORKS TEEN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_430"
+    },
+    {
+      "name": "JOHNSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_430"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jamescita Peshlakai works as the lead coordinator for the Navajo Nation Traditional Agricultural Outreach program of DINÉ Inc.",
+      "source": "JAMESCITA PESHLAKAI",
+      "target": "DINÉ INC.",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "New Columbia is a low-income community located in Portland, Oregon.",
+      "source": "NEW COLUMBIA",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "Eca Etabo Wasongolo serves as a community organizer for Village Gardens.",
+      "source": "ECA ETABO WASONGOLO",
+      "target": "VILLAGE GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "Village Gardens is a program run by the organization Janus Youth.",
+      "source": "VILLAGE GARDENS",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "Food Works is a teen farm operated by Janus Youth.",
+      "source": "FOOD WORKS",
+      "target": "JANUS YOUTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "description": "Lynchburg Grows is an organization operating in the state of Virginia.",
+      "source": "LYNCHBURG GROWS",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "source": "JAMESCITA PESHLAKAI",
+      "target": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "source": "DINÉ INC.",
+      "target": "NAVAJO NATION TRADITIONAL AGRICULTURAL OUTREACH PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "source": "JANUS YOUTH",
+      "target": "FOOD WORKS TEEN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    },
+    {
+      "source": "FOOD WORKS TEEN FARM",
+      "target": "POULTRY PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_430"
+    }
+  ]
+}

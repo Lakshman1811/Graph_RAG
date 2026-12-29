@@ -1,0 +1,141 @@
+{
+  "entities": [
+    {
+      "description": "Community member who met others through the garden",
+      "name": "MICHELLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Community member who connected with others through the garden",
+      "name": "AGNES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Youth organization involved in designing the community-managed corner store",
+      "name": "JANUS YOUTH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Immigrant from Togo whose family is heavily involved in the gardens and Food Works",
+      "name": "PASCAL ANANOUKO",
+      "type": "PERSON",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Son of Pascal Ananouko who started as a youth gardener and leads the Little Apricot Garden Club",
+      "name": "EGVEBADO",
+      "type": "PERSON",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Kids' garden program led by Egvebado",
+      "name": "LITTLE APRICOT GARDEN CLUB",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Program or team in which Ananouko's children have been active",
+      "name": "FOOD WORKS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Organization supporting the community-managed corner store by sharing costs, leasing the building, and underwriting utilities",
+      "name": "HOUSING AUTHORITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Village Gardens program director who notes changes in children's diets and vegetable consumption",
+      "name": "AMBER BAKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Location where the first garden started and parents noticed changes in kids wanting salad",
+      "name": "ST. JOHNS WOODS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Community garden space fostering relationships and producing fresh food",
+      "name": "GARDEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Community-managed store designed by residents and Janus Youth to sell produce and act as a meeting place",
+      "name": "CORNER STORE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4018"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Michelle and Agnes met through the garden",
+      "source": "MICHELLE",
+      "target": "GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Agnes met people through the garden",
+      "source": "AGNES",
+      "target": "GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Janus Youth is involved in designing the corner store",
+      "source": "JANUS YOUTH",
+      "target": "CORNER STORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Pascal Ananouko is an immigrant whose family is heavily involved in Food Works and the gardens",
+      "source": "PASCAL ANANOUKO",
+      "target": "FOOD WORKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Egvebado is the son of Pascal Ananouko and leads the Little Apricot Garden Club",
+      "source": "PASCAL ANANOUKO",
+      "target": "EGVEBADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Egvebado leads the Little Apricot Garden Club",
+      "source": "EGVEBADO",
+      "target": "LITTLE APRICOT GARDEN CLUB",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "The Housing Authority supports the corner store by sharing costs and leasing the building",
+      "source": "HOUSING AUTHORITY",
+      "target": "CORNER STORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Amber Baker serves as the Village Gardens program director observing dietary changes at St. Johns Woods",
+      "source": "AMBER BAKER",
+      "target": "ST. JOHNS WOODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    },
+    {
+      "description": "Residents sell their produce and gather at the corner store",
+      "source": "GARDEN",
+      "target": "CORNER STORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4018"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "GEITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "SECONDARY PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "CLOVER GRASS MIXTURES",
+      "type": "CROP",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "GRASSLAND SCIENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "HOHENHEIM SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "INSTITUT FUR BODEN UND PFLANZENBAULEHRE IN BONN",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "name": "BULLETIN DU HERD BOOK NORMAND",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2689"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GEITH",
+      "target": "SECONDARY PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "INSTITUT FUR BODEN UND PFLANZENBAULEHRE IN BONN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2689"
+    },
+    {
+      "source": "BULLETIN DU HERD BOOK NORMAND",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2689"
+    }
+  ]
+}

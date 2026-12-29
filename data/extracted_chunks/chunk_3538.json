@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON', 'description': 'An individual who raises and cares for bees, responsible for hive management and disease prevention.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "CHEMICAL CONTAMINANTS",
+      "type": "CHEMICAL', 'description': 'Foreign substances and residues that accumulate in bee colonies and comb over time.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "NUCLEUS COLONY",
+      "type": "CONCEPT', 'description': 'A small honey bee colony created from larger colonies, often utilizing old combs or frames.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "COMB",
+      "type": "TECHNOLOGY', 'description': 'The wax structure built by bees for brood rearing and honey storage, which can accumulate pathogens and chemicals with age.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "MITE TREATMENTS",
+      "type": "TECHNOLOGY', 'description': 'Chemical or physical interventions used by beekeepers to control parasitic mites in bee colonies.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "PATHOGEN",
+      "type": "DISEASE', 'description': 'Microorganisms that cause disease in bees, which build up in older hive combs.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "PACKAGE BEES",
+      "type": "CROP', 'description': 'A quantity of honey bees, typically sold by weight, transported in special boxes without established comb.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "UNITED PARCEL SERVICE",
+      "type": "ORGANIZATION', 'description': 'A shipping and logistics company that approves and handles the mailing of bee packages.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "UNITED STATES POSTAL SERVICE",
+      "type": "ORGANIZATION', 'description': 'A postal service organization that approves and handles the mailing of bee packages.",
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CROP', 'description': 'The reproductive female honey bee in a colony, which may or may not be included in a bee package.",
+      "source_chunk": "chunk_3538"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "CHEMICAL CONTAMINANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "source": "NUCLEUS COLONY",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "source": "COMB",
+      "target": "CHEMICAL CONTAMINANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "source": "COMB",
+      "target": "PATHOGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "MITE TREATMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "source": "PACKAGE BEES",
+      "target": "UNITED PARCEL SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "source": "PACKAGE BEES",
+      "target": "UNITED STATES POSTAL SERVICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    },
+    {
+      "source": "PACKAGE BEES",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3538"
+    }
+  ]
+}

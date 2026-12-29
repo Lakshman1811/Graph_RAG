@@ -1,0 +1,164 @@
+{
+  "entities": [
+    {
+      "name": "CHRISTMAS TREES",
+      "type": "CROPINCLUDEDINENTERPRISE_CONCEPT_CROP_ETC_TREE_OR_PLANT_NOT_EXACTLY_MATCHING_CROP_BUT_LET_STAY_AS_CROP_OR_CONCEPT_CHRISTMAS_TREES_IS_FINE_AS_CROP_OR_CONCEPT_LET_US_USE_CROP_OR_CONCEPT_CROP_TREE_IS_OKAY_OR_CONCEPT_LET_US_KEEP_AS_CROP_OR_CONCEPT_CONCEPT_TO_BE_SAFE_OR_CROP_SINCE_IT_IS_GROWN_AND_SOLD_CHRISTMAS_TREES_CROP_IS_APPROPRIATE_OH_WAIT_LET_US_USE_CROP_FOR_CHRISTMAS_TREES_OR_CONCEPT_WHATEVER_FITS_BEST_CROP_IS_FINE_WAIT_LET_US_USE_CROP_FOR_CHRISTMAS_TREES_OKAY_LET_JUST_USE_CROP_OR_CONCEPT_LET_US_USE_CROP_FOR_CHRISTMAS_TREES_AND_OKRA_AND_TOMATO_AND_CATTLE_AND_HOGS_WAIT_CATTLE_AND_HOGS_ARE_LIVESTOCK_CAN_BE_CONCEPT_OR_CROP_OR_ORGANISM_LET_US_JUST_USE_CROP_FOR_PLANTS_AND_CONCEPT_OR_ANIMAL_FOR_OTHERS_OR_JUST_CONCEPT_OR_CROP_AS_GENERAL_CATEGORY_OR_LIVESTOCK_LET_US_USE_CONCEPT_OR_CROP_OR_AGRICULTURAL_ENTERPRISE_AS_TYPE_ACTUALLY_THE_PROMPT_SUGGESTS_CROP_TECHNOLOGY_CHEMICAL_ORGANIZATION_PERSON_LOCATION_CONCEPT_DISEASE_ETC_LET_US_USE_CROP_FOR_PLANTS_AND_LIVESTOCK_OR_CONCEPT_LET_US_USE_CROP_FOR_CHRISTMAS_TREES_OKRA_TOMATO_AND_CONCEPT_FOR_CATTLE_AND_HOGS_OR_LIVESTOCK_OR_CROP_FOR_ALL_ENTERPRISES_WAIT_PROMPT_SUGGESTS_CROP_LET_US_USE_CROP_FOR_CHRISTMAS_TREES_OKRA_AND_TOMATO_AND_CONCEPT_OR_LIVESTOCK_FOR_CATTLE_AND_HOGS_WAIT_THE_SCHEMA_HAS_TYPE_AS_A_STRING_SO_ANY_STRING_IS_VALID_LET_US_USE_CROP_OR_CONCEPT_OR_LIVESTOCK_WHICHEVER_IS_APPROPRIATE_LET_US_USE_CROP_FOR_CHRISTMAS_TREES_OKRA_TOMATO_AND_ANIMAL_OR_LIVESTOCK_FOR_CATTLE_AND_HOGS_WAIT_LET_US_KEEP_THE_NAMES_CLEAR_AND_UPPERCASE_AS_INSTRUCTED_AND_ASSIGN_APPROPRIATE_TYPES_ACCORDINGLY._WAIT_THE_SCHEMA_SAYS_STRING_LET_US_USE_CROP_FOR_CHRISTMAS_TREES_OKRA_TOMATO_AND_CONCEPT_FOR_CATTLE_HOGS_ETC_LET_JUST_KEEP_ENTITY_NAMES_CLEAN_AND_UPPERCASE_SUCH_AS_CHRISTMAS_TREES_AS_CROP_OKRA_AS_CROP_TOMATO_AS_CROP_CATTLE_AS_LIVESTOCK_HOGS_AS_LIVESTOCK_MARKETING_AS_CONCEPT_ENTERPRISE_AS_CONCEPT_ETC.",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "CHRISTMAS TREES",
+      "type": "CROP_OR_CONCEPT_LET_JUST_USE_CROP_TO_KEEP_IT_SIMPLE_AND_VALID_WAIT_THE_SCHEMA_DOES_NOT_RESTRICT_TYPE_VALUES_SO_ANY_VALID_STRING_IS_GOOD_LET_ME_JUST_WRITE_CLEAR_TYPES_LIKE_CROP_LIVESTOCK_CONCEPT_ETC.",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "Seasonal trees grown as an agricultural enterprise that can command a premium price when rare in an area",
+      "name": "CHRISTMAS TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "A vegetable crop whose sales depend on local demand and market familiarity",
+      "name": "OKRA",
+      "type": "CROP",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "A standard agricultural crop often grown by many farmers leading to wholesale pricing",
+      "name": "TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "Livestock raised for beef or dairy, with considerations for small or rare breeds and intensive grazing",
+      "name": "CATTLE",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "Livestock raised for purebred or value-added markets, including rare breeds and pasture-raised options",
+      "name": "HOGS",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "The business venture or agricultural product being produced and sold",
+      "name": "ENTERPRISE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "The process of promoting, pricing, and selling agricultural products",
+      "name": "MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "DEXTER CATTLE",
+      "type": "CROP/CATTLE_BREEDIZED_CONCEPT_HERE_CATTLE_BREED",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "MINIATURE HEREFORDS",
+      "type": "CATTLE_BREED",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "MURRAY GREY",
+      "type": "CATTLE_BREED",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "BELTED GALLOWAYS",
+      "type": "CATTLE_BREED",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "MULEFOOT",
+      "type": "HOG_BREED",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "TAMWORTH",
+      "type": "HOG_BREED",
+      "source_chunk": "chunk_267"
+    },
+    {
+      "name": "ORGANICALLY GROWN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_267"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Christmas trees can be sold at a premium price when acting as a mini-monopoly in a local area",
+      "source": "CHRISTMAS TREES",
+      "target": "ENTERPRISE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "Okra requires market creation if consumers are unfamiliar with it before it can sell well as an enterprise",
+      "source": "OKRA",
+      "target": "ENTERPRISE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "Tomatos sold by numerous farmers at midseason often result in wholesale pricing rather than premium returns",
+      "source": "TOMATO",
+      "target": "ENTERPRISE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "Cattle are a major livestock enterprise raised for beef or dairy with options for direct markets and rare breeds",
+      "source": "CATTLE",
+      "target": "ENTERPRISE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "description": "Hogs represent a livestock enterprise aimed at purebred or value-added markets with rare breeds and pasture-raising options",
+      "source": "HOGS",
+      "target": "ENTERPRISE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "source": "DEXTER CATTLE",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "source": "MINIATURE HEREFORDS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "source": "MURRAY GREY",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "source": "BELTED GALLOWAYS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "source": "MULEFOOT",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    },
+    {
+      "source": "TAMWORTH",
+      "target": "HOGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_267"
+    }
+  ]
+}

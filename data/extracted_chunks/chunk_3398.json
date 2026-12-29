@@ -1,0 +1,166 @@
+{
+  "entities": [
+    {
+      "description": "Person mentioned in the text who observed the effects of slag and oats on his field.",
+      "name": "MR. DELGADO",
+      "type": "PERSON",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "A cereal crop evaluated in the field trials regarding grazing and yield.",
+      "name": "OATS",
+      "type": "CROP",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Livestock used to graze the oats and grass crops in the trials.",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "A fertilizer applied to a portion of the field in the trials.",
+      "name": "BASIC SLAG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "An agricultural implement and technique used to break up subsoil and pans.",
+      "name": "SUBSOILER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Farmer who obtained striking subsoiling results on arable land.",
+      "name": "MR. FRIEND SYKES",
+      "type": "PERSON",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Country where a regular subsoiling campaign is suggested for the future.",
+      "name": "GREAT BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Captain who obtained good results with subsoiling.",
+      "name": "CAPTAIN MOUBRAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Valley in Southern Rhodesia where subsoiling yielded good results.",
+      "name": "MAZOE VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Country in Africa where subsoiling has been successfully applied.",
+      "name": "SOUTHERN RHODESIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Farm in the United States where striking effects of subsoiling were obtained.",
+      "name": "ROOSEVELT HYDE PARK FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Country where the Roosevelt Hyde Park farm is located.",
+      "name": "UNITED STATES OF AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Chemical element and nutrient associated with conventional manuring advice that subsoiling challenges.",
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Type of land that might be reclaimed through the use of subsoiling.",
+      "name": "ALKALI LAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Biological process promoted by basic slag and subsoiling under turf.",
+      "name": "HUMUS FORMATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3398"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Mr. Delgado grazed the oats evenly with cattle in his field.",
+      "source": "MR. DELGADO",
+      "target": "OATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Cattle grazed the oats evenly across the field.",
+      "source": "CATTLE",
+      "target": "OATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Basic slag was applied to a portion of the subsoiled field managed by Mr. Delgado.",
+      "source": "BASIC SLAG",
+      "target": "MR. DELGADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Mr. Friend Sykes obtained striking subsoiling results on arable land.",
+      "source": "MR. FRIEND SYKES",
+      "target": "SUBSOILER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Captain Moubray obtained good results with subsoiling in the Mazoe valley.",
+      "source": "CAPTAIN MOUBRAY",
+      "target": "MAZOE VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "The Mazoe valley is located in Southern Rhodesia.",
+      "source": "MAZOE VALLEY",
+      "target": "SOUTHERN RHODESIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Striking effects of subsoiling were obtained on the Roosevelt Hyde Park farm.",
+      "source": "SUBSOILER",
+      "target": "ROOSEVELT HYDE PARK FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "The Roosevelt Hyde Park farm is located in the United States of America.",
+      "source": "ROOSEVELT HYDE PARK FARM",
+      "target": "UNITED STATES OF AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Basic slag promotes humus formation under heavy land through improved aeration.",
+      "source": "BASIC SLAG",
+      "target": "HUMUS FORMATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    },
+    {
+      "description": "Subsoiling promotes humus formation by restoring the natural supply of oxygen.",
+      "source": "SUBSOILER",
+      "target": "HUMUS FORMATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3398"
+    }
+  ]
+}

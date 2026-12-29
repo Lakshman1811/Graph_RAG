@@ -1,0 +1,148 @@
+{
+  "entities": [
+    {
+      "description": "An online sales method involving digital product catalogs to expand business reach",
+      "name": "ON-LINE CATALOG SALES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Recreational activity offered to attract visitors and customers to the farm",
+      "name": "FEE HUNTING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Recreational activity offered to attract visitors and customers to the farm",
+      "name": "FISHING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Bed-and-breakfast accommodation provided on the farm as an attraction",
+      "name": "BED-AND-BREAKFAST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Petting zoo attraction used to draw families and visitors to the farm",
+      "name": "PETTING ZOO",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Hay-bale maze activity designed for children's play areas on the farm",
+      "name": "HAY-BALE MAZES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Community and farm associations encouraged to hold events at the farm",
+      "name": "COMMUNITY AND FARM ASSOCIATIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Event hosted on the farm featuring fun activities to attract townspeople",
+      "name": "FARM DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Event hosted on the farm explaining profitable farming methods to attract fellow farmers",
+      "name": "FIELD DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Educational workshop or class where people pay to attend, marketing skills and products",
+      "name": "VALUE-ADDED WORKSHOP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Kitchen facility on the farm that can be rented to other value-added agripreneurs",
+      "name": "FARM KITCHEN",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Schools, daycare centers, and other groups that can be targeted for farm tours",
+      "name": "SCHOOLS AND DAYCARE CENTERS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Senior citizens who visit farms for nostalgia and contribute to profit margins",
+      "name": "SENIOR CITIZENS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Travel agencies and touring companies contacted for organizing farm tours",
+      "name": "TRAVEL AGENCIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Seasonal attractions such as hayrides used to bring visitors to the farm",
+      "name": "HAYRIDES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Seasonal attraction involving bonfires to draw visitors",
+      "name": "BONFIRES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Special event day sponsored through local elementary schools to attract children and families",
+      "name": "SCHOOL DAY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Local elementary schools involved in sponsoring events like School Day",
+      "name": "LOCAL ELEMENTARY SCHOOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Crop associated with pumpkin-carving contests and school promotions",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1905"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Local elementary schools can participate in sponsoring School Day events where children receive a free pumpkin",
+      "source": "LOCAL ELEMENTARY SCHOOLS",
+      "target": "SCHOOL DAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "School Day events utilize pumpkins as free giveaways to encourage family visits",
+      "source": "SCHOOL DAY",
+      "target": "PUMPKIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Community and farm associations can hold events such as Farm Day or Field Day at the farm destination",
+      "source": "COMMUNITY AND FARM ASSOCIATIONS",
+      "target": "FARM DAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1905"
+    },
+    {
+      "description": "Travel agencies and touring companies can be contacted to organize tours of the farm",
+      "source": "TRAVEL AGENCIES",
+      "target": "SCHOOLS AND DAYCARE CENTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1905"
+    }
+  ]
+}

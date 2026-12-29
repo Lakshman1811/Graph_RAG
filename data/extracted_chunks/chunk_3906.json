@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "Founder and representative of Seattle Urban Farm Company sharing lessons learned about running a garden installation business",
+      "name": "COLIN MCCRATE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3906"
+    },
+    {
+      "description": "An urban farming and garden installation business focused on building garden beds and diversifying into commercial projects",
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3906"
+    },
+    {
+      "description": "An agricultural and business partner mentioned alongside Colin McCrate discussing the importance of record-keeping systems",
+      "name": "HALM",
+      "type": "PERSON",
+      "source_chunk": "chunk_3906"
+    },
+    {
+      "description": "Business entities including restaurants and developments targeted for longer-term commercial projects to diversify customer base",
+      "name": "COMMERCIAL BUSINESSES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3906"
+    },
+    {
+      "description": "Urban agricultural spaces installed on rooftops, acting as a selling point and marketing tool for restaurants",
+      "name": "ROOFTOP GARDENS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3906"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Colin McCrate represents and speaks on behalf of the Seattle Urban Farm Company regarding its practices and business lessons",
+      "source": "COLIN MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3906"
+    },
+    {
+      "description": "Halm collaborates with or shares experiences similar to Colin McCrate regarding the operational management of urban farms and garden installation businesses",
+      "source": "HALM",
+      "target": "COLIN MCCRATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3906"
+    },
+    {
+      "description": "Seattle Urban Farm Company expands its customer base by taking on projects with commercial businesses such as restaurants and developments",
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "COMMERCIAL BUSINESSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3906"
+    },
+    {
+      "description": "Commercial businesses like restaurants utilize rooftop gardens as big selling points and marketing tools",
+      "source": "COMMERCIAL BUSINESSES",
+      "target": "ROOFTOP GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3906"
+    }
+  ]
+}

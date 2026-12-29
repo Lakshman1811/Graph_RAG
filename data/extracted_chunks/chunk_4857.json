@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "Plant matter consumed by grazing animals, central to pasture management",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Agricultural animal mentioned in the Norman proverb",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Eminent agronomist and botanist, author of the Complete Course in Agriculture",
+      "name": "JEAN-FRANCOIS ROZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "City where Jean-Francois Rozier was born and died",
+      "name": "LYONS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Multi-volume agricultural work published starting in 1785",
+      "name": "COMPLETE COURSE IN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Agricultural practice of dividing land into sections for animals to pass in succession",
+      "name": "ROTATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Young horses whose rearing requires division of pastures",
+      "name": "FOALS",
+      "type": "CROP",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Equine livestock whose management benefits from rotational grazing",
+      "name": "HORSES",
+      "type": "CROP",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Great Scottish agriculturalist and theorist of the eighteenth century",
+      "name": "JAMES ANDERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "City where James Anderson was born",
+      "name": "EDINBURGH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Town where James Anderson died",
+      "name": "WEST HAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Plough invented by James Anderson",
+      "name": "SCOTTISH PLOUGH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4857"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jean-Francois Rozier was born and died in Lyons",
+      "source": "JEAN-FRANCOIS ROZIER",
+      "target": "LYONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Jean-Francois Rozier published the Complete Course in Agriculture",
+      "source": "JEAN-FRANCOIS ROZIER",
+      "target": "COMPLETE COURSE IN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "The Complete Course in Agriculture contains descriptions of rotational grazing",
+      "source": "COMPLETE COURSE IN AGRICULTURE",
+      "target": "ROTATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Rotational grazing is utilized for the proper management and rearing of foals and horses",
+      "source": "ROTATIONAL GRAZING",
+      "target": "FOALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "Rotational grazing is utilized for the proper management and rearing of foals and horses",
+      "source": "ROTATIONAL GRAZING",
+      "target": "HORSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "James Anderson was born in Edinburgh",
+      "source": "JAMES ANDERSON",
+      "target": "EDINBURGH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "James Anderson died at West Ham",
+      "source": "JAMES ANDERSON",
+      "target": "WEST HAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    },
+    {
+      "description": "James Anderson is known as the inventor of the Scottish plough",
+      "source": "JAMES ANDERSON",
+      "target": "SCOTTISH PLOUGH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4857"
+    }
+  ]
+}

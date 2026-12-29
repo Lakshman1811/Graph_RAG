@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "description": "Chemical agents used by beekeepers to control parasitic mites and other pests in hives",
+      "name": "SYNTHETIC CHEMOTHERAPY MITE CONTROLS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Parasitic organisms that affect honey bee colonies and require chemical treatments",
+      "name": "PARASITIC MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Honey bees that forage for resources and bring substances back to the hive",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Seed stock developed through genetic modification that livestock sometimes shun",
+      "name": "GENETICALLY MODIFIED SEED STOCK",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Grain grown from genetically modified seed stock",
+      "name": "GM GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Traditional feed preferred by livestock over genetically modified alternatives",
+      "name": "CONVENTIONAL FOOD",
+      "type": "CROP",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Natural dairy product favored by birds and insects over margarine",
+      "name": "BUTTER",
+      "type": "CROP",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Processed spread composed of hydrogenated oils and trans-fatty acids",
+      "name": "MARGARINE",
+      "type": "CROP",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Syndrome affecting honey bees, with primary causes referred to as the five P's",
+      "name": "COLONY COLLAPSE DISORDER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Natural treatments used by beekeepers to control colony collapse disorder and pests",
+      "name": "ESSENTIAL OILS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Agricultural model cited as a primary source of problems like nutritional stress and pesticide contamination",
+      "name": "INDUSTRIAL AGRICULTURAL MODEL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3779"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Synthetic chemotherapy mite controls are used to control parasitic mites and hive pests, contributing to unhealthy comb conditions.",
+      "source": "SYNTHETIC CHEMOTHERAPY MITE CONTROLS",
+      "target": "PARASITIC MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Livestock shun GM grain in favor of conventional food when given a choice.",
+      "source": "GM GRAIN",
+      "target": "CONVENTIONAL FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Birds and insects devour butter while ignoring margarine due to nutritional differences.",
+      "source": "BUTTER",
+      "target": "MARGARINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "Beekeepers turn to essential oils to control the ravages of colony collapse disorder.",
+      "source": "ESSENTIAL OILS",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3779"
+    },
+    {
+      "description": "The industrial agricultural model is identified as the source of problems leading to conditions like colony collapse disorder.",
+      "source": "INDUSTRIAL AGRICULTURAL MODEL",
+      "target": "COLONY COLLAPSE DISORDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3779"
+    }
+  ]
+}

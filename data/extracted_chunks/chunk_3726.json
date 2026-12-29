@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Pest insect whose larvae damage wooden hive parts and stored combs",
+      "name": "WAX MOTH",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3726"
+    },
+    {
+      "description": "Insect responsible for honey production, pollination, and hive maintenance",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3726"
+    },
+    {
+      "description": "Sweet food product gathered by bees and stored in combs",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3726"
+    },
+    {
+      "description": "Storage boxes used on beehives for honey production",
+      "name": "SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3726"
+    },
+    {
+      "description": "Internal structure of a beehive where brood and honey are stored",
+      "name": "COMB",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3726"
+    },
+    {
+      "description": "Location or facility where beehives are kept",
+      "name": "APIARY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3726"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Wax moth larvae chew wooden hive parts and embed cocoons during pupation",
+      "source": "WAX MOTH",
+      "target": "COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3726"
+    },
+    {
+      "description": "Bees store honey in supers and combs inside the hive",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3726"
+    },
+    {
+      "description": "Supers are placed away from the apiary to let bees rob out remaining honey before winter storage",
+      "source": "APIARY",
+      "target": "SUPERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3726"
+    }
+  ]
+}

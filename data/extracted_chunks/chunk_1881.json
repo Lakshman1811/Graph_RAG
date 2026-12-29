@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "description": "State in the United States where Dwight James farms and where pumpkins were previously imported.",
+      "name": "ALABAMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "Neighboring state that previously exported pumpkins to Alabama.",
+      "name": "TENNESSEE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "State that previously exported pumpkins to Alabama.",
+      "name": "NEW MEXICO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "Banker-turned-farmer from Alabama who discovered a market deficit for pumpkins.",
+      "name": "DWIGHT JAMES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "Crop grown by Dwight James and others in Alabama to substitute for imported goods.",
+      "name": "PUMPKIN",
+      "type": "CROP",
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "An association of sixty members in Alabama focused on pumpkin promotion and marketing, headed by Dwight James.",
+      "name": "PUMPKIN ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1881"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dwight James farms in Alabama and identified a lack of local pumpkin production there.",
+      "source": "DWIGHT JAMES",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "Dwight James serves as the president of the pumpkin association in Alabama.",
+      "source": "DWIGHT JAMES",
+      "target": "PUMPKIN ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "Pumpkins were imported into Alabama from Tennessee and New Mexico before local production increased.",
+      "source": "TENNESSEE",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "Pumpkins were imported into Alabama from New Mexico before local farmers started growing them.",
+      "source": "NEW MEXICO",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1881"
+    },
+    {
+      "description": "The pumpkin association promotes the marketing of various pumpkin varieties within Alabama.",
+      "source": "PUMPKIN ASSOCIATION",
+      "target": "PUMPKIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1881"
+    }
+  ]
+}

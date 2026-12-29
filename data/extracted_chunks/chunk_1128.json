@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "A person involved in agricultural activities, planting garlic.",
+      "name": "ELIZABETH KEEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "An infant mentioned alongside Elizabeth Keen.",
+      "name": "COLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "A crop planted in the fall cover crops by Elizabeth Keen.",
+      "name": "GARLIC",
+      "type": "CROP",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "An agricultural model where consumers buy shares of the harvest upfront.",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "A farm located in Philadelphia associated with Mary Seton Corboy.",
+      "name": "GREENSGROW FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "A representative of Greensgrow Farm who discusses CSA management and customer relations.",
+      "name": "MARY SETON CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "Location of Greensgrow Farm.",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "An agricultural technology and production method used at Greensgrow Farm affected by drought.",
+      "name": "HYDROPONIC OPERATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "Environmental factor that ruined seed germination for the hydroponic operation.",
+      "name": "DROUGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1128"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Elizabeth Keen plants garlic in the fall cover crops.",
+      "source": "ELIZABETH KEEN",
+      "target": "GARLIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "Mary Seton Corboy is associated with Greensgrow Farm in Philadelphia.",
+      "source": "MARY SETON CORBOY",
+      "target": "GREENSGROW FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "Greensgrow Farm is located in Philadelphia.",
+      "source": "GREENSGROW FARM",
+      "target": "PHILADELPHIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1128"
+    },
+    {
+      "description": "Greensgrow's Corboy experienced a severe drought that ruined seed germination for her hydroponic operation.",
+      "source": "DROUGHT",
+      "target": "HYDROPONIC OPERATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1128"
+    }
+  ]
+}

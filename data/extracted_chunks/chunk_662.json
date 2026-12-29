@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Leader of ASAP who initiated agricultural projects and focused on creating local markets",
+      "name": "JACKSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_662"
+    },
+    {
+      "description": "Organization that focuses on creating local markets, building demand, and connecting farmers with consumers",
+      "name": "ASAP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_662"
+    },
+    {
+      "description": "Crop initially targeted in the broccoli project to replace tobacco",
+      "name": "BROCCOLI",
+      "type": "CROP",
+      "source_chunk": "chunk_662"
+    },
+    {
+      "description": "Traditional high-value crop grown by farmers",
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_662"
+    },
+    {
+      "description": "One of ASAP's first initiatives used to educate people and direct them to local food sources",
+      "name": "LOCAL FOOD GUIDE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_662"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jackson leads the organization ASAP and directs its efforts in creating local markets",
+      "source": "JACKSON",
+      "target": "ASAP",
+      "weight": 1.0,
+      "source_chunk": "chunk_662"
+    },
+    {
+      "description": "ASAP initiated the broccoli project to help farmers grow broccoli as an alternative",
+      "source": "ASAP",
+      "target": "BROCCOLI",
+      "weight": 1.0,
+      "source_chunk": "chunk_662"
+    },
+    {
+      "description": "ASAP produced the local food guide as an initiative to build demand and connect consumers with local food",
+      "source": "ASAP",
+      "target": "LOCAL FOOD GUIDE",
+      "weight": 1.0,
+      "source_chunk": "chunk_662"
+    }
+  ]
+}

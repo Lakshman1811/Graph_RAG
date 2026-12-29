@@ -1,0 +1,167 @@
+{
+  "entities": [
+    {
+      "description": "Researcher who used the isolating cage method to study pasture yields",
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Method using protective cages to isolate sections of grazing land to measure grass yield and consumption",
+      "name": "ISOLATING CAGE METHOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Grass or pasture vegetation grown for grazing livestock",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Livestock such as cattle grazing on pastures",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Professor who contributed to grassland utilisation methods and used isolating cages",
+      "name": "PROFESSOR IVINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Institution where photographs of isolating cages were taken",
+      "name": "NOTTINGHAM UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "University researcher cited regarding formulas for calculating pasture consumption",
+      "name": "BROWN",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Cows raised for beef or dairy production",
+      "name": "CATTLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Nutritional component consumed daily by cattle",
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Author of feed tables providing estimates for dry matter consumption in cattle",
+      "name": "WOLFF-LEHMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Author of feed tables providing estimates for dry matter consumption in cattle",
+      "name": "KELLNER",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Author of feed tables providing estimates for dry matter consumption in cattle",
+      "name": "MORRISON",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Author of feed tables providing estimates for dry matter consumption in cattle",
+      "name": "ARMSBY",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Researcher who studied actual dry matter absorbed by cows in stalls",
+      "name": "FISSMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_835"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Johnstone-Wallace utilized the isolating cage method in his research work",
+      "source": "JOHNSTONE-WALLACE",
+      "target": "ISOLATING CAGE METHOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "The isolating cage method is applied to sections of grass to measure yields",
+      "source": "ISOLATING CAGE METHOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Livestock graze on sections of grass evaluated using isolating cages",
+      "source": "LIVESTOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Professor Ivins utilized isolating cages in his grassland utilisation research",
+      "source": "PROFESSOR IVINS",
+      "target": "ISOLATING CAGE METHOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Professor Ivins conducted work or took photographs at Nottingham University",
+      "source": "PROFESSOR IVINS",
+      "target": "NOTTINGHAM UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Cattle consume daily amounts of dry matter",
+      "source": "CATTLE",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Wolff-Lehmann provides estimates for dry matter absorbable by cows",
+      "source": "WOLFF-LEHMANN",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Kellner provides estimates for dry matter absorbable by cows",
+      "source": "KELLNER",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Morrison provides estimates for dry matter absorbable by cows",
+      "source": "MORRISON",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Armsby provides estimates for dry matter absorbable by cows",
+      "source": "ARMSBY",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    },
+    {
+      "description": "Fissmer conducted a study on the quantities of dry matter absorbed by cows",
+      "source": "FISSMER",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_835"
+    }
+  ]
+}

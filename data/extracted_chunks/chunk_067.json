@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "name": "BEES",
+      "type": "CROP/LIVESTOCK insect, though categorized broadly as concept/livestock here as managed insects in apiculture",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "WEATHER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "NECTAR FLOW",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "BEE SUIT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "DARK COLORS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "LIGHT-COLORED FABRICS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "SKUNK",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "BEAR",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "WOOLLY OR HAIRY FABRICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "SMOOTH FABRICS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_067"
+    },
+    {
+      "name": "RED COLOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_067"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WEATHER",
+      "target": "NECTAR FLOW",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "NECTAR FLOW",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEE SUIT",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "VEIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "BEES",
+      "target": "DARK COLORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "SKUNK",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "BEAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "BEES",
+      "target": "WOOLLY OR HAIRY FABRICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "SMOOTH FABRICS",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    },
+    {
+      "source": "BEES",
+      "target": "RED COLOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_067"
+    }
+  ]
+}

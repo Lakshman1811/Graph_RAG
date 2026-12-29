@@ -1,0 +1,46 @@
+{
+  "entities": [
+    {
+      "name": "STEINER",
+      "type": "PERSON\", \"description\": \"An influential figure whose agricultural ideas and perspectives on viewing the soil as a living thing are discussed in the text",
+      "source_chunk": "chunk_2200"
+    },
+    {
+      "name": "BAILEY",
+      "type": "PERSON\", \"description\": \"A historical figure referenced regarding the concept of permanence in farming systems",
+      "source_chunk": "chunk_2200"
+    },
+    {
+      "name": "BRUNDTLAND REPORT",
+      "type": "ORGANIZATION\", \"description\": \"A significant international report that integrated environmental issues into political relations and popularized sustainable development",
+      "source_chunk": "chunk_2200"
+    },
+    {
+      "name": "OUR COMMON FUTURE",
+      "type": "CONCEPT\", \"description\": \"The publication released in 1987 that preceded the robust debate over agricultural sustainability",
+      "source_chunk": "chunk_2200"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT\", \"description\": \"An agricultural approach and roadmap set by early thinkers aimed at long-term farming permanence and environmental responsibility",
+      "source_chunk": "chunk_2200"
+    },
+    {
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT\", \"description\": \"Normative concepts encompassing human practices, character traits, virtues, and social forms related to the natural world and community\"",
+      "source_chunk": "chunk_2200"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OUR COMMON FUTURE",
+      "target": "BRUNDTLAND REPORT\", \"weight\": 1.0, \"description\": \"'Our Common Future' is the publication associated with the Brundtland Report released in 1987\"",
+      "source_chunk": "chunk_2200"
+    },
+    {
+      "source": "AGRARIAN IDEALS",
+      "target": "SUSTAINABLE AGRICULTURE\", \"weight\": 1.0, \"description\": \"Agrarian ideals provide the normative foundation and goals that link to agricultural sustainability\"",
+      "source_chunk": "chunk_2200"
+    }
+  ]
+}

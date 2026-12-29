@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "NITROGEN",
+      "type": "CHEMICALS AND FERTILIZERS",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "ALKALINE NITROGENOUS FERTILISERS",
+      "type": "CHEMICALS AND FERTILIZERS",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICALS AND FERTILIZERS",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "ARABLE FORAGE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "STALL FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "name": "GREEN FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1015"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ALKALINE NITROGENOUS FERTILISERS",
+      "target": "NITRATE OF LIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1015"
+    },
+    {
+      "source": "GRAZING",
+      "target": "ARABLE FORAGE CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1015"
+    }
+  ]
+}

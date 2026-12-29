@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "The concept of efficiency and output applied to modern civilization, industry, and agriculture.",
+      "name": "PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The specific book focusing on the productivity of grasslands.",
+      "name": "GRASS PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The management and optimization of pasture and grass yields.",
+      "name": "GRASSLAND MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The classical industrial management principles applied to labor and production.",
+      "name": "SCIENTIFIC MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The founder of Scientific Management, known for his studies on worker productivity.",
+      "name": "TAYLOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The company where Taylor conducted his famous study on pig-iron in 1897.",
+      "name": "BETHLEHEM STEEL COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The material handled in Taylor's first productivity study.",
+      "name": "PIG-IRON",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The specific system of management associated with Frederick Winslow Taylor.",
+      "name": "TAYLORISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2777"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Taylor is the founder of Scientific Management, also known as Taylorism.",
+      "source": "TAYLOR",
+      "target": "SCIENTIFIC MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "Taylor conducted his pioneering study on the handling of pig-iron at the Bethlehem Steel Company.",
+      "source": "TAYLOR",
+      "target": "BETHLEHEM STEEL COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "Taylor's study at the Bethlehem Steel Company specifically involved the handling of pig-iron.",
+      "source": "BETHLEHEM STEEL COMPANY",
+      "target": "PIG-IRON",
+      "weight": 1.0,
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "The principles of Scientific Management are compared to the problems of grassland management in the text.",
+      "source": "SCIENTIFIC MANAGEMENT",
+      "target": "GRASSLAND MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2777"
+    },
+    {
+      "description": "Grass Productivity explores the specific conception of productivity applied to pastures and grasslands.",
+      "source": "GRASS PRODUCTIVITY",
+      "target": "PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2777"
+    }
+  ]
+}

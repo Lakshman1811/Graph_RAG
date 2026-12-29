@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "description": "Fencing used to control livestock movement in rotational or rational grazing systems",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "Grazing management practice involving the movement of livestock across different paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "Animals raised for agricultural purposes, such as cattle or sheep, measured in livestock units",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "Plant material consumed by livestock, varying in yield and density over time",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "The amount of time land is left unoccupied by livestock to allow vegetation to recover",
+      "name": "REST PERIOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4883"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Electric fencing is utilized to manage livestock movement in rational grazing systems",
+      "source": "ELECTRIC FENCING",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "Livestock are moved using electric fencing to control their access to pasture",
+      "source": "ELECTRIC FENCING",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "Rational grazing determines the area of grass allotted to livestock and the duration of rest periods",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "Livestock consume grass daily based on calculated rations and available pasture area",
+      "source": "LIVESTOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4883"
+    },
+    {
+      "description": "Rest periods allow grass to re-grow between successive periods of livestock grazing",
+      "source": "REST PERIOD",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4883"
+    }
+  ]
+}

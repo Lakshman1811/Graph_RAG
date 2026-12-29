@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Chemical fertilizers containing nitrogen, specifically preferred as alkaline for grassland in the text",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Researcher who studied flora changes brought about by the date and method of putting stock out to grass",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Grass species that begins active growth earlier in the season",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Grass species sensitive to defoliation during its active growth period",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Legume species present in the young ley and able to develop strongly under certain grazing and phosphate conditions",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Animals used for grazing the pastures in the study",
+      "name": "SHEEP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Specific experimental plot heavily and constantly grazed from the beginning of March",
+      "name": "PADDOCK 1",
+      "type": "LOCATION",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Specific experimental plot rested during March and the first half of April",
+      "name": "PADDOCK 2",
+      "type": "LOCATION",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Specific experimental plot grazed in March and then left resting until mid-May",
+      "name": "PADDOCK 3",
+      "type": "LOCATION",
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Fertilizer component applied in high dressings to all paddocks",
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_931"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Martin Jones conducted a study on flora changes caused by the date and method of putting stock out to grass",
+      "source": "MARTIN JONES",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Martin Jones studied the interactions and balance between rye-grass and cocksfoot under different grazing methods",
+      "source": "MARTIN JONES",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Paddock 1 was subjected to heavy and constant grazing by sheep from the beginning of March",
+      "source": "SHEEP",
+      "target": "PADDOCK 1",
+      "weight": 1.0,
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Paddock 2 received high dressings of phosphate alongside other paddocks",
+      "source": "PHOSPHATE",
+      "target": "PADDOCK 2",
+      "weight": 1.0,
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Paddock 3 received high dressings of phosphate",
+      "source": "PHOSPHATE",
+      "target": "PADDOCK 3",
+      "weight": 1.0,
+      "source_chunk": "chunk_931"
+    },
+    {
+      "description": "Phosphate strengthened the development of white clover on Paddock 1",
+      "source": "PHOSPHATE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_931"
+    }
+  ]
+}

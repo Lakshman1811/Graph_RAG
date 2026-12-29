@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Family-style farming that is traditional and diversified, contrasted with industrial farming",
+      "name": "TRADITIONAL FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Larger, more specialized, and technology-driven farms typical of the industrial era",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Economist and director of the Earth Institute at Columbia University who supports agricultural specialization",
+      "name": "JEFFREY SACHS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Academic institution where Jeffrey Sachs serves as director",
+      "name": "EARTH INSTITUTE AT COLUMBIA UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Historical economist who advocated for the benefits of specialization",
+      "name": "ADAM SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "The practice of concentrating on growing one or two crops or raising one species of livestock to maximize efficiency",
+      "name": "SPECIALIZATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Tools and systems that improve efficiency and reduce the cost of production in agriculture",
+      "name": "TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2026"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jeffrey Sachs serves as the director of the Earth Institute at Columbia University",
+      "source": "JEFFREY SACHS",
+      "target": "EARTH INSTITUTE AT COLUMBIA UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Jeffrey Sachs references Adam Smith's economic theories to support agricultural specialization",
+      "source": "JEFFREY SACHS",
+      "target": "ADAM SMITH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Industrial agriculture relies heavily on specialization to achieve low-cost production and high productivity",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "SPECIALIZATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2026"
+    },
+    {
+      "description": "Technologies improve efficiency and enable specialization in industrial agriculture",
+      "source": "TECHNOLOGY",
+      "target": "INDUSTRIAL AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2026"
+    }
+  ]
+}

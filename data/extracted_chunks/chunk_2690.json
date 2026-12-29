@@ -1,0 +1,66 @@
+{
+  "chunk_id": "chunk_2690",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "description": "A professor of plant cultivation in Bonn who wrote about rotational grazing and discussed stocking density with Geith.",
+      "source_chunk": "chunk_2690"
+    },
+    {
+      "name": "GEITH",
+      "type": "PERSON",
+      "description": "An agricultural expert who advised a stocking density of 80 cwt./acre and whose rules on stocking density had weaknesses regarding the time factor.",
+      "source_chunk": "chunk_2690"
+    },
+    {
+      "name": "BONN",
+      "type": "LOCATION",
+      "description": "The location where Professor Klapp worked and taught plant cultivation.",
+      "source_chunk": "chunk_2690"
+    },
+    {
+      "name": "ROTATIONAL GRAZING",
+      "type": "CONCEPT",
+      "description": "A grazing management system whose historical evolution, stocking density calculations, and integration of the time factor are discussed in the text.",
+      "source_chunk": "chunk_2690"
+    },
+    {
+      "name": "STOCKING DENSITY",
+      "type": "CONCEPT",
+      "description": "A measure of livestock weight per area, discussed in relation to rules by Geith and formulas incorporating the time factor.",
+      "source_chunk": "chunk_2690"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "BONN",
+      "description": "Professor Klapp was based in Bonn where he worked and taught plant cultivation.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2690"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "GEITH",
+      "description": "Professor Klapp frequently discussed questions of stocking density and pasture rotation with Geith.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2690"
+    },
+    {
+      "source": "PROFESSOR KLAPP",
+      "target": "ROTATIONAL GRAZING",
+      "description": "Professor Klapp analyzed the historical evolution of ideas and the importance of the time factor in rational rotational grazing.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2690"
+    },
+    {
+      "source": "GEITH",
+      "target": "STOCKING DENSITY",
+      "description": "Geith advised a specific stocking density rule of 80 cwt./acre which lacked consideration for the time factor.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2690"
+    }
+  ]
+}

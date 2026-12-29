@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "description": "Protective covering placed on the ground to retain moisture, suppress weeds, and regulate temperature",
+      "name": "PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Natural mulch material that breaks down into organic matter",
+      "name": "STRAW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Elevated planting structures used to improve soil temperature and prevent frost",
+      "name": "RAISED BED",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Crops grown for their edible red fruit, used in agricultural research experiments",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Black plastic combined with cages and roofing paper used to protect plants",
+      "name": "SEASON EXTENDERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Researchers who conducted studies on tomato growth using season extenders",
+      "name": "D. R. PATERSON AND D. R. EARHART",
+      "type": "PERSON",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Research institution where Paterson and Earhart conducted their studies",
+      "name": "TEXAS AGRICULTURAL EXPERIMENT STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Barriers planted or created to prevent heat and moisture loss by reducing wind velocity",
+      "name": "WINDBREAKS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Agricultural plants grown for food or economic production",
+      "name": "CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Farm animals raised for utility or consumption, affected by wind and weather",
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "The process of soil being moved by wind action",
+      "name": "WIND EROSION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4556"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Straw breaks down into extra organic matter when used as a ground covering",
+      "source": "STRAW",
+      "target": "ORGANIC MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Raised beds provide warmer soil temperatures for plants in the spring",
+      "source": "RAISED BED",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "D. R. Paterson and D. R. Earhart conducted research at the Texas Agricultural Experiment Station",
+      "source": "D. R. PATERSON AND D. R. EARHART",
+      "target": "TEXAS AGRICULTURAL EXPERIMENT STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Paterson and Earhart researched the use of season extenders on tomatoes",
+      "source": "D. R. PATERSON AND D. R. EARHART",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Windbreaks reduce wind velocity and protect crops and livestock from heat and moisture loss",
+      "source": "WINDBREAKS",
+      "target": "CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Windbreaks protect livestock from harsh wind and moisture loss",
+      "source": "WINDBREAKS",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4556"
+    },
+    {
+      "description": "Windbreaks help slow wind erosion by reducing wind velocity",
+      "source": "WINDBREAKS",
+      "target": "WIND EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4556"
+    }
+  ]
+}

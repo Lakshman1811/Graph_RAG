@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT-SECTOR",
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "name": "SACHS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "name": "HESIOD",
+      "type": "PERSON",
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "name": "ZEUS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "name": "AGRARIAN PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "name": "INDUSTRIAL THINKING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1523"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SACHS",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "source": "HESIOD",
+      "target": "ZEUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "source": "HESIOD",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1523"
+    },
+    {
+      "source": "AGRARIAN PHILOSOPHY",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1523"
+    }
+  ]
+}

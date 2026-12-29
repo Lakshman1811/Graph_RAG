@@ -1,0 +1,121 @@
+{
+  "entities": [
+    {
+      "name": "CORN",
+      "type": "CROP, ",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "SOYBEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "TIMBER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "EROSION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "FIREWOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "KNOWLEDGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "EXTENSION BULLETINS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "LUMBER",
+      "type": "CROPοrRESOURCEYIELD",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "FARM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_305"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SOILS",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_305"
+    },
+    {
+      "source": "TIMBER",
+      "target": "EROSION",
+      "weight": 1.0,
+      "source_chunk": "chunk_305"
+    },
+    {
+      "source": "TIMBER",
+      "target": "LUMBER",
+      "weight": 1.0,
+      "source_chunk": "chunk_305"
+    },
+    {
+      "source": "TIMBER",
+      "target": "FIREWOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_305"
+    },
+    {
+      "source": "KNOWLEDGE",
+      "target": "FARM MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_305"
+    }
+  ]
+}

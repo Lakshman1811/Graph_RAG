@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "The author's concept applied specifically to pastures and grasslands",
+      "name": "GRASS PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "The general economic and industrial concept of output and efficiency",
+      "name": "PRODUCTIVITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "The field of cultivating land, raising crops, and feeding livestock",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "Management principles applied to industrial and agricultural processes",
+      "name": "SCIENTIFIC MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "The founder of scientific management and Taylorism",
+      "name": "TAYLOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "Company where Taylor undertook his first study on the handling of pig-iron in 1897",
+      "name": "BETHLEHEM STEEL COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "Material handled in Taylor's foundational study at Bethlehem Steel Company",
+      "name": "PIG-IRON",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1035"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grass productivity is presented as a special conception and problem related to productivity as a whole",
+      "source": "GRASS PRODUCTIVITY",
+      "target": "PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "Productivity is applied to agriculture to examine factors like productivity per acre and machinery use",
+      "source": "AGRICULTURE",
+      "target": "PRODUCTIVITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "Taylor is the founder of Scientific Management",
+      "source": "TAYLOR",
+      "target": "SCIENTIFIC MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "Taylor undertook his first study on pig-iron at the Bethlehem Steel Company",
+      "source": "TAYLOR",
+      "target": "BETHLEHEM STEEL COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1035"
+    },
+    {
+      "description": "Taylor's study at Bethlehem Steel Company was concerned with the handling of pig-iron",
+      "source": "BETHLEHEM STEEL COMPANY",
+      "target": "PIG-IRON",
+      "weight": 1.0,
+      "source_chunk": "chunk_1035"
+    }
+  ]
+}

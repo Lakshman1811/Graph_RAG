@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "Literary characters representing migrant workers and the rural working class in Steinbeck's novel",
+      "name": "THE JOADS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "Author of The Grapes of Wrath",
+      "name": "JOHN STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "Novel depicting the struggles of rural Americans and migrant workers",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "A county in Kansas mentioned in relation to farming practices and place-based values",
+      "name": "HASKELL COUNTY, KANSAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "Philosopher who developed the ideas of focal things and focal practices",
+      "name": "ALBERT BORGMANN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "Book by Albert Borgmann studying why modern life has become disjointed and unsatisfying",
+      "name": "TECHNOLOGY AND THE CHARACTER OF CONTEMPORARY LIFE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "Farming analyzed as a focal practice in the context of philosophy and technology",
+      "name": "FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2102"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Steinbeck is the author of the novel The Grapes of Wrath which features the Joads",
+      "source": "JOHN STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "The Joads are central characters in the novel The Grapes of Wrath",
+      "source": "THE JOADS",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_2102"
+    },
+    {
+      "description": "Albert Borgmann authored the book Technology and the Character of Contemporary Life",
+      "source": "ALBERT BORGMANN",
+      "target": "TECHNOLOGY AND THE CHARACTER OF CONTEMPORARY LIFE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2102"
+    }
+  ]
+}

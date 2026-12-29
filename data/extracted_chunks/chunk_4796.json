@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "name": "L. SALTONSTALL",
+      "type": "PERSONNOWLEDGE_OR_RESEARCHER_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON_ETC_OR_PERSON",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "Professor at the University of Cornell who conducted research on the grazing habits and nitrogen content of herbage in bullocks.",
+      "name": "PROFESSOR L. SALTONSTALL",
+      "type": "PERSON",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "An academic institution in the United States associated with Professor Saltonstall's research on animal nutrition.",
+      "name": "UNIVERSITY OF CORNELL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "An experimental animal used in research to study grazing behavior and nitrogen content in herbage.",
+      "name": "BULLOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "Chemical element measured in the rumen contents to determine the protein richness of the bullock's diet.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "The selective grazing behavior where animals harvest preferred parts of the pasture.",
+      "name": "CREAMING THE HERBAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "Domesticated bovine used as an example for discussing selective plant consumption and progressive defoliation.",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "The gradual reduction or consumption of grass by grazing animals, affecting regrowth rates.",
+      "name": "PROGRESSIVE DEFOLIATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "The process where grass recovers and builds up reserves in its roots after being grazed.",
+      "name": "BLAZE OF GROWTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4796"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Professor L. Saltonstall is affiliated with the University of Cornell where the referenced research took place.",
+      "source": "PROFESSOR L. SALTONSTALL",
+      "target": "UNIVERSITY OF CORNELL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "Professor L. Saltonstall conducted observations and experiments regarding the nitrogen content in the rumen of the bullock.",
+      "source": "PROFESSOR L. SALTONSTALL",
+      "target": "BULLOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "The bullock's diet was evaluated by measuring the nitrogen content of the herbage collected in its rumen.",
+      "source": "BULLOCK",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "Grazing animals practice creaming the herbage to select a diet richer in protein.",
+      "source": "BULLOCK",
+      "target": "CREAMING THE HERBAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "Cows exhibit plant selection behavior that leads to progressive defoliation of the pasture.",
+      "source": "COW",
+      "target": "PROGRESSIVE DEFOLIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4796"
+    },
+    {
+      "description": "Proper rest periods enable grass to achieve its blaze of growth and restore root reserves.",
+      "source": "BLAZE OF GROWTH",
+      "target": "PROGRESSIVE DEFOLIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4796"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Plant material used for grazing and livestock feed",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Farm animals measured in standard units exerting pressure on pasture",
+      "name": "ANIMAL UNITS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Feed provided in addition to pasture grazing",
+      "name": "SUPPLEMENTARY FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Nutritional measurement unit used to calculate feed equivalent",
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Valuable foodstuff often in short supply not fully measured by starch equivalent",
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Pastures managed by André Voisin",
+      "name": "VOISIN PASTURES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Grazing method practiced and studied",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Governmental body involved in agricultural advisory services",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Chemical nutrient applied to pastures at moderate quantities",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2761"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Animal units exert pressure and consume grass on pastures",
+      "source": "ANIMAL UNITS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Supplementary feeding provides a percentage of the starch equivalent for livestock",
+      "source": "SUPPLEMENTARY FEEDING",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Starch-equivalent method fails to take into consideration protein production",
+      "source": "STARCH EQUIVALENT",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Nitrogen was applied as a fertilizer to the Voisin pastures in 1954 and 1955",
+      "source": "NITROGEN",
+      "target": "VOISIN PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2761"
+    },
+    {
+      "description": "Rational grazing is practiced on the Voisin pastures",
+      "source": "RATIONAL GRAZING",
+      "target": "VOISIN PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2761"
+    }
+  ]
+}

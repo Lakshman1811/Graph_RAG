@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL / FERTILIZER / TECHNOLOGY",
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "A fertilizer containing phosphorus and potassium (PK) whose application increased grass yield and showed persistent effects.",
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "Fertilizers containing nitrogen, which act immediately on grass yield and growth vigour.",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "The vegetation being studied, whose growth vigour and fresh yield are affected by various fertilizers.",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "A specific nitrogenous fertilizer whose action is noted to be less rapid than nitrate of lime.",
+      "name": "AMMONIUM NITRATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "A nitrogenous fertilizer mentioned for its rapid action compared to ammonium nitrate.",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "A location where experiments regarding the production of grass by one unit of nitrogen were conducted.",
+      "name": "ADMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "Researcher or experiment context referenced in the text regarding nitrogen experiments.",
+      "name": "ZIIRN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4725"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The phospho-potassic fertiliser increased the yield of grass by 33% and showed persistent effects across six rotations.",
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "The combined use of phospho-potassic and nitrogenous fertilisers brought about an increase of 70% in yield.",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "Nitrogen acts immediately on the rotation for which it was applied and is rapidly consumed by growing grass.",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "Ammonium nitrate is a type of nitrogenous fertiliser whose action is much less rapid than that of nitrate of lime.",
+      "source": "AMMONIUM NITRATE",
+      "target": "NITRATE OF LIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_4725"
+    },
+    {
+      "description": "Ziirn's experiments at Admont evaluated the production of grass due to nitrogen units.",
+      "source": "ZIIRN",
+      "target": "ADMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4725"
+    }
+  ]
+}

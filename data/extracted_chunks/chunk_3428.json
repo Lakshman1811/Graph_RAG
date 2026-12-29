@@ -1,0 +1,139 @@
+{
+  "entities": [
+    {
+      "description": "Organic fertilizer used to improve soil fertility and structure",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Natural fertilizer derived from animal dung used by growers",
+      "name": "KRAAL-MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Cereal crop that forms mycorrhiza and requires humus",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Crop that is a mycorrhiza former",
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Organic matter vital for soil life, crumb structure, and crop resistance",
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Geographical region referenced for agricultural practices and maize data",
+      "name": "SOUTH AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Geographical region where composting spread rapidly among farms",
+      "name": "RHODESIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Government department in Rhodesia that publishes annual returns on compost production",
+      "name": "AGRICULTURAL DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Individual who wrote a letter about the importance of humus and composting",
+      "name": "CAPTAIN MOUBRAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Publication featuring a letter from Captain Moubray",
+      "name": "FARMER'S WEEKLY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Creator of the Indore Process for converting wastes into compost",
+      "name": "SIR ALBERT HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Composting method developed by Sir Albert Howard",
+      "name": "INDORE PROCESS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Visitor to Mashonaland who evaluated agricultural claims",
+      "name": "SIR DANIEL HALL",
+      "type": "PERSON",
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Region visited by Sir Daniel Hall",
+      "name": "MASHONALAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3428"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Compost application improves soil fertility in South Africa and other cropping areas",
+      "source": "COMPOST",
+      "target": "SOUTH AFRICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Maize requires regular supplies of humus to resist pests and circulate protein",
+      "source": "HUMUS",
+      "target": "MAIZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Sugar-cane is noted as a mycorrhiza former similarly to maize",
+      "source": "SUGAR-CANE",
+      "target": "MAIZE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "The Agricultural Department in Rhodesia publishes statistics on compost made on farms",
+      "source": "AGRICULTURAL DEPARTMENT",
+      "target": "RHODESIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Captain Moubray wrote a letter published in the Farmer's Weekly discussing humus",
+      "source": "CAPTAIN MOUBRAY",
+      "target": "FARMER'S WEEKLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Sir Albert Howard developed the Indore Process for composting",
+      "source": "SIR ALBERT HOWARD",
+      "target": "INDORE PROCESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3428"
+    },
+    {
+      "description": "Sir Daniel Hall visited Mashonaland and evaluated agricultural claims",
+      "source": "SIR DANIEL HALL",
+      "target": "MASHONALAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3428"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "entities": [
+    {
+      "description": "Corn Refiners Association, an organization representing corn processors",
+      "name": "CRA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Food and Drug Administration, a federal agency responsible for protecting public health",
+      "name": "FDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Environmental Protection Agency, a federal agency tasked with environmental protection",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Genetically modified corn, approved by regulatory agencies for consumption",
+      "name": "GM CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "High-fructose corn syrup, commonly used as a sweetener and sometimes fed to bees",
+      "name": "HFCS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Natural sweetener found in fruits and honey, predominantly in the form of L-fructose",
+      "name": "FRUCTOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Type of fructose found in natural foods like fruit and honey",
+      "name": "L-FRUCTOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Type of fructose found in high-fructose corn syrup with a different chemical structure",
+      "name": "D-FRUCTOSE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Toxic compound that can build up in HFCS over time or with high temperatures",
+      "name": "HMF",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Insect kept by beekeepers, sensitive to feed types like HFCS",
+      "name": "HONEY BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Alternative feed for bees when unheated honey is unavailable",
+      "name": "SUGAR SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Unheated honey, recommended as the best feed for bees",
+      "name": "UNHEATED HONEY",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "White sugar derived from cane, recommended for making bee feed",
+      "name": "WHITE SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Brown sugar, not recommended for bee feed due to indigestible material",
+      "name": "BROWN SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Cane sugar, the preferred source for sugar used in bee feed",
+      "name": "CANE SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Genetically modified sugar beets used to manufacture non-cane sugar",
+      "name": "GENETICALLY MODIFIED SUGAR BEETS",
+      "type": "CROP",
+      "source_chunk": "chunk_3587"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The CRA points to FDA approval for GM corn",
+      "source": "CRA",
+      "target": "FDA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "The CRA points to EPA approval for GM corn",
+      "source": "CRA",
+      "target": "EPA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "FDA and EPA granted approval for GM corn",
+      "source": "FDA",
+      "target": "GM CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "EPA granted approval for GM corn",
+      "source": "EPA",
+      "target": "GM CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "HFCS contains D-fructose",
+      "source": "HFCS",
+      "target": "D-Fructose",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Natural foods like fruit and honey contain L-fructose",
+      "source": "FRUCTOSE",
+      "target": "L-FRUCTOSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Beekeepers feed HFCS to honey bees",
+      "source": "HFCS",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Enzyme hydrolysis process results in less HMF ending up in the HFCS syrup",
+      "source": "HMF",
+      "target": "HFCS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Sugar syrup is recommended as a much better alternative to HFCS for feeding bees",
+      "source": "SUGAR SYRUP",
+      "target": "HFCS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Unheated honey is recommended as the best feed for bees",
+      "source": "UNHEATED HONEY",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "White sugar should be used for feeding bees",
+      "source": "WHITE SUGAR",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Brown sugar must be avoided because bees cannot digest its material",
+      "source": "BROWN SUGAR",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    },
+    {
+      "description": "Non-cane sugar is manufactured from genetically modified sugar beets",
+      "source": "GENETICALLY MODIFIED SUGAR BEETS",
+      "target": "CANE SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3587"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "entities": [
+    {
+      "description": "Fictional characters from Steinbeck's novel whose rights and social standing are central to the egalitarian themes discussed in the text",
+      "name": "JOAD FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Author of 'The Grapes of Wrath', whose work is analyzed in the context of political and social philosophies",
+      "name": "JOHN STEINBECK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Political reform movement in California organized in the mid-1930s to promote socialist reform",
+      "name": "END POVERTY IN CALIFORNIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Novelist and organizer who mounted a campaign for governor in the mid-1930s",
+      "name": "UPTON SINCLAIR",
+      "type": "PERSON",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Political and social philosophy emphasizing individual liberties, property rights, and ownership",
+      "name": "LIBERTARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Political and social philosophy insisting on equal distribution of wealth, opportunity rights, and the mitigation of absolute property rights",
+      "name": "EGALITARIANISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Novel by John Steinbeck serving as the primary text for exploring social injustice and political philosophies",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Historian who reported on Steinbeck's views regarding the American workforce in California and labor politics",
+      "name": "CHARLES WOLLENBERG",
+      "type": "PERSON",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Agricultural practice of cultivating a single crop over a wide area, noted by Steinbeck as expanding on the Great Plains and in California",
+      "name": "MONOCULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Geographical region mentioned in the context of large-scale agricultural monoculture and farm practices",
+      "name": "GREAT PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "State in the United States mentioned regarding labor politics, white workforce emergence, and large-scale agriculture",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1579"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Upton Sinclair organized the End Poverty in California movement in the mid-1930s.",
+      "source": "UPTON SINCLAIR",
+      "target": "END POVERTY IN CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "John Steinbeck authored The Grapes of Wrath, which is analyzed as an extended case study in social injustice and political philosophy.",
+      "source": "JOHN STEINBECK",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Charles Wollenberg analyzed John Steinbeck's perspectives on the white American workforce and class conflict in California labor politics.",
+      "source": "CHARLES WOLLENBERG",
+      "target": "JOHN STEINBECK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "The Joad family serves as literary subjects whose systemic violations of rights exemplify the egalitarian critique of property-owning classes.",
+      "source": "JOAD FAMILY",
+      "target": "EGALITARIANISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Large-scale monoculture agriculture was observed by Steinbeck spreading across the Great Plains and California.",
+      "source": "MONOCULTURE",
+      "target": "GREAT PLAINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1579"
+    },
+    {
+      "description": "Monoculture agriculture is associated with farming practices in California as observed by Steinbeck.",
+      "source": "MONOCULTURE",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1579"
+    }
+  ]
+}

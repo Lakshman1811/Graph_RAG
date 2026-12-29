@@ -1,0 +1,116 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised for milk and as urban pets, known for manure that is easy to compost and for clearing vegetation",
+      "name": "GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "Miniature goats involved in the urban goat campaign and owned by Grant",
+      "name": "SNOWFLAKE",
+      "type": "CROP",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "Miniature goats involved in the urban goat campaign and owned by Grant",
+      "name": "BROWNIE",
+      "type": "CROP",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "Owner of Snowflake and Brownie who campaigned to legalize miniature goats in the city",
+      "name": "GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "City councilor and neighbor who supported Grant's cause and checked with local departments",
+      "name": "RICHARD CONLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "City department consulted regarding the health issues of keeping miniature goats",
+      "name": "HEALTH DEPARTMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "City agency consulted regarding regulations on keeping miniature goats",
+      "name": "SEATTLE ANIMAL CONTROL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "City known for being a pioneer in local food and which passed an ordinance permitting miniature goats",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "Invasive plant species cleared by goats hired by some city departments",
+      "name": "BLACKBERRY BRAMBLES",
+      "type": "CROP",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "name": "MALE BUCK GOAT",
+      "type": "CROP/ANIMAL taxon or LIVESTOCK subclass, or simply LIVESTOCK/ANIMAL (using CROP category as general fallback or CONCEPT/LIVESTOCK based on guidelines - let's use LIVESTOCK/ANIMAL, wait schema says CROP, DISEASE, CHEMICAL, TECHNOLOGY, ORGANIZATION, PERSON, LOCATION, CONCEPT. Let's use CONCEPT or ANIMAL mapped to CROP category equivalent: CROP)",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "name": "FEMALE DAIRY GOAT",
+      "type": "CROP",
+      "source_chunk": "chunk_380"
+    },
+    {
+      "name": "MINIATURE GOATS",
+      "type": "CROP",
+      "source_chunk": "chunk_380"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grant owns Snowflake and Brownie",
+      "source": "GRANT",
+      "target": "SNOWFLAKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "Grant owns Snowflake and Brownie",
+      "source": "GRANT",
+      "target": "BROWNIE",
+      "weight": 1.0,
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "Richard Conlin supported Grant's campaign to legalize miniature goats",
+      "source": "RICHARD CONLIN",
+      "target": "GRANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "Seattle passed an ordinance permitting miniature goats within the city",
+      "source": "SEATTLE",
+      "target": "GOATS",
+      "weight": 1.0,
+      "source_chunk": "chunk_380"
+    },
+    {
+      "description": "City departments hired goats to clear blackberry brambles",
+      "source": "GOATS",
+      "target": "BLACKBERRY BRAMBLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_380"
+    },
+    {
+      "source": "MALE BUCK GOAT",
+      "target": "GOATS",
+      "weight": 10.0,
+      "source_chunk": "chunk_380"
+    }
+  ]
+}

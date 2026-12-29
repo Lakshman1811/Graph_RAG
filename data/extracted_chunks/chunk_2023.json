@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Historical agricultural systems relying on large-scale public works and massive slave labor",
+      "name": "PREVIOUS AGRICULTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Geographical region with unique mountainous terrain influencing its specific agricultural practices",
+      "name": "GREECE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Crop cultivated in Greece requiring lifetime investments of labor and maintenance",
+      "name": "OLIVE TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Crop cultivated in Greece requiring long-term agricultural commitment and labor",
+      "name": "GRAPEVINES",
+      "type": "CROP",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Ancient Greek city-state and community model rooted in household agriculture and solidarity",
+      "name": "GREEK POLIS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Unique military innovation emerging from the interdependence of Greek agricultural households",
+      "name": "PHALANX",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Geographical peninsula where citizenship, equality, and limited democracy emerged",
+      "name": "PELOPONNESIAN PENINSULA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Scholar whose views on Greek agriculture, politics, and philosophy are examined in the text",
+      "name": "HANSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Technological shifts related to the sea that precipitated political events and economic expansion in Athens",
+      "name": "MARINE TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Ancient city-state that experienced economic and military expansion due to sea power and trade",
+      "name": "ATHENS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2023"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The mountainous geography and specific soils of Greece permitted the cultivation of diverse crops including olive trees and grapevines.",
+      "source": "GREECE",
+      "target": "OLIVE TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Greek geography and rainfall permitted the cultivation of grapevines as part of its agricultural system.",
+      "source": "GREECE",
+      "target": "GRAPEVINES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "The household organization of Greek agriculture served as the foundational base for the emergence of the Greek polis.",
+      "source": "GREECE",
+      "target": "GREEK POLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Hanson argues that Greek ideals, citizenship, and morality rest directly on the household organization of Greek agriculture.",
+      "source": "HANSON",
+      "target": "GREEK POLIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2023"
+    },
+    {
+      "description": "Changes in marine technology precipitated political events and the golden age of Athenian philosophy in Athens.",
+      "source": "MARINE TECHNOLOGY",
+      "target": "ATHENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2023"
+    }
+  ]
+}

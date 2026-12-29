@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "name": "BEE",
+      "type": "CROP_ANIMAL_INSECTS",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Person who raises and manages bees, equivalent to a farmer in apiculture",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Fundamental base for growing crops in traditional husbandry",
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Queen or mother bee serving as the genetic foundation for the hive",
+      "name": "QUEEN BEE",
+      "type": "CROP_ANIMAL_INSECTS",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Experienced beekeeper who shared wisdom regarding genetic diversity in hives",
+      "name": "CHARLES MRAZ",
+      "type": "PERSON",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Agricultural practice of growing only a single strain of one type of crop or animal",
+      "name": "MONOCULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Historical agricultural disaster caused by reliance on a potato monoculture",
+      "name": "IRISH POTATO FAMINE",
+      "type": "DISEASE_EVENT",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Crop that became the primary food source for poor families in Ireland",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Plant disease that devastated potato crops during the Irish Potato Famine",
+      "name": "BLIGHT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Location where the Irish Potato Famine took place",
+      "name": "IRELAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3625"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers rely on the genetic ground within the hive, specifically the queen bee",
+      "source": "BEEKEEPER",
+      "target": "QUEEN BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Charles Mraz shared wisdom regarding genetic diversity in hives with the author",
+      "source": "CHARLES MRAZ",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Monoculture farming in Ireland led to the vulnerability and destruction during the Irish Potato Famine",
+      "source": "MONOCULTURE",
+      "target": "IRISH POTATO FAMINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Potatoes were heavily relied upon in Ireland, creating a monoculture situation",
+      "source": "POTATO",
+      "target": "IRELAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "Blight caused the destruction of potato varieties leading to the Irish Potato Famine",
+      "source": "BLIGHT",
+      "target": "POTATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3625"
+    },
+    {
+      "description": "The Irish Potato Famine occurred in Ireland as a result of crop failure",
+      "source": "IRISH POTATO FAMINE",
+      "target": "IRELAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3625"
+    }
+  ]
+}

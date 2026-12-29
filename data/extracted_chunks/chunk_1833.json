@@ -1,0 +1,42 @@
+{
+  "entities": [
+    {
+      "name": "CROPS",
+      "type": "CROP”,  ",
+      "source_chunk": "chunk_1833"
+    },
+    {
+      "description": "Livestock raised on the farm, including cattle, sheep, and elk",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1833"
+    },
+    {
+      "description": "Machinery used for farming tasks, matched with labor requirements",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1833"
+    },
+    {
+      "description": "Financial and performance records, including diaries and cost of production tracking",
+      "name": "FARM RECORDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1833"
+    },
+    {
+      "description": "Agricultural practice of using minimal external inputs to save money and improve soil",
+      "name": "LOW INPUTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1833"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Machinery requirements must match labor requirements to accomplish farm tasks on time",
+      "source": "MACHINERY",
+      "target": "FARM RECORDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1833"
+    }
+  ]
+}

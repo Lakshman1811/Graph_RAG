@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees that spread across the frontier and were domesticated by humans over millennia",
+      "name": "EUROPEAN HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "Third US President who wrote about the spread of bees in 1788",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "Indigenous peoples who referred to bees as 'white man's fly'",
+      "name": "INDIANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "The first recorded professional apiarist on American shores",
+      "name": "JOHN EALES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "A modern commercial beekeeper mentioned in the text",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "A talented and melancholic minister from Andover who significantly impacted beekeeping",
+      "name": "LORENZO LORRAINE LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "Town in Massachusetts where John Eales was induced to move in 1644",
+      "name": "NEWBURY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "Town in Massachusetts from which John Eales moved",
+      "name": "HINGHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "Geographic region where escaped swarms spread westward",
+      "name": "GREAT PLAINS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2330"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson documented the observations and naming of the European honey bee by Indigenous peoples in 1788",
+      "source": "THOMAS JEFFERSON",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "Indigenous peoples observed the spread of the European honey bee and called it 'white man's fly'",
+      "source": "INDIANS",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "John Eales moved to Newbury in 1644 to run a communal apiary",
+      "source": "JOHN EALES",
+      "target": "NEWBURY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "John Eales relocated from Hingham to Newbury",
+      "source": "JOHN EALES",
+      "target": "HINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "John Miller discusses the financial difficulties and high failure rates associated with beekeeping",
+      "source": "JOHN MILLER",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2330"
+    },
+    {
+      "description": "Lorenzo Lorraine Langstroth entered the beekeeping business and revolutionized it",
+      "source": "LORENZO LORRAINE LANGSTROTH",
+      "target": "EUROPEAN HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2330"
+    }
+  ]
+}

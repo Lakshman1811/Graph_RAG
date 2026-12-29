@@ -1,0 +1,158 @@
+{
+  "entities": [
+    {
+      "description": "Female sheep raised on the farm, mentioned in the context of production costs and record keeping",
+      "name": "EWE",
+      "type": "CROP",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Young sheep, offspring of ewes",
+      "name": "LAMB",
+      "type": "CROP",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Bovine farm animals, including calves and cattle",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Agricultural feed provided to livestock, representing a major production cost",
+      "name": "FEED",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Agricultural land used for grazing livestock",
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Dried grass used as fodder for livestock",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Professional services provided by a veterinarian",
+      "name": "VET CALL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Medical treatments used by veterinarians and farmers",
+      "name": "MEDICINE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Practical abilities in carpentry, electrical work, and machinery repair",
+      "name": "FARM SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Supplementary food treats like cattle cubes or corn used to manage livestock",
+      "name": "TREAT",
+      "type": "CROP",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "FINANCIAL RECORDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "PERFORMANCE RECORDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "PRODUCTION COST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "CATTLE CUBES",
+      "type": "FEED",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "BUILDINGS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_188"
+    },
+    {
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_188"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Feed represents a cost associated with maintaining ewes on the farm",
+      "source": "FEED",
+      "target": "EWE",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Feed represents a cost associated with raising lambs",
+      "source": "FEED",
+      "target": "LAMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Vet calls involve costs for trips, labor, and medicine",
+      "source": "MEDICINE",
+      "target": "VET CALL",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    },
+    {
+      "description": "Treats such as cattle cubes or corn are used to assist in managing livestock",
+      "source": "TREAT",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    },
+    {
+      "source": "FINANCIAL RECORDS",
+      "target": "PRODUCTION COST",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    },
+    {
+      "source": "PERFORMANCE RECORDS",
+      "target": "PRODUCTION COST",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    },
+    {
+      "source": "CORN",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    },
+    {
+      "source": "CATTLE CUBES",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_188"
+    }
+  ]
+}

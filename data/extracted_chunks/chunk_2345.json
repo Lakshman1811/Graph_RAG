@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Insects known for complex social structures, colonies, and honey production",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2345"
+    },
+    {
+      "description": "Individuals who tend to honey bees and manage hives",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2345"
+    },
+    {
+      "description": "Pioneer of modern American beekeeping who wrote about honey bee colonies",
+      "name": "LORENZO LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2345"
+    },
+    {
+      "description": "Major beekeeping organization representing domestic commercial beekeepers",
+      "name": "AMERICAN HONEY PRODUCERS ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2345"
+    },
+    {
+      "description": "Umbrella group of commercial beekeepers, sideline beekeepers, and industry participants",
+      "name": "AMERICAN BEEKEEPING FEDERATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2345"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Beekeepers tend, manage, and care for honey bees",
+      "source": "BEEKEEPER",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2345"
+    },
+    {
+      "description": "Commercial beekeepers are members of the American Honey Producers Association",
+      "source": "AMERICAN HONEY PRODUCERS ASSOCIATION",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2345"
+    },
+    {
+      "description": "Commercial beekeepers and other industry stakeholders participate in the American Beekeeping Federation",
+      "source": "AMERICAN BEEKEEPING FEDERATION",
+      "target": "BEEKEEPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2345"
+    }
+  ]
+}

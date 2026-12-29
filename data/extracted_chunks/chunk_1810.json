@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "description": "Educational institutions that receive federal funding based on the number of farmers in their state",
+      "name": "UNIVERSITIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Individuals or entities engaged in cultivating land, managing farms, and making a living from agriculture",
+      "name": "FARMER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "An agricultural enterprise where people attempt to make a living from the land, regardless of acreage or income",
+      "name": "FARM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Specialty crops grown for profit on small acreages, such as on the Biggest Little Farm in America",
+      "name": "GOURMET VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Farm animals raised alongside crops on agricultural plots",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Government entity that defines farmers for tax purposes and provides tax reductions",
+      "name": "IRS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Official IRS publication detailing tax guidelines and definitions for farmers",
+      "name": "FARMER'S TAX GUIDE 225",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Publication detailing specific criteria for who qualifies as a farmer for tax purposes",
+      "name": "FARMERS FOR TAX PURPOSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1810"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Universities express outrage because the sizes of their federally funded programs are determined by the number of farmers in their state",
+      "source": "UNIVERSITIES",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Farmers operate and manage farms to make a living from the land",
+      "source": "FARMER",
+      "target": "FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Farms produce gourmet vegetables and livestock as part of their agricultural output",
+      "source": "FARM",
+      "target": "GOURMET VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Farms utilize combinations of vegetables and livestock in research plots",
+      "source": "FARM",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "The IRS defines farmers strictly to determine eligibility for tax reductions",
+      "source": "IRS",
+      "target": "FARMER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Farmer's Tax Guide 225 provides the short explanation of how the IRS defines a farmer",
+      "source": "IRS",
+      "target": "FARMER'S TAX GUIDE 225",
+      "weight": 1.0,
+      "source_chunk": "chunk_1810"
+    },
+    {
+      "description": "Publication N-1000 provides a detailed explanation of who qualifies as a farmer under IRS rules",
+      "source": "IRS",
+      "target": "FARMERS FOR TAX PURPOSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1810"
+    }
+  ]
+}

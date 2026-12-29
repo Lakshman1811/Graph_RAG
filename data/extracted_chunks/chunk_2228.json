@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "name": "RESOURCE SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "name": "FUNCTIONAL INTEGRITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "name": "UTILITARIAN MAXIM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "name": "JEREMY BENTHAM",
+      "type": "PERSON",
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "name": "FOOD PRODUCTION STRATEGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2228"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JEREMY BENTHAM",
+      "target": "UTILITARIAN MAXIM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "source": "SUSTAINABILITY",
+      "target": "UTILITARIAN MAXIM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "source": "RESOURCE SUFFICIENCY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2228"
+    },
+    {
+      "source": "FOOD PRODUCTION STRATEGY",
+      "target": "RESOURCE SUFFICIENCY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2228"
+    }
+  ]
+}

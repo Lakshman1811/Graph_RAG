@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "City located in Missouri, serving as the main geographic focus for urban agriculture and community initiatives",
+      "name": "ST. LOUIS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "Organization founded in 1984 focused on greening St. Louis, building food security, and supporting community and school gardens",
+      "name": "GATEWAY GREENING",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "Urban farm created by Gateway Greening in 2005 providing job training and therapeutic horticulture",
+      "name": "CITY SEEDS URBAN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "Local faith-based service agency partnering with Gateway Greening to provide clients for farm work",
+      "name": "ST. PATRICK CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "A war veteran and client of City Seeds who gained farming and landscaping skills",
+      "name": "HERMAN REID",
+      "type": "PERSON",
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "A City Seeds trainee who gained gardening and pruning experience after prison",
+      "name": "JASON SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "State department where Jason Smith previously worked pruning trees",
+      "name": "MISSOURI DEPARTMENT OF TRANSPORTATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_512"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gateway Greening operates in St. Louis with the goal of greening the city and building food security",
+      "source": "GATEWAY GREENING",
+      "target": "ST. LOUIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "Gateway Greening created and runs the City Seeds Urban Farm in downtown St. Louis",
+      "source": "GATEWAY GREENING",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "St. Patrick Center provides clients who work and receive training at City Seeds Urban Farm",
+      "source": "ST. PATRICK CENTER",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "Herman Reid worked as a trainee at City Seeds Urban Farm to gain landscaping and farming skills",
+      "source": "HERMAN REID",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_512"
+    },
+    {
+      "description": "Jason Smith worked as a trainee at City Seeds Urban Farm after being referred by his parole officer",
+      "source": "JASON SMITH",
+      "target": "CITY SEEDS URBAN FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_512"
+    }
+  ]
+}

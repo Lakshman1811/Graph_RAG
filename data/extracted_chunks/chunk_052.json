@@ -1,0 +1,99 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEES",
+      "type": "CROP/LIVESTOCK insect managed for honey and pollination in beekeeping operations across diverse environments like cities and suburbs",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "BEEHIVE",
+      "type": "TECHNOLOGY physical structure and equipment housing a colony of honey bees, requiring specific placement conditions such as level ground",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "FORAGE AVAILABILITY",
+      "type": "CONCEPT the presence and abundance of flowering plants within a honey bee's foraging range supplying food and nectar",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON individual who manages and keeps honey bee colonies using standard equipment and evaluating site locations",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT agricultural practice involving the care, management, and housing of honey bee colonies for honey production",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "STANDARD EQUIPMENT",
+      "type": "TECHNOLOGY tried and true tools, covers, mowers, and hive parts evolved over time for use in beekeeping",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "STEEP SLOPE",
+      "type": "LOCATION SCHEME",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "GENTLE SLOPE",
+      "type": "LOCATION SCHEME",
+      "source_chunk": "chunk_052"
+    },
+    {
+      "name": "FLOWERING PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_052"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BEEKEEPER",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    },
+    {
+      "source": "BEEHIVE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    },
+    {
+      "source": "HONEY BEES",
+      "target": "FORAGE AVAILABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "STANDARD EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    },
+    {
+      "source": "BEEKEEPING",
+      "target": "STANDARD EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    },
+    {
+      "source": "BEEHIVE",
+      "target": "STEEP SLOPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    },
+    {
+      "source": "BEEHIVE",
+      "target": "GENTLE SLOPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    },
+    {
+      "source": "HONEY BEES",
+      "target": "FLOWERING PLANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_052"
+    }
+  ]
+}

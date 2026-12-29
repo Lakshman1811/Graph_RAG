@@ -1,0 +1,123 @@
+{
+  "entities": [
+    {
+      "description": "The interaction between grazing animals and pasture vegetation",
+      "name": "GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Livestock that feeds on pasture plants",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Vegetation found in pastures, including grasses and legumes",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Chemical substances applied to influence plant growth and yield",
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Legume species frequently sown in pastures, associated with high yields and bloat risks",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "A dangerous and potentially fatal condition in cattle caused by consuming certain plants like white clover",
+      "name": "BLOAT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "A region in France mentioned regarding pasture studies and bloat ravages",
+      "name": "BRITTANY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Insect pest that attacks specific strains of white clover",
+      "name": "POTATO LEAFHOPPER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "name": "LEGUMES",
+      "type": "CROPNOWLEDGEGROUPANICPLANTOFTHEFAMILYFABACEAEGROWNASPASTUREFEEDSTHATWEREEXAMINEDINBOTANICALSTUDIES",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "name": "STRAIN A",
+      "type": "CROP",
+      "source_chunk": "chunk_779"
+    },
+    {
+      "name": "STRAIN B",
+      "type": "CROP",
+      "source_chunk": "chunk_779"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Grazing is defined as the meeting and interaction of cow and grass.",
+      "source": "GRAZING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Cows consume and graze on grass in pastures.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Certain varieties of white clover can cause bloat in cattle.",
+      "source": "WHITE CLOVER",
+      "target": "BLOAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Bloat causes fatal conditions and death in cattle.",
+      "source": "BLOAT",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Potato Leafhopper attacks and destroys specific strains of white clover.",
+      "source": "POTATO LEAFHOPPER",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    },
+    {
+      "description": "Fertilisers are used to influence the yield and resistance of pasture plants.",
+      "source": "FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    },
+    {
+      "source": "STRAIN A",
+      "target": "POTATO LEAFHOPPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    },
+    {
+      "source": "STRAIN A",
+      "target": "STRAIN B",
+      "weight": 1.0,
+      "source_chunk": "chunk_779"
+    }
+  ]
+}

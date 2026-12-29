@@ -1,0 +1,50 @@
+{
+  "entities": [
+    {
+      "description": "Honeybee strains known to thrive in small spaces and well adapted for nuc making methods",
+      "name": "RUSSIAN STRAINS OF BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3652"
+    },
+    {
+      "description": "Standard hive equipment used for housing honeybee colonies",
+      "name": "TEN-FRAME HIVE BODY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3652"
+    },
+    {
+      "description": "A box used to divide a hive into two separate cavities for nuc management",
+      "name": "DIVISION BOARD FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3652"
+    },
+    {
+      "description": "Geographical location mentioned as a reference point for the timing of making nucs",
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3652"
+    },
+    {
+      "description": "Specialized commercial equipment offered by companies for making nucs",
+      "name": "NUC-MAKING BOXES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3652"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Russian strains of bees are specifically noted as being well adapted for use with the described nuc making method",
+      "source": "RUSSIAN STRAINS OF BEES",
+      "target": "TEN-FRAME HIVE BODY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3652"
+    },
+    {
+      "description": "Vermont is referenced as the location where making nucs in May or early June leads to successful overwintering preparation",
+      "source": "VERMONT",
+      "target": "TEN-FRAME HIVE BODY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3652"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "SCREENED BOTTOM BOARD",
+      "type": "TECHNOLOGY\", \"description\": \"A modified hive bottom using hardware cloth to improve ventilation, reduce equipment needs, and help manage mites",
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "name": "HARDWARE CLOTH",
+      "type": "TECHNOLOGY\", \"description\": \"Mesh material stapled over the opening of a modified bottom board",
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "name": "MITES",
+      "type": "DISEASE\", \"description\": \"Parasitic pests that affect bee colonies, which can fall through screened bottom boards",
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP\", \"description\": \"Insects kept in hives that produce honey and cluster together to survive cold temperatures",
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION\", \"description\": \"Geographic location known for long, cold winters where bee survival was observed",
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL\", \"description\": \"High-quality food source for bees during the winter months",
+      "source_chunk": "chunk_3677"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SCREENED BOTTOM BOARD",
+      "target": "HARDWARE CLOTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "source": "SCREENED BOTTOM BOARD",
+      "target": "MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "source": "SCREENED BOTTOM BOARD",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "source": "HONEY BEES",
+      "target": "VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3677"
+    },
+    {
+      "source": "HONEY BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3677"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "description": "Joel Salatin, who reports on the expansion and operations of Polyface Farm",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "The sustainable farm that feeds thousands of families and uses innovative contract farming models",
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Mobile chicken coops used by Polyface to house layer hens",
+      "name": "EGGOBILES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Layer hens raised for egg production in Eggmobiles",
+      "name": "LAYER HENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Shelters used for raising broiler chickens",
+      "name": "BROILER SHELTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Cows raised and rotated through pastures by Polyface",
+      "name": "POLYFACE COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Pigs raised by the contract farmer in her third year",
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Dairy herd established by the new apprentice farmer",
+      "name": "DAIRY HERD",
+      "type": "CROP",
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Beef cow herd managed by Polyface on leased land",
+      "name": "POLYFACE BEEF COW HERD",
+      "type": "CROP",
+      "source_chunk": "chunk_4163"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin reports on the operations, expansion, and contract models of Polyface",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Polyface owns layer hens that are housed in Eggmobiles",
+      "source": "POLYFACE",
+      "target": "LAYER HENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Layer hens are run inside Eggmobiles by the contract farmer",
+      "source": "EGGOBILES",
+      "target": "LAYER HENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Polyface contract farmer moves Polyface cows as part of her responsibilities",
+      "source": "POLYFACE COWS",
+      "target": "POLYFACE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "The contract farmer transitioned from broiler shelters to raising pigs in her third year",
+      "source": "BROILER SHELTERS",
+      "target": "PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4163"
+    },
+    {
+      "description": "Polyface manages the Polyface beef cow herd on leased land",
+      "source": "POLYFACE",
+      "target": "POLYFACE BEEF COW HERD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4163"
+    }
+  ]
+}

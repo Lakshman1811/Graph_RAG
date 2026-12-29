@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "System of grazing involving short rest periods, which can lead to nutritional imbalance in cows",
+      "name": "INTENSIVE GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2632"
+    },
+    {
+      "description": "Farm animals feeding on grass, such as cows",
+      "name": "STOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_2632"
+    },
+    {
+      "description": "Metabolic disorder in livestock associated with certain grazing systems and temporary swards",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2632"
+    },
+    {
+      "description": "Agricultural practice involving the rotation of crops and temporary swards (leys)",
+      "name": "LEY FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2632"
+    },
+    {
+      "description": "Grazing system developed by the author governed by four universal laws",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2632"
+    },
+    {
+      "description": "Well-known graminaceous plant cited as an example regarding root reserves and re-growth",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2632"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "An intensive grazing system with short rest periods provides very young grass to the stock.",
+      "source": "INTENSIVE GRAZING SYSTEM",
+      "target": "STOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2632"
+    },
+    {
+      "description": "The phenomenon of grass tetany is accentuated when temporary swards increase in relation to permanent grassland in ley farming.",
+      "source": "LEY FARMING",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2632"
+    },
+    {
+      "description": "Wheat is used as an example of a graminaceous plant to illustrate root reserves and re-growth principles relevant to pasture grass.",
+      "source": "WHEAT",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2632"
+    }
+  ]
+}

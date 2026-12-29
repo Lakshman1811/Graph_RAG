@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "description": "Farming operation owned by the Miller family, known for commercial beekeeping and honey production",
+      "name": "MILLER HONEY FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Machinery used by Miller Honey Farms for loading and unloading beehive pallets",
+      "name": "SKID-STEER 610 BOBCAT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Tree crop whose increasing demand drove up pollination prices and beekeeping services",
+      "name": "ALMOND",
+      "type": "CROP",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "State in the United States where beekeepers haul their hives each spring for pollination",
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Member of the Miller family who bought property in Newcastle as a winter base of operations",
+      "name": "NEIL MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Location in California, east of Sacramento, serving as a winter base for the Millers",
+      "name": "NEWCASTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Location in Idaho from which John moved to California",
+      "name": "BLACKFOOT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Commercial beekeeper whose beekeeping season centers around February in California",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Wife of John Miller",
+      "name": "JAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Pollinator insect crucial for almond orchard fertilization and agricultural production",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "City in California's Central Valley that lies at the center of the agricultural universe for beekeepers",
+      "name": "MODESTO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Major agricultural region in California where almond acreage blocks are large and contiguous",
+      "name": "CENTRAL VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2378"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller Honey Farms utilized a skid-steer 610 Bobcat as their first forklift in 1973",
+      "source": "MILLER HONEY FARMS",
+      "target": "SKID-STEER 610 BOBCAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Farmers planted more almonds, creating high demand for commercial beekeeping services",
+      "source": "ALMOND",
+      "target": "MILLER HONEY FARMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Neil Miller bought property in Newcastle, California, to serve as a winter base of operations",
+      "source": "NEIL MILLER",
+      "target": "NEWCASTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "John Miller moved from Blackfoot to California with his bride Jan",
+      "source": "JOHN MILLER",
+      "target": "BLACKFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "John Miller brings his beehives to California every year for the almond bloom season",
+      "source": "JOHN MILLER",
+      "target": "CALIFORNIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "John Miller brings every hive he owns to California to pollinate almonds",
+      "source": "JOHN MILLER",
+      "target": "ALMOND",
+      "weight": 1.0,
+      "source_chunk": "chunk_2378"
+    },
+    {
+      "description": "Modesto lies at the center of California's Central Valley, serving as a hub for beekeepers during the almond bloom",
+      "source": "MODESTO",
+      "target": "CENTRAL VALLEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2378"
+    }
+  ]
+}

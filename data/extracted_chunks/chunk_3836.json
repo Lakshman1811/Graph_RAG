@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "name": "HONEY",
+      "type": "CROP, PRODUCT, FOOD",
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "name": "CLOSTRIDIUM BOTULINUM",
+      "type": "DISEASE, BACTERIA",
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "name": "INFANT BOTULISM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "name": "CENTERS FOR DISEASE CONTROL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "name": "UTAH",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "name": "ARIZONA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "name": "CALIFORNIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3836"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY",
+      "target": "CLOSTRIDIUM BOTULINUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "source": "CLOSTRIDIUM BOTULINUM",
+      "target": "INFANT BOTULISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3836"
+    },
+    {
+      "source": "CENTERS FOR DISEASE CONTROL",
+      "target": "INFANT BOTULISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3836"
+    }
+  ]
+}

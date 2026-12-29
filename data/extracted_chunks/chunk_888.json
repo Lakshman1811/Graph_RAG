@@ -1,0 +1,102 @@
+{
+  "entities": [
+    {
+      "name": "AMMONIA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Chemical compound produced in excess in the rumen from non-protein nitrogen, leading to toxic effects.",
+      "name": "NON-PROTEIN NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Condition caused by alkalosis resulting from ammonia excess, characterized by low magnesium blood content.",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Physiological condition caused by the presence of excess ammonia in the blood.",
+      "name": "ALKALOSIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Organ responsible for converting toxic ammonia into urea in mammals.",
+      "name": "LIVER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Organ responsible for excreting urea conveyed by the circulation.",
+      "name": "KIDNEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Harmless chemical form synthesized from ammonia by the liver to be excreted by the kidney.",
+      "name": "UREA",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Researcher cited regarding the resorption of non-protein nitrogen and ammonia toxicity.",
+      "name": "LATTEUR",
+      "type": "PERSON",
+      "source_chunk": "chunk_888"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Resorption of non-protein nitrogen takes place almost entirely in the form of ammonia.",
+      "source": "NON-PROTEIN NITROGEN",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Ammonia excess brings about fixed alkalosis and a fall in blood calcium and magnesium content.",
+      "source": "AMMONIA",
+      "target": "ALKALOSIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Alkalosis due to ammonia excess explains the hypomagnesemia ascertained in grass tetany.",
+      "source": "ALKALOSIS",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "The liver converts toxic ammonia in the blood into urea.",
+      "source": "LIVER",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "The liver synthesizes urea from ammonia.",
+      "source": "LIVER",
+      "target": "UREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Urea is conveyed by circulation to the kidney for excretion.",
+      "source": "UREA",
+      "target": "KIDNEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_888"
+    },
+    {
+      "description": "Latteur writes about the resorption of non-protein nitrogen and the resulting ammonia toxicity.",
+      "source": "LATTEUR",
+      "target": "AMMONIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_888"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Equipment used to blow bees away during harvesting",
+      "name": "BLOWER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "Insects involved in honey production and hive management",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "A small device acting as a one-way door to clear bees from honey supers",
+      "name": "BEE ESCAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "A board featuring an escape mechanism to remove bees from honey supers faster",
+      "name": "ESCAPE BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "Box placed above the inner cover to hold honey",
+      "name": "HONEY SUPER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "An instrument used to measure moisture content in honey to determine ripeness",
+      "name": "REFRACTOMETER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "The final sweet product produced by bees from nectar",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "The sweet liquid collected by bees to transform into honey",
+      "name": "NECTAR",
+      "type": "CROP",
+      "source_chunk": "chunk_3807"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The blower is used for harvesting while managing the behavior of bees",
+      "source": "BLOWER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "The bee escape is placed in the inner cover to help remove bees from the honey super",
+      "source": "BEE ESCAPE",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "The escape board serves a similar function to the bee escape in removing bees from honey supers",
+      "source": "ESCAPE BOARD",
+      "target": "HONEY SUPER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "The refractometer is used to test the moisture content and ripeness of honey",
+      "source": "REFRACTOMETER",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "Bees transform nectar into ripe honey",
+      "source": "BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3807"
+    },
+    {
+      "description": "Bees produce honey which is stored in combs",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3807"
+    }
+  ]
+}

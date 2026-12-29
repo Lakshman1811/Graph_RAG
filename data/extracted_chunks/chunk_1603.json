@@ -1,0 +1,67 @@
+{
+  "entities": [
+    {
+      "name": "COMPUTER",
+      "type": "TECHNOLOGYTCHOLLOLOGYNOLOGY",
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "name": "COMPUTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "name": "ANIMAL DRUGS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "name": "MOLDBOARD PLOW",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "name": "FORAGE CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "name": "NORMAN WIRZBA",
+      "type": "PERSON",
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "name": "RENÉ DESCARTES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_1603"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The computer meters animal drugs and feed rations in an industrialized dairy.",
+      "source": "COMPUTER",
+      "target": "ANIMAL DRUGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "description": "The computer records milk production data automatically in an industrialized dairy.",
+      "source": "COMPUTER",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_1603"
+    },
+    {
+      "description": "René Descartes influenced centuries of neglect regarding embodied experience through mind-body dualism.",
+      "source": "RENÉ DESCARTES",
+      "target": "NORMAN WIRZBA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1603"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROPINCLUDEDOBJECTSALSOCONSIDEREDASPASTUREFEEDSTUFFORFORAGEPLANTSOURCEFORCOWSFEEDINGINTHISCONTEXTASANORGANICPLANTMATERIALORVEGETATIONCONSUMEDBYANIMALSFORMILKPRODUCTIONANDNUTRITIONALREQUIREMENTSITVARIESINQUALITYANDQUANTITYACROSSGRAZINGPERIODSANDSEASONSCONSIDEREDASAKEYELEMENTINLIVESTOCKDIETSANDGRAZINGSYSTEMSLIKE",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "MILK",
+      "type": "PRODUCT",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "COW",
+      "type": "LIVESTOCK",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "CENTRE NATIONAL D'EXPERIMENTATIONS AGRICOLES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "COURCELLES-CHAUSSY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "MOSSELLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "ISERE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_854"
+    },
+    {
+      "name": "FRENCH ALPS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_854"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_854"
+    },
+    {
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_854"
+    },
+    {
+      "source": "CENTRE NATIONAL D'EXPERIMENTATIONS AGRICOLES",
+      "target": "COURCELLES-CHAUSSY",
+      "weight": 1.0,
+      "source_chunk": "chunk_854"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_854"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_854"
+    },
+    {
+      "source": "GRASS",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_854"
+    }
+  ]
+}

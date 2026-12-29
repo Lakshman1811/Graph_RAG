@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "A major fiber and cash crop known for being a robust grower and standing up well to adverse soil and weather conditions in India.",
+      "name": "COTTON",
+      "type": "CROP",
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "Country noted for robust cotton growth and adverse soil and weather conditions.",
+      "name": "INDIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "Geographical region where research began in 1899 focusing on mycological studies.",
+      "name": "WEST INDIES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "A major crop studied for fungous diseases in the West Indies and later grown successfully at Indore.",
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "Location where excellent crops of cane were grown and converted into crude sugar.",
+      "name": "INDORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "The positive aspect of the growing organism, opposed by disease.",
+      "name": "HEALTH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "Interference with, distortion, or negation of the positive aspect of a growing organism.",
+      "name": "PLANT DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3302"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cotton is grown as a robust crop in India.",
+      "source": "COTTON",
+      "target": "INDIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "Fungous diseases of sugar-cane were studied and observed while working in the West Indies.",
+      "source": "SUGAR-CANE",
+      "target": "WEST INDIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "Excellent crops of sugar-cane were successfully grown at Indore.",
+      "source": "SUGAR-CANE",
+      "target": "INDORE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3302"
+    },
+    {
+      "description": "Plant disease is viewed as an interference with or negation of health.",
+      "source": "PLANT DISEASE",
+      "target": "HEALTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_3302"
+    }
+  ]
+}

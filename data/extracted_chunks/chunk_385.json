@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Owner of Rent-A-Ruminant and speaker on the use of goats for clearing vegetation",
+      "name": "TAMMY DUNAKIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Business that provides goats for clearing vegetation",
+      "name": "RENT-A-RUMINANT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Location in Washington where Rent-A-Ruminant operates",
+      "name": "VASHON, WASHINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Animal used for grazing, clearing brush, and weed control",
+      "name": "GOATS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Expert arguing against the indiscriminate use of goats for brush clearing and biodiversity preservation",
+      "name": "DR. JON GELBARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "International nonprofit working to preserve biodiversity and global sustainability",
+      "name": "CONSERVATION INITIATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Founder of the Goat Justice League advocating for urban goat raising",
+      "name": "JENNIE GRANT",
+      "type": "PERSON",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Organization advocating for urban goat keeping",
+      "name": "GOAT JUSTICE LEAGUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Location in Washington where Jennie Grant sought to raise goats",
+      "name": "SEATTLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Livestock used for milk production and grazing",
+      "name": "SHEEP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "name": "WEEDS",
+      "type": "CROP_OR_VEGETATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "name": "NATIVE PLANT SPECIES",
+      "type": "CROP_OR_VEGETATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_385"
+    },
+    {
+      "name": "DEPARTMENT OF PLANNING",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_385"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tammy Dunakin owns Rent-A-Ruminant, which utilizes goats for clearing vegetation.",
+      "source": "TAMMY DUNAKIN",
+      "target": "RENT-A-RUMINANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Rent-A-Ruminant is located and operates in Vashon, Washington.",
+      "source": "RENT-A-RUMINANT",
+      "target": "VASHON, WASHINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Dr. Jon Gelbard is associated with Conservation Initiative as an expert working on biodiversity and sustainability.",
+      "source": "DR. JON GELBARD",
+      "target": "CONSERVATION INITIATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Jennie Grant is the founder of the Goat Justice League.",
+      "source": "JENNIE GRANT",
+      "target": "GOAT JUSTICE LEAGUE",
+      "weight": 1.0,
+      "source_chunk": "chunk_385"
+    },
+    {
+      "description": "Jennie Grant wanted to raise goats at her home in Seattle.",
+      "source": "JENNIE GRANT",
+      "target": "SEATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_385"
+    },
+    {
+      "source": "GOATS",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_385"
+    },
+    {
+      "source": "SHEEP",
+      "target": "WEEDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_385"
+    }
+  ]
+}

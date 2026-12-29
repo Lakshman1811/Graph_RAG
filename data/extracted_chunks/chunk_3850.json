@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEES",
+      "type": "CROPID ANIMAL OR INSECT OR LIVESTOCK OR INSECT - Let's use LIVESTOCK or CROP? The prompt suggests CROP, ANIMAL, TECHNOLOGY, etc. Let's use ANIMAL or CROP. Or 'BEE'/'HONEY BEES' as CROP/ANIMAL. Let's use ANIMAL",
+      "source_chunk": "chunk_3850"
+    },
+    {
+      "description": "Insects that live in hives, produce honey, wax, propolis, pollen, and bee venom, and act as pollinators.",
+      "name": "HONEY BEES",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3850"
+    },
+    {
+      "description": "The physical structure or home where honey bees live.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3850"
+    },
+    {
+      "description": "A therapeutic treatment utilizing venom extracted from bees.",
+      "name": "BEE VENOM THERAPY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3850"
+    },
+    {
+      "description": "Products made or provided by bees including honey, wax, propolis, pollen, and bee venom.",
+      "name": "BEE PRODUCTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3850"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honey bees live in and construct hives.",
+      "source": "HONEY BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3850"
+    },
+    {
+      "description": "Honey bees produce bee venom which is used in bee venom therapy.",
+      "source": "HONEY BEES",
+      "target": "BEE VENOM THERAPY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3850"
+    },
+    {
+      "description": "Honey bees produce various valuable products such as honey, wax, propolis, pollen, and bee venom.",
+      "source": "HONEY BEES",
+      "target": "BEE PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3850"
+    }
+  ]
+}

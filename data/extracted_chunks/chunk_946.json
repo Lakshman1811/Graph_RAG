@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "GEITH",
+      "type": "PERSON, ORGANIZATION, or AUTHOR mentioned in the text discussing pasture and grazing management systems",
+      "source_chunk": "chunk_946"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_946"
+    },
+    {
+      "name": "FERTILIZER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_946"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_946"
+    },
+    {
+      "name": "GRAZING SEASON",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_946"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GEITH",
+      "target": "GRAZING SEASON",
+      "weight": 1.0,
+      "source_chunk": "chunk_946"
+    },
+    {
+      "source": "FERTILIZER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_946"
+    },
+    {
+      "source": "GEITH",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_946"
+    }
+  ]
+}

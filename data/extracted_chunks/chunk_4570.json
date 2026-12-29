@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "GROSS MARGIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "RISK MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "GROSS REVENUE INSURANCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "MANAGEMENT-INTENSIVE GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "FEEDER PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "BOB SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_4570"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GROSS MARGIN",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "source": "GROSS REVENUE INSURANCE",
+      "target": "LIVESTOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "source": "MANAGEMENT-INTENSIVE GRAZING",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "source": "BOB SMITH",
+      "target": "FEEDER PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4570"
+    },
+    {
+      "source": "HOGS",
+      "target": "FEEDER PIGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4570"
+    }
+  ]
+}

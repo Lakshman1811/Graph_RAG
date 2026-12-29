@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "The agricultural crop being grown and studied for its diseases and cultivation methods",
+      "name": "SUGAR-CANE",
+      "type": "CROP",
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Agricultural expert and developer of growing methods for sugar-cane",
+      "name": "GEORGE CLARKE",
+      "type": "PERSON",
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "name": "SHAHJAHANPUR EXPERIMENT STATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Location in India where sugar-cane was grown on black cotton soils",
+      "name": "INDORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Organic matter mixed into the soil to provide food materials for the crop",
+      "name": "COMPOST",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Fungi developing in fertile soil round active roots, associated with mycorrhiza",
+      "name": "FUNGI",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Type of soil used for growing sugar-cane at Indore",
+      "name": "BLACK COTTON SOILS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Location of the sugar-cane farm near Poona",
+      "name": "MANJRI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3303"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "George Clarke devised growing methods for sugar-cane at the Shahjahanpur Experiment Station",
+      "source": "GEORGE CLARKE",
+      "target": "SHAHJAHANPUR EXPERIMENT STATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Sugar-cane growing methods at Indore were copied from those devised by George Clarke",
+      "source": "GEORGE CLARKE",
+      "target": "SUGAR-CANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Sugar-cane is grown on black cotton soils at Indore",
+      "source": "SUGAR-CANE",
+      "target": "BLACK COTTON SOILS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Compost is thoroughly mixed with the soil in the trenches for growing sugar-cane",
+      "source": "COMPOST",
+      "target": "SUGAR-CANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3303"
+    },
+    {
+      "description": "Fungi development is observed in the soil around active roots of sugar-cane grown in fertile soil",
+      "source": "FUNGI",
+      "target": "SUGAR-CANE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3303"
+    }
+  ]
+}

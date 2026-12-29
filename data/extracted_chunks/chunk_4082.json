@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "An organization or initiative focused on tackling obesity and improving nutrition in schools",
+      "name": "OBESITY TASK FORCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4082"
+    },
+    {
+      "description": "A person involved with the Obesity Task Force who reports on school cafeteria training programs",
+      "name": "MARTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4082"
+    },
+    {
+      "description": "An organization conducting training programs for school cafeteria workers regarding nutrition and fresh food",
+      "name": "JVUF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4082"
+    },
+    {
+      "description": "A researcher who contributed research to the Farm to College Movements section",
+      "name": "BENJAMIN CHRISINGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4082"
+    },
+    {
+      "description": "A movement focused on bringing locally grown food and sustainable agricultural practices to college campuses",
+      "name": "FARM TO COLLEGE MOVEMENTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4082"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Marty reports on the actions and new requirements established by the county school system following the Obesity Task Force strategy",
+      "source": "MARTY",
+      "target": "OBESITY TASK FORCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4082"
+    },
+    {
+      "description": "JVUF conducts training programs that were established as a requirement by the county school system for cafeteria workers",
+      "source": "JVUF",
+      "target": "OBESITY TASK FORCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4082"
+    },
+    {
+      "description": "Benjamin Chrisinger provided research for the Farm to College Movements",
+      "source": "BENJAMIN CHRISINGER",
+      "target": "FARM TO COLLEGE MOVEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4082"
+    }
+  ]
+}

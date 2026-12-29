@@ -1,0 +1,167 @@
+{
+  "entities": [
+    {
+      "description": "Country where apiculturists may encounter poisonous plants",
+      "name": "CANADA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Poisonous plant encountered by apiculturists",
+      "name": "POISON IVY",
+      "type": "PLANT",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Poisonous plant related to poison ivy",
+      "name": "POISON SUMAC",
+      "type": "PLANT",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Poisonous plant of primary concern in western regions",
+      "name": "POISON OAK",
+      "type": "PLANT",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Dangerous poisonous plant found in the region",
+      "name": "GIANT HOGWEED",
+      "type": "PLANT",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Also known as poison parsnip",
+      "name": "WILD PARSNIP",
+      "type": "PLANT",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Also known as wild parsnip",
+      "name": "POISON PARSNIP",
+      "type": "PLANT",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "A person who raises bees and may encounter poisonous plants and chemical hazards",
+      "name": "APICULTURIST",
+      "type": "PERSON",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Managed colonies of honey bees",
+      "name": "BEE YARDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Organically approved method to combat poisonous plants by covering them",
+      "name": "MULCH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Organically approved method to combat poisonous plants by smothering them",
+      "name": "BLACK PLASTIC",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Chemicals used for spraying that pose danger to hives",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Danger to the hive stemming from human activity such as pesticide application",
+      "name": "CHEMICAL POISONING",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Insects that can be killed or injured by pesticides",
+      "name": "HONEY BEE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_3753"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Apiculturists in Canada encounter poison ivy",
+      "source": "APICULTURIST",
+      "target": "POISON IVY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Apiculturists in Canada encounter poison sumac",
+      "source": "APICULTURIST",
+      "target": "POISON SUMAC",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Apiculturists in western regions are concerned with poison oak",
+      "source": "APICULTURIST",
+      "target": "POISON OAK",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Apiculturists encounter giant hogweed",
+      "source": "APICULTURIST",
+      "target": "GIANT HOGWEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Apiculturists encounter wild parsnip",
+      "source": "APICULTURIST",
+      "target": "WILD PARSNIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Wild parsnip is synonymous with poison parsnip",
+      "source": "WILD PARSNIP",
+      "target": "POISON PARSNIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Apiculturists locate bee yards away from areas with poisonous vegetation",
+      "source": "APICULTURIST",
+      "target": "BEE YARDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Mulch is used as a nontoxic option to smother poisonous plants",
+      "source": "MULCH",
+      "target": "POISON IVY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Black plastic is used to smother poisonous plants like poison ivy and wild parsnip",
+      "source": "BLACK PLASTIC",
+      "target": "POISON PARSNIP",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Pesticides cause chemical poisoning in honey bees",
+      "source": "PESTICIDES",
+      "target": "CHEMICAL POISONING",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    },
+    {
+      "description": "Honey bees are exposed to pesticides leading to mortality",
+      "source": "HONEY BEE",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3753"
+    }
+  ]
+}

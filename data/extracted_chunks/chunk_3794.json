@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Chemical substances studied for toxicity and environmental impact",
+      "name": "CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "Living organism frequently used in toxicity testing and affected by chemicals",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "Organism studied for chemical impacts alongside bees and mice",
+      "name": "HUMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "United States Environmental Protection Agency, influenced by chemical industries",
+      "name": "EPA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "Industries that produce regulated chemicals and influence regulations",
+      "name": "CHEMICAL INDUSTRIES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "Colony collapse disorder affecting honey bees",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3794"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chemicals are tested for their toxicity and safety regarding humans and bees",
+      "source": "CHEMICALS",
+      "target": "HUMAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "Chemical exposure and combinations impact honey bees",
+      "source": "CHEMICALS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "Chemical industry executives move into EPA positions through a revolving door",
+      "source": "CHEMICAL INDUSTRIES",
+      "target": "EPA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3794"
+    },
+    {
+      "description": "Colony collapse disorder affects honey bees",
+      "source": "CCD",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3794"
+    }
+  ]
+}

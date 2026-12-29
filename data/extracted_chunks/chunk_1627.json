@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Author or researcher discussed regarding environmental goals and language",
+      "name": "NORTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Scholar whose views on environmentalism and community are compared with Norton's",
+      "name": "SAGOFF",
+      "type": "PERSON",
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Philosopher mentioned alongside Sagoff regarding language practices",
+      "name": "SELLARS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "National park representing a pilgrimage site for cultivating environmentally oriented community",
+      "name": "YOSEMITE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "National park representing a pilgrimage site for cultivating environmentally oriented community",
+      "name": "YELLOWSTONE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Academic discipline focused on environmental ethics and philosophy",
+      "name": "ENVIRONMENTAL PHILOSOPHY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Food practices and culture of the table considered a potent source of community",
+      "name": "FOOD PRACTICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Movement or ideology that does best when aligning with broad community sources",
+      "name": "ENVIRONMENTALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1627"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Norton makes early arguments in his book regarding scientific terms and environmental goals, as discussed in the text",
+      "source": "NORTON",
+      "target": "ENVIRONMENTAL PHILOSOPHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Sagoff argues for national heritage, cultural identity, and visiting places like Yosemite and Yellowstone to cultivate community",
+      "source": "SAGOFF",
+      "target": "YOSEMITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Sagoff argues for visiting Yellowstone as a pilgrimage to build an environmentally oriented community",
+      "source": "SAGOFF",
+      "target": "YELLOWSTONE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Both Sagoff and Norton agree that participatory methods of environmental decision making are critical for environmental ethics",
+      "source": "NORTON",
+      "target": "SAGOFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1627"
+    },
+    {
+      "description": "Food practices are identified as a potent source of community in Sagoff's sense within agrarian thought",
+      "source": "FOOD PRACTICES",
+      "target": "SAGOFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_1627"
+    }
+  ]
+}

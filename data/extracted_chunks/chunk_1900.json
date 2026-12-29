@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "Aquaculture species raised in place of trout",
+      "name": "CATFISH",
+      "type": "CROP",
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Aquaculture species initially raised but later dropped",
+      "name": "TROUT",
+      "type": "CROP",
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Retail-oriented groups of farmers who refer sales and promote each other's businesses",
+      "name": "MARKET POOLS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Regional or national associations connecting buyers and farmers, common in herb and flower businesses",
+      "name": "MARKET GROUPS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Organizations formed by farmers to market and sell their produce collectively in larger volumes",
+      "name": "COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Specialty crop often grown by farmers specializing for delis",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Crop grown by farmers in the Dakotas organized into large cooperatives",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Modern cooperatives that set strict limits for numbers of members",
+      "name": "NEW GENERATION COOPERATIVES",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1900"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Market pools consist of farmers in an area who agree to refer sales and promote each other",
+      "source": "MARKET POOLS",
+      "target": "COOPERATIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Farmers specializing in heirloom tomatoes can form co-ops for delis",
+      "source": "COOPERATIVES",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1900"
+    },
+    {
+      "description": "Sugar beet cooperatives operate in the Dakotas with strict production contracts",
+      "source": "COOPERATIVES",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_1900"
+    }
+  ]
+}

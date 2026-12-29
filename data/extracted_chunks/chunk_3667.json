@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "name": "VARROA",
+      "type": "DISEASE/PESTER VECTOR PARASITE GROUP IN HONEY BEES AND HIVES AS PARASITIC MITES ATTACKING HONEY BEES (VARROA DESTRUCTOR). DESCRIBED AS A THREAT CAUSING HIVE COLLAPSE AND REQUIRING MONITORING OR TREATMENTS.",
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK",
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "name": "MECHANICAL CONTROLS",
+      "type": "TECHNOLOGY/PRACTICE",
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "name": "VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "name": "USDA PLANT HARDINESS ZONE MAP",
+      "type": "CONCEPT/TOOL",
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "name": "ZONE 4B",
+      "type": "LOCATION/CLIMATE",
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "name": "HONEY HARVEST",
+      "type": "PRACTICE",
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "name": "NONTOXIC CONTROLS",
+      "type": "TECHNOLOGY/CHEMICAL",
+      "source_chunk": "chunk_3667"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VARROA",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "source": "VERMONT",
+      "target": "ZONE 4B",
+      "weight": 1.0,
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "source": "USDA PLANT HARDINESS ZONE MAP",
+      "target": "ZONE 4B",
+      "weight": 1.0,
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "source": "MECHANICAL CONTROLS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3667"
+    },
+    {
+      "source": "NONTOXIC CONTROLS",
+      "target": "VARROA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3667"
+    }
+  ]
+}

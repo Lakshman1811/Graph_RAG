@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "Unique grain native to the northern lakes of North America, central to the Anishinabeg culture and threatened by genetic engineering and misrepresentation.",
+      "name": "NATIVE WILD RICE",
+      "type": "CROP",
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "Indigenous people for whom native wild rice is central to past and future survival.",
+      "name": "ANISHINABE",
+      "type": "PERSON",
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "An organization that includes representation from various sectors, suggested for contacting regarding legal precedents and viable options.",
+      "name": "GENETIC POLICY ALLIANCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "Historical period that constructed a food system increasingly dependent on nonrenewable energy resources.",
+      "name": "INDUSTRIAL REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "Agricultural movement that contributed to building a food system dependent on nonrenewable energy resources like petroleum and natural gas.",
+      "name": "GREEN REVOLUTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "Nonrenewable energy resource heavily used in fertilizers, pesticides, and transport within the modern food system.",
+      "name": "PETROLEUM",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "Nonrenewable energy resource integrated into the food system for power, heating, and processing.",
+      "name": "NATURAL GAS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "A movement motivated by the desire to transition to a food system less dependent on petroleum and natural gas reserves.",
+      "name": "GRASSROOTS FOOD MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_600"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Native wild rice is central to the past and future survival of the Anishinabeg people.",
+      "source": "ANISHINABE",
+      "target": "NATIVE WILD RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "The Genetic Policy Alliance can be contacted by tribes or groups seeking assistance with legal options and precedents regarding native wild rice protection and genetically engineered rice.",
+      "source": "GENETIC POLICY ALLIANCE",
+      "target": "NATIVE WILD RICE",
+      "weight": 1.0,
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "The Industrial Revolution and the Green Revolution constructed a food system heavily dependent on petroleum and natural gas.",
+      "source": "INDUSTRIAL REVOLUTION",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "The Green Revolution contributed to the heavy integration of petroleum and natural gas into the food system.",
+      "source": "GREEN REVOLUTION",
+      "target": "NATURAL GAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_600"
+    },
+    {
+      "description": "The grassroots food movement is motivated by a desire to transition away from dependence on petroleum and natural gas.",
+      "source": "GRASSROOTS FOOD MOVEMENT",
+      "target": "PETROLEUM",
+      "weight": 1.0,
+      "source_chunk": "chunk_600"
+    }
+  ]
+}

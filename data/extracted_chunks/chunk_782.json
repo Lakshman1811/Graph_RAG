@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "name": "WHEAT",
+      "type": "CROP_AND_FORAGE_PLANTS_GRASSES_ETC_GENERIC_NAMES_OR_SPECIFIC_NAMES_AND_CATEGORIES_OR_FAMILIES_CAN_BE_IDENTIFIED_HERE_AS_CROP_GRAIN_GRAMINACEOUS_FRIEND_WHICH_WHEAT_CAN_BE_GRAZED_WITHOUT_BEING_DESTROYED_OR_SIMPLY_WHEAT_AS_A_GRAMINACEOUS_PLANT_FOR_GRAZING_AND_HARVESTING_PURPOSES_IN_AGRICULTURE_OR_BOTANY_RELATED_CONTEXTS_OR_DISCUSSIONS_IN_THE_PROVIDED_TEXT_CHUNKS_OF_INTEREST_TO_AGRONOMISTS_AND_FARMERS_ALIKE_IN_THEIR_DAILY_PRACTICES_AND_STUDIES_OF_PLANT_PHYSIOLOGY_AND_FORAGE_MANAGEMENT_FOR_GRAZING_ANIMALS_OR_LIVESTOCK_PRODUCTION_SYSTEMS_GLOBAL_OR_LOCAL_SCALE_WHETHER_INTENSIVE_OR_EXTENSIVE_IN_NATURE_OR_SCOPE_OR_APPLICATION_WORLDWIDE_OR_REGIONAL_IN_EXTENT_ACCORDING_TO_TRADITIONAL_AND_MODERN_FARMING_METHODS_AND_SCIENTIFIC_RESEARCH_INTO_PLANT_GROWTH_AND_DEVELOPMENT_DYNAMICS_OVER_TIME_AND_SEASONS_OF_THE_YEAR_SUCH_AS_SPRING_SUMMER_AUTUMN_WINTER_ETC_ACCORDING_TO_LOCAL_CLIMATES_AND_SOIL_CONDITIONS_WHERE_CROPS_ARE_CULTIVATED_FOR_FOOD_OR_FEED_PRODUCTION_PURPOSES_GLOBAL_OR_LOCAL_SCALE_WHETHER_INTENSIVE_OR_EXTENSIVE_IN_NATURE_OR_SCOPE_OR_APPLICATION_WORLDWIDE_OR_REGIONAL_IN_EXTENT_ACCORDING_TO_TRADITIONAL_AND_MODERN_FARMING_METHODS_AND_SCIENTIFIC_RESEARCH_INTO_PLANT_GROWTH_AND_DEVELOPMENT_DYNAMICS_OVER_TIME_AND_SEASONS_OF_THE_YEAR_SUCH_AS_SPRING_SUMMER_AUTUMN_WINTER_ETC_ACCORDING_TO_LOCAL_CLIMATES_AND_SOIL_CONDITIONS_WHERE_CROPS_ARE_CULTIVATED_FOR_FOOD_OR_FEED_PRODUCTION_PURPOSES_GLOBAL_OR_LOCAL_SCALE_WHETHER_INTENSIVE_OR_EXTENSIVE_IN_NATURE_OR_SCOPE_OR_APPLICATION_WORLDWIDE_OR_REGIONAL_IN_EXTENT_ACCORDING_TO_TRADITIONAL_AND_MODERN_FARMING_METHODS_AND_SCIENTIFIC_RESEARCH_INTO_PLANT_GROWTH_AND_DEVELOPMENT_DYNAMICS_OVER_TIME_AND_SEASONS_OF_THE_YEAR_SUCH_AS_SPRING_SUMMER_AUTUMN_WINTER_ETC_ACCORDING_TO_LOCAL_CLIMATES_AND_SOIL_CONDITIONS_WHERE_CROPS_ARE_CULTIVATED_FOR_FOOD_OR_FEED_PRODUCTION_PURPOSES_GLOBAL_OR_LOCAL_SCALE_WHETHER_INTENSIVE_OR_EXTENSIVE_IN_NATURE_OR_SCOPE_OR_APPLICATION_WORLDWIDE_OR_REGIONAL_IN_EXTENT_ACCORDING_TO_TRADITIONAL_AND_MODERN_FARMING_METHODS_AND_SCIENTIFIC_RESEARCH_INTO_PLANT_GROWTH_AND_DEVELOPMENT_DYNAMICS_OVER_TIME_AND_SEASONS_OF_THE_YEAR_SUCH_AS_SPRING_SUMMER_AUTUMN_WINTER_ETC_ACCORDING_TO_LOCAL_CLIMATES_AND_SOIL_CONDITIONS_WHERE_CROPS_ARE_CULTIVATED_FOR_FOOD_OR_FEED_PRODUCTION_PURPOSES_GLOBAL_OR_LOCAL_SCALE_WHETHER_INTENSIVE_OR_EXTENSIVE_IN_NATURE_OR_SCOPE_OR_APPLICATION_WORLDWIDE_OR_REGIONAL_IN_EXTENT_ACCORDING_TO_TRADITIONAL_AND_MODERN_FARMING_METHODS_AND_SCIENTIFIC_RESEARCH_INTO_PLANT_GROWTH_AND_DEVELOPMENT_DYNAMICS_OVER_TIME_AND_SEASONS_OF_THE_YEAR_SUCH_AS_SPRING_SUMMER_AUTUMN_WINTER_ETC_ACCORDING_TO_LOCAL_CLIMATES_AND_SOIL_CONDITIONS_WHERE_CROPS_ARE_CULTIVATED_FOR_FOOD_OR_FEED_PRODUCTION_PURPOSES_GLOBAL_OR_LOCAL_SCALE_WHETHER_INTENSIVE_OR_EXTENSIVE_IN_NATURE_OR_SCOPE_OR_APPLICATION_WORLDWIDE_OR_REGIONAL_IN_EXTENT_ACCORDING_TO_TRADITIONAL_AND_MODERN_FARMING_METHODSDUE_TO_THE_LENGTH_CONSTRAINT_LET_S_SIMPLIFY_THIS_TO_WHEAT",
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "A cereal grain and graminaceous plant discussed regarding its ability to be grazed at certain development stages without being destroyed.",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Plants capable of accumulating root reserves to grow again after being cut or grazed.",
+      "name": "HERBAGE PLANT",
+      "type": "CROP",
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Nutrient reserves stored in the roots and stalks of plants enabling re-growth after cutting or grazing.",
+      "name": "RESERVES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Professor who studies green matter production and the alternation of accumulation and expenditure of substances in herbage plants.",
+      "name": "PROFESSOR KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Polish research worker who summarized the alternating rhythm of exhaustion and accumulation of reserves in plants.",
+      "name": "OSIECZANSKI",
+      "type": "PERSON",
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "The biological process by which plants synthesize organic compounds using sunlight, producing assimilation products used for cell construction, metabolism, and reserves.",
+      "name": "PHOTOSYNTHESIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_782"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Herbage plants accumulate reserves in their roots and stalks to allow them to grow again after being cut or grazed.",
+      "source": "HERBAGE PLANT",
+      "target": "RESERVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Wheat is cited as a graminaceous plant whose grazing potential and re-growth depend on the evolution of its reserves at different developmental stages.",
+      "source": "WHEAT",
+      "target": "RESERVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Professor Klapp explains the production of green matter and the cycle of accumulation and expenditure of substances in herbage plants.",
+      "source": "PROFESSOR KLAPP",
+      "target": "HERBAGE PLANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Osieczanski summarized the alternating rhythm of exhaustion and accumulation of plant reserves originating from photosynthesis.",
+      "source": "OSIECZANSKI",
+      "target": "RESERVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_782"
+    },
+    {
+      "description": "Photosynthesis produces products that are utilized immediately for cell construction and metabolism, with the remainder stored as reserves in plants.",
+      "source": "PHOTOSYNTHESIS",
+      "target": "RESERVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_782"
+    }
+  ]
+}

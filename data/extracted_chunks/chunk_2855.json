@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/ANIMAL (INSECT / ANIMAL POLLINATOR AGRICULTURAL INPUT OR COMPONENT)",
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "name": "COLONY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "name": "SCOUT BEE",
+      "type": "ORGANIZATION / INSECT SUBTYPE",
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "name": "HOUSE BEE",
+      "type": "ORGANIZATION / INSECT SUBTYPE",
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "name": "FIELD BEE",
+      "type": "ORGANIZATION / INSECT SUBTYPE",
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "name": "NECTAR",
+      "type": "CHEMICAL / NATURAL SUBSTANCE",
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "name": "HONEY",
+      "type": "CHEMICAL / AGRICULTURAL PRODUCT",
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "name": "DANCE LANGUAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2855"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SCOUT BEE",
+      "target": "COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "source": "HOUSE BEE",
+      "target": "FIELD BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "source": "SCOUT BEE",
+      "target": "DANCE LANGUAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2855"
+    },
+    {
+      "source": "HOUSE BEE",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_2855"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Person interviewed who discusses restaurant purchasing, local meats, and whole-animal cuisine",
+      "name": "OREN MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Restaurant purchasing cooperative managed by Oren Molovinsky in Washington, D.C.",
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Capital city where the Farm to Table D.C. cooperative operates",
+      "name": "WASHINGTON, D.C.",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Culinary professionals targeted by local meat marketing strategies",
+      "name": "CHEFS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Consumers eating at upscale restaurants who seek higher quality dishes",
+      "name": "DINERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Producers of local meats who benefit from selling whole animals",
+      "name": "FARMERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Facilities that process animals for farmers and restaurants",
+      "name": "SLAUGHTERHOUSE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4227"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Oren Molovinsky acts as the manager of the Farm to Table D.C. restaurant purchasing cooperative",
+      "source": "OREN MOLOVINSKY",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "The Farm to Table D.C. cooperative is located and operates in Washington, D.C.",
+      "source": "FARM TO TABLE D.C.",
+      "target": "WASHINGTON, D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Chefs are appealed to by Molovinsky through the unique qualities of local meats",
+      "source": "OREN MOLOVINSKY",
+      "target": "CHEFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Restaurants and cooperative members work with farmers by committing to using whole animals",
+      "source": "FARM TO TABLE D.C.",
+      "target": "FARMERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4227"
+    },
+    {
+      "description": "Farmers coordinate with slaughterhouses by creating scheduled slots for processing animals",
+      "source": "FARMERS",
+      "target": "SLAUGHTERHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4227"
+    }
+  ]
+}

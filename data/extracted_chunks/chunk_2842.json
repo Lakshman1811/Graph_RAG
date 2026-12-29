@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "WORKER BEE",
+      "type": "CROP/ANIMAL/INSECT",
+      "source_chunk": "chunk_2842"
+    },
+    {
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2842"
+    },
+    {
+      "name": "BROOD NEST",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2842"
+    },
+    {
+      "name": "HYPOPHARYNGEAL GLANDS",
+      "type": "TECHNOLOGY/BIOLOGICAL",
+      "source_chunk": "chunk_2842"
+    },
+    {
+      "name": "MANDIBULAR GLANDS",
+      "type": "TECHNOLOGY/BIOLOGICAL",
+      "source_chunk": "chunk_2842"
+    },
+    {
+      "name": "BROOD FOOD",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2842"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WORKER BEE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2842"
+    },
+    {
+      "source": "HYPOPHARYNGEAL GLANDS",
+      "target": "BROOD FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2842"
+    },
+    {
+      "source": "MANDIBULAR GLANDS",
+      "target": "BROOD FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2842"
+    }
+  ]
+}

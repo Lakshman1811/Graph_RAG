@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Co-founder of Greensgrow and initiator of the nursery and CSA programs",
+      "name": "CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "An urban farm and agricultural business in Philadelphia featuring a nursery, farmers' market, and CSA",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Co-owner and partner involved in bringing the greenhouse to Kensington",
+      "name": "SEREDUK",
+      "type": "PERSON",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Neighborhood in Philadelphia where Greensgrow is located",
+      "name": "KENSINGTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Major city in Pennsylvania where Greensgrow operates and gardeners reside",
+      "name": "PHILADELPHIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Recycled structure used initially for hydroponic greens and later for growing flowers",
+      "name": "GREENHOUSE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Crop previously grown hydroponically by Greensgrow",
+      "name": "HYDROPONIC LETTUCE",
+      "type": "CROP",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Agricultural produce grown by Greensgrow to gain the attention of local gardeners",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Community Supported Agriculture program offering weekly baskets of food",
+      "name": "GREENSGROW CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Local organizations that serve as major opinion leaders in the city's horticulture scene",
+      "name": "LOCAL HORTICULTURE CLUBS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Vegetable crop mentioned as an example of overwhelming volume in traditional CSAs",
+      "name": "SWISS CHARD",
+      "type": "CROP",
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Vegetable crop mentioned as an example of overwhelming volume in traditional CSAs",
+      "name": "ZUCCHINI",
+      "type": "CROP",
+      "source_chunk": "chunk_467"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Corboy started the nursery business which provides significant income for Greensgrow",
+      "source": "CORBOY",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Corboy and Sereduk transported the greenhouse to Kensington",
+      "source": "SEREDUK",
+      "target": "GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Corboy and Sereduk transported the greenhouse to Kensington",
+      "source": "CORBOY",
+      "target": "GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "The greenhouse was located and set up in Kensington",
+      "source": "GREENHOUSE",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Greensgrow grew hydroponic lettuce inside the greenhouse",
+      "source": "GREENSGROW",
+      "target": "HYDROPONIC LETTUCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Greensgrow transitioned to growing flowers in the greenhouse to gain respect from local gardeners",
+      "source": "GREENSGROW",
+      "target": "FLOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    },
+    {
+      "description": "Local horticulture clubs in Philadelphia initially misunderstood Greensgrow's production of hydroponic lettuce",
+      "source": "LOCAL HORTICULTURE CLUBS",
+      "target": "GREENSGROW",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    },
+    {
+      "source": "GREENSGROW",
+      "target": "GREENSGROW CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_467"
+    }
+  ]
+}

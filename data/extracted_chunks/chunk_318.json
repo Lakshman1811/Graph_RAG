@@ -1,0 +1,161 @@
+{
+  "entities": [
+    {
+      "description": "Genetic technology that renders seeds sterile at harvest, forcing farmers to repurchase seeds annually",
+      "name": "TERMINATOR TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Crops whose seeds can be saved and replanted year after year",
+      "name": "OPEN-POLLINATED CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Small agricultural operations comprising 178 acres or fewer",
+      "name": "SMALL FARMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Sales approach where farmers sell directly to consumers, bypassing traditional middle-men",
+      "name": "DIRECT MARKETING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Early American politician and farmer who experimented with crops and soil improvement",
+      "name": "GEORGE WASHINGTON",
+      "type": "PERSON",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Early American politician and farmer who engaged in agricultural experimentation",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Plants grown to cover the soil and improve its fertility, such as legumes",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Key groups important to the agricultural sector: farmers, lenders, consumers, and institutions",
+      "name": "AGRICULTURAL STAKEHOLDERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Agricultural practices designed to be enduring and environmentally sound",
+      "name": "SUSTAINABLE PRACTICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Livestock raised on farms, mentioned alongside crops in farm balance",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Pigs raised on the author's farm and sold as sausage for profit",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "name": "SEED COMPANIES",
+      "type": "ORGANIZATIONS",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "name": "SOIL IMPROVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "name": "APPROPRIATE TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "name": "SOIL FERTILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_318"
+    },
+    {
+      "name": "SAUSAGE",
+      "type": "CROP",
+      "source_chunk": "chunk_318"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Terminator technology poses the risk of genetic contamination to open-pollinated crops",
+      "source": "TERMINATOR TECHNOLOGY",
+      "target": "OPEN-POLLINATED CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "George Washington practiced growing legumes for cover crops and soil improvement",
+      "source": "GEORGE WASHINGTON",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Thomas Jefferson experimented with growing legumes for cover crops and soil improvement",
+      "source": "THOMAS JEFFERSON",
+      "target": "LEGUMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Farmers as agricultural stakeholders must be convinced of the benefits of sustainable practices",
+      "source": "AGRICULTURAL STAKEHOLDERS",
+      "target": "SUSTAINABLE PRACTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "description": "Small farms utilize direct marketing to achieve success and secure retail prices",
+      "source": "SMALL FARMS",
+      "target": "DIRECT MARKETING",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "source": "GEORGE WASHINGTON",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "source": "THOMAS JEFFERSON",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "source": "LEGUMES",
+      "target": "SOIL IMPROVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    },
+    {
+      "source": "HOGS",
+      "target": "SAUSAGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_318"
+    }
+  ]
+}

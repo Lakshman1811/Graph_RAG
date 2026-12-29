@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "Beekeeper who prefers late-cut hay and sloppy fields to support foraging bees",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Location mentioned in the narrative where meadows were disappointing",
+      "name": "GACKLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Plant species with purple florets inspected by the beekeepers",
+      "name": "ALFALFA",
+      "type": "CROP",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Companion in the flatbed truck",
+      "name": "WILLIE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Companion in the flatbed truck",
+      "name": "JACO",
+      "type": "PERSON",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Crop providing budding flowers near the hives",
+      "name": "BUCKWHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Insects that forage on flowers and produce honey",
+      "name": "BEE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Severe weather condition that accelerated the agricultural schedule and dried out plants",
+      "name": "DROUGHT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Clover variety that withered quickly during July heat",
+      "name": "SWEET CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Acrid chemical substance used on fume boards to drive bees downward",
+      "name": "BEE-GO",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2481"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller inspects and evaluates the health and taste of alfalfa florets",
+      "source": "MILLER",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Willie and Jaco follow Miller in a flatbed truck during the journey in Gackle",
+      "source": "WILLIE",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Jaco follows Miller alongside Willie in a flatbed truck",
+      "source": "JACO",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Hives are placed in fields containing budding buckwheat and alfalfa",
+      "source": "BUCKWHEAT",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Drought accelerated the schedule and caused sweet clover to wither prematurely",
+      "source": "DROUGHT",
+      "target": "SWEET CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Drought also caused the alfalfa to follow the sweet clover in withering early",
+      "source": "DROUGHT",
+      "target": "ALFALFA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2481"
+    },
+    {
+      "description": "Bee-Go is applied to fume boards to drive the bees down into the brood chamber",
+      "source": "BEE-GO",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2481"
+    }
+  ]
+}

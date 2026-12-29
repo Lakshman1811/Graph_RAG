@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised on the farm, mentioned in the context of seasonal considerations",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Fodder crop that is baled by neighbors or hired help",
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Grain crop harvested using machinery like a combine",
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Fruit crop mentioned in comparison of scale with tomatoes",
+      "name": "CHERRY TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Vegetable crop grown on 5 acres, requiring specific machinery consideration",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Farm equipment used for various tasks, requiring decisions on rental, purchase, or sharing",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Heavy farm vehicle used for pulling implements, with considerations for horsepower and longevity",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4440"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmers exchange services involving hay, such as baling",
+      "source": "HAY",
+      "target": "CORN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Machinery decisions and cost proportions are weighed based on the crops grown, such as tomatoes versus cherry trees",
+      "source": "MACHINERY",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Machinery decisions are evaluated against the scale of growing crops like cherry trees",
+      "source": "MACHINERY",
+      "target": "CHERRY TREE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4440"
+    },
+    {
+      "description": "Tractors are a type of machinery evaluated for purchase, usage, horsepower, and lifespan",
+      "source": "TRACTOR",
+      "target": "MACHINERY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4440"
+    }
+  ]
+}

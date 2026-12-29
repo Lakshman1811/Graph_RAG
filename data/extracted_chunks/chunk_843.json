@@ -1,0 +1,105 @@
+{
+  "chunk_id": "chunk_843",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "COW",
+      "type": "ANIMAL",
+      "description": "Livestock animal whose grazing behavior, harvest quantities, and time limits on pasture are analyzed in the text.",
+      "source_chunk": "chunk_843"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "description": "Herbage and pasture vegetation harvested by cows, with its height, density, and dry matter content being critical factors.",
+      "source_chunk": "chunk_843"
+    },
+    {
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "description": "Researcher whose experiments contributed to the rules governing the harvesting of grass by cows.",
+      "source_chunk": "chunk_843"
+    },
+    {
+      "name": "KENNEDY",
+      "type": "PERSON",
+      "description": "Researcher whose experiments, alongside Johnstone-Wallace, led to the formulation of rules for grazing cows.",
+      "source_chunk": "chunk_843"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT",
+      "description": "The dry matter content of the harvested grass consumed by the cow",
+      "source_chunk": "chunk_843"
+    },
+    {
+      "name": "FRESH GRASS",
+      "type": "CROP",
+      "description": "Fresh grass harvested and consumed by the grazing cow",
+      "source_chunk": "chunk_843"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "description": "The grazing area or plot where the cow feeds on herbage",
+      "source_chunk": "chunk_843"
+    },
+    {
+      "name": "MILK YIELD",
+      "type": "CONCEPT",
+      "description": "The production of milk by the cow influenced by grazing",
+      "source_chunk": "chunk_843"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "description": "The cow harvests, grazes, and consumes grass, with the quantity harvested depending on factors like grass height, time limits, and grazing pressure.",
+      "weight": 1.0,
+      "source_chunk": "chunk_843"
+    },
+    {
+      "source": "JOHNSTONE-WALLACE",
+      "target": "COW",
+      "description": "Johnstone-Wallace conducted experiments on cows to deduce rules governing their grass harvesting behavior.",
+      "weight": 1.0,
+      "source_chunk": "chunk_843"
+    },
+    {
+      "source": "KENNEDY",
+      "target": "COW",
+      "description": "Kennedy participated in experiments concerning cows and their grass harvesting rules.",
+      "weight": 1.0,
+      "source_chunk": "chunk_843"
+    },
+    {
+      "source": "COW",
+      "target": "FRESH GRASS",
+      "description": "The cow harvests and consumes quantities of fresh grass from the pasture",
+      "weight": 1.0,
+      "source_chunk": "chunk_843"
+    },
+    {
+      "source": "COW",
+      "target": "DRY MATTER",
+      "description": "The cow ingests a certain amount of dry matter through grazing",
+      "weight": 1.0,
+      "source_chunk": "chunk_843"
+    },
+    {
+      "source": "COW",
+      "target": "MILK YIELD",
+      "description": "The grazing process and feed intake affect the milk yield of the cow",
+      "weight": 1.0,
+      "source_chunk": "chunk_843"
+    },
+    {
+      "source": "COW",
+      "target": "PASTURE",
+      "description": "The cow grazes on the pasture, harvesting herbage and scraping the plot clean",
+      "weight": 1.0,
+      "source_chunk": "chunk_843"
+    }
+  ]
+}

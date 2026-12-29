@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "An agricultural haven and site of urban farming located in Burlington, Vermont",
+      "name": "THE INTERVALE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "City in Vermont where The Intervale is situated",
+      "name": "BURLINGTON, VERMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "Nonprofit organization that owns and manages the grounds of The Intervale",
+      "name": "INTERVALE CENTER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "River along whose floodplain The Intervale is located",
+      "name": "WINOOSKI RIVER",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "Historical indigenous people with a long history of agriculture in the Intervale area",
+      "name": "MISSISQUOI ABENAKI",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "One of the larger commercial farms at The Intervale and Vermont's first CSA",
+      "name": "INTERVALE COMMUNITY FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "Vegetable crop successfully grown by farmers at the location despite skepticism",
+      "name": "ONIONS",
+      "type": "CROP",
+      "source_chunk": "chunk_3990"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Intervale Center owns and manages the grounds located in Burlington, Vermont",
+      "source": "INTERVALE CENTER",
+      "target": "THE INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "The Intervale is situated within the city limits of Burlington, Vermont",
+      "source": "THE INTERVALE",
+      "target": "BURLINGTON, VERMONT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "The Intervale is located along the floodplain of the Winooski River",
+      "source": "THE INTERVALE",
+      "target": "WINOOSKI RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "The Missisquoi Abenaki have a long history of agriculture dating back thousands of years in the area",
+      "source": "MISSISQUOI ABENAKI",
+      "target": "THE INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3990"
+    },
+    {
+      "description": "Intervale Community Farm operates as one of the commercial farms within The Intervale",
+      "source": "INTERVALE COMMUNITY FARM",
+      "target": "THE INTERVALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3990"
+    }
+  ]
+}

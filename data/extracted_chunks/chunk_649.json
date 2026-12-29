@@ -1,0 +1,201 @@
+{
+  "entities": [
+    {
+      "description": "Chemicals used in crop and animal production associated with higher rates of cancers",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Founders of the New Alchemy Institute in 1969 on Cape Cod",
+      "name": "JOHN AND NANCY TODD",
+      "type": "PERSON",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Institute founded in 1969 on Cape Cod to develop self-sustaining systems for growing food",
+      "name": "NEW ALCHEMY INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Location where John and Nancy Todd founded the New Alchemy Institute",
+      "name": "CAPE COD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Individuals who bought a Pennsylvania farm in 1971 to develop sustainable organic agricultural practices",
+      "name": "ROBERT AND ARDATH RODALE",
+      "type": "PERSON",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Location of the farm bought in 1971 to develop sustainable organic agricultural practices",
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Founders of the Rocky Mountain Institute in Colorado in 1982",
+      "name": "AMORY AND HUNTER LOVINS",
+      "type": "PERSON",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Institute founded in 1982 in Colorado to develop practical whole-system energy-efficient solutions",
+      "name": "ROCKY MOUNTAIN INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Location where the Rocky Mountain Institute was founded",
+      "name": "COLORADO",
+      "type": "LOCATION",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Farmers practicing a kind of farming that restores and builds efficiencies without needing antibiotics or synthetic fertilizers",
+      "name": "AMY AND JAMIE AGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Livestock used in rotation to mimic natural grazing systems",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Poultry used to follow grazing animals to pluck insects and improve soil fertility",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "ECOSYSTEM MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "GROWTH HORMONES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "SYNTHETIC FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "MANURE",
+      "type": "ORGANIC FERTILIZER",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "INSECTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_649"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_649"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John and Nancy Todd founded the New Alchemy Institute on Cape Cod in 1969",
+      "source": "JOHN AND NANCY TODD",
+      "target": "NEW ALCHEMY INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "The New Alchemy Institute is located on Cape Cod",
+      "source": "NEW ALCHEMY INSTITUTE",
+      "target": "CAPE COD",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Robert and Ardath Rodale bought a farm in Pennsylvania to develop sustainable organic agricultural practices",
+      "source": "ROBERT AND ARDATH RODALE",
+      "target": "PENNSYLVANIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Amory and Hunter Lovins founded the Rocky Mountain Institute in Colorado",
+      "source": "AMORY AND HUNTER LOVINS",
+      "target": "ROCKY MOUNTAIN INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "The Rocky Mountain Institute is located in Colorado",
+      "source": "ROCKY MOUNTAIN INSTITUTE",
+      "target": "COLORADO",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "description": "Chickens follow cattle in a rotation to eat insects from manure and support soil health",
+      "source": "CHICKENS",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "source": "AMY AND JAMIE AGER",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "source": "AMY AND JAMIE AGER",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "INSECTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    },
+    {
+      "source": "CHICKENS",
+      "target": "CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_649"
+    }
+  ]
+}

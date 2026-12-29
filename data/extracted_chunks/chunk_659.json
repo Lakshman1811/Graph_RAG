@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "POLYFACE FARM",
+      "type": "ORGANIZATION D-R-Y-K-E-Y-S-C-A-P-E-S-C-A-P-I-N-G",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "SALATIN FAMILY",
+      "type": "PERSON",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "GRASS-FED MEATS",
+      "type": "CROP",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "LOCAL FOOD NETWORKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "INFRASTRUCTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "AGERS",
+      "type": "PERSON or ORGANIZATION descriptor in text context referring to farmers/community members mentioned initially, though specifically Salatin family is detailed later. Let us keep it as AGERS representing the farm operators if needed, or focus on new distinct entities like PUMPKINS, APPLES, CHICKENS, COWS, TOMATOES, POTATOES, SHIITAKES, CARROTS, SLAUGHTERHOUSES, BUTCHERS, GRANARIES, MILLS, CANNERIES, PACKING HOUSES, DAIRIES, CREAMERIES, FARM STANDS. Let us extract key agricultural and infrastructure entities.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP/LIVESTOCK typology representing poultry on farms described in local food imagery.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "COWS",
+      "type": "CROP/LIVESTOCK typology representing cattle on farms described in local food imagery.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "TOMATOES",
+      "type": "CROP representing local produce used in dishes.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "POTATOES",
+      "type": "CROP representing local produce used in dishes.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "SHIITAKES",
+      "type": "CROP representing fungi/produce grown locally.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "CARROTS",
+      "type": "CROP representing garden vegetables.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "LOCAL SLAUGHTERHOUSES",
+      "type": "TECHNOLOGY/INFRASTRUCTURE component of local food systems.",
+      "source_chunk": "chunk_659"
+    },
+    {
+      "name": "LOCAL DAIRIES",
+      "type": "INFRASTRUCTURE component of local food systems.",
+      "source_chunk": "chunk_659"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SALATIN FAMILY",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_659"
+    },
+    {
+      "source": "POLYFACE FARM",
+      "target": "SALATIN FAMILY",
+      "weight": 1.0,
+      "source_chunk": "chunk_659"
+    }
+  ]
+}

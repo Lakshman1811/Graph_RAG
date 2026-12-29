@@ -1,0 +1,196 @@
+{
+  "chunk_id": "chunk_4094",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "entities": [
+    {
+      "name": "VETTI",
+      "type": "PERSON",
+      "description": "A student who volunteers and works on the farm, participating in animal butchering, checking sows, and reflecting on her experiences.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "PIG",
+      "type": "ANIMAL",
+      "description": "Livestock raised on the farm, including sows and hogs, eventually processed for pork.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "PORK",
+      "type": "PRODUCT",
+      "description": "Meat from slaughtered hogs, sold to the community through the local market as antibiotic-free product.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "ALFALFA",
+      "type": "CROP",
+      "description": "A crop grown in fields where the sows are checked and tended to.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "ANTIBIOTICS",
+      "type": "CHEMICAL",
+      "description": "Medical treatment administered to a sow born with an infection on her neck.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "WARREN WILSON",
+      "type": "ORGANIZATION",
+      "description": "A college with an agricultural operation and farm featuring working acres, livestock, and student labor.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "HUBBARD",
+      "type": "PERSON",
+      "description": "An individual associated with the Warren Wilson college farm who discusses the logistics and costs of starting and running a college farm.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "STEER",
+      "type": "ANIMAL",
+      "description": "Cattle raised on the farm as part of its livestock operations.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "CHICKEN",
+      "type": "ANIMAL",
+      "description": "Poultry raised on the farm, contributing to broilers sales.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "VEGETABLE",
+      "type": "CROP",
+      "description": "Produce grown on the farm as part of its diversified agricultural production.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "BEEF COWS",
+      "type": "ANIMAL",
+      "description": "Cattle raised for beef production and sold to generate farm revenue.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "INFECTION",
+      "type": "PEST_DISEASE",
+      "description": "An infection on the neck of a sow that requires treatment with antibiotics.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "LOCAL MARKET",
+      "type": "ORGANIZATION",
+      "description": "The market through which the farm sells its pork in quarters to the community.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "BROILERS",
+      "type": "ANIMAL",
+      "description": "Chickens raised for meat on the Warren Wilson farm, contributing to its annual sales.",
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "name": "HOGS",
+      "type": "ANIMAL",
+      "description": "Pigs raised on the farm, contributing to the farm's annual revenue through sales.",
+      "source_chunk": "chunk_4094"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VETTI",
+      "target": "PIG",
+      "description": "Vetti cares for, inspects, and helps slaughter and butcher the pigs on the farm.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "PIG",
+      "target": "PORK",
+      "description": "Pigs are slaughtered and processed to produce pork sold to the local community.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "PIG",
+      "target": "ANTIBIOTICS",
+      "description": "A specific sow receives antibiotics to treat an infection on her neck.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "ALFALFA",
+      "description": "The college farm maintains fields including alfalfa where livestock are kept.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "HUBBARD",
+      "target": "WARREN WILSON",
+      "description": "Hubbard discusses the operational details, start-up times, and financial aspects of the Warren Wilson college farm.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "STEER",
+      "description": "The college farm raises head of steer as part of its agricultural operations.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "CHICKEN",
+      "description": "The college farm raises chickens and sells broilers to generate revenue.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "VEGETABLE",
+      "description": "The college farm produces vegetables alongside its livestock.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "BEEF COWS",
+      "description": "The college farm raises and sells beef cows to cover operating expenses.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "PIG",
+      "target": "INFECTION",
+      "description": "A sow was born with an infection on her neck.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "ANTIBIOTICS",
+      "target": "INFECTION",
+      "description": "Antibiotics are administered to treat the infection on the sow's neck.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "LOCAL MARKET",
+      "description": "The farm sells its pork in quarters to the community through the local market.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "BROILERS",
+      "description": "The farm raises broilers which contribute to its annual gross sales.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    },
+    {
+      "source": "WARREN WILSON",
+      "target": "HOGS",
+      "description": "The farm raises hogs which contribute to its annual gross sales.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4094"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Insects kept for honey production and pollination, central to the craft of beekeeping",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Sweet food made by bees, harvested by humans throughout history",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Parasitic pests that represent major modern problems for beekeeping",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "A specific type or strain of bee considered a modern problem in apiculture",
+      "name": "AFRICANIZED BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Early primitive hives made from sections of naturally hollow logs",
+      "name": "HOLLOW LOG HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Domed early hives made of twisted straw, serving as a precursor to modern wooden hives",
+      "name": "SKEPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Advanced wooden hives used in modern apiculture",
+      "name": "MODERN WOODEN HIVES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Agricultural crops that rely on bees for pollination in the current era",
+      "name": "COMMERCIAL CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "name": "STONE-AGE PEOPLE",
+      "type": "PERSON",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "name": "POTTERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "name": "MUD AND WATTLE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_013"
+    },
+    {
+      "name": "WOVEN MATERIAL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_013"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bees produce honey which has been collected by humans since ancient times",
+      "source": "BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Hollow log hives were one of the earliest containers used to house bees",
+      "source": "BEES",
+      "target": "HOLLOW LOG HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Skeps were used as early containers by advanced societies to house bees",
+      "source": "BEES",
+      "target": "SKEPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Skeps served as the immediate precursor of modern wooden hives",
+      "source": "SKEPS",
+      "target": "MODERN WOODEN HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "description": "Modern bees play an increasing role as pollinators of commercial crops",
+      "source": "BEES",
+      "target": "COMMERCIAL CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "source": "STONE-AGE PEOPLE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "source": "POTTERY",
+      "target": "HOLLOW LOG HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "source": "MUD AND WATTLE",
+      "target": "HOLLOW LOG HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    },
+    {
+      "source": "WOVEN MATERIAL",
+      "target": "HOLLOW LOG HIVES",
+      "weight": 1.0,
+      "source_chunk": "chunk_013"
+    }
+  ]
+}

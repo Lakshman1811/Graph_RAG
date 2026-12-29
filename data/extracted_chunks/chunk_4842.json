@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "description": "Essential nutrient and chemical fertilizer used to promote grass growth and increase yields",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4842"
+    },
+    {
+      "description": "Agricultural crop whose yield, production distribution, and growth season are influenced by nitrogen applications",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4842"
+    },
+    {
+      "description": "Chemical substances containing nitrogen applied as dressings to fertilize crops",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4842"
+    },
+    {
+      "description": "The period of the year when livestock are allowed to graze, which can be extended using nitrogen",
+      "name": "GRAZING SEASON",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4842"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen applications and distribution methods directly influence the total yield and productivity of grass",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4842"
+    },
+    {
+      "description": "Nitrogenous fertilisers help grass to grow at the beginning and end of the season and increase total yield",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4842"
+    },
+    {
+      "description": "Nitrogen allows the grazing season to be extended at its beginning and at its end",
+      "source": "NITROGEN",
+      "target": "GRAZING SEASON",
+      "weight": 1.0,
+      "source_chunk": "chunk_4842"
+    }
+  ]
+}

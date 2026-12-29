@@ -1,0 +1,166 @@
+{
+  "entities": [
+    {
+      "description": "Foods rooted in local climate, soils, and culture that support biodiversity and community resilience",
+      "name": "HERITAGE FOODS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "The state of having reliable access to a sufficient quantity of affordable, nutritious food",
+      "name": "FOOD SECURITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "The capacity of a community to resist, absorb, and recover from shocks such as food instability",
+      "name": "COMMUNITY RESILIENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Variety of plant and animal life in a particular habitat, crucial for agricultural resilience",
+      "name": "BIODIVERSITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Traditional seeds and breeds that have withstood the test of time without relying on costly synthesized chemicals",
+      "name": "HERITAGE SEEDS AND BREEDS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Artificial chemicals used in modern industrial agriculture",
+      "name": "SYNTHESIZED CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Public health crisis linked to the replacement of local heritage foods with imported commercial foods",
+      "name": "OBESITY AND DIABETES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Technology that alters crop genetics, threatening native and heritage seed races",
+      "name": "GENETICALLY ENGINEERED CROPS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Indigenous peoples in North America working to preserve cultural food and agriculture knowledge",
+      "name": "NATIVE AMERICANS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Ethnobotanist who chronicled the life of Nikolay Vavilov and studied the survival strategies of indigenous tribes",
+      "name": "GARY NABHAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Russian pioneer in seed and plant banking",
+      "name": "NIKOLAY VAVILOV",
+      "type": "PERSON",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Native American tribe that maintained high food self-sufficiency during the Dust Bowl",
+      "name": "HOPI",
+      "type": "PERSON",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Native American tribe that survived extreme drought and famine through mixed subsistence strategies",
+      "name": "NAVAJO",
+      "type": "PERSON",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Geographic area where the Hopi and Navajo practiced agriculture",
+      "name": "TUBA CITY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Severe historical drought and famine period weathered by the Hopi and Navajo",
+      "name": "DUST BOWL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4099"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Support for heritage foods directly contributes to achieving greater food security.",
+      "source": "HERITAGE FOODS",
+      "target": "FOOD SECURITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Food security and heritage foods promote overall community resilience.",
+      "source": "FOOD SECURITY",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Supporting biodiversity is a strategy for enhancing local community resilience.",
+      "source": "BIODIVERSITY",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Heritage seeds and breeds exclude practices dependent on costly synthesized chemicals.",
+      "source": "HERITAGE SEEDS AND BREEDS",
+      "target": "SYNTHESIZED CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Importing foods to replace local heritage foods threatens resilience by causing public health epidemics like obesity and diabetes.",
+      "source": "OBESITY AND DIABETES",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Genetically engineered crops threaten resilience by destroying native and heritage seed races.",
+      "source": "GENETICALLY ENGINEERED CROPS",
+      "target": "COMMUNITY RESILIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Native Americans seek to preserve cultural food knowledge to reverse the obesity and diabetes epidemic and enhance community resilience.",
+      "source": "NATIVE AMERICANS",
+      "target": "OBESITY AND DIABETES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "Gary Nabhan chronicled the life of Nikolay Vavilov.",
+      "source": "GARY NABHAN",
+      "target": "NIKOLAY VAVILOV",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "The Hopi and Navajo utilized diverse crops and mixed subsistence strategies to survive the Dust Bowl.",
+      "source": "HOPI",
+      "target": "DUST BOWL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    },
+    {
+      "description": "The Navajo utilized mixed subsistence strategies in the Tuba City area to buffer against famine.",
+      "source": "NAVAJO",
+      "target": "TUBA CITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4099"
+    }
+  ]
+}

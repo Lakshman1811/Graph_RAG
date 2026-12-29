@@ -1,0 +1,95 @@
+{
+  "entities": [
+    {
+      "description": "Colony Collapse Disorder, a phenomenon involving major losses of honey bee colonies",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Chemical substances used to control pests, investigated as a potential factor in bee losses",
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Research organization that conducted a 2009 study on pesticides in bee hives",
+      "name": "FRENCH NATIONAL INSTITUTE FOR AGRICULTURAL RESEARCH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Chemical used for killing varroa mites, found in hives during studies",
+      "name": "COUMAPHOS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "A pathogen that interacts with pesticides to increase mortality in bees",
+      "name": "NOSEMA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Insect studied in the context of colony collapse disorder and agricultural pollination",
+      "name": "HONEY BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Researcher who studies bee mortality and commented on the misdiagnosis of CCD",
+      "name": "VANENGELSDORP",
+      "type": "PERSON",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "A primary cause of bee colony death identified in 2010 studies",
+      "name": "STARVATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Slang term used by beekeepers to attribute bee losses to poor management practices",
+      "name": "PPB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2430"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The French National Institute for Agricultural Research conducted a study investigating the presence of pesticides in bee hives.",
+      "source": "FRENCH NATIONAL INSTITUTE FOR AGRICULTURAL RESEARCH",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Coumaphos is identified as a varroa-killing chemical found in healthier hives.",
+      "source": "COUMAPHOS",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Exposure to both nosema and nonlethal doses of pesticides causes increased mortality in bees.",
+      "source": "PESTICIDES",
+      "target": "NOSEMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "VanEngelsdorp conducted mortality studies and discussed the misconceptions surrounding CCD diagnoses.",
+      "source": "VANENGELSDORP",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2430"
+    },
+    {
+      "description": "Starvation was identified as the leading cause of colony deaths in 2010 rather than CCD.",
+      "source": "STARVATION",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2430"
+    }
+  ]
+}

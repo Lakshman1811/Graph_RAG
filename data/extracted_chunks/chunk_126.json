@@ -1,0 +1,117 @@
+{
+  "entities": [
+    {
+      "description": "Chemical used as a treatment against tracheal mites in honey bee colonies",
+      "name": "MENTHOL",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Pest that infests honey bees, specifically residing within the host bee during much of its life cycle",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Insect species managed in hives and affected by mites and treatments",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Contact miticide used to kill mites in bee hives, applied via impregnated plastic strips",
+      "name": "MITICUR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Agricultural product produced by bees which must be protected from contamination during treatments",
+      "name": "HONEY CROP",
+      "type": "CROP",
+      "source_chunk": "chunk_126"
+    },
+    {
+      "name": "BROOD AREA",
+      "type": "LOCATIONZONE001",
+      "source_chunk": "chunk_126"
+    },
+    {
+      "name": "BOTTOM BOARD",
+      "type": "LOCATIONZONE002",
+      "source_chunk": "chunk_126"
+    },
+    {
+      "name": "K-WING",
+      "type": "DISEASE",
+      "source_chunk": "chunk_126"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Menthol crystals are used as a standard 14-day treatment dosage per colony to combat mites.",
+      "source": "MENTHOL",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Menthol treatments are disruptive to bees, potentially driving them from the hive or reducing foraging and brood production.",
+      "source": "MENTHOL",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Honey supers must be removed during menthol treatment to avoid contamination of the honey crop.",
+      "source": "MENTHOL",
+      "target": "HONEY CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Tracheal mites infest host bees, living much of their life cycle within them.",
+      "source": "TRACHEAL MITES",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Miticur is a contact miticide applied in hives to transfer to mites and kill them.",
+      "source": "MITICUR",
+      "target": "TRACHEAL MITES",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "description": "Miticur strips are applied in colonies after honey supers have been removed.",
+      "source": "MITICUR",
+      "target": "HONEY CROP",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "source": "MENTHOL",
+      "target": "BROOD AREA",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "source": "MENTHOL",
+      "target": "BOTTOM BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "source": "TRACHEAL MITES",
+      "target": "K-WING",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    },
+    {
+      "source": "MITICUR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_126"
+    }
+  ]
+}

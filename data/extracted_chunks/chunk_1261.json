@@ -1,0 +1,65 @@
+{
+  "entities": [
+    {
+      "name": "OREGON",
+      "type": "LOCATIONMENTIONEDASAREGIONOFSTUDYINGRADEFOURINCURRICULUMALSOPLANTARTSLEARNEDINFIRSTGRADE",
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "name": "AMERICORPS",
+      "type": "ORGANIZATIONORGANIZATIONTHATPROVIDESVOLUNTEERHOURSANDFUNDSTHEGARDENTEACHERPOSITION",
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "name": "ABERNETHY",
+      "type": "ORGANIZATIONSCHOOLTHATHASASEARCHEDGARDENPROGRAMANDWELLNESSPOLICY",
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "name": "PTA",
+      "type": "ORGANIZATIONPARENTTEACHERASSOCIATIONTHATFUNDSSULLIVANSPOSITIONANDTHEGARDENTEACHERPOSITION",
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "name": "SULLIVAN",
+      "type": "PERSONPERSONFUNDEDBYTHEPTAWHOCOORDINATESGARDENANDSCHOOLPROGRAMACTIVITIES",
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "name": "BRUSSELS SPROUTS",
+      "type": "CROPFEATUREDCROPDURINGTHEHARVESTOFTHEMONTHPROGRAMTHATKIDSLEARNEDABOUTANDATE",
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "name": "HARVEST OF THE MONTH",
+      "type": "CONCEPTPROGRAMATTHESCHOOLTOFEATURERECURRINGCROPSANDENCOURAGEHEALTHYEATING",
+      "source_chunk": "chunk_1261"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AMERICORPS",
+      "target": "ABERNETHY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "source": "PTA",
+      "target": "SULLIVAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "source": "HARVEST OF THE MONTH",
+      "target": "BRUSSELS SPROUTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1261"
+    },
+    {
+      "source": "SULLIVAN",
+      "target": "BRUSSELS SPROUTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1261"
+    }
+  ]
+}

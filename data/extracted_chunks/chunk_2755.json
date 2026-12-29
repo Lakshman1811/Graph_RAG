@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Plant cover used for grazing by livestock",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2755"
+    },
+    {
+      "description": "Fencing technology utilizing electrical currents to contain livestock",
+      "name": "ELECTRIC FENCING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2755"
+    },
+    {
+      "description": "Subdivisions of pasture used in rotational grazing systems",
+      "name": "PADDOCKS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2755"
+    },
+    {
+      "description": "The planning and scheduling of grazing across different paddocks",
+      "name": "ROTATION PLAN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2755"
+    },
+    {
+      "description": "Animals raised for agricultural purposes, such as cattle or milk cows",
+      "name": "STOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_2755"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Electric fencing is utilized to manage livestock and create divisions within pasture systems",
+      "source": "ELECTRIC FENCING",
+      "target": "STOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2755"
+    },
+    {
+      "description": "Paddocks are the fundamental structural units organized within a rotation plan",
+      "source": "ROTATION PLAN",
+      "target": "PADDOCKS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2755"
+    },
+    {
+      "description": "Paddocks are utilized to grow grass and manage its rest periods and grazing cycles",
+      "source": "PADDOCKS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2755"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Fertilizers that influence the vigour of growth and production of grass",
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Grass whose growth and production are influenced by fertilisers and grazing",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Phospho-potassic fertilisers applied to pastures",
+      "name": "PHOSPHO-POTASSIC FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Plant known as a factory for free nitrogen production",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Free nitrogen produced by white clover",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Livestock that harvests grass and produces milk",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Milk produced by the cow",
+      "name": "MILK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Nitrogenous substances converted in the stomach of the cow",
+      "name": "NITROGENOUS SUBSTANCES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "A metabolic disorder in cows",
+      "name": "GRASS TETANY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Management system involving paddocks, herds, and rotation",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2514"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fertilisers influence the vigour of growth and production of grass",
+      "source": "FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "White clover acts as a factory for free nitrogen production",
+      "source": "WHITE CLOVER",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "The cow harvests the grass",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "The cow produces milk when she harvests her own grass",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Nitrogenous substances are converted in the stomach of the cow",
+      "source": "COW",
+      "target": "NITROGENOUS SUBSTANCES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2514"
+    },
+    {
+      "description": "Grass tetany is a condition associated with cows grazing on grass",
+      "source": "COW",
+      "target": "GRASS TETANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2514"
+    }
+  ]
+}

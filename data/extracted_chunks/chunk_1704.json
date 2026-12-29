@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "name": "ENVIRONMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "FLORA AND FAUNA",
+      "type": "CROP",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "PREDATORS AND PREY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "ECOSYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "CLIMAX ECOLOGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "HUMAN PRACTICES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "OVERFISHING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "FISH POPULATION",
+      "type": "CROP",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "SUSTAINABLE YIELD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "name": "ECOLOGICAL NICHE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1704"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ENVIRONMENT",
+      "target": "FLORA AND FAUNA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "source": "OVERFISHING",
+      "target": "FISH POPULATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1704"
+    },
+    {
+      "source": "FISH POPULATION",
+      "target": "SUSTAINABLE YIELD",
+      "weight": 1.0,
+      "source_chunk": "chunk_1704"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "description": "A magazine publication focusing on small-scale farming readership and statistics.",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "Livestock raised on the author's farm.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "Livestock raised on the author's farm.",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "Livestock raised on the author's farm.",
+      "name": "POULTRY",
+      "type": "CROP",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "A type of corn raised by the author.",
+      "name": "OPEN-POLLINATED CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "A garden for growing crops for the market managed by the author.",
+      "name": "MARKET GARDEN",
+      "type": "CROP",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "Mechanical equipment used for farming operations like tractors and combines.",
+      "name": "MACHINERY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "A writer known for the 'no-work' gardening technique using heavy mulching.",
+      "name": "RUTH STOUT",
+      "type": "PERSON",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "Animals used historically and currently on farms to provide horsepower and labor.",
+      "name": "DRAFT ANIMALS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "An agrarian society known for using draft animals instead of modern tractors.",
+      "name": "AMISH",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1930"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ruth Stout practiced the no-work garden technique involving mulching and opening furrows.",
+      "source": "RUTH STOUT",
+      "target": "MARKET GARDEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1930"
+    },
+    {
+      "description": "The Amish are an agrarian society that uses draft animals as farm machinery.",
+      "source": "AMISH",
+      "target": "DRAFT ANIMALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1930"
+    }
+  ]
+}

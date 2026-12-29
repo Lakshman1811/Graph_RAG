@@ -1,0 +1,64 @@
+{
+  "entities": [
+    {
+      "description": "An organization that works with schools and offers training programs for school garden coordination",
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_367"
+    },
+    {
+      "description": "A representative from Growing Gardens who discusses the demand for school garden services and the certificate training",
+      "name": "LIPPOLDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_367"
+    },
+    {
+      "description": "Location where Growing Gardens operates and where schools requesting help are located",
+      "name": "PORTLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_367"
+    },
+    {
+      "description": "A five-day, 35-hour certificate training program created by Growing Gardens to train school garden coordinators",
+      "name": "SCHOOL GARDEN COORDINATOR CERTIFICATE TRAINING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_367"
+    },
+    {
+      "description": "An annual fund-raiser and educational event featuring backyard chicken coops in east Portland",
+      "name": "TOUR DE COOPS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_367"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lippoldt represents Growing Gardens and speaks about its services and training programs",
+      "source": "LIPPOLDT",
+      "target": "GROWING GARDENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_367"
+    },
+    {
+      "description": "Growing Gardens developed and offers the School Garden Coordinator Certificate Training",
+      "source": "GROWING GARDENS",
+      "target": "SCHOOL GARDEN COORDINATOR CERTIFICATE TRAINING",
+      "weight": 1.0,
+      "source_chunk": "chunk_367"
+    },
+    {
+      "description": "Growing Gardens operates and conducts its programs in Portland",
+      "source": "GROWING GARDENS",
+      "target": "PORTLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_367"
+    },
+    {
+      "description": "Growing Gardens premiered and organizes the annual Tour de Coops fund-raiser",
+      "source": "GROWING GARDENS",
+      "target": "TOUR DE COOPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_367"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "name": "PADDOCK 1",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "PADDOCK 2",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "PADDOCK 3",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "PHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "name": "HERBAGE YIELDS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2674"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PHOSPHATE",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2674"
+    },
+    {
+      "source": "MARTIN JONES",
+      "target": "HERBAGE YIELDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2674"
+    }
+  ]
+}

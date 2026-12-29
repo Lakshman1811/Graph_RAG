@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "A group of people originating from Oklahoma, whose interactions with the land and moral identity are discussed in the text",
+      "name": "OKIES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "A historian whose work and historical context regarding the 1930s are referenced in the analysis",
+      "name": "WORSTER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "An analytical framework used to illustrate how concrete policies and arguments link to established philosophical traditions",
+      "name": "PHILOSOPHICAL DEPTH CHART",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "The novel whose philosophical depth chart is analyzed in the text",
+      "name": "THE GRAPES OF WRATH",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "An economic and production system whose critics among liberals are discussed in the text",
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "A political philosophy framework referenced in debates concerning property owners and liberal critics",
+      "name": "LIBERTARIAN INDIVIDUALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "The focus of policy debates concerning rural development, workers, and property rights",
+      "name": "RURAL WORKERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1593"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Worster's historical perspective is used to contextualize the philosophical depth chart and the realities of the 1930s",
+      "source": "WORSTER",
+      "target": "PHILOSOPHICAL DEPTH CHART",
+      "weight": 1.0,
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "The philosophical depth chart is specifically constructed and analyzed as a depth chart for the novel The Grapes of Wrath",
+      "source": "PHILOSOPHICAL DEPTH CHART",
+      "target": "THE GRAPES OF WRATH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1593"
+    },
+    {
+      "description": "Liberal critics of industrial agriculture tend to stick to a specific spectrum of ideals available within liberal philosophy",
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "LIBERTARIAN INDIVIDUALISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1593"
+    }
+  ]
+}

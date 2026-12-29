@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Ancient Greek philosopher who influenced the conception of enduring presence and geometric forms",
+      "name": "PLATO",
+      "type": "PERSON",
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "Pre-Socratic philosopher associated with the idea that everything flows and changes",
+      "name": "HERACLITUS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "20th-century German philosopher who discussed the translation of Plato's doctrine and modern science",
+      "name": "MARTIN HEIDEGGER",
+      "type": "PERSON",
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "Philosopher who campaigned against Cartesian dualism and the hypostatization of subjectivity",
+      "name": "DEWEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "Philosophical concept involving the separation of mind and body, argued against by Dewey",
+      "name": "CARTESIAN DUALISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "The philosophical error of taking an abstracted feature of a thing to be its essence",
+      "name": "HYPOSTATIZATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "Medical sense of hypostasis involving a blockage caused by slowed blood flow",
+      "name": "HYPOSTASIS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "The current location and cultural context of twenty-first-century experience described in the text",
+      "name": "AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1616"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Plato argued against Heraclitus's notion of constant flux by proposing enduring geometric forms",
+      "source": "PLATO",
+      "target": "HERACLITUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "Martin Heidegger analyzed Plato's doctrine and its translation into Latin by neo-Platonists",
+      "source": "MARTIN HEIDEGGER",
+      "target": "PLATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "Dewey actively campaigned against Cartesian dualism in his philosophical work",
+      "source": "DEWEY",
+      "target": "CARTESIAN DUALISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1616"
+    },
+    {
+      "description": "Dewey compared philosophical hypostatization to hypostasis in the medical sense",
+      "source": "DEWEY",
+      "target": "HYPOSTASIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1616"
+    }
+  ]
+}

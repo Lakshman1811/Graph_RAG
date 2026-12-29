@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees housed in a package without a true pre-existing colony structure",
+      "name": "PACKAGE BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2872"
+    },
+    {
+      "description": "Parasitic organisms that pose a potential problem for bee colonies",
+      "name": "MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2872"
+    },
+    {
+      "description": "A small, functioning colony of bees used as a starter unit",
+      "name": "NUCLEUS HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2872"
+    },
+    {
+      "description": "The primary egg-laying female bee in a colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_2872"
+    },
+    {
+      "description": "A structure provided for bees to live in",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2872"
+    },
+    {
+      "description": "Sweet food made by bees from flower nectar",
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_2872"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Package bees can be moved into a hive and quickly accept it",
+      "source": "PACKAGE BEES",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2872"
+    },
+    {
+      "description": "Mites are identified as a potential problem that can affect package bees",
+      "source": "MITES",
+      "target": "PACKAGE BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2872"
+    },
+    {
+      "description": "Nucleus hives serve as a small but complete colony containing a queen",
+      "source": "NUCLEUS HIVE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2872"
+    }
+  ]
+}

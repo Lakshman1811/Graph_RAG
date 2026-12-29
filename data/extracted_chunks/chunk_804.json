@@ -1,0 +1,184 @@
+{
+  "entities": [
+    {
+      "description": "Grass produced in rotational grassland, used for grazing and conversion into protein",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Nutrient applied to grassland to increase production and starch equivalent",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Location where specific agricultural conditions and grass production data were observed",
+      "name": "ADMONT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Organization providing information regarding the production of starch equivalent from rotational grassland",
+      "name": "RUHR NITROGEN SOCIETY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Fertilisers containing nitrogen applied to rotational grassland",
+      "name": "NITROGENOUS FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Crop converted efficiently along with grass into protein using nitrogenous fertiliser",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Fertilizers containing phosphorus and potassium that must support nitrogen applications",
+      "name": "PHOSPHO-POTASSIC FERTILISER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Source of phosphoric acid applied annually to herbage",
+      "name": "PHOSPHORIC ACID",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Phosphatic fertilizer used as a source of phosphoric acid on herbage",
+      "name": "SLAG",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Phosphate fertilizer alternated with slag to prevent deficiencies",
+      "name": "SUPERPHOSPHATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Potassium salt used in fertilization which may contribute to long-term sulphur deficiencies",
+      "name": "POTASSIUM CHLORIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Potential deficiency in herbage resulting from the exclusive use of certain fertilizers",
+      "name": "SULPHUR DEFICIENCIES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "name": "STARCH EQUIVALENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "name": "NITRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_804"
+    },
+    {
+      "name": "COMPLETE FERTILISER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_804"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "At Admont, one unit of nitrogen produced approximately 100 units of grass at the beginning of the season.",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "The Ruhr Nitrogen Society provided Table 11 illustrating starch equivalent production from rotational grassland using well-apportioned nitrogenous fertilisers.",
+      "source": "RUHR NITROGEN SOCIETY",
+      "target": "NITROGENOUS FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Grass and sugar beet are efficient factories for converting nitrogenous fertiliser into protein.",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Grass and sugar beet are efficient factories for converting nitrogenous fertiliser into protein.",
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "The use of large quantities of nitrogenous fertiliser is only possible if corresponding dressings of phospho-potassic fertiliser are applied.",
+      "source": "PHOSPHO-POTASSIC FERTILISER",
+      "target": "NITROGENOUS FERTILISERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Slag is applied as the source of phosphoric acid to herbage.",
+      "source": "SLAG",
+      "target": "PHOSPHORIC ACID",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Exclusive use of slag, potassium chloride, and nitrates may produce certain sulphur deficiencies in the herbage.",
+      "source": "SLAG",
+      "target": "SULPHUR DEFICIENCIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "description": "Exclusive use of slag, potassium chloride, and nitrates may produce certain sulphur deficiencies in the herbage.",
+      "source": "POTASSIUM CHLORIDE",
+      "target": "SULPHUR DEFICIENCIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "source": "GRASS",
+      "target": "PROTEIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "source": "NITROGENOUS FERTILISERS",
+      "target": "STARCH EQUIVALENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "source": "NITRATES",
+      "target": "SULPHUR DEFICIENCIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    },
+    {
+      "source": "COMPLETE FERTILISER",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_804"
+    }
+  ]
+}

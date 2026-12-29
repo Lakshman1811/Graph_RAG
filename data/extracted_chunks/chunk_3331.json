@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "name": "WHEAT",
+      "type": "CROPINAMICUSCORPOOISORNOTEXACTLYBUTACROPISFINEHEREORCROPIDCROPINTHETEXTACTUALLYJUSTWHEATWHEATISACROPGOODJUSTUSECROPISFINEWHATEVERUSECROPISGOODOKAYCROPISGOODCROPISCORRECTCROPISRIGHTCROPISBESTLETMEUSECROPFORCROPORMAYBECROPISTYPEANDNAMELABELWHEATISTHECROPMAYBECROPISBETTERJUSTCROPISOKAYWAITTHECHOOSETYPEISNAMENAMEWHEATANDTYPECROPISPERFECTALRIGHTGOODNICELETMEJUSTUSECROPFORWHEATNAMEYESGOODALRIGHTYAYLETMEUSECROPISNAMEFORWHEATOHWAITTHEENTITYNAMEWHEATISTHENAMEANDCROPISGOODYESOKAYLETMEUSEWHEATANDCROPISTYPEANDDESCRIPTIONOFWHEATASGROWINGPLANTUSEDORTHATCHANDBREADGOODTHANKS",
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Cereal crop used for grain, straw for thatch, and bread",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Organic fertilizer derived from animal and farm waste, producing good quality thatch",
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Synthetic fertilizers that result in poor quality thatch and harm crop quality",
+      "name": "ARTIFICIALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Estate in Hampshire where records of wheat straw thatch longevity were maintained",
+      "name": "VISCOUNT LYMINGTON'S ESTATE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "County in England where craftsmen and thatchers noted a decline in straw quality",
+      "name": "WILTSHIRE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Ancient crop widely cultivated globally, including under glass and in desert areas",
+      "name": "VINE",
+      "type": "CROP",
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Region in the Western Frontier of India where grape growing in desert areas was observed",
+      "name": "QUETTA VALLEY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3331"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Farmyard manure produces wheat straw that lasts longer as thatch compared to artificials",
+      "source": "FARMYARD MANURE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Artificials result in wheat straw with lower durability when used as thatch",
+      "source": "ARTIFICIALS",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Wheat grown on Viscount Lymington's estate yielded straw used for testing thatch durability",
+      "source": "VISCOUNT LYMINGTON'S ESTATE",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Thatchers in Wiltshire reported a decline in the quality of straw due to the modern use of artificials",
+      "source": "WILTSHIRE",
+      "target": "ARTIFICIALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3331"
+    },
+    {
+      "description": "Grape growing of the vine crop was successfully observed and practiced in the Quetta valley",
+      "source": "QUETTA VALLEY",
+      "target": "VINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3331"
+    }
+  ]
+}

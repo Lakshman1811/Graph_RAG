@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "name": "BEEYARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_007"
+    },
+    {
+      "name": "BEEKEEPING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_007"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_007"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_007"
+    },
+    {
+      "name": "STINGS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_007"
+    },
+    {
+      "name": "DEFENSIVE BEHAVIOR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_007"
+    },
+    {
+      "description": "Natural sweet food made by bees from the nectar of flowers, stored as surplus for winter and harvest",
+      "name": "SURPLUS HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_007"
+    },
+    {
+      "description": "Adverse physical reactions experienced by humans resulting from bee stings",
+      "name": "BEE STING REACTIONS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_007"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HONEY BEES",
+      "target": "STINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_007"
+    },
+    {
+      "source": "BEEKEEPING",
+      "target": "BEEYARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_007"
+    },
+    {
+      "source": "HONEY BEES",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_007"
+    },
+    {
+      "description": "Honey bees utilize defensive behavior to protect their home and stored honey resources from predators",
+      "source": "HONEY BEES",
+      "target": "DEFENSIVE BEHAVIOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_007"
+    },
+    {
+      "description": "Defensive behavior enables honey bees to successfully store surplus honey for winter survival",
+      "source": "DEFENSIVE BEHAVIOR",
+      "target": "SURPLUS HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_007"
+    },
+    {
+      "description": "The stinging action of honey bees can lead to various bee sting reactions in humans",
+      "source": "STINGS",
+      "target": "BEE STING REACTIONS",
+      "weight": 1.0,
+      "source_chunk": "chunk_007"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "VARROA MITE",
+      "type": "DISEASE/PEST/ORGANISMECTIVE",
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "name": "NORTH DAKOTA DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "name": "PLACER COUNTY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "name": "PESTICIDES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "name": "BEES",
+      "type": "CROP/ANIMAL",
+      "source_chunk": "chunk_2350"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MILLER",
+      "target": "PESTICIDES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "source": "NORTH DAKOTA DEPARTMENT OF AGRICULTURE",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2350"
+    },
+    {
+      "source": "VARROA MITE",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2350"
+    }
+  ]
+}

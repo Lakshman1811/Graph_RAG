@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "name": "SUGAR BEET",
+      "type": "CROP dakvjasdvcajsvdcasvjdcashdcvajhsdcvjhvasdjchvjasdhcvjashdcvasjhcvashdcvashdcvashjdcvaHDCJVAHSCVDJHVASCDJHVASJDCVHJASDVCJHASDVJHCASD",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "An agricultural crop mentioned in the text receiving nitrogen fertilizer.",
+      "name": "SUGAR BEET",
+      "type": "CROP",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "A chemical fertilizer applied to crops like sugar beet.",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "A grazing management system that improves pasture yields and productivity.",
+      "name": "RATIONAL GRAZING MANAGEMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "An agricultural system involving unmanaged grazing that reduces pasture yield.",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "A forage crop used as an analogy for cutting frequency in the text.",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "An arable crop used for yield comparison against pastures.",
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "An agricultural researcher cited regarding pasture statistics.",
+      "name": "KLAPP",
+      "type": "PERSON",
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "A region mentioned regarding the sale of sugar beet roots to refineries.",
+      "name": "BRITAIN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4948"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sugar beet has probably received nitrogen applications in agricultural production.",
+      "source": "SUGAR BEET",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "Rational grazing management improves the productivity and net returns of pastures compared to crops like sugar beet.",
+      "source": "RATIONAL GRAZING MANAGEMENT",
+      "target": "SUGAR BEET",
+      "weight": 1.0,
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "Klapp provides commentary and statistics regarding pasture yields versus arable crops.",
+      "source": "KLAPP",
+      "target": "CONTINUOUS GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "Continuous grazing is compared conceptually to the excessive cutting frequency of lucerne.",
+      "source": "CONTINUOUS GRAZING",
+      "target": "LUCERNE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4948"
+    },
+    {
+      "description": "Pasture yields under rational management are compared to arable crops like wheat.",
+      "source": "RATIONAL GRAZING MANAGEMENT",
+      "target": "WHEAT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4948"
+    }
+  ]
+}

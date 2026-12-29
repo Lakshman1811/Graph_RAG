@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "description": "Plants used as green manure or cover crops, fixing nitrogen and serving multiple farm functions",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_1990"
+    },
+    {
+      "description": "Essential nutrient associated with legumes and soil fertility",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1990"
+    },
+    {
+      "description": "Farm animals raised for various agricultural purposes",
+      "name": "LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_1990"
+    },
+    {
+      "description": "Physical assets and tools used in agricultural production",
+      "name": "MACHINERY AND EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1990"
+    },
+    {
+      "description": "Organic matter used to enrich soil fertility and crop production",
+      "name": "MANURE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_1990"
+    },
+    {
+      "description": "Soil microorganism associations important for plant health",
+      "name": "MYCORRHIZA",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1990"
+    },
+    {
+      "description": "Earthworm species beneficial for soil structure",
+      "name": "NIGHT CRAWLERS",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_1990"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Legumes contribute to and interact with nitrogen levels in the soil",
+      "source": "LEGUMES",
+      "target": "NITROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1990"
+    }
+  ]
+}

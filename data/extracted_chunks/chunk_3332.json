@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "GRAPE",
+      "type": "CROP,DESCRIPTION,'Crop grown in desert areas using specialized trench cultivation systems'",
+      "source_chunk": "chunk_3332"
+    },
+    {
+      "name": "QUETTA VALLEY",
+      "type": "LOCATION,DESCRIPTION,'Location on the Western Frontier of India where grape growing was observed from 1910 to 1918'",
+      "source_chunk": "chunk_3332"
+    },
+    {
+      "name": "BALUCHISTAN",
+      "type": "LOCATION,DESCRIPTION,'Region inhabited by tribesmen who practice traditional grape cultivation'",
+      "source_chunk": "chunk_3332"
+    },
+    {
+      "name": "FARMYARD MANURE",
+      "type": "CHEMICAL,DESCRIPTION,'Organic fertilizer used to manure the floors of trenches for vines and other fruit'",
+      "source_chunk": "chunk_3332"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP,DESCRIPTION,'Crop grown alongside grapes as part of mixed farming practices'",
+      "source_chunk": "chunk_3332"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "QUETTA VALLEY",
+      "target": "GRAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3332"
+    },
+    {
+      "source": "BALUCHISTAN",
+      "target": "GRAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3332"
+    },
+    {
+      "source": "FARMYARD MANURE",
+      "target": "GRAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3332"
+    }
+  ]
+}

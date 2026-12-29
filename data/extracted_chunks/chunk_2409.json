@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "description": "An insect known for its painful sting, compared to spilling hydrochloric acid.",
+      "name": "PAPER WASP",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "An insect with a blindingly fierce and electric sting.",
+      "name": "TARANTULA HAWK",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "An insect known for pure, intense, and brilliant pain from its sting.",
+      "name": "BULLET ANT",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "An insect whose stings are indexed by Miller and Schmidt based on pain and cursing.",
+      "name": "HONEY BEE",
+      "type": "ORGANISM",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "A person who created a pain index and discussed bee stings.",
+      "name": "MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "A researcher who studies insect stings and shares opinions on pain levels.",
+      "name": "SCHMIDT",
+      "type": "PERSON",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "A specific human body part mentioned as a site for stings.",
+      "name": "EYES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "A specific human body part mentioned as a site for stings.",
+      "name": "INDEX FINGER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "A specific human body part mentioned as causing intense pain when stung.",
+      "name": "SCALP",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2409"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Miller conceptualized an index specific to the honey bee rating curse words.",
+      "source": "MILLER",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "Schmidt discussed and agreed with Miller's idea regarding honey bee stings and swearing.",
+      "source": "SCHMIDT",
+      "target": "MILLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "Schmidt prefers to swear when stung by a honey bee.",
+      "source": "SCHMIDT",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2409"
+    },
+    {
+      "description": "Miller swears that a sting on the scalp causes phantom pain on the bottom of the foot.",
+      "source": "MILLER",
+      "target": "SCALP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2409"
+    }
+  ]
+}

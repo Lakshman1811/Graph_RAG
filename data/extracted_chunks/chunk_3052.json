@@ -1,0 +1,153 @@
+{
+  "entities": [
+    {
+      "description": "Farming equipment used for tillage and field operations",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Manual tool used for weed control on small market gardens",
+      "name": "WHEEL HOE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Person who farms, specifically Ryan Romeyn in the text",
+      "name": "RYAN ROMEYN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Person who farms, specifically Andrea Romeyn in the text",
+      "name": "ANDREA ROMEYN",
+      "type": "PERSON",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Antique tractor model with an offset engine used for cultivation",
+      "name": "FARMALL A",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Weeding attachment used with the Farmall A tractor",
+      "name": "BASKET WEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Location in Michigan where the Romeyns' home farm is situated",
+      "name": "EASTPORT, MICHIGAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Crop grown by the Romeyn family",
+      "name": "MIXED VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Crop grown by the Romeyn family",
+      "name": "STRAWBERRIES",
+      "type": "CROP",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Livestock raised by the Romeyns on pasture",
+      "name": "PASTURED PORK",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Cattle breed being raised by the Romeyns",
+      "name": "BELTED GALLOWAY CATTLE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Organization that certifies the Romeyns' farm as organic",
+      "name": "OHIO ECOLOGICAL FARM AND FOOD ASSOCIATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Educational institution where Ryan Romeyn studied sustainable agriculture",
+      "name": "CENTRAL CAROLINA COMMUNITY COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Degree earned by Ryan Romeyn in sustainable agriculture",
+      "name": "ASSOCIATE'S DEGREE IN SUSTAINABLE AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3052"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ryan Romeyn uses the Farmall A cultivating tractor for farming operations",
+      "source": "RYAN ROMEYN",
+      "target": "FARMALL A",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Andrea and Ryan Romeyn jointly started and operate their farming enterprise",
+      "source": "ANDREA ROMEYN",
+      "target": "RYAN ROMEYN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "The Farmall A tractor is equipped with a basket weeder for cultivation",
+      "source": "FARMALL A",
+      "target": "BASKET WEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "The Romeyns' home farm is located in Eastport, Michigan",
+      "source": "EASTPORT, MICHIGAN",
+      "target": "RYAN ROMEYN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "The Romeyns cultivate mixed vegetables on their farm",
+      "source": "RYAN ROMEYN",
+      "target": "MIXED VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "The Romeyns grow strawberries on their farm",
+      "source": "RYAN ROMEYN",
+      "target": "STRAWBERRIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "The Ohio Ecological Farm and Food Association certifies the Romeyns' farm as organic",
+      "source": "OHIO ECOLOGICAL FARM AND FOOD ASSOCIATION",
+      "target": "RYAN ROMEYN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Ryan Romeyn attended Central Carolina Community College to study agriculture",
+      "source": "RYAN ROMEYN",
+      "target": "CENTRAL CAROLINA COMMUNITY COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    },
+    {
+      "description": "Ryan Romeyn earned an associate's degree in sustainable agriculture at Central Carolina Community College",
+      "source": "CENTRAL CAROLINA COMMUNITY COLLEGE",
+      "target": "ASSOCIATE'S DEGREE IN SUSTAINABLE AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3052"
+    }
+  ]
+}

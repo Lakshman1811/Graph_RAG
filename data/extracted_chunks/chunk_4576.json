@@ -1,0 +1,135 @@
+{
+  "entities": [
+    {
+      "name": "AGRICULTURE STATISTICS OFFICE",
+      "type": "ORGANIZATION NARRATIVE DESCRIPTION: Local office that helps compile population and agricultural numbers for farmers.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "STATE DEPARTMENT OF AGRICULTURE",
+      "type": "ORGANIZATION NARRATIVE DESCRIPTION: State-level agency that can assist in compiling agricultural statistics.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "EXTENSION OFFICE",
+      "type": "ORGANIZATION NARRATIVE DESCRIPTION: Local agency providing agricultural information, statistics, and support to farmers.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "STRAWBERRIES",
+      "type": "CROP NARRATIVE DESCRIPTION: Fruit grown by farmers, with potential market saturation in certain U-pick formats.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "JAMS",
+      "type": "CONCEPT NARRATIVE DESCRIPTION: Processed berry product used to add value and avoid market saturation.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "JELLIES",
+      "type": "CONCEPT NARRATIVE DESCRIPTION: Processed fruit product offering alternative marketing strategies for farmers.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "PIES",
+      "type": "CONCEPT NARRATIVE DESCRIPTION: Baked goods made from fruit to provide value-added produce alternatives.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "VEGETABLES",
+      "type": "CROP NARRATIVE DESCRIPTION: Food products checked in local grocery stores to assess market availability.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "MEAT PRODUCTS",
+      "type": "CONCEPT NARRATIVE DESCRIPTION: Animal protein products assessed in local grocery stores for import versus local purchase trends.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "DWIGHT JAMES",
+      "type": "PERSON NARRATIVE DESCRIPTION: Banker-turned-farmer from Alabama who discovered a shortage of locally grown pumpkins.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "ALABAMA",
+      "type": "LOCATION NARRATIVE DESCRIPTION: State identified as pumpkin-deficient, importing pumpkins from other regions.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "PUMPKINS",
+      "type": "CROP NARRATIVE DESCRIPTION: Fruit found to be deficient in Alabama, prompting local production by Dwight James and association members.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "TENNESSEE",
+      "type": "LOCATION NARRATIVE DESCRIPTION: State exporting pumpkins into Alabama.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "NEW MEXICO",
+      "type": "LOCATION NARRATIVE DESCRIPTION: State exporting pumpkins into Alabama.",
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "name": "PUMPKIN ASSOCIATION",
+      "type": "ORGANIZATION NARRATIVE DESCRIPTION: Sixty-member group in Alabama led by Dwight James to promote and market pumpkin varieties.",
+      "source_chunk": "chunk_4576"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DWIGHT JAMES",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "DWIGHT JAMES",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "PUMPKINS",
+      "target": "ALABAMA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "TENNESSEE",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "NEW MEXICO",
+      "target": "PUMPKINS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "DWIGHT JAMES",
+      "target": "PUMPKIN ASSOCIATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "STRAWBERRIES",
+      "target": "JAMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "STRAWBERRIES",
+      "target": "JELLIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    },
+    {
+      "source": "STRAWBERRIES",
+      "target": "PIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4576"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "description": "A serious disease affecting honey bees, causing weakened populations, reduced egg laying in queens, and premature death.",
+      "name": "NOSEMA DISEASE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "A medication used to treat nosema disease in honey bees, keeping the infection under control.",
+      "name": "FUMAGILLIN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "The trade name for fumagillin used to treat nosema in honey bees.",
+      "name": "FUMIDil B",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "A food source mixed with medication and administered to honey bee colonies in spring and fall.",
+      "name": "SUGAR SYRUP",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Parasites that affect honey bee colonies with debilitating effects similar to nosema.",
+      "name": "TRACHEAL MITES",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "An internal parasite of the honey bee that lives in breathing tubes and feeds on hemolymph.",
+      "name": "HONEY BEE TRACHEAL MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "An external parasite of honey bees that feeds on hemolymph of adult bees and brood.",
+      "name": "VARROA MITE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "The geographic region where nosema and parasitic mites are widespread.",
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "The geographic region where mites have become a very serious problem causing colony losses.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Insects kept by beekeepers, significantly impacted by nosema disease and parasitic mites.",
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2932"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Fumagillin, available as Fumidil B, is used to treat nosema disease in honey bees.",
+      "source": "FUMAGILLIN",
+      "target": "NOSEMA DISEASE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Fumidil B is the trade name for the medication fumagillin.",
+      "source": "FUMIDil B",
+      "target": "FUMAGILLIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Medication for nosema disease is administered in sugar syrup.",
+      "source": "SUGAR SYRUP",
+      "target": "FUMAGILLIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Nosema disease causes devastating effects on honey bee colonies.",
+      "source": "NOSEMA DISEASE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Tracheal mites have debilitating effects on honey bee colonies similar to nosema disease.",
+      "source": "TRACHEAL MITES",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "The honey bee tracheal mite lives in the bees tracheal tubes and feeds on hemolymph.",
+      "source": "HONEY BEE TRACHEAL MITE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "The Varroa mite is an external parasite that feeds on the hemolymph of adult bees and brood.",
+      "source": "VARROA MITE",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Nosema disease is widespread throughout North America.",
+      "source": "NOSEMA DISEASE",
+      "target": "NORTH AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    },
+    {
+      "description": "Parasitic mites arrived in and became a serious problem in North America and the United States.",
+      "source": "TRACHEAL MITES",
+      "target": "NORTH AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2932"
+    }
+  ]
+}

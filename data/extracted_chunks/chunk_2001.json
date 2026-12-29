@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Historical figure known for viewing farmers as the most valuable citizens and whose views on agrarian ideals are examined in the context of sustainability.",
+      "name": "THOMAS JEFFERSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "The overarching goal and focus of the text, involving the connection between human practices, institutions, and natural cycles of production and reproduction.",
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "Historical and cultural ideals related to farming and agriculture that guided human conduct and can be revised to address contemporary environmental and food issues.",
+      "name": "AGRARIAN IDEALS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "The practice and philosophy of cultivating land and raising crops, which holds moral significance in connecting human societies with natural cycles.",
+      "name": "FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "The central focal point recommended for bridging agrarian ideals with contemporary urbanites and sustainability practices.",
+      "name": "FOOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "Scientific disciplines beginning to discover and explain linkages between human and natural systems.",
+      "name": "ECOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "Scientific field providing contemporary updates and insights necessary for revising agrarian ideals.",
+      "name": "ENVIRONMENTAL SCIENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2001"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Thomas Jefferson expressed moral and political significance of farming that illustrated linkages between human systems and natural cycles.",
+      "source": "THOMAS JEFFERSON",
+      "target": "FARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "Agrarian ideals need to be revised and made relevant to urbanites by focusing on food rather than farming.",
+      "source": "AGRARIAN IDEALS",
+      "target": "FOOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "Agrarian ideals need to be updated and informed in light of contemporary environmental science.",
+      "source": "AGRARIAN IDEALS",
+      "target": "ENVIRONMENTAL SCIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "Discussions of sustainability can be deepened through an adaptation of agrarian ideals.",
+      "source": "AGRARIAN IDEALS",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2001"
+    },
+    {
+      "description": "A fresh look at the moral significance of food and farming is recommended to understand and move toward sustainability.",
+      "source": "FARMING",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2001"
+    }
+  ]
+}

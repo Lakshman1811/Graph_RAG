@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "MECHANICAL AND CHEMICAL TECHNOLOGY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "ORGANIC AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "SIR ALBERT HOWARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "AMISH FARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "INDUSTRIAL AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "TOXIC CHEMICALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "HUMUS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "name": "SOIL",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3190"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MECHANICAL AND CHEMICAL TECHNOLOGY",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "source": "SIR ALBERT HOWARD",
+      "target": "ORGANIC AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "source": "INDUSTRIAL AGRICULTURE",
+      "target": "ORGANIC AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "source": "ORGANIC AGRICULTURE",
+      "target": "TOXIC CHEMICALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3190"
+    },
+    {
+      "source": "ORGANIC AGRICULTURE",
+      "target": "HUMUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3190"
+    }
+  ]
+}

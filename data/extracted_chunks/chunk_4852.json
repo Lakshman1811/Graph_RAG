@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Vegetation cover in pastures managed through rotational grazing",
+      "name": "PASTURE",
+      "type": "CROP",
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Nutrient used to accelerate the initial growth of paddocks in a grazing rotation",
+      "name": "NITROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Nitrogenous fertilizer mentioned as used for accelerating grass growth and supplying nitrogen",
+      "name": "NITRATE OF LIME",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Nitrogenous fertilizer that also destroys weeds like buttercup and is an alkaline fertilizer",
+      "name": "CYANAMIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Weed genus destroyed by cyanamide application",
+      "name": "RANUNCULUS",
+      "type": "CROP",
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Method of managing grazing livestock by dividing pastures into paddocks",
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4852"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogen is used to accelerate the initial growth of grass in paddocks",
+      "source": "NITROGEN",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Nitrate of lime is applied to paddocks at various rates to accelerate grass growth",
+      "source": "NITRATE OF LIME",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Cyanamide is a nitrogenous fertilizer that has the advantage of destroying Ranunculus weeds",
+      "source": "CYANAMIDE",
+      "target": "RANUNCULUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4852"
+    },
+    {
+      "description": "Rational grazing involves dividing pastures into paddocks and managing rotation",
+      "source": "RATIONAL GRAZING",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4852"
+    }
+  ]
+}

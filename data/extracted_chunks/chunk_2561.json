@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "PASTURE",
+      "type": "CROPZONE', 'Description': 'Agricultural land covered with grass and other plants for grazing livestock",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP', 'Description': 'Common forage vegetation found in pastures and fields",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "FRESH GRASS",
+      "type": "CROP', 'Description': 'Harvestable green forage available per unit area",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON', 'Description': 'Researcher who studied sward height and green matter yield",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "RESEARCH INSTITUTES",
+      "type": "ORGANIZATION', 'Description': 'Scientific bodies suggested to study pasture yield questions more closely",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "CLOVER",
+      "type": "CROP', 'Description': 'Legume forage crop frequently grown alongside grass'}",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "RED CLOVER",
+      "type": "CROP', 'Description': 'Specific species of clover evaluated for cutting readiness'}",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "LUCERNE",
+      "type": "CROP', 'Description': 'Legume crop also known as alfalfa, harvested at bud or flower stages'}",
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "name": "AGRONOMIST",
+      "type": "PERSON', 'Description': 'Agricultural scientist who analyzes plant growth stages, sigmoid curves, and protein content'}",
+      "source_chunk": "chunk_2561"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHNSTONE-WALLACE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "source": "RESEARCH INSTITUTES",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2561"
+    },
+    {
+      "source": "AGRONOMIST",
+      "target": "RED CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2561"
+    }
+  ]
+}

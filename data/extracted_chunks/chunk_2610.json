@@ -1,0 +1,168 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP daklala grass variety or general forage grass mentioned in text contexts such as young grass and old grass",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "PROTEIN",
+      "type": "CHEMICAL nutrient ration allowing the development in the rumen of micro-flora",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "RUMEN",
+      "type": "CONCEPT biological part of the animal where micro-flora develops",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "MICRO-FLORA",
+      "type": "CONCEPT organism population in the rumen capable of digesting foodstuffs rich in fibre",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "UNIVERSITY OF KENTUCKY",
+      "type": "ORGANIZATION institution where palatability trials and measurements on bullocks were conducted",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "BULLOCK",
+      "type": "PERSON animal used in the harvesting and palatability trials",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "DRY MATTER",
+      "type": "CONCEPT measurement of plant quantities harvested by bullocks during the grazing season",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "LUCERNE",
+      "type": "CROP forage plant showing considerable variations in quantities harvested in trial series",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "FESCUE",
+      "type": "CROP plant showing no variation to speak of in trial series",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "MIDDLEBURG",
+      "type": "LOCATION place where previous palatability trials were conducted",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "BROME GRASS",
+      "type": "CROP grass species that was classed as least palatable at Middleburg but headed the list in Kentucky trials",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "PROFESSOR IVINS",
+      "type": "PERSON researcher of Nottingham who calculated an index of palatability using plots of simple mixtures",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "NOTTINGHAM",
+      "type": "LOCATION university or location associated with Professor Ivins",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP plant sown in simple mixtures with grass in Professor Ivins plots",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "PLANTAIN",
+      "type": "CROP weed very common on pastures found to be the most palatable plant in studies",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "COCKSFOOT",
+      "type": "CROP grass species containing the least palatable strain S.143",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "S.143",
+      "type": "TECHNOLOGY strain of cocksfoot identified as the least palatable grass",
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "name": "THOMAS",
+      "type": "PERSON author who referred to criticisms regarding S.143 cocksfoot",
+      "source_chunk": "chunk_2610"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "PROTEIN",
+      "target": "RUMEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "PROTEIN",
+      "target": "MICRO-FLORA",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "MICRO-FLORA",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "UNIVERSITY OF KENTUCKY",
+      "target": "BULLOCK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "BULLOCK",
+      "target": "DRY MATTER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "PROFESSOR IVINS",
+      "target": "NOTTINGHAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "PROFESSOR IVINS",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "PROFESSOR IVINS",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "COCKSFOOT",
+      "target": "S.143",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "THOMAS",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "BROME GRASS",
+      "target": "MIDDLEBURG",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    },
+    {
+      "source": "BROME GRASS",
+      "target": "UNIVERSITY OF KENTUCKY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2610"
+    }
+  ]
+}

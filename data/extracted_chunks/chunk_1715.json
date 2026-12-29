@@ -1,0 +1,33 @@
+{
+  "entities": [
+    {
+      "name": "SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1715"
+    },
+    {
+      "name": "SUSTAINABLE FARMING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1715"
+    },
+    {
+      "name": "RESOURCE SUFFICIENCY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1715"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SUSTAINABLE FARMING",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1715"
+    },
+    {
+      "source": "RESOURCE SUFFICIENCY",
+      "target": "SUSTAINABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1715"
+    }
+  ]
+}

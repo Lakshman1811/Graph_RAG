@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "name": "HONEY BEE",
+      "type": "CROP/LIVESTOCK insect managed by beekeepers, central to the text and experiencing profound stress and colony losses.",
+      "source_chunk": "chunk_3847"
+    },
+    {
+      "name": "TOXIC CHEMICALS AND DRUGS",
+      "type": "CHEMICAL used in chemotherapy treatments for bees, which the author advises avoiding.",
+      "source_chunk": "chunk_3847"
+    },
+    {
+      "name": "HIVE MANAGEMENT",
+      "type": "TECHNOLOGY or practice involving methods and techniques for keeping and caring for bee colonies.",
+      "source_chunk": "chunk_3847"
+    },
+    {
+      "name": "PESTS OR DISEASES",
+      "type": "DISEASE affecting honey bees, which management techniques aim to avoid creating resistance against.",
+      "source_chunk": "chunk_3847"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT or product historically and spiritually associated with bees across ancient and modern cultures.",
+      "source_chunk": "chunk_3847"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HIVE MANAGEMENT",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3847"
+    },
+    {
+      "source": "TOXIC CHEMICALS AND DRUGS",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3847"
+    },
+    {
+      "source": "HONEY BEE",
+      "target": "PESTS OR DISEASES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3847"
+    },
+    {
+      "source": "HONEY",
+      "target": "HONEY BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3847"
+    }
+  ]
+}

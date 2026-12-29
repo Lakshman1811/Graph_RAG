@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "MCCRATE",
+      "type": "PERSON\", \"description\": \"Co-founder of Seattle Urban Farm Company who discusses raising chickens, urban farming, and material selection",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "HALM",
+      "type": "PERSON\", \"description\": \"Co-founder of Seattle Urban Farm Company who values meaningful and satisfying work",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "SEATTLE URBAN FARM COMPANY",
+      "type": "ORGANIZATION\", \"description\": \"A company that installs urban gardens and chicken coops, run by McCrate and Halm",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "CHICKENS",
+      "type": "CROP\", \"description\": \"Poultry raised in urban coops that change the atmosphere of yards and require proper feeding and security",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "GARDENS",
+      "type": "CROP\", \"description\": \"Growing plants and produce in urban settings, generating more interest than chicken coops",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "RATS",
+      "type": "DISEASE\", \"description\": \"Pests attracted by spilled chicken feed if food is not stored properly",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "PREDATORS",
+      "type": "DISEASE\", \"description\": \"Ground and aerial threats to chickens if coops are not properly secured",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "URBAN FARMER",
+      "type": "CONCEPT\", \"description\": \"A new breed of farmer focusing on urban or suburban communities with low start-up costs and entrepreneurial skills",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "BACKYARD GREENHOUSE",
+      "type": "TECHNOLOGY\", \"description\": \"A small structure used by urban farmers for starting seedlings\"",
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "name": "SOIL",
+      "type": "CHEMICAL\", \"description\": \"Imported material used by Seattle Urban Farm Company for garden beds\"",
+      "source_chunk": "chunk_3905"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MCCRATE",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "source": "HALM",
+      "target": "SEATTLE URBAN FARM COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "source": "MCCRATE",
+      "target": "CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "source": "SEATTLE URBAN FARM COMPANY",
+      "target": "SOIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_3905"
+    },
+    {
+      "source": "URBAN FARMER",
+      "target": "BACKYARD GREENHOUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3905"
+    }
+  ]
+}

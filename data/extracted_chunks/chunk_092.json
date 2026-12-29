@@ -1,0 +1,136 @@
+{
+  "entities": [
+    {
+      "description": "The egg-laying female bee in a colony, whose replacement is discussed for improving brood pattern and temperament",
+      "name": "QUEEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "The honeybee colony managed for honey production and pollination",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "The natural liquid gathered by bees from flowers, which ceases at the end of summer",
+      "name": "NECTAR",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "The structure housing a bee colony, requiring evaluation of food stores before winter",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "The sweet food stored by bees, required in quantities of 60 to 70 pounds for winter survival",
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Sugar used mixed with water in a two-to-one ratio for fall feeding when honey stores are insufficient",
+      "name": "SUGAR",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Water combined with sugar in fall feeding to help bees create winter stores",
+      "name": "WATER",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Protein source essential for the bees' diet and necessary for brood rearing",
+      "name": "POLLEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "The process of raising new bees, which requires adequate pollen supplies",
+      "name": "BROOD REARING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "name": "SWARMING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "name": "FALL REQUEENING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_092"
+    },
+    {
+      "name": "BULK FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_092"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Requeening the colony helps prevent swarming in the coming season and improves bee population quality",
+      "source": "QUEEN",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Bees consume and process nectar, which ends as summer transitions into fall",
+      "source": "BEES",
+      "target": "NECTAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Hives contain honey stores that must be evaluated before the onset of cold weather",
+      "source": "HIVE",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Sugar is mixed with water to create a syrup for fall feeding of bees when honey stores are low",
+      "source": "SUGAR",
+      "target": "WATER",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Sugar syrup is fed to bees to help them build necessary stores in the hive",
+      "source": "SUGAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Pollen must be present in the hive for brood rearing to take place successfully",
+      "source": "POLLEN",
+      "target": "BROOD REARING",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "description": "Bees collect and store pollen within the hive for winter and brood rearing",
+      "source": "BEES",
+      "target": "POLLEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "source": "FALL REQUEENING",
+      "target": "SWARMING",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    },
+    {
+      "source": "BULK FEEDER",
+      "target": "SUGAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_092"
+    }
+  ]
+}

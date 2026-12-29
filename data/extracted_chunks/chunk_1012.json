@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Plant species used as forage, mentioned in the context of growth and cutting frequency",
+      "name": "LUCERNE",
+      "type": "CROP",
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Vegetation cover in pastures used for grazing livestock",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Livestock animals that graze on pastures",
+      "name": "STOCK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Cows currently producing milk, often divided into groups in rational grazing systems",
+      "name": "IN-MILK COWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Geographical region referenced for seasonal rest periods of grass",
+      "name": "NORTH-WEST OF EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Grazing management practice involving controlled periods of rest and occupation",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Grazing method where animals have constant access to pasture without rotational rest periods",
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1012"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rational grazing allows grass to be sheared fewer times compared to continuous grazing, aiding recovery",
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Continuous grazing shears certain grasses up to twenty times a year, negatively impacting plant health",
+      "source": "CONTINUOUS GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Stock graze on grass in pastures following established rest and occupation periods",
+      "source": "STOCK",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "In-milk cows are managed in groups to selectively harvest better-quality herbage from pastures",
+      "source": "IN-MILK COWS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1012"
+    },
+    {
+      "description": "Lucerne yields deteriorate significantly if cut too frequently, similar to over-sheared pastures",
+      "source": "LUCERNE",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1012"
+    }
+  ]
+}

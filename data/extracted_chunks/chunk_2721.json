@@ -1,0 +1,80 @@
+{
+  "entities": [
+    {
+      "name": "GRAZING ANIMALS",
+      "type": "CROP/ANIMAL CONCEPT",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "MOWING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "GREEN FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "MANURE",
+      "type": "CHEMICAL/FERTILIZER",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "MILK",
+      "type": "AGRICULTURAL PRODUCT",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "UNIVERSAL LAWS OF RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "JOHNSTONE-WALLACE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "name": "SOILAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2721"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GRAZING ANIMALS",
+      "target": "PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "source": "GRAZING ANIMALS",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "source": "GREEN FEEDING",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_2721"
+    },
+    {
+      "source": "GREEN FEEDING",
+      "target": "MANURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2721"
+    }
+  ]
+}

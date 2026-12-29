@@ -1,0 +1,141 @@
+{
+  "entities": [
+    {
+      "description": "Financial metric representing total income generated per unit of land",
+      "name": "GROSS REVENUE PER ACRE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Financial metric representing the percentage of revenue remaining after expenses",
+      "name": "MARGIN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Total monetary earnings before taxes on a family-operated farm",
+      "name": "NET INCOME",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Farming operation model focusing on intense labor and production on a small parcel of land",
+      "name": "MARKET GARDENING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "High-value crop commonly grown in intensive market garden systems",
+      "name": "SALAD MIX",
+      "type": "CROP",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "High-value crop produced in small-scale farming operations",
+      "name": "HEIRLOOM TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "High-value ornamental crop grown for diverse markets",
+      "name": "CUT FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Direct-to-consumer marketing model often utilized by small-scale farms",
+      "name": "FARMERS MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Direct marketing approach involving local dining establishments",
+      "name": "RESTAURANTS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Marketing model connecting local consumers directly with farm production",
+      "name": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Machinery and implements required to operate a farm",
+      "name": "TOOLS AND EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Specialized machinery utilized on medium-sized farms to reduce manual labor requirements",
+      "name": "LABOR-SAVING EQUIPMENT",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2974"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gross revenue per acre multiplied by the number of acres yields the total gross revenue.",
+      "source": "GROSS REVENUE PER ACRE",
+      "target": "NET INCOME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Applying the margin percentage to gross revenue yields the net income of the farm.",
+      "source": "MARGIN",
+      "target": "NET INCOME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Market gardening operations commonly focus on high-dollar crops such as salad mix.",
+      "source": "MARKET GARDENING",
+      "target": "SALAD MIX",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Market gardening operations produce heirloom tomatoes as part of their diverse crop array.",
+      "source": "MARKET GARDENING",
+      "target": "HEIRLOOM TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Cut flowers are grown as high-dollar crops within market gardening systems.",
+      "source": "MARKET GARDENING",
+      "target": "CUT FLOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Farms utilizing market gardening sell their produce through farmers markets.",
+      "source": "MARKET GARDENING",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Market gardens sell their crops directly to restaurants as part of diverse marketing channels.",
+      "source": "MARKET GARDENING",
+      "target": "RESTAURANTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Community-supported agriculture components are used by market gardens to sell diverse crops.",
+      "source": "MARKET GARDENING",
+      "target": "COMMUNITY-SUPPORTED AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    },
+    {
+      "description": "Farms scaling beyond 3 acres require investment in labor-saving equipment to manage production.",
+      "source": "LABOR-SAVING EQUIPMENT",
+      "target": "TOOLS AND EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2974"
+    }
+  ]
+}

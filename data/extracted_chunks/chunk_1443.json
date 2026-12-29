@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "An organization mentioned in connection with composting, local food, and agricultural initiatives",
+      "name": "GROWING POWER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "An organization involved in delivering perch to Growing Power and water research",
+      "name": "GREAT LAKES WATER INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "A fish species associated with revival in Lake Michigan and delivery to Growing Power",
+      "name": "PERCH",
+      "type": "CROP",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "A body of water where perch populations are discussed for revival",
+      "name": "LAKE MICHIGAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "A cooperative associated with Growing Power",
+      "name": "RAINBOW FARMERS COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "A farming practice and product associated with Growing Power and urban agriculture",
+      "name": "COMPOSTING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "An entity or initiative involved in urban agriculture and lessons learned",
+      "name": "GREENSGROW",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "A person identified as a farmer in the context of urban agriculture",
+      "name": "WILL ALLEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Author who wrote about composting and local food merging at Urban Garden",
+      "name": "RHODES YEPSEN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Author who wrote about GLWI delivering perch to Growing Power",
+      "name": "JENNIFER YAUCK",
+      "type": "PERSON",
+      "source_chunk": "chunk_1443"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Great Lakes Water Institute delivered perch to Growing Power",
+      "source": "GREAT LAKES WATER INSTITUTE",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Great Lakes Water Institute delivered perch",
+      "source": "GREAT LAKES WATER INSTITUTE",
+      "target": "PERCH",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Perch is discussed in relation to Lake Michigan",
+      "source": "PERCH",
+      "target": "LAKE MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Rainbow Farmers Cooperative is associated with Growing Power",
+      "source": "GROWING POWER",
+      "target": "RAINBOW FARMERS COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Growing Power utilizes and produces compost",
+      "source": "GROWING POWER",
+      "target": "COMPOSTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Will Allen is featured as a farmer associated with urban agriculture",
+      "source": "WILL ALLEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Rhodes Yepsen authored an article about composting and local food at Urban Garden involving Growing Power",
+      "source": "RHODES YEPSEN",
+      "target": "GROWING POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    },
+    {
+      "description": "Jennifer Yauck authored a press release about Great Lakes Water Institute delivering perch to Growing Power",
+      "source": "JENNIFER YAUCK",
+      "target": "GREAT LAKES WATER INSTITUTE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1443"
+    }
+  ]
+}

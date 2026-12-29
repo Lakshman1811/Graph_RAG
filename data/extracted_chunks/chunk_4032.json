@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "description": "An organization or project mentioned in the text that focuses on community gardening and urban agriculture in Lynchburg.",
+      "name": "LYNCHBURG GROWS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "A representative or leader associated with Lynchburg Grows who discusses community garden initiatives.",
+      "name": "VAN NESS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "A community-supported agriculture program run by Lynchburg Grows to provide food and financial stability.",
+      "name": "CSA",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Structures used by Lynchburg Grows to produce vegetables, herbs, and flowers.",
+      "name": "GREENHOUSES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "An automatic irrigation system installed in the greenhouses that paid for itself within one month.",
+      "name": "DRIP TAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "A misting system used to keep the greenhouses cool during hot days.",
+      "name": "SWAMP COOLER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "A tool used under the ceiling of greenhouses during summer months to provide shade.",
+      "name": "SHADE CLOTH",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Vegetables produced by Lynchburg Grows for shareholders.",
+      "name": "VEGETABLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Herbs produced by Lynchburg Grows for shareholders.",
+      "name": "HERBS",
+      "type": "CROP",
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Flowers produced by Lynchburg Grows for shareholders.",
+      "name": "FLOWERS",
+      "type": "CROP",
+      "source_chunk": "chunk_4032"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Van Ness represents and speaks on behalf of Lynchburg Grows regarding community projects.",
+      "source": "VAN NESS",
+      "target": "LYNCHBURG GROWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Lynchburg Grows operates a community-supported agriculture program to generate income and provide food.",
+      "source": "LYNCHBURG GROWS",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Lynchburg Grows utilizes glass-enclosed greenhouses to produce vegetables, herbs, and flowers.",
+      "source": "LYNCHBURG GROWS",
+      "target": "GREENHOUSES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Drip tape is installed inside the greenhouses for automatic irrigation.",
+      "source": "GREENHOUSES",
+      "target": "DRIP TAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "A swamp cooler system is fixed in the greenhouses to keep them cool.",
+      "source": "GREENHOUSES",
+      "target": "SWAMP COOLER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "Shade cloth is draped under the ceiling of the greenhouses during summer months.",
+      "source": "GREENHOUSES",
+      "target": "SHADE CLOTH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "The CSA program provides vegetables, herbs, and flowers grown by Lynchburg Grows.",
+      "source": "CSA",
+      "target": "VEGETABLES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "The CSA program provides herbs produced by the group.",
+      "source": "CSA",
+      "target": "HERBS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    },
+    {
+      "description": "The CSA program provides flowers produced by the group.",
+      "source": "CSA",
+      "target": "FLOWERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4032"
+    }
+  ]
+}

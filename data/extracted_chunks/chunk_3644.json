@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "description": "Worker bees performing hive duties within the colony",
+      "name": "WORKER BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3644"
+    },
+    {
+      "description": "A small honey bee colony created from an existing hive",
+      "name": "NUCLEUS COLONY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3644"
+    },
+    {
+      "description": "An apiary location or area where beehives are kept",
+      "name": "BEE YARD",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3644"
+    },
+    {
+      "description": "The egg-laying female bee heading a colony",
+      "name": "QUEEN",
+      "type": "CROP",
+      "source_chunk": "chunk_3644"
+    },
+    {
+      "description": "A specialized device used to safely introduce a new queen bee to a colony",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3644"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Worker bees carry out hive duties within the nucleus colony",
+      "source": "WORKER BEES",
+      "target": "NUCLEUS COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3644"
+    },
+    {
+      "description": "A queen is introduced into a nucleus colony to bring specific genetic traits to the bee yard",
+      "source": "QUEEN",
+      "target": "NUCLEUS COLONY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3644"
+    },
+    {
+      "description": "A queen cage is used to introduce a queen into a colony safely",
+      "source": "QUEEN CAGE",
+      "target": "QUEEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3644"
+    }
+  ]
+}

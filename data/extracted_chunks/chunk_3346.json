@@ -1,0 +1,159 @@
+{
+  "entities": [
+    {
+      "description": "The agricultural crop being discussed regarding organic farming, disease resistance, and mycorrhizal association.",
+      "name": "TOBACCO",
+      "type": "CROP",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Organic matter used to replace artificial fertilizers, leading to a diminution of virus trouble and disease suppression.",
+      "name": "COMPOST",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Individual who reported similar successful results with tobacco and compost in Southern Rhodesia.",
+      "name": "CAPTAIN MOUBRAY",
+      "type": "PERSON",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Geographical region where tobacco is an important commercial crop and successful compost results were obtained.",
+      "name": "SOUTHERN RHODESIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Pest affecting tobacco crops due to impoverished soil, which was successfully treated with compost applications.",
+      "name": "EELWORM",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Farmer at Darwendale who applied compost to infested tobacco land and observed the reduction and disappearance of eelworm.",
+      "name": "MR. O. C. RAWSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Location in Southern Rhodesia where Mr. O. C. Rawson applied compost to tobacco land.",
+      "name": "DARWENDALE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Newspaper that reported on the eelworm disease and its prevention using compost.",
+      "name": "RHODESIA HERALD",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Synthetic fertilizers replaced by compost in nurseries and fields.",
+      "name": "ARTIFICIAL MANURES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Location known for high quality cured tobacco products.",
+      "name": "CUBA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Category of crops sensitive to soil conditions, poor soil aeration, and related diseases.",
+      "name": "LEGUMINOUS CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Research station where interesting cases of soil conditions and disease in leguminous crops occurred.",
+      "name": "PUSA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Research location where work on soil conditions and disease was conducted.",
+      "name": "INDORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "A vetch crop studied at Pusa for infection by green-fly.",
+      "name": "KHESARI",
+      "type": "CROP",
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Pest that infected Khesari cultures at Pusa every year.",
+      "name": "GREEN-FLY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3346"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Captain Moubray reports on the successful results of growing tobacco with compost in Southern Rhodesia.",
+      "source": "CAPTAIN MOUBRAY",
+      "target": "SOUTHERN RHODESIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Captain Moubray reports on the use of compost and its effects on tobacco in Southern Rhodesia.",
+      "source": "CAPTAIN MOUBRAY",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Compost is applied to tobacco fields and nurseries in Southern Rhodesia, leading to a marked diminution of virus trouble.",
+      "source": "COMPOST",
+      "target": "TOBACCO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Mr. O. C. Rawson applied compost to infested tobacco land at Darwendale.",
+      "source": "MR. O. C. RAWSON",
+      "target": "DARWENDALE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Mr. O. C. Rawson applied compost to tobacco land to combat eelworm.",
+      "source": "MR. O. C. RAWSON",
+      "target": "COMPOST",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Application of compost resulted in the reduction and disappearance of eelworm in tobacco crops.",
+      "source": "COMPOST",
+      "target": "EELWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "The Rhodesia Herald published a report regarding eelworm disease and its prevention using compost.",
+      "source": "RHODESIA HERALD",
+      "target": "EELWORM",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Khesari, a leguminous crop, experienced infections by green-fly at Pusa.",
+      "source": "KHESARI",
+      "target": "GREEN-FLY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    },
+    {
+      "description": "Khesari cultures were grown and studied for green-fly infection at Pusa.",
+      "source": "KHESARI",
+      "target": "PUSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3346"
+    }
+  ]
+}

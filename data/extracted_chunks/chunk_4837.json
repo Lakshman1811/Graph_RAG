@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Legumes used in temporary swards in a rational crop rotation",
+      "name": "LEGUMES",
+      "type": "CROP",
+      "source_chunk": "chunk_4837"
+    },
+    {
+      "description": "Chemical fertilizers mentioned as an aid to equalise pasture production in certain continental regions",
+      "name": "NITROGENOUS FERTILIZERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4837"
+    },
+    {
+      "description": "Geographical region corresponding to Hypothesis A representing average rest periods",
+      "name": "NORTH-WEST EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4837"
+    },
+    {
+      "description": "Geographical region corresponding to Hypothesis B with continental climate conditions",
+      "name": "CONTINENTAL REGIONS IN EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4837"
+    },
+    {
+      "description": "Geographical region corresponding to Hypothesis C in southern Europe",
+      "name": "SOUTHERN EUROPE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4837"
+    },
+    {
+      "description": "Farm or agricultural context associated with Voisin's quadripod racks and mown herbage management",
+      "name": "VOISIN FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4837"
+    },
+    {
+      "description": "Quadripod equipment designed by Voisin for drying mown herbage on racks",
+      "name": "VOISIN'S QUADRIPOD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4837"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Nitrogenous fertilisers are called in to aid in equalising pasture production in continental regions described under Hypothesis B",
+      "source": "NITROGENOUS FERTILIZERS",
+      "target": "CONTINENTAL REGIONS IN EUROPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4837"
+    },
+    {
+      "description": "Voisin Farm utilizes Voisin's quadripod and racks for setting up mown herbage from each paddock",
+      "source": "VOISIN FARM",
+      "target": "VOISIN'S QUADRIPOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_4837"
+    }
+  ]
+}

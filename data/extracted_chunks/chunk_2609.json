@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Domesticated bovine animals used in agricultural trials for grazing and diet preference studies",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "A forage plant commonly used in pastures for grazing",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "A type of pasture grass often grown alongside white clover",
+      "name": "COCKSFOOT",
+      "type": "CROP",
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "A mineral supplement added to stimulate the appetite of cattle for unpalatable food",
+      "name": "SALT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "A supplemental high-protein feed given to cattle grazing on poor pastures in California",
+      "name": "COTTON CAKE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "A researcher who reported instances of cattle grazing behavior and protein supplementation trials",
+      "name": "J. W. GREGOR",
+      "type": "PERSON",
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "An academic institution where palatability trials involving bullocks were conducted",
+      "name": "UNIVERSITY OF KENTUCKY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "The stomach compartment of ruminants where micro-flora develop to digest fibrous foodstuffs",
+      "name": "RUMEN",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2609"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Cows graze on pastures comprising white clover and cocksfoot",
+      "source": "COW",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "Cows graze on pastures comprising white clover and cocksfoot",
+      "source": "COW",
+      "target": "COCKSFOOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "Salt is added to food to stimulate the cow's appetite",
+      "source": "SALT",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "Cows in California were given a complementary feed of cotton cake",
+      "source": "COTTON CAKE",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "J. W. Gregor reported instances of cattle grazing behavior and protein supplementation",
+      "source": "J. W. GREGOR",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2609"
+    },
+    {
+      "description": "Protein rations allow the development of micro-flora in the rumen",
+      "source": "RUMEN",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_2609"
+    }
+  ]
+}

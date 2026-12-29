@@ -1,0 +1,118 @@
+{
+  "entities": [
+    {
+      "name": "POLYFACE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "The farm operated by the Salatin family, featuring portable infrastructure and a multi-culture of livestock.",
+      "name": "POLYFACE FARM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Key figure and farmer at Polyface, focusing on sustainable agriculture and business expansion.",
+      "name": "JOEL SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Co-manager and family member at Polyface who discusses the immersion of apprentices in farm life.",
+      "name": "SHERI SALATIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Individuals hired to work and learn year-round at Polyface farm.",
+      "name": "APPRENTICES",
+      "type": "PERSON",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Livestock raised on Polyface for meat production.",
+      "name": "BROILERS",
+      "type": "CROP",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Livestock managed within the pasture and woodland ecosystem at Polyface.",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Animals raised as part of the multi-culture farming system at Polyface.",
+      "name": "PIGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Animals included in the complex multi-culture of Polyface farm.",
+      "name": "RABBITS",
+      "type": "CROP",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Poultry raised within the multi-culture system of Polyface.",
+      "name": "TURKEYS",
+      "type": "CROP",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Poultry species raised and managed on the farm.",
+      "name": "CHICKENS",
+      "type": "CROP",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Swine raised as part of the farm's livestock.",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Concept developed by Joel Salatin for growing local food systems supporting small family farms.",
+      "name": "BIOREGIONAL FOOD CLUSTERS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1347"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Joel Salatin manages Polyface and faces challenges in scaling up the business while healing the land.",
+      "source": "JOEL SALATIN",
+      "target": "POLYFACE FARM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Sheri Salatin discusses the role and integration of apprentices into the family and farm life at Polyface.",
+      "source": "SHERI SALATIN",
+      "target": "APPRENTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Polyface employs and trains apprentices in various farm operations including raising broilers, cows, and pigs.",
+      "source": "POLYFACE",
+      "target": "APPRENTICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Polyface farm supports a complex multi-culture of animals including rabbits, turkeys, chickens, hogs, and cows.",
+      "source": "POLYFACE FARM",
+      "target": "COWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1347"
+    },
+    {
+      "description": "Joel Salatin dreams up and envisions the new model of bioregional food clusters.",
+      "source": "JOEL SALATIN",
+      "target": "BIOREGIONAL FOOD CLUSTERS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1347"
+    }
+  ]
+}

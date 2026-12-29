@@ -1,0 +1,56 @@
+{
+  "entities": [
+    {
+      "description": "Historical crops grown in the Western Hemisphere by native populations before the arrival of Columbus.",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_4302"
+    },
+    {
+      "description": "Historical crops grown in the Western Hemisphere by native populations.",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4302"
+    },
+    {
+      "description": "Historical root crops grown by early natives of the Western Hemisphere.",
+      "name": "ROOT CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4302"
+    },
+    {
+      "description": "Government departments providing marketing advice but limited help for newcomers regarding credit and cropping.",
+      "name": "STATE DEPARTMENTS OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4302"
+    },
+    {
+      "description": "The country and agricultural industry context described in the text.",
+      "name": "AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4302"
+    },
+    {
+      "description": "The most important piece of farm equipment and the key to staying in business according to the text.",
+      "name": "KNOWLEDGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4302"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Natives of the Western Hemisphere grew maize, squash, and root crops generations before Columbus.",
+      "source": "MAIZE",
+      "target": "SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4302"
+    },
+    {
+      "description": "State departments of agriculture offer marketing advice within America's agricultural framework.",
+      "source": "STATE DEPARTMENTS OF AGRICULTURE",
+      "target": "AMERICA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4302"
+    }
+  ]
+}

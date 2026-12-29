@@ -1,0 +1,63 @@
+{
+  "entities": [
+    {
+      "description": "Provider of insurance policies tailored for farmers markets and vendors",
+      "name": "CAMPBELL RISK MANAGEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3152"
+    },
+    {
+      "description": "Representative from Campbell Risk Management discussed in the text",
+      "name": "LARRY SPILKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3152"
+    },
+    {
+      "description": "Organization associated with farmers market insurance resources and information",
+      "name": "FARMERS MARKET COALITION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3152"
+    },
+    {
+      "description": "A specific location mentioned in the context of market insurance requirements",
+      "name": "HOUSTON",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3152"
+    },
+    {
+      "description": "General liability and product liability coverage purchased by vendors",
+      "name": "INSURANCE POLICY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3152"
+    },
+    {
+      "description": "State-mandated or liability-based coverage for farm and market employees",
+      "name": "WORKERS COMPENSATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3152"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Larry Spilker works for or is reachable through Campbell Risk Management",
+      "source": "LARRY SPILKER",
+      "target": "CAMPBELL RISK MANAGEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3152"
+    },
+    {
+      "description": "Campbell Risk Management developed insurance products and policies for farmers markets and vendors",
+      "source": "CAMPBELL RISK MANAGEMENT",
+      "target": "INSURANCE POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3152"
+    },
+    {
+      "description": "Farmers Market Coalition provides resources and information on farmers market insurance",
+      "source": "FARMERS MARKET COALITION",
+      "target": "INSURANCE POLICY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3152"
+    }
+  ]
+}

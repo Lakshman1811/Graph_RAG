@@ -1,0 +1,123 @@
+{
+  "entities": [
+    {
+      "description": "Protective top enclosure of a bee hive",
+      "name": "PLASTIC COVERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Alternative material used for making hive covers that tends to absorb moisture",
+      "name": "MASONITE",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Preferred material for hive covers due to its shape retention",
+      "name": "SOLID WOOD",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Standard boxes used for honey storage by bees",
+      "name": "HONEY SUPERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Wood commonly used for making wooden hive parts",
+      "name": "PINE",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Alternative wood available from some sources for hive parts",
+      "name": "CYPRESS",
+      "type": "MATERIAL",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Protective coating applied to exposed exterior wood parts of the hive",
+      "name": "PAINT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "name": "BEE SPACE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "name": "HIVE BODY",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "name": "FRAME",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "name": "BOTTOM BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "name": "OUTER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_057"
+    },
+    {
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_057"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Covers are sometimes constructed using plastic or masonite materials.",
+      "source": "PLASTIC COVERS",
+      "target": "MASONITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Wooden hive parts are predominantly manufactured using pine or cypress.",
+      "source": "PINE",
+      "target": "CYPRESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_057"
+    },
+    {
+      "description": "Exposed wooden parts of the hive, such as hive bodies and supers, are protected by applying paint.",
+      "source": "PAINT",
+      "target": "PINE",
+      "weight": 1.0,
+      "source_chunk": "chunk_057"
+    },
+    {
+      "source": "INNER COVER",
+      "target": "FRAME",
+      "weight": 1.0,
+      "source_chunk": "chunk_057"
+    },
+    {
+      "source": "PAINT",
+      "target": "BOTTOM BOARD",
+      "weight": 1.0,
+      "source_chunk": "chunk_057"
+    },
+    {
+      "source": "PAINT",
+      "target": "OUTER COVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_057"
+    },
+    {
+      "source": "PAINT",
+      "target": "HIVE BODY",
+      "weight": 1.0,
+      "source_chunk": "chunk_057"
+    }
+  ]
+}

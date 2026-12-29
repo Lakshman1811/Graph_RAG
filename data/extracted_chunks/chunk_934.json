@@ -1,0 +1,75 @@
+{
+  "entities": [
+    {
+      "description": "The practice of cultivating land and raising livestock, which feeds mankind",
+      "name": "AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "The practice of grazing livestock using a system of divided pastures and rotation",
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_934"
+    },
+    {
+      "name": "THE AGRONOMIST, POCKET DICTIONARY OF THE FARMER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "An anonymous French dictionary published in 1760 containing descriptions of pasture rotation",
+      "name": "FRENCH DICTIONARY 1760",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "An agricultural publication from 1768 describing pasture rotation and its advantages",
+      "name": "MAISON RUSTIQUE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "French agronomist (1734-93) associated with a course in agriculture",
+      "name": "JEAN-FRANCOIS ROZIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "Animals such as cattle that graze on pastures",
+      "name": "CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_934"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The French Dictionary of 1760 contains the oldest known description of rational grazing",
+      "source": "FRENCH DICTIONARY 1760",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "The Maison Rustique of 1768 provides an analogous description of rational grazing and its advantages",
+      "source": "MAISON RUSTIQUE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "Cattle are managed using rational grazing to ensure grass is eaten at maturity and avoids waste",
+      "source": "RATIONAL GRAZING",
+      "target": "CATTLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_934"
+    },
+    {
+      "description": "Jean-Francois Rozier authored a course in agriculture",
+      "source": "JEAN-FRANCOIS ROZIER",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_934"
+    }
+  ]
+}

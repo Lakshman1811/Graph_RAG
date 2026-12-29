@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "name": "GRASS",
+      "type": "CROP”, ",
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Plant material consumed by livestock",
+      "name": "FORAGE PLANTS",
+      "type": "CROP",
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Subject of the feeding trials determining intake and palatability",
+      "name": "COW",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Property of food related to taste and physical characteristics",
+      "name": "PALATABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Amount of grass or forage eaten by the animal",
+      "name": "QUANTITY OF GRASS HARVESTED",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Feeding method involving confined animals",
+      "name": "STALL-FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Physical characteristics of pastures affecting grazing intake",
+      "name": "HEIGHT AND DENSITY OF HERBAGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "The process of chewing food, requiring energy and jaw effort",
+      "name": "MASTICATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4787"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Quantity of grass harvested is often considered a measure of its palatability",
+      "source": "QUANTITY OF GRASS HARVESTED",
+      "target": "PALATABILITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Height and density of herbage have an enormous effect on the amount of grass harvested by the cow",
+      "source": "HEIGHT AND DENSITY OF HERBAGE",
+      "target": "QUANTITY OF GRASS HARVESTED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4787"
+    },
+    {
+      "description": "Mastication effort limits the amount of food a cow will absorb even if the food is palatable",
+      "source": "MASTICATION",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4787"
+    }
+  ]
+}

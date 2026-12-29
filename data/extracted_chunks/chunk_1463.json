@@ -1,0 +1,111 @@
+{
+  "entities": [
+    {
+      "description": "An organization integrating scientific research, education, and outreach to encourage conservation.",
+      "name": "AMERICAN MUSEUM OF NATURAL HISTORY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A network offering archival information regarding genetically engineered crops, health risks, and environmental impacts.",
+      "name": "GENETIC ENGINEERING POLICY ALLIANCE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "Crops that have been altered through genetic engineering.",
+      "name": "GENETICALLY ENGINEERED CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "An organization working with farmers in New England to establish heritage breeds in production herds.",
+      "name": "HERITAGE BREEDS CONSERVANCY, INC.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "An organization that markets meat from antibiotic-free and pastured rare and heritage animal breeds.",
+      "name": "HERITAGE FOODS USA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "An arm of Heritage Foods USA focused on Slow Food.",
+      "name": "SLOW FOOD USA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A consortium restoring rare, heritage wheats and hosting field days at demonstration farms.",
+      "name": "NORTHEAST ORGANIC WHEAT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A nonprofit organization dedicated to preserving and sharing heirloom seed varieties.",
+      "name": "SEED SAVERS EXCHANGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A seed company that preserves heritage seeds by cultivating, selling, and storing them.",
+      "name": "SOUTHERN EXPOSURE SEED EXCHANGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A coalition of nonprofits dedicated to rescuing America's diverse foods and food traditions.",
+      "name": "RENEWING AMERICA'S FOOD TRADITIONS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A network offering garden-based lessons to create and sustain learning experiences.",
+      "name": "CALIFORNIA SCHOOL GARDEN NETWORK",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A foundation aiming to reform school lunches nationwide, founded by Alice Waters.",
+      "name": "CHEZ PANISSE FOUNDATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "Founder of the Chez Panisse Foundation.",
+      "name": "ALICE WATERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "A university running a farm to school program.",
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1463"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Heritage Foods USA is an arm of Slow Food USA.",
+      "source": "HERITAGE FOODS USA",
+      "target": "SLOW FOOD USA",
+      "weight": 1.0,
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "Alice Waters founded the Chez Panisse Foundation.",
+      "source": "ALICE WATERS",
+      "target": "CHEZ PANISSE FOUNDATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1463"
+    },
+    {
+      "description": "Cornell University operates the Cornell Farm to School Program.",
+      "source": "CORNELL UNIVERSITY",
+      "target": "CORNELL FARM TO SCHOOL PROGRAM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1463"
+    }
+  ]
+}

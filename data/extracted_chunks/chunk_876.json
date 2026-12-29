@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "COW",
+      "type": "CROP/ANIMAL taxon, referred to as livestock in the text context representing cattle grazing behavior and rumen digestion mechanisms",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "HORSE",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "SHEEP",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "MICRO-FLORA OF THE RUMEN",
+      "type": "BIOLOGICAL",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "COW DUNG",
+      "type": "ORGANIC FERTILIZER/WASTE",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "HORSE DUNG",
+      "type": "ORGANIC FERTILIZER/WASTE",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "SHEEP DROPPINGS",
+      "type": "ORGANIC FERTILIZER/WASTE",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "RANUNCULUS",
+      "type": "WEED",
+      "source_chunk": "chunk_876"
+    },
+    {
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_876"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "MICRO-FLORA OF THE RUMEN",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    },
+    {
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    },
+    {
+      "source": "COW",
+      "target": "COW DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    },
+    {
+      "source": "COW",
+      "target": "HORSE DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    },
+    {
+      "source": "HORSE",
+      "target": "COW DUNG",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    },
+    {
+      "source": "COW",
+      "target": "SHEEP DROPPINGS",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    },
+    {
+      "source": "COW DUNG",
+      "target": "RANUNCULUS",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    },
+    {
+      "source": "COW DUNG",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_876"
+    }
+  ]
+}

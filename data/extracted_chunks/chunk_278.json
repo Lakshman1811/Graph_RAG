@@ -1,0 +1,134 @@
+{
+  "entities": [
+    {
+      "description": "Honeybees production enterprise including honey yield, variable costs, and labor.",
+      "name": "HONEYBEES",
+      "type": "CROP",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Pheasant enterprise involving purchased day-old birds raised for flight birds.",
+      "name": "PHEASANT",
+      "type": "CROP",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Rabbit breeding and fryer production enterprise.",
+      "name": "RABBITS",
+      "type": "CROP",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Sheep enterprise involving ewes, spring lambs, wool, and pasture management.",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Feeder lamb enterprise focused on purchasing, fattening, and reselling lambs.",
+      "name": "FEEDER LAMB",
+      "type": "CROP",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Animal feed utilized across various livestock and poultry enterprises.",
+      "name": "FEED",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Veterinary and management treatments including wormers, salt, and minerals for sheep.",
+      "name": "WORMERS, SALT, MINERALS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "name": "WOOL",
+      "type": "CROPοCONCEPTοMATERIALοANIMAL BYPRODUCT (Using CROP/CONCEPT approximation based on allowed types, or alternatively CONCEPT/MATERIAL. Let's use CONCEPT as general category or MATERIAL if supported, but guideline says CONCEPT, CROP, TECHNOLOGY, CHEMICAL, ORGANIZATION, PERSON, LOCATION, DISEASE. Let's use CONCEPT for wool or CROP if fits best, or simply CONCEPT). Let's use CONCEPT for Wool since it's an animal product yielding added-value income in sheep production.",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "name": "HAY",
+      "type": "CROP",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "name": "GRAIN",
+      "type": "CROP",
+      "source_chunk": "chunk_278"
+    },
+    {
+      "name": "FAIR PASTURE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_278"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Honeybees enterprise incurs variable costs and requires labor to generate income from honey.",
+      "source": "HONEYBEES",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Pheasant production involves expenses like feed and chicks to yield roasters and hens.",
+      "source": "PHEASANT",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Rabbits enterprise incurs significant feed expenses to produce fryers and generate gross income.",
+      "source": "RABBITS",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Sheep production requires feed, grain, pasture, and wormers, salt, minerals as part of its expenses.",
+      "source": "SHEEP",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Sheep production utilizes wormers, salt, and minerals for animal health and maintenance.",
+      "source": "SHEEP",
+      "target": "WORMERS, SALT, MINERALS",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "description": "Feeder lamb enterprise incurs feed and variable costs to fatten lambs for market.",
+      "source": "FEEDER LAMB",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "source": "SHEEP",
+      "target": "WOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "source": "SHEEP",
+      "target": "HAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "source": "SHEEP",
+      "target": "GRAIN",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    },
+    {
+      "source": "SHEEP",
+      "target": "FAIR PASTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_278"
+    }
+  ]
+}

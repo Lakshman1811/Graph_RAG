@@ -1,0 +1,115 @@
+{
+  "entities": [
+    {
+      "description": "French Ministry of Agriculture entity that issued a brochure in 1951 promoting pasture rotation",
+      "name": "FRENCH MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Farmer whose pasture rotation practices in Meurthe-et-Moselle were highlighted in a 1951 brochure",
+      "name": "M. BOUVIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Location in France where M. Bouvier's farm and pastures are located",
+      "name": "MEURTHE-ET-MOSELLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Agricultural concept involving the systematic movement of livestock between divided paddocks",
+      "name": "PASTURE ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Farm located in Kentucky, U.S.A., featuring specific paddock and watering infrastructure",
+      "name": "STEELWAY FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "State in the United States where Steelway Farms is located",
+      "name": "KENTUCKY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Farmer whose pastures in Seine-Maritime, France, are featured in aerial photographs",
+      "name": "M. JACQUES FABULET-LAINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Department in France where M. Jacques Fabulet-Laine's pastures are located",
+      "name": "SEINE-MARITIME",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Author of the text and owner of the Voisin pastures",
+      "name": "VOISIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Fruit trees planted within certain paddocks in the pastures",
+      "name": "APPLE TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_4916"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The French Ministry of Agriculture issued a brochure promoting pasture rotation featuring M. Bouvier",
+      "source": "FRENCH MINISTRY OF AGRICULTURE",
+      "target": "PASTURE ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "M. Bouvier owns a farm and pastures located in Meurthe-et-Moselle",
+      "source": "M. BOUVIER",
+      "target": "MEURTHE-ET-MOSELLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "M. Bouvier's farm utilizes pasture rotation with divided paddocks",
+      "source": "M. BOUVIER",
+      "target": "PASTURE ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Steelway Farms is located in Kentucky, U.S.A.",
+      "source": "STEELWAY FARMS",
+      "target": "KENTUCKY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "M. Jacques Fabulet-Laine owns pastures located in Seine-Maritime, France",
+      "source": "M. JACQUES FABULET-LAINE",
+      "target": "SEINE-MARITIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Voisin's pastures feature paddocks planted with apple trees",
+      "source": "VOISIN",
+      "target": "APPLE TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4916"
+    },
+    {
+      "description": "Some of M. Jacques Fabulet-Laine's pastures are planted out with apple trees",
+      "source": "M. JACQUES FABULET-LAINE",
+      "target": "APPLE TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_4916"
+    }
+  ]
+}

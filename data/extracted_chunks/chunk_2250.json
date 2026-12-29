@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Government financial assistance provided to support agricultural production and economic viability",
+      "name": "FARM SUBSIDIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "Agricultural operations focused on raising animals for meat, milk, and eggs",
+      "name": "ANIMAL PRODUCTION SYSTEMS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "Crops grown specifically to be used as food for livestock",
+      "name": "FEEDSTUFFS",
+      "type": "CROP",
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "Farmers who cultivate grains used for animal feed",
+      "name": "GRAIN GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "Analytical frameworks used to predict and evaluate the economic performance of livestock farming",
+      "name": "ECONOMIC MODELS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "Animal products including meat, milk, and eggs resulting from livestock farming",
+      "name": "LIVESTOCK PRODUCTS",
+      "type": "CROP",
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "The overall capacity of agricultural and economic systems to endure over time",
+      "name": "SYSTEM SUSTAINABILITY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "The ethical and physical well-being of farm animals, which is difficult to model",
+      "name": "ANIMAL WELFARE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2250"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "FARM SUBSIDIES are paid to producers of FEEDSTUFFS rather than directly to animal producers",
+      "source": "FARM SUBSIDIES",
+      "target": "FEEDSTUFFS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "GRAIN GROWERS receive subsidies that allow animal producers to keep feed costs low",
+      "source": "GRAIN GROWERS",
+      "target": "ANIMAL PRODUCTION SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "ECONOMIC MODELS predict subsidies needed to maintain the economic viability of LIVESTOCK PRODUCTS",
+      "source": "ECONOMIC MODELS",
+      "target": "LIVESTOCK PRODUCTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2250"
+    },
+    {
+      "description": "FARM SUBSIDIES are critical for maintaining the economic viability of ANIMAL PRODUCTION SYSTEMS",
+      "source": "FARM SUBSIDIES",
+      "target": "ANIMAL PRODUCTION SYSTEMS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2250"
+    }
+  ]
+}

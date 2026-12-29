@@ -1,0 +1,163 @@
+{
+  "entities": [
+    {
+      "description": "Essential chemical factor for maintaining a healthy soil and supporting oxidation processes",
+      "name": "OXYGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Microorganisms that thrive in the absence of oxygen and establish when the oxygen supply is cut off",
+      "name": "ANAEROBIC ORGANISMS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Easy source of oxygen in the soil that is exhausted during reduction phase",
+      "name": "NITRATES",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Material that undergoes anaerobic fermentation when soil oxygen is depleted",
+      "name": "ORGANIC MATTER",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Gas produced during the anaerobic fermentation process as soil dies",
+      "name": "SULPHURETTED HYDROGEN",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Accumulation of soluble salts including sulphate, chloride, and carbonate of sodium",
+      "name": "ALKALI LAND",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "White alkali consisting largely of the sulphate and chloride of sodium",
+      "name": "WHITE ALKALI",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Dreaded black alkali containing sodium carbonate and dissolving organic matter",
+      "name": "BLACK ALKALI",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Salt contained in black alkali that dissolves organic matter",
+      "name": "SODIUM CARBONATE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Scientist who stated sodium carbonate is formed from sulphate and chloride in the presence of carbon dioxide and water",
+      "name": "HILGARD",
+      "type": "PERSON",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Gas involved in the formation of sodium carbonate from sulphate and chloride",
+      "name": "CARBON DIOXIDE",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Alluvial soils mentioned as examples of regions brought under perennial irrigation",
+      "name": "PUNJAB AND SIND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Region where irrigation has been the rule for a long period, featuring barren alkali tracts alongside well aerated land",
+      "name": "UNITED PROVINCES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Country providing examples of the connection between alkali and poor soil aeration",
+      "name": "IRAQ",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Practices of cultivation with staircase terraces in north-west India and Peru",
+      "name": "HUNZAS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Country where staircase cultivation and perennial irrigation have been practiced without alkali development",
+      "name": "PERU",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Country where perennial irrigation has been practiced for long periods without harm to the soil",
+      "name": "ITALY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Country where perennial irrigation has been practiced for long periods without harm to the soil",
+      "name": "SWITZERLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3297"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anaerobic organisms obtain their oxygen from the sub-stratum when soil oxygen is cut off",
+      "source": "ANAEROBIC ORGANISMS",
+      "target": "OXYGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Organic matter undergoes anaerobic fermentation when oxygen and nitrates are depleted",
+      "source": "ORGANIC MATTER",
+      "target": "SULPHURETTED HYDROGEN",
+      "weight": 1.0,
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Black alkali contains sodium carbonate in addition to other salts",
+      "source": "BLACK ALKALI",
+      "target": "SODIUM CARBONATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Hilgard stated that sodium carbonate is formed from sulphate and chloride in the presence of carbon dioxide and water",
+      "source": "HILGARD",
+      "target": "SODIUM CARBONATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Carbon dioxide is involved in the formation of sodium carbonate alongside water and other salts",
+      "source": "CARBON DIOXIDE",
+      "target": "SODIUM CARBONATE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Punjab and Sind feature ordinary alluvial soils brought under perennial irrigation",
+      "source": "PUNJAB AND SIND",
+      "target": "ALKALI LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3297"
+    },
+    {
+      "description": "Iraq shows a strong connection between alkali conditions and poor soil aeration",
+      "source": "IRAQ",
+      "target": "ALKALI LAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_3297"
+    }
+  ]
+}

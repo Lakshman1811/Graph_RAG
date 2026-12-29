@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "HONEYBEES",
+      "type": "CROP/LIVESTOCK insect production enterprise detailing honey yield, expenses, and labor requirements.",
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "name": "PHEASANT",
+      "type": "LIVESTOCK poultry enterprise involving raising day-old chicks to flight birds for sale as roasters and hens.",
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "name": "RABBITS",
+      "type": "LIVESTOCK fryer rabbit production enterprise involving does, bucks, and litters sold for meat.",
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "name": "SHEEP",
+      "type": "LIVESTOCK spring lamb, cull ewe, and added-value wool production enterprise.",
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "name": "FEEDER LAMB",
+      "type": "LIVESTOCK enterprise focused on buying, fattening, and reselling lambs.",
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "name": "FEED",
+      "type": "TECHNOLOGY/RESOURCE operational expense item common across livestock production systems.",
+      "source_chunk": "chunk_4424"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SHEEP",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "source": "RABBITS",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "source": "PHEASANT",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4424"
+    },
+    {
+      "source": "FEEDER LAMB",
+      "target": "FEED",
+      "weight": 1.0,
+      "source_chunk": "chunk_4424"
+    }
+  ]
+}

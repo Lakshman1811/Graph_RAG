@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "description": "A major multinational retail corporation offering organic food options.",
+      "name": "WAL-MART",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "An agricultural enterprise with a documented history.",
+      "name": "HICKORY NUT GAP FARM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "An institute focused on organic agriculture and research.",
+      "name": "RODALE INSTITUTE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "An office providing descriptions of life-cycle analysis and cost accounting.",
+      "name": "CALIFORNIA STATE PARKS OFFICE OF HISTORIC PRESERVATION",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "A comprehensive examination of a product's environmental and economic aspects and potential impacts throughout its lifetime.",
+      "name": "LIFE CYCLE ANALYSIS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "Calculates the true cost of material components of products, their use and ultimate disposal or recycling throughout their lifetime.",
+      "name": "LIFE CYCLE COST ACCOUNTING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "The energy consumed by all of the processes involved in extraction, manufacturing, and delivery of products used in construction.",
+      "name": "EMBODIED ENERGY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "A term proposed as a potential concept relating to natural efficiencies.",
+      "name": "WHOLE-SYSTEM NATURAL EFFICIENCIES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "A researcher cited for statistics regarding grassfed and organic agricultural products.",
+      "name": "TILAK DHIMAN",
+      "type": "PERSON",
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "University associated with Dr. Tilak Dhiman.",
+      "name": "UTAH STATE UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_1455"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Dr. Tilak Dhiman is affiliated with Utah State University.",
+      "source": "TILAK DHIMAN",
+      "target": "UTAH STATE UNIVERSITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "California State Parks Office of Historic Preservation provides a description of life cycle analysis and cost accounting.",
+      "source": "CALIFORNIA STATE PARKS OFFICE OF HISTORIC PRESERVATION",
+      "target": "LIFE CYCLE ANALYSIS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1455"
+    },
+    {
+      "description": "California State Parks Office of Historic Preservation explains life cycle cost accounting.",
+      "source": "CALIFORNIA STATE PARKS OFFICE OF HISTORIC PRESERVATION",
+      "target": "LIFE CYCLE COST ACCOUNTING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1455"
+    }
+  ]
+}

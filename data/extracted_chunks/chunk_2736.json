@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "description": "The French Ministry of Agriculture, which issued a brochure promoting pasture rotation in 1951.",
+      "name": "FRENCH MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "A farmer in Meurthe-et-Moselle whose pasture rotation system was featured in a 1951 brochure.",
+      "name": "M. BOUVIER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "Department in France where M. Bouvier's farm is located.",
+      "name": "MEURTHE-ET-MOSELLE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "Farmer whose pastures in Seine-Maritime, France, are featured in aerial photographs.",
+      "name": "M. JACQUES FABULET-LAINE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "Department in France where M. Jacques Fabulet-Laine's pastures are located.",
+      "name": "SEINE-MARITIME",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "Agricultural farm located in Kentucky, U.S.A., featuring watering points and troughs for livestock.",
+      "name": "STEELWAY FARMS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "State in the United States where Steelway Farms is located.",
+      "name": "KENTUCKY",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "An agricultural management practice involving the systematic rotation of livestock between different paddocks.",
+      "name": "PASTURE ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2736"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The French Ministry of Agriculture issued a brochure promoting pasture rotation featuring M. Bouvier's farm.",
+      "source": "FRENCH MINISTRY OF AGRICULTURE",
+      "target": "PASTURE ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "M. Bouvier owns a farm utilizing pasture rotation located in Meurthe-et-Moselle.",
+      "source": "M. BOUVIER",
+      "target": "MEURTHE-ET-MOSELLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "M. Bouvier's farm practices pasture rotation, which was highlighted in the 1951 Ministry brochure.",
+      "source": "M. BOUVIER",
+      "target": "PASTURE ROTATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "M. Jacques Fabulet-Laine owns pastures located in Seine-Maritime, France.",
+      "source": "M. JACQUES FABULET-LAINE",
+      "target": "SEINE-MARITIME",
+      "weight": 1.0,
+      "source_chunk": "chunk_2736"
+    },
+    {
+      "description": "Steelway Farms is located in Kentucky, U.S.A.",
+      "source": "STEELWAY FARMS",
+      "target": "KENTUCKY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2736"
+    }
+  ]
+}

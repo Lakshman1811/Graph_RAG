@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "name": "DAN BARKER",
+      "type": "PERSON\", \"description\": \"Green activist and author mentioned in relation to gardening and community projects",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "GROWING GARDENS",
+      "type": "ORGANIZATION\", \"description\": \"An organization associated with community gardening programs and addressing hunger",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "ECOTRUST",
+      "type": "ORGANIZATION\", \"description\": \"An organization running the 'Farm to School' program",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "FARM TO SCHOOL",
+      "type": "CONCEPT\", \"description\": \"A program aimed at connecting schools with local agriculture\"",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "DAVE CIESLEWICZ",
+      "type": "PERSON\", \"description\": \"Mayor who has written about raising chickens and urban agriculture\"",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "WORLDWATCH INSTITUTE",
+      "type": "ORGANIZATION\", \"description\": \"An institute that publishes reports on environmental and urban issues\"",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "BACKYARD CHICKENS",
+      "type": "CONCEPT\", \"description\": \"The practice of raising poultry in urban and suburban environments\"",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "GENETIC RESOURCES ACTION INTERNATIONAL",
+      "type": "ORGANIZATION\", \"description\": \"An international organization also known as GRAIN, which published reports on the poultry industry\"",
+      "source_chunk": "chunk_718"
+    },
+    {
+      "name": "POULTRY INDUSTRY",
+      "type": "ORGANIZATION\", \"description\": \"The industrial sector focused on raising domesticated birds for meat and eggs\"",
+      "source_chunk": "chunk_718"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ECOTRUST",
+      "target": "FARM TO SCHOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_718"
+    },
+    {
+      "source": "DAVE CIESLEWICZ",
+      "target": "BACKYARD CHICKENS",
+      "weight": 1.0,
+      "source_chunk": "chunk_718"
+    },
+    {
+      "source": "GENETIC RESOURCES ACTION INTERNATIONAL",
+      "target": "POULTRY INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_718"
+    }
+  ]
+}

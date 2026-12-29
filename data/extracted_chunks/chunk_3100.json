@@ -1,0 +1,167 @@
+{
+  "entities": [
+    {
+      "description": "A method of measuring heat accumulation used to predict plant and insect development.",
+      "name": "GDD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "An organization providing weather service reports.",
+      "name": "NATIONAL WEATHER SERVICE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "Pests that can be present in all life stages simultaneously, rendering GDD ineffective for predicting their appearance.",
+      "name": "APHIDS",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A major vegetable pest predicted using GDD.",
+      "name": "COLORADO POTATO BEETLE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A major vegetable pest predicted using GDD.",
+      "name": "CORN ROOTWORM BEETLE",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A major vegetable pest predicted using GDD.",
+      "name": "EUROPEAN CORN BORER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A major vegetable pest predicted using GDD.",
+      "name": "CABBAGE MAGGOT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A major vegetable pest predicted using GDD.",
+      "name": "ONION MAGGOT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A major vegetable pest predicted using GDD.",
+      "name": "SEED CORN MAGGOT",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A major vegetable pest predicted using GDD.",
+      "name": "SQUASH VINE BORER",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "An institution providing an IPM website with GDD information and a phenology database.",
+      "name": "UNIVERSITY OF CALIFORNIA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A ministry providing GDD equations for Celsius and related information.",
+      "name": "ONTARIO MINISTRY OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A crop whose growers can use GDD to time spraying with Bt for the Colorado potato beetle.",
+      "name": "POTATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "A biological pesticide used to target the first instar of the Colorado potato beetle.",
+      "name": "BT",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_3100"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "GDD can be used to predict the appearance and development of the Colorado potato beetle.",
+      "source": "GDD",
+      "target": "COLORADO POTATO BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "GDD can be used to predict the appearance and development of the corn rootworm beetle.",
+      "source": "GDD",
+      "target": "CORN ROOTWORM BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "GDD can be used to predict the appearance and development of the European corn borer.",
+      "source": "GDD",
+      "target": "EUROPEAN CORN BORER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "GDD can be used to predict the appearance and development of the cabbage maggot.",
+      "source": "GDD",
+      "target": "CABBAGE MAGGOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "GDD can be used to predict the appearance and development of the onion maggot.",
+      "source": "GDD",
+      "target": "ONION MAGGOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "GDD can be used to predict the appearance and development of the seed corn maggot.",
+      "source": "GDD",
+      "target": "SEED CORN MAGGOT",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "GDD can be used to predict the appearance and development of the squash vine borer.",
+      "source": "GDD",
+      "target": "SQUASH VINE BORER",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "The University of California hosts an IPM website providing information and a phenology database regarding GDD.",
+      "source": "UNIVERSITY OF CALIFORNIA",
+      "target": "GDD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "The Ontario Ministry of Agriculture provides information and GDD equations for Celsius.",
+      "source": "ONTARIO MINISTRY OF AGRICULTURE",
+      "target": "GDD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "Potato growers can use GDD to determine when to apply Bt against the Colorado potato beetle.",
+      "source": "POTATO",
+      "target": "GDD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    },
+    {
+      "description": "Bt is applied to potatoes to target the Colorado potato beetle.",
+      "source": "BT",
+      "target": "COLORADO POTATO BEETLE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3100"
+    }
+  ]
+}

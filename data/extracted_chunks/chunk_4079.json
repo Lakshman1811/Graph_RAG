@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "description": "An organization or farm providing educational programs and agricultural activities",
+      "name": "JVUF",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "Individual who worked with a friend at ASFA to develop outdoor activities",
+      "name": "MARTY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "A public school for grades 7 through 12 in Birmingham",
+      "name": "ALABAMA SCHOOL OF FINE ARTS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "A state-accredited experiential hands-on science course developed by JVUF and ASFA",
+      "name": "THE ARTS AND SCIENCE OF AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "JVUF program director who taught ASAP classes",
+      "name": "RACHEL REINHART",
+      "type": "PERSON",
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "A JVUF board member",
+      "name": "BRYDING ADAMS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "City where the Alabama School of Fine Arts and JVUF operate",
+      "name": "BIRMINGHAM",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4079"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Marty worked with a friend at the Alabama School of Fine Arts to develop educational activities for students",
+      "source": "MARTY",
+      "target": "ALABAMA SCHOOL OF FINE ARTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "JVUF and ASFA collaborated to create the state-accredited experiential hands-on science course known as ASAP",
+      "source": "JVUF",
+      "target": "THE ARTS AND SCIENCE OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "Rachel Reinhart serves as the JVUF program director and taught ASAP classes",
+      "source": "RACHEL REINHART",
+      "target": "JVUF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4079"
+    },
+    {
+      "description": "Bryding Adams is a board member of JVUF",
+      "source": "BRYDING ADAMS",
+      "target": "JVUF",
+      "weight": 1.0,
+      "source_chunk": "chunk_4079"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "description": "A standard tool used in beekeeping for opening hives and removing frames",
+      "name": "HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "An alternative style of hive tool used for lifting frames without damage",
+      "name": "FRAME LIFTER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "An essential beekeeping tool used to calm and soothe bees with smoke",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "A style of bee feeder often included in beginner outfits",
+      "name": "BOARDMAN FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "Protective clothing worn by beekeepers to prevent stings",
+      "name": "VEIL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "Protective headgear worn along with a veil in beekeeping",
+      "name": "HELMET",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "Insects managed in beekeeping and calmed by smoke",
+      "name": "BEES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2868"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The frame lifter is a second style of hive tool used for removing frames",
+      "source": "FRAME LIFTER",
+      "target": "HIVE TOOL",
+      "weight": 1.0,
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "A smoker produces smoke that calms and soothes bees",
+      "source": "SMOKER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2868"
+    },
+    {
+      "description": "A veil and helmet form essential protective gear worn by beekeepers",
+      "source": "VEIL",
+      "target": "HELMET",
+      "weight": 1.0,
+      "source_chunk": "chunk_2868"
+    }
+  ]
+}

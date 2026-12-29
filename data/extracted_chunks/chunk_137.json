@@ -1,0 +1,139 @@
+{
+  "entities": [
+    {
+      "description": "Wild animals that pose a significant threat to beehives in bear country",
+      "name": "BEAR",
+      "type": "ANIMAL",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Structure that houses honeybee colonies, which are targeted by bears for honey and brood",
+      "name": "BEEHIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Recommended defense mechanism using electricity to deter bears from reaching beehives",
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Country in South America where experimental breeding programs involving African queen bees took place in 1957",
+      "name": "BRAZIL",
+      "type": "LOCATION",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Continent of origin for the queen bees brought to Brazil for experimental breeding",
+      "name": "AFRICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Honeybee species commonly kept by beekeepers in North America and South America",
+      "name": "APIS MELLIFERA",
+      "type": "CROP",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Specific subspecies of African bees known for low tolerance, excessive stinging, and excessive swarming",
+      "name": "APIS MELLIFERA SCUTELLATA",
+      "type": "CROP",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "The Africanized bee resulting from experimental breeding programs and known for aggressive traits",
+      "name": "AFRICAN BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "name": "HONEY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "name": "BROOD",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "name": "NORTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_137"
+    },
+    {
+      "name": "SOUTH AMERICA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_137"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bears attack and destroy beehives to consume honey and brood",
+      "source": "BEAR",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Electric fences are the recommended defense to protect beehives from bears",
+      "source": "ELECTRIC FENCE",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Electric fences are used to deter bears from attacking apiaries",
+      "source": "ELECTRIC FENCE",
+      "target": "BEAR",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Queen bees were transported from Africa to Brazil for an experimental breeding program",
+      "source": "AFRICA",
+      "target": "BRAZIL",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "Apis mellifera scutellata is a specific subspecies of African bees",
+      "source": "APIS MELLIFERA SCUTELLATA",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "description": "African bees introduced in Brazil are part of the Apis mellifera species",
+      "source": "AFRICAN BEE",
+      "target": "APIS MELLIFERA",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "source": "BEEKEEPER",
+      "target": "BEEHIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "source": "BEAR",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    },
+    {
+      "source": "BEAR",
+      "target": "BROOD",
+      "weight": 1.0,
+      "source_chunk": "chunk_137"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "entities": [
+    {
+      "description": "Essential agricultural machinery used for heavy tasks, cultivation, and pulling various implements on farms",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "A type of agricultural tractor commonly used by market farmers, also referred to as a walking tractor or two-wheel tractor",
+      "name": "WALK-BEHIND TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "A type of agricultural tractor also known as a four-wheel tractor, used for driving and heavier farm operations",
+      "name": "DRIVING TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "A standard utility tractor size recommended for most small vegetable farmers",
+      "name": "UTILITY TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Power takeoff mechanism used on tractors to run implements",
+      "name": "POWER TAKEOFF",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Tools and machinery attached to or pulled by tractors for various farming operations",
+      "name": "IMPLEMENTS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Agricultural equipment used to put down and anchor plastic mulch while often shaping beds and laying drip-tape",
+      "name": "MULCH LAYERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Tractor-pulled equipment used to plant transplants into the soil mechanically",
+      "name": "MECHANICAL TRANSPLANTERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Equipment used to spread manure or compost onto fields",
+      "name": "COMPOST SPREADERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Equipment needed to load compost and move heavy materials around the farm",
+      "name": "BUCKET LOADERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Rotary and sickle-bar tools used for cutting cover crops and mowing field margins",
+      "name": "MOWERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Crops grown specifically to be cut or managed by mowers for soil health",
+      "name": "COVER CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_3051"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Market farmers typically utilize a walk-behind tractor as part of their farm equipment.",
+      "source": "WALK-BEHIND TRACTOR",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Driving tractors are another category of tractors used on farms alongside walk-behind models.",
+      "source": "DRIVING TRACTOR",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Utility tractors represent a specific horsepower category and type of tractor used by small vegetable farmers.",
+      "source": "UTILITY TRACTOR",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Tractors are equipped with a power takeoff to operate various farm implements.",
+      "source": "TRACTOR",
+      "target": "POWER TAKEOFF",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Implements are attached to or pulled by tractors to perform agricultural tasks.",
+      "source": "IMPLEMENTS",
+      "target": "TRACTOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Mulch layers are a type of implement used in farm operations.",
+      "source": "MULCH LAYERS",
+      "target": "IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Mechanical transplanters are categorized as implements pulled behind tractors.",
+      "source": "MECHANICAL TRANSPLANTERS",
+      "target": "IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Compost spreaders serve as common farm implements for soil fertility management.",
+      "source": "COMPOST SPREADERS",
+      "target": "IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Bucket loaders function as essential equipment pieces on farms for moving materials.",
+      "source": "BUCKET LOADERS",
+      "target": "IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Mowers are utilized as implements for cutting vegetation and cover crops.",
+      "source": "MOWERS",
+      "target": "IMPLEMENTS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    },
+    {
+      "description": "Mowers are specifically used for cutting and managing cover crops.",
+      "source": "MOWERS",
+      "target": "COVER CROPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_3051"
+    }
+  ]
+}

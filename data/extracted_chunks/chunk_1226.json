@@ -1,0 +1,103 @@
+{
+  "entities": [
+    {
+      "name": "RIVERA",
+      "type": "PERSON\", \"description\": \"A community leader and founder of Raíces Latinas who works with Nuestras Raíces and community gardens in Holyoke.",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "RAICES LATINAS",
+      "type": "ORGANIZATION\", \"description\": \"A group founded by Rivera that teaches women about health, nutrition, obesity, financial management, and job skills.",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "CONNECTICUT RIVER",
+      "type": "LOCATION\", \"description\": \"A river flowing along the city, facing mercury contamination issues that affect fish consumption.",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "MERCURY",
+      "type": "CHEMICAL\", \"description\": \"A contaminant found in the Connecticut River, making fish unsafe to eat.\"}",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "EPA",
+      "type": "ORGANIZATION\", \"description\": \"The Environmental Protection Agency, which discovered the city's very low air quality.\"}",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "BLEACH",
+      "type": "CHEMICAL\", \"description\": \"A cleaning product that Rivera learned should not be used in houses to avoid worsening asthma and pulmonary conditions.\"}",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "HEALTHY HOMES WORKSHOPS",
+      "type": "CONCEPT\", \"description\": \"Workshops conducted by Rivera to educate people about indoor air quality and avoiding harmful cleaning products.\"}",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "NUESTRAS RAICES",
+      "type": "ORGANIZATION\", \"description\": \"An organization supported by Rivera that manages community gardens and youth programs.\"}",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "CUENTA CON MIGO",
+      "type": "CONCEPT\", \"description\": \"A children's gardening program started by Rivera for kids ages 7 to 12.\"}",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "HOLYOKE",
+      "type": "LOCATION\", \"description\": \"The city where the community gardens, river, and urban agriculture initiatives are located.\"}",
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "name": "JOEL CORTIJO",
+      "type": "PERSON\", \"description\": \"A community leader who explained community ownership and pride in the gardens.\"}",
+      "source_chunk": "chunk_1226"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RIVERA",
+      "target": "RAICES LATINAS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "source": "RIVERA",
+      "target": "NUESTRAS RAICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "source": "RIVERA",
+      "target": "HEALTHY HOMES WORKSHOPS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "source": "RIVERA",
+      "target": "CUENTA CON MIGO",
+      "weight": 1.0,
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "source": "MERCURY",
+      "target": "CONNECTICUT RIVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "source": "EPA",
+      "target": "HOLYOKE",
+      "weight": 1.0,
+      "source_chunk": "chunk_1226"
+    },
+    {
+      "source": "JOEL CORTIJO",
+      "target": "NUESTRAS RAICES",
+      "weight": 1.0,
+      "source_chunk": "chunk_1226"
+    }
+  ]
+}

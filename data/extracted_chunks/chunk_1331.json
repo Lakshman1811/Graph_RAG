@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "name": "HABIB",
+      "type": "PERSON\", \"description\": \"Co-owner of the farm and advocate for renewable energy and off-the-grid living.",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "BARUC",
+      "type": "PERSON\", \"description\": \"Co-owner of the farm working alongside Habib.",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "SEEDS OF SOLIDARITY",
+      "type": "ORGANIZATION\", \"description\": \"The farm operated by Habib and Baruc that runs completely off the grid using solar energy and sustainable practices.",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "SOLAR POWER",
+      "type": "TECHNOLOGY\", \"description\": \"Renewable energy source used to run the farm's electrical systems, appliances, and vehicles.\"}",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "SOL PATROL",
+      "type": "TECHNOLOGY\", \"description\": \"A mobile source of electricity using a battery bank and a Greasecar system for irrigation pumps and power tools.",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "GARLIC",
+      "type": "CROP\", \"description\": \"A crop grown on the farm and dried using a fan powered by the SOL Patrol van during the annual garlic festival.\"}",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "BIODIESEL",
+      "type": "CHEMICAL\", \"description\": \"Fuel used to run the family car and farm truck, sometimes blended with petroleum diesel.\"}",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "GREASECAR SYSTEM",
+      "type": "TECHNOLOGY\", \"description\": \"A system outfitted on the SOL Patrol van allowing it to run on biodiesel and filtered waste grease.\"}",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "NO-TILL METHODS",
+      "type": "CONCEPT\", \"description\": \"Farming practice of seeding through the previous year's crop residues without tilling the soil to reduce fossil fuel reliance and increase carbon sequestration.",
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "name": "CARBON SEQUESTRATION",
+      "type": "CONCEPT\", \"description\": \"Process that may be increased by practicing no-till methods on the farm.\"}",
+      "source_chunk": "chunk_1331"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HABIB",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "source": "BARUC",
+      "target": "SEEDS OF SOLIDARITY",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "SOLAR POWER",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "SOL PATROL",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "source": "SOL PATROL",
+      "target": "GARLIC",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "source": "SOL PATROL",
+      "target": "GREASECAR SYSTEM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "source": "SEEDS OF SOLIDARITY",
+      "target": "NO-TILL METHODS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    },
+    {
+      "source": "NO-TILL METHODS",
+      "target": "CARBON SEQUESTRATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_1331"
+    }
+  ]
+}

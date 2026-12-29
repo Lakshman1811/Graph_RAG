@@ -1,0 +1,111 @@
+{
+  "entities": [
+    {
+      "name": "JOHN DEERE",
+      "type": "ORGANIZATION/PERSON",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "REAPERS",
+      "type": "TECHNOLOGYING MACHINE AND EQUIPMENT USED IN FARMING TO HARVEST CROPS MECHANICALLY",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "BINDERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "CORN PICKERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "HYBRID CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "DELTA LAND AND PINE COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "TERMINATOR GENE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "MONSANTO",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "BEANS",
+      "type": "CROP",
+      "source_chunk": "chunk_317"
+    },
+    {
+      "name": "STEEL PLOWS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_317"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "JOHN DEERE",
+      "target": "STEEL PLOWS",
+      "weight": 1.0,
+      "source_chunk": "chunk_317"
+    },
+    {
+      "source": "USDA",
+      "target": "TERMINATOR GENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_317"
+    },
+    {
+      "source": "DELTA LAND AND PINE COMPANY",
+      "target": "TERMINATOR GENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_317"
+    },
+    {
+      "source": "MONSANTO",
+      "target": "DELTA LAND AND PINE COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_317"
+    },
+    {
+      "source": "MONSANTO",
+      "target": "TERMINATOR GENE",
+      "weight": 1.0,
+      "source_chunk": "chunk_317"
+    }
+  ]
+}

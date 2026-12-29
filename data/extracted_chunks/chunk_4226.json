@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Molovinsky is the coordinator of Farm to Table D.C. and acts as a change agent helping restaurants source local food and build relationships with farmers.",
+      "name": "MOLOVINSKY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "A cooperative coordinating local food distribution between farmers, processors, trucking, and restaurants.",
+      "name": "FARM TO TABLE D.C.",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "A multilocation restaurant in the Washington metropolitan area assisted by Molovinsky in sourcing organic and naturally raised ingredients.",
+      "name": "HARRY'S TAP ROOM",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "A meat distributor that now buys whole animals from Maryland and Virginia farms and distributes cuts individually.",
+      "name": "CAPITAL MEAT COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "A large food distributor for the Baltimore region venturing into local beef by offering naturally grown beef from Grayson Natural.",
+      "name": "SAVAL FOODS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "A farm cooperative in southwest Virginia that provides naturally grown beef to Saval Foods.",
+      "name": "GRAYSON NATURAL",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "Geographic area where Harry's Tap Room operates and where local food distribution efforts are focused.",
+      "name": "WASHINGTON METROPOLITAN AREA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "State where source farms for Capital Meat Company are located.",
+      "name": "MARYLAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "State where source farms for Capital Meat Company are located.",
+      "name": "VIRGINIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "Region served by Saval Foods.",
+      "name": "BALTIMORE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4226"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Molovinsky serves as the coordinator for Farm to Table D.C.",
+      "source": "MOLOVINSKY",
+      "target": "FARM TO TABLE D.C.",
+      "weight": 1.0,
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "Molovinsky assists Harry's Tap Room in learning to source organic and naturally raised ingredients.",
+      "source": "MOLOVINSKY",
+      "target": "HARRY'S TAP ROOM",
+      "weight": 1.0,
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "Saval Foods offers naturally grown beef originating from Grayson Natural.",
+      "source": "SAVAL FOODS",
+      "target": "GRAYSON NATURAL",
+      "weight": 1.0,
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "Capital Meat Company buys whole animals from Maryland and Virginia farms.",
+      "source": "CAPITAL MEAT COMPANY",
+      "target": "MARYLAND",
+      "weight": 1.0,
+      "source_chunk": "chunk_4226"
+    },
+    {
+      "description": "Capital Meat Company buys whole animals from Maryland and Virginia farms.",
+      "source": "CAPITAL MEAT COMPANY",
+      "target": "VIRGINIA",
+      "weight": 1.0,
+      "source_chunk": "chunk_4226"
+    }
+  ]
+}

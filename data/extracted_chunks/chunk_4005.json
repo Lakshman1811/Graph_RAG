@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "name": "DETROIT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "City with vacant acreage capable of urban farming production",
+      "name": "DETROIT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "City where urban agriculture can produce significant portions of local food",
+      "name": "DETROIT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Agricultural practice within cities providing food access and education",
+      "name": "URBAN AGRICULTURE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "National health crisis fueled by consumption of fast, fatty, and sugary foods",
+      "name": "OBESITY",
+      "type": "DISEASE",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Social and agricultural movement aiming to provide fresh, healthy, nutrient-dense food",
+      "name": "LOCAL FOOD MOVEMENT",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Co-founder of an urban farm advocating for education and food access",
+      "name": "MARY SETON CORBOY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Historical movement from the 1970s involving local food and community gardens",
+      "name": "NATURAL-FOODS MOVEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Historical social movement used as a parallel for successfully ingraining concepts into society",
+      "name": "FEMINISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Legislation guaranteeing women protection from discrimination in educational institutions",
+      "name": "TITLE IX",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "name": "TITLE IX",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4005"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Detroit has vacant land that could be transformed into urban farms to produce food",
+      "source": "DETROIT",
+      "target": "URBAN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Mary Seton Corboy advocates for urban farms as educational outposts through urban agriculture",
+      "source": "MARY SETON CORBOY",
+      "target": "URBAN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "The local food movement attempts to fill the food gap with fresh, healthy, nutrient-dense food",
+      "source": "LOCAL FOOD MOVEMENT",
+      "target": "URBAN AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4005"
+    },
+    {
+      "description": "Lack of connection to food production has contributed to obesity through poor food choices",
+      "source": "OBESITY",
+      "target": "LOCAL FOOD MOVEMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_4005"
+    }
+  ]
+}

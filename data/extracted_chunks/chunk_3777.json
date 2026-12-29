@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Colony Collapse Disorder, a phenomenon affecting honeybee hives causing sudden population declines.",
+      "name": "CCD",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "Parasitic mites that arrived in the late 1980s and increased winter hive losses.",
+      "name": "VARROA",
+      "type": "DISEASE",
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "The country where CCD and beekeeping industry impacts are widely reported.",
+      "name": "UNITED STATES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "State in the US noted for having less than half the number of managed colonies compared to 25 years ago.",
+      "name": "PENNSYLVANIA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "Agricultural industry centered around managing honeybee colonies for honey and pollination services.",
+      "name": "BEEKEEPING INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "Factor identified as a common thread in bringing about an environment conducive to CCD symptoms.",
+      "name": "STRESS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3777"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varroa mites arrived in the late 1980s and caused average yearly winter hive losses to rise.",
+      "source": "VARROA",
+      "target": "BEEKEEPING INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "CCD threatens the beekeeping industry, honey production, and pollination in the United States and worldwide.",
+      "source": "CCD",
+      "target": "BEEKEEPING INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "Stress is identified as a key factor in bringing about an environment conducive to the onset of CCD symptoms.",
+      "source": "STRESS",
+      "target": "CCD",
+      "weight": 1.0,
+      "source_chunk": "chunk_3777"
+    },
+    {
+      "description": "Pennsylvania experienced a significant decline in managed colonies over a 25-year period due to challenges like CCD.",
+      "source": "PENNSYLVANIA",
+      "target": "BEEKEEPING INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3777"
+    }
+  ]
+}

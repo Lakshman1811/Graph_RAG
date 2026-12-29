@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "description": "Historical crops grown in the Western Hemisphere by native populations.",
+      "name": "MAIZE",
+      "type": "CROP",
+      "source_chunk": "chunk_4497"
+    },
+    {
+      "description": "Historical crops grown in the Western Hemisphere by native populations.",
+      "name": "SQUASH",
+      "type": "CROP",
+      "source_chunk": "chunk_4497"
+    },
+    {
+      "description": "Historical crops grown in the Western Hemisphere by native populations.",
+      "name": "ROOT CROPS",
+      "type": "CROP",
+      "source_chunk": "chunk_4497"
+    },
+    {
+      "description": "Government bodies offering marketing advice but limited help to newcomers.",
+      "name": "STATE DEPARTMENTS OF AGRICULTURE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4497"
+    },
+    {
+      "description": "Professionals providing agricultural advice, primarily servicing full-time farmers.",
+      "name": "AGRICULTURAL COUNTY AGENTS",
+      "type": "PERSON",
+      "source_chunk": "chunk_4497"
+    },
+    {
+      "description": "Essential tool and asset for modern farming and agribusiness management.",
+      "name": "KNOWLEDGE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_4497"
+    },
+    {
+      "description": "The broader economic and industrial sector involving farming and agricultural production.",
+      "name": "AGRICULTURAL INDUSTRY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4497"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Natives of the Western Hemisphere grew maize, squash, and root crops generations before Columbus.",
+      "source": "MAIZE",
+      "target": "SQUASH",
+      "weight": 1.0,
+      "source_chunk": "chunk_4497"
+    },
+    {
+      "description": "Agricultural county agents traditionally service full-time farmers rather than newcomers.",
+      "source": "AGRICULTURAL COUNTY AGENTS",
+      "target": "STATE DEPARTMENTS OF AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4497"
+    }
+  ]
+}

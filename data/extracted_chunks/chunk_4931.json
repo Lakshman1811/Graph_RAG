@@ -1,0 +1,133 @@
+{
+  "entities": [
+    {
+      "description": "Area used for agricultural grazing experiments with fixed stocking rate of sheep",
+      "name": "PADDOCK 4",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Livestock used in the grazing experiments and stocking rate observations",
+      "name": "SHEEP",
+      "type": "CROP",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Nutrients applied to the pasture in combination with grazing methods",
+      "name": "FERTILISERS",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Dominant grass species in the original poor pasture",
+      "name": "BENT-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Grass species found in high proportion in the original pasture",
+      "name": "YORKSHIRE FOG",
+      "type": "CROP",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Fescue grass species present in the original pasture flora",
+      "name": "SHEEP'S FESCUE",
+      "type": "CROP",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Researcher who conducted pasture management and grazing experiments",
+      "name": "MARTIN JONES",
+      "type": "PERSON",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Paddock subjected to intensive grazing resulting in weed reduction and clover increase",
+      "name": "PADDOCK 1",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Desirable legume species that replaced weeds under intensive grazing",
+      "name": "WHITE CLOVER",
+      "type": "CROP",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Desirable grass species that developed in paddocks under good management",
+      "name": "RYE-GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Paddock grazed until late spring with minor weed reduction",
+      "name": "PADDOCK 2",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Paddock subjected to late defoliation, close grazing, and rest periods",
+      "name": "PADDOCK 3",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Event where Martin Jones presented findings on grassland management",
+      "name": "FOURTH INTERNATIONAL GRASSLAND CONGRESS",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4931"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Paddock 4 was grazed by sheep using a common local method with constant stocking rates",
+      "source": "PADDOCK 4",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Fertilisers were applied to the pasture along with different grazing methods to achieve improvements",
+      "source": "FERTILISERS",
+      "target": "BENT-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Martin Jones conducted experiments and published findings regarding pasture flora and management",
+      "source": "MARTIN JONES",
+      "target": "PADDOCK 1",
+      "weight": 1.0,
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Intensive grazing on Paddock 1 caused weeds to be replaced by white clover",
+      "source": "PADDOCK 1",
+      "target": "WHITE CLOVER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Intensive grazing on Paddock 1 led to the introduction and growth of rye-grass",
+      "source": "PADDOCK 1",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Late defoliation and close grazing on Paddock 3 led to vigorous development of rye-grass",
+      "source": "PADDOCK 3",
+      "target": "RYE-GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4931"
+    },
+    {
+      "description": "Martin Jones presented research findings at the Fourth International Grassland Congress",
+      "source": "MARTIN JONES",
+      "target": "FOURTH INTERNATIONAL GRASSLAND CONGRESS",
+      "weight": 1.0,
+      "source_chunk": "chunk_4931"
+    }
+  ]
+}

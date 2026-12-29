@@ -1,0 +1,96 @@
+{
+  "entities": [
+    {
+      "description": "Physical market locations where agricultural producers sell goods directly to consumers",
+      "name": "FARMERS MARKETS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Specific farmers market located in Grand Rapids, Michigan",
+      "name": "FULTON STREET FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "City in Michigan where the Fulton Street Farmers Market is located",
+      "name": "GRAND RAPIDS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "State in the United States where Grand Rapids is located",
+      "name": "MICHIGAN",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Agricultural produce commonly used for sandwiches",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Agricultural produce commonly used for grilling",
+      "name": "EGGPLANT",
+      "type": "CROP",
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Individuals or entities who grow and sell agricultural products at markets",
+      "name": "GROWERS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Sellers participating in farmers markets to market their produce and goods",
+      "name": "VENDORS",
+      "type": "PERSON",
+      "source_chunk": "chunk_2999"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The Fulton Street Farmers Market is physically situated in Grand Rapids, Michigan",
+      "source": "FULTON STREET FARMERS MARKET",
+      "target": "GRAND RAPIDS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Grand Rapids is a city located within the state of Michigan",
+      "source": "GRAND RAPIDS",
+      "target": "MICHIGAN",
+      "weight": 1.0,
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Vendors operate and sell their products at farmers markets",
+      "source": "VENDORS",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Growers produce items and sell them at farmers markets",
+      "source": "GROWERS",
+      "target": "FARMERS MARKETS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Vendors at markets like the Fulton Street Farmers Market often sell crops such as tomatoes",
+      "source": "VENDORS",
+      "target": "TOMATOES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2999"
+    },
+    {
+      "description": "Vendors at markets may offer eggplant for purchase by customers",
+      "source": "VENDORS",
+      "target": "EGGPLANT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2999"
+    }
+  ]
+}

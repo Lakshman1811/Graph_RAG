@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "description": "Insects that produce honey, pollinate crops, and live in hives guided by climate and loyalty.",
+      "name": "BEE",
+      "type": "CROP",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "Individuals who care for bees, manage hives, and maintain traditional business and personal habits.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "A prominent beekeeper known for eating consistent meals, attending conferences, and viewing himself as an innovator.",
+      "name": "JOHN MILLER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "A fellow beekeeper and frequent companion of John Miller at conferences and meals.",
+      "name": "LARRY KRAUSE",
+      "type": "PERSON",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "Farmers who own almond orchards and contract with commercial beekeepers for pollination services.",
+      "name": "ALMOND RANCHER",
+      "type": "PERSON",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "Companies and individuals that package and distribute honey produced by beekeepers.",
+      "name": "HONEY PACKER",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "An early authority on beekeeping who commented on the stubborn nature of beekeepers.",
+      "name": "LANGSTROTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "John Miller's great-grandfather who shared a similar mindset of not being a small thinker.",
+      "name": "N.E.",
+      "type": "PERSON",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "A state in the United States where John Miller maintains a garden.",
+      "name": "NORTH DAKOTA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "The agricultural industry centered around managing bees, producing honey, and providing pollination services.",
+      "name": "BEEKEEPING INDUSTRY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2346"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "John Miller and Larry Krause are beekeeping colleagues who regularly eat together at conferences.",
+      "source": "JOHN MILLER",
+      "target": "LARRY KRAUSE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "John Miller and Larry Krause maintain long-standing business relationships with honey packers.",
+      "source": "JOHN MILLER",
+      "target": "HONEY PACKER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "Commercial beekeepers rely on long-standing relationships with almond ranchers for pollination contracts.",
+      "source": "BEEKEEPER",
+      "target": "ALMOND RANCHER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "John Miller considers himself an innovator and speaks within the beekeeping industry about business and technology concepts.",
+      "source": "JOHN MILLER",
+      "target": "BEEKEEPING INDUSTRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "Beekeepers are responsible for keeping and caring for bees, sharing similarities in how their lives are governed by climate.",
+      "source": "BEEKEEPER",
+      "target": "BEE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2346"
+    },
+    {
+      "description": "John Miller is the great-grandson of N.E., sharing a similar forward-thinking mindset.",
+      "source": "JOHN MILLER",
+      "target": "N.E.",
+      "weight": 1.0,
+      "source_chunk": "chunk_2346"
+    }
+  ]
+}

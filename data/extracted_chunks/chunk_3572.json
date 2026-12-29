@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "description": "Frames used in beekeeping for housing brood and honey, requiring proper assembly and foundation.",
+      "name": "FRAMES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "Beekeeping equipment where colonies are kept and managed.",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "A person who practices beekeeping, noted for thriftiness or expertise.",
+      "name": "BEEKEEPER",
+      "type": "PERSON",
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "New York beekeeper who promotes specific frame nailing methods.",
+      "name": "CHRIS HARP",
+      "type": "PERSON",
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "Equipment placed on top of the hive to provide bee space, ventilation, and feeding access.",
+      "name": "INNER COVER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "Undesirable comb built by bees in unwanted spaces.",
+      "name": "BURR COMB",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "Board used instead of a bee escape when removing harvestable honey.",
+      "name": "ESCAPE BOARD",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "Device used to clear bees from supers.",
+      "name": "BEE ESCAPE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_3572"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chris Harp promotes a specific method for nailing frames in beekeeping.",
+      "source": "CHRIS HARP",
+      "target": "FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "Beekeepers manage and assemble frames to be placed inside hives.",
+      "source": "BEEKEEPER",
+      "target": "FRAMES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "Positioning the inner cover flat side down maintains the bee space and results in less burr comb between the frames and the inner cover.",
+      "source": "INNER COVER",
+      "target": "BURR COMB",
+      "weight": 1.0,
+      "source_chunk": "chunk_3572"
+    },
+    {
+      "description": "An escape board is preferred by the author over a bee escape for removing honey from the hive.",
+      "source": "ESCAPE BOARD",
+      "target": "BEE ESCAPE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3572"
+    }
+  ]
+}

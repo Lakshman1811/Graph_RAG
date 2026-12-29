@@ -1,0 +1,83 @@
+{
+  "entities": [
+    {
+      "description": "Livestock animals raised for milk and meat, specifically discussed regarding pasture feeding and milk yields",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "Method of feeding livestock with additional nutrients while they are grazing on pastures",
+      "name": "SUPPLEMENTARY FEEDING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "Vegetation growing in pastures, whose composition and harvested quantity affect animal nutrition",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "The liquid dairy product produced by cows, highlighted by high yields during rational grazing",
+      "name": "MILK",
+      "type": "CROP",
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "A systematic approach to pasture management involving rotational grazing groups",
+      "name": "RATIONAL GRAZING SYSTEM",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "Male bovine used for breeding to produce offspring such as heifers",
+      "name": "BULL",
+      "type": "CROP",
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "Young female bovine resulting from breeding",
+      "name": "HEIFER",
+      "type": "CROP",
+      "source_chunk": "chunk_4775"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Supplementary feeding of cows at pasture is a management practice that relates to animal nutrition and performance",
+      "source": "SUPPLEMENTARY FEEDING",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "Cows consume grass at pasture, and the composition and quantity of the grass harvested directly affect milk production",
+      "source": "GRASS",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "Cows managed under proper grazing systems produce high milk yields",
+      "source": "COW",
+      "target": "MILK",
+      "weight": 1.0,
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "A rational grazing system dictates how cows graze and harvest grass to optimize performance",
+      "source": "RATIONAL GRAZING SYSTEM",
+      "target": "COW",
+      "weight": 1.0,
+      "source_chunk": "chunk_4775"
+    },
+    {
+      "description": "A good bull is used to serve a cow to produce a heifer",
+      "source": "BULL",
+      "target": "HEIFER",
+      "weight": 1.0,
+      "source_chunk": "chunk_4775"
+    }
+  ]
+}

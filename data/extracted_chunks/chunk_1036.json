@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "TAYLOR",
+      "type": "PERSONSI-FATHER OF SCIENTIFIC MANAGEMENT, INVOLVED IN TIME AND MOTION STUDIES IN INDUSTRY AND AGRICULTURE.",
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "name": "BARTH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "name": "SMITH",
+      "type": "PERSON",
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "name": "SCIENTIFIC MANAGEMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "name": "TAYLORISM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "name": "ELECTRIC FENCE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_1036"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BARTH",
+      "target": "TAYLOR",
+      "weight": 1.0,
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "source": "SMITH",
+      "target": "TAYLORISM",
+      "weight": 1.0,
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "source": "ELECTRIC FENCE",
+      "target": "RATIONAL GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_1036"
+    },
+    {
+      "source": "RATIONAL GRAZING",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_1036"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "description": "Livestock raised on pasture with low-cost farrowing huts in a niche market context",
+      "name": "HOGS",
+      "type": "CROP",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Breed of cattle mentioned as part of a diversified produce and livestock offering",
+      "name": "DEXTER CATTLE",
+      "type": "CROP",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Produce crop mentioned for diversified sales",
+      "name": "ARTICHOKES",
+      "type": "CROP",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Produce crop mentioned alongside other diversified products",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Produce crop mentioned for diversified farm sales",
+      "name": "APPLES",
+      "type": "CROP",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Person who started farming emus after market prices dropped",
+      "name": "CHUCK DECOURLEY",
+      "type": "PERSON",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Location where Chuck DeCourley resided",
+      "name": "COLUMBIA, MISSOURI",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Magazine where Chuck DeCourley worked as promotions director",
+      "name": "SMALL FARM TODAY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Category of birds including ostrich, emu, and rhea",
+      "name": "RATITE",
+      "type": "CROP",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Specific ratite bird purchased and bred by Chuck DeCourley",
+      "name": "EMU",
+      "type": "CROP",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "State where many farmers gave up on the breeder's market",
+      "name": "TEXAS",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "State where many farmers also abandoned ratite farming",
+      "name": "OKLAHOMA",
+      "type": "LOCATION",
+      "source_chunk": "chunk_4387"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Chuck DeCourley lived and operated in Columbia, Missouri",
+      "source": "CHUCK DECOURLEY",
+      "target": "COLUMBIA, MISSOURI",
+      "weight": 1.0,
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Chuck DeCourley served as promotions director for Small Farm Today magazine",
+      "source": "CHUCK DECOURLEY",
+      "target": "SMALL FARM TODAY",
+      "weight": 1.0,
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Chuck DeCourley purchased and bred emus for meat, oil, and eggs",
+      "source": "CHUCK DECOURLEY",
+      "target": "EMU",
+      "weight": 1.0,
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Emus belong to the broader category of ratites",
+      "source": "EMU",
+      "target": "RATITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Farmers in Texas and Oklahoma gave up when the ratite breeder's market collapsed",
+      "source": "TEXAS",
+      "target": "RATITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4387"
+    },
+    {
+      "description": "Farmers in Oklahoma gave up when the ratite breeder's market collapsed",
+      "source": "OKLAHOMA",
+      "target": "RATITE",
+      "weight": 1.0,
+      "source_chunk": "chunk_4387"
+    }
+  ]
+}

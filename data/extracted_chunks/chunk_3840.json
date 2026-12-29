@@ -1,0 +1,81 @@
+{
+  "entities": [
+    {
+      "name": "ORGANIC BEEKEEPERS",
+      "type": "PERSON_GROUP",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "HONEY",
+      "type": "CROP",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "APIARIES",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "USDA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "USDA ORGANIC LOGO",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "HONEY BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "DAIRY LIVESTOCK",
+      "type": "CROP",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "AGRICULTURAL LAND",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "name": "NOP",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3840"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ORGANIC BEEKEEPERS",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "source": "ORGANIC BEEKEEPERS",
+      "target": "APIARIES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "source": "USDA",
+      "target": "USDA ORGANIC LOGO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "source": "USDA ORGANIC LOGO",
+      "target": "HONEY",
+      "weight": 1.0,
+      "source_chunk": "chunk_3840"
+    },
+    {
+      "source": "NOP",
+      "target": "HONEY BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_3840"
+    }
+  ]
+}

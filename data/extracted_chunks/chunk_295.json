@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "description": "Plant cultivated for production, mentioned in the context of machinery considerations",
+      "name": "TOMATOES",
+      "type": "CROP",
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "Tree crop mentioned as a comparison point for machinery management",
+      "name": "CHERRY TREE",
+      "type": "CROP",
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "Institution offering agricultural engineering resources and used farm equipment publications",
+      "name": "CORNELL UNIVERSITY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "Publication providing insights on used farm equipment and costs",
+      "name": "USED FARM EQUIPMENT",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "General category of farm equipment used for various daily agricultural tasks",
+      "name": "TRACTOR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "Heavy farm machinery used specifically at harvest time",
+      "name": "COMBINE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "Lubricants technical director at Phillips 66 Company providing machinery winterizing tips",
+      "name": "HAROLD TUCKER",
+      "type": "PERSON",
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "Company division where Harold Tucker works, located in Bartlesville, Oklahoma",
+      "name": "PHILLIPS 66 COMPANY",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_295"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Harold Tucker is the lubricants technical director at Phillips 66 Company",
+      "source": "HAROLD TUCKER",
+      "target": "PHILLIPS 66 COMPANY",
+      "weight": 1.0,
+      "source_chunk": "chunk_295"
+    },
+    {
+      "description": "Cornell University publishes resources regarding used farm equipment and production costs",
+      "source": "CORNELL UNIVERSITY",
+      "target": "USED FARM EQUIPMENT",
+      "weight": 1.0,
+      "source_chunk": "chunk_295"
+    }
+  ]
+}

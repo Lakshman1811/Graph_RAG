@@ -1,0 +1,101 @@
+{
+  "entities": [
+    {
+      "description": "Honey bees being installed into a hive, requiring feeding and specific handling",
+      "name": "BEES",
+      "type": "CROP",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Equipment used to house bees, set up in a permanent location",
+      "name": "HIVE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Tool used for prying the lid from the package",
+      "name": "STANDARD HIVE TOOL",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Tool used to remove the syrup can",
+      "name": "PLIERS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Tool or thin nail used for puncturing the plug of sugar candy in the queen cage",
+      "name": "JACKKNIFE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Equipment used for working bees, producing smoke if needed",
+      "name": "SMOKER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Protective gear such as a veil worn while handling bees",
+      "name": "PROTECTIVE GEAR",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "A container used to feed syrup to the bees",
+      "name": "FEEDER",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Liquid food provided to bees via a feeder or sprayed on the cage",
+      "name": "SYRUP",
+      "type": "CHEMICAL",
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Cage holding the queen bee with a plug of sugar candy",
+      "name": "QUEEN CAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2880"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "The standard hive tool is used for prying the lid from the package and working with the hive.",
+      "source": "STANDARD HIVE TOOL",
+      "target": "HIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Pliers are used to remove the syrup can from the package.",
+      "source": "PLIERS",
+      "target": "FEEDER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "The smoker can be used to calm or move bees when necessary.",
+      "source": "SMOKER",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "Protective gear is worn by the beekeeper while handling bees.",
+      "source": "PROTECTIVE GEAR",
+      "target": "BEES",
+      "weight": 1.0,
+      "source_chunk": "chunk_2880"
+    },
+    {
+      "description": "The feeder contains syrup which is fed to the bees.",
+      "source": "FEEDER",
+      "target": "SYRUP",
+      "weight": 1.0,
+      "source_chunk": "chunk_2880"
+    }
+  ]
+}

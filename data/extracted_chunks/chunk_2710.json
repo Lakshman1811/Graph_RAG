@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "description": "Grazing management technique where livestock are given access to a new area along with a previously grazed area",
+      "name": "RATIONED GRAZING",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Technology used to contain livestock and manage rationed grazing areas by shifting wires",
+      "name": "ELECTRIC FENCES",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Livestock, specifically cows, used in grazing systems",
+      "name": "COW",
+      "type": "CROP",
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Fresh vegetation available for livestock to consume",
+      "name": "GRASS",
+      "type": "CROP",
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Specific location or watering place required for livestock in pastures",
+      "name": "WATERING POINT",
+      "type": "LOCATION",
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Grazing management method involving partitioned sections of pasture utilized sequentially",
+      "name": "ROTATIONAL SYSTEM",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_2710"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Electric fences are shifted to allow livestock access to both fresh grass and previously grazed areas in rationed grazing.",
+      "source": "ELECTRIC FENCES",
+      "target": "RATIONED GRAZING",
+      "weight": 1.0,
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Cows graze on grass within the rationed grazing system.",
+      "source": "COW",
+      "target": "GRASS",
+      "weight": 1.0,
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Rotational grazing systems often face obstacles related to the animals' access to the watering point.",
+      "source": "ROTATIONAL SYSTEM",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2710"
+    },
+    {
+      "description": "Electric fences are utilized in large pastures to ensure animals maintain access to the watering point.",
+      "source": "ELECTRIC FENCES",
+      "target": "WATERING POINT",
+      "weight": 1.0,
+      "source_chunk": "chunk_2710"
+    }
+  ]
+}

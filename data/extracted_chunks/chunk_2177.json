@@ -1,0 +1,86 @@
+{
+  "entities": [
+    {
+      "name": "YEOMAN FARMER",
+      "type": "PERSON vaneCONCEPT description Represents the historical agrarian ideal of practical self-reliance and independence associated with early American farm life.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "RUTH COWAN",
+      "type": "PERSON description Social historian cited in the text regarding the daily household activities and gender roles of eighteenth- and nineteenth-century farm life.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "HUSBANDRY",
+      "type": "CONCEPT description The historical term for farming, derived from the roles of the husband and housewife working the land and managing household resources.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "CORN",
+      "type": "CROP description Implicitly or explicitly related crops in historical farming systems, though wheat and barley are explicitly detailed.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "WHEAT",
+      "type": "CROP description Grain crop cared for traditionally as men's work, used in food production like bread.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "BARLEY",
+      "type": "CROP description Grain crop cared for traditionally as men's work, used as an ingredient for beer.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "BEER",
+      "type": "CONCEPT description Beverage brewed historically from barley yielding yeast for bread.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "BREAD",
+      "type": "CONCEPT description Food staple produced using wheat and yeast from beer.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "JEFFERSON",
+      "type": "PERSON description Historical figure representing an era associated with household self-reliance and agrarian social structures.",
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "name": "AGRICULTURE",
+      "type": "CONCEPT description The practice of cultivating soil and raising livestock, which historically emphasized self-reliance and community solidarity over mere productivity and efficiency.",
+      "source_chunk": "chunk_2177"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RUTH COWAN",
+      "target": "HUSBANDRY",
+      "weight": 1.0,
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "source": "WHEAT",
+      "target": "BREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "source": "BARLEY",
+      "target": "BEER",
+      "weight": 1.0,
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "source": "BEER",
+      "target": "BREAD",
+      "weight": 1.0,
+      "source_chunk": "chunk_2177"
+    },
+    {
+      "source": "JEFFERSON",
+      "target": "AGRICULTURE",
+      "weight": 1.0,
+      "source_chunk": "chunk_2177"
+    }
+  ]
+}

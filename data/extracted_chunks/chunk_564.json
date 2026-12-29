@@ -1,0 +1,112 @@
+{
+  "entities": [
+    {
+      "description": "Individual who emphasizes the role of mentors and practical work in student education",
+      "name": "ROBERTSON",
+      "type": "PERSON",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "Individual who highlights the need for practical farming and technical experience for candidates",
+      "name": "JOSLIN",
+      "type": "PERSON",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "College noted for using the outdoors as a living outdoor laboratory to prepare students for work",
+      "name": "WARREN WILSON COLLEGE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "Livestock mentioned in the context of real-life work and feedback on the farm",
+      "name": "PIG",
+      "type": "CROP",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "Livestock managed by students on the campus farm",
+      "name": "COWS",
+      "type": "CROP",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "Farm infrastructure and systems requiring technical expertise",
+      "name": "IRRIGATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "Machinery required for practical farm operations and technical experience",
+      "name": "TRACTORS",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "name": "FOOD PRODUCTION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "name": "LIFE SKILLS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "name": "FARMING EXPERIENCE",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "name": "PLUMBING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_564"
+    },
+    {
+      "name": "WORK-STUDY",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_564"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Robertson discusses Warren Wilson College and its history of using the outdoors as a living outdoor laboratory",
+      "source": "ROBERTSON",
+      "target": "WARREN WILSON COLLEGE",
+      "weight": 1.0,
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "Joslin suggests candidates need practical farming and technical experience with tractors, plumbing, and irrigation",
+      "source": "JOSLIN",
+      "target": "IRRIGATION",
+      "weight": 1.0,
+      "source_chunk": "chunk_564"
+    },
+    {
+      "description": "Joslin highlights the importance of technical experience with tractors for farm candidates",
+      "source": "JOSLIN",
+      "target": "TRACTORS",
+      "weight": 1.0,
+      "source_chunk": "chunk_564"
+    },
+    {
+      "source": "ROBERTSON",
+      "target": "FOOD PRODUCTION",
+      "weight": 1.0,
+      "source_chunk": "chunk_564"
+    },
+    {
+      "source": "JOSLIN",
+      "target": "FARMING EXPERIENCE",
+      "weight": 1.0,
+      "source_chunk": "chunk_564"
+    },
+    {
+      "source": "JOSLIN",
+      "target": "PLUMBING",
+      "weight": 1.0,
+      "source_chunk": "chunk_564"
+    }
+  ]
+}

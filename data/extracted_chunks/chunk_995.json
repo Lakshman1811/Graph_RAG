@@ -1,0 +1,68 @@
+{
+  "entities": [
+    {
+      "name": "NORMANDIE",
+      "type": "LOCATION",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "VOISIN PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "APPLE TREES",
+      "type": "CROP",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "RATIONAL GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "CONTINUOUS GRAZING",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "CROP ROTATION",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "PERMANENT PASTURES",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "TEMPORARY LEYS",
+      "type": "CONCEPT",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "DRAINAGE",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_995"
+    },
+    {
+      "name": "RENOVATION",
+      "type": "TECHNOLOGY",
+      "source_chunk": "chunk_995"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VOISIN PASTURES",
+      "target": "APPLE TREES",
+      "weight": 1.0,
+      "source_chunk": "chunk_995"
+    },
+    {
+      "source": "CONTINUOUS GRAZING",
+      "target": "PERMANENT PASTURES",
+      "weight": 1.0,
+      "source_chunk": "chunk_995"
+    }
+  ]
+}

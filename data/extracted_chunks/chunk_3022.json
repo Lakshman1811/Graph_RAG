@@ -1,0 +1,122 @@
+{
+  "entities": [
+    {
+      "description": "A business or retail establishment that sells food and household items, with high-volume demands for produce.",
+      "name": "SUPERMARKET",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "An association of growers formed to jointly market and sell crops, overcoming individual volume and variety limitations.",
+      "name": "MARKETING COOPERATIVE",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Community Supported Agriculture, a model connecting local farmers directly with consumers.",
+      "name": "CSA",
+      "type": "ORGANIZATION",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Culinary professionals who purchase produce for restaurant menus and often prefer working with single entities or co-ops.",
+      "name": "CHEF",
+      "type": "PERSON",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "A popular crop that requires specific packing standards, sizing, and maturity stages for wholesale and retail markets.",
+      "name": "TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "A small variety of tomato typically packed in 1-pint clamshells.",
+      "name": "CHERRY TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "A small elongated variety of tomato packed in 1-pint clamshells.",
+      "name": "GRAPE TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "A plum tomato variety usually packed loose by weight.",
+      "name": "ROMA TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Tomatoes harvested on the vine or in clusters, bagged in plastic or mesh inside boxes.",
+      "name": "CLUSTER TOMATO",
+      "type": "CROP",
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Direct-to-consumer sales venues where tomatoes should be sold red-ripe.",
+      "name": "FARMERS MARKET",
+      "type": "LOCATION",
+      "source_chunk": "chunk_3022"
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Growers utilize marketing cooperatives to meet the high-volume demands of supermarkets.",
+      "source": "MARKETING COOPERATIVE",
+      "target": "SUPERMARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Growers work together through co-ops or associations to supply sufficient variety and quantity to CSAs.",
+      "source": "MARKETING COOPERATIVE",
+      "target": "CSA",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Chefs buy produce items and may prefer dealing with single entities like co-ops instead of numerous individual farmers.",
+      "source": "CHEF",
+      "target": "MARKETING COOPERATIVE",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Tomatoes include specific sub-varieties such as cherry tomatoes.",
+      "source": "TOMATO",
+      "target": "CHERRY TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Tomatoes include specific sub-varieties such as grape tomatoes.",
+      "source": "TOMATO",
+      "target": "GRAPE TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Tomatoes include specific sub-varieties such as Roma tomatoes.",
+      "source": "TOMATO",
+      "target": "ROMA TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Tomatoes include specific sub-varieties such as cluster tomatoes.",
+      "source": "TOMATO",
+      "target": "CLUSTER TOMATO",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    },
+    {
+      "description": "Tomatoes are sold at farmers markets where they need to be red-ripe.",
+      "source": "TOMATO",
+      "target": "FARMERS MARKET",
+      "weight": 1.0,
+      "source_chunk": "chunk_3022"
+    }
+  ]
+}
