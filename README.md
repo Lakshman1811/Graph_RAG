@@ -4,16 +4,16 @@ This repository implements a domain-specific **GraphRAG (Graph Retrieval-Augment
 
 ---
 
-## Architecture & Progress
+## Architecture
 
-| Phase | Description | Status | Output Artifacts |
-| :--- | :--- | :--- | :--- |
-| **Phase 1: Chunking** | Token-based sliding window chunking | ✅ Complete | `data/chunked_files/chunked_agriculture.json` (gitignored, regenerate locally) |
-| **Phase 2: Extraction** | LLM-based Entity & Relationship extraction (5,000 chunks) | ✅ Complete | `data/extracted_chunks/` (5,000 JSON files) |
-| **Phase 3: Graph Assembly** | Deduplication, entity resolution, denoising & NetworkX assembly | ✅ Complete | Full & Denoised graphs (`data/graph*.json`, `data/knowledge_graph*.graphml`, `data/deduplicated_elements*.json`) |
-| **Phase 4: Clustering** | Hierarchical Leiden community detection & bottom-up LLM summaries | ✅ Complete | `data/community_summaries.json` (C0 → C2), `data/community_assignments.json` |
-| **Phase 5: Query Engine** | Global search (map-reduce over summaries) & local search (embeddings) | ✅ Complete | `src/global_search.py`, `src/local_search.py` |
-| **Phase 6: Evaluation** | Retrieval metrics and blind LLM-judge comparison of global search, local search and plain RAG | ✅ Complete | `data/eval/results.md`, `data/eval/phase6_results.md` |
+| Phase | Description | Output Artifacts |
+| :--- | :--- | :--- |
+| **Phase 1: Chunking** | Token-based sliding window chunking | `data/chunked_files/chunked_agriculture.json` (gitignored, regenerate locally) |
+| **Phase 2: Extraction** | LLM-based Entity & Relationship extraction (5,000 chunks) | `data/extracted_chunks/` (5,000 JSON files) |
+| **Phase 3: Graph Assembly** | Deduplication, entity resolution, denoising & NetworkX assembly | Full & Denoised graphs (`data/graph*.json`, `data/knowledge_graph*.graphml`, `data/deduplicated_elements*.json`) |
+| **Phase 4: Clustering** | Hierarchical Leiden community detection & bottom-up LLM summaries | `data/community_summaries.json` (C0 → C2), `data/community_assignments.json` |
+| **Phase 5: Query Engine** | Global search (map-reduce over summaries) & local search (embeddings) | `src/global_search.py`, `src/local_search.py` |
+| **Phase 6: Evaluation** | Retrieval metrics and blind LLM-judge comparison of global search, local search and plain RAG | `data/eval/results.md`, `data/eval/phase6_results.md` |
 
 ---
 
@@ -104,7 +104,7 @@ Entities and relationships were extracted from the first **5,000 text chunks** u
 * **Why Individual Files**: Granular per-chunk checkpoints allow fault-tolerant extraction, incremental caching, and parallel processing across multiple threads.
 
 ### Extraction Statistics
-* **Processed Chunks**: 5,000 / 5,000 (100% complete, 0 empty chunks)
+* **Processed Chunks**: 5,000 / 5,000 (0 empty chunks)
 * **Raw Entities Extracted**: **53,147** entries
 * **Raw Relationships Extracted**: **27,306** entries
 * **Defects in the original extraction**:
@@ -336,10 +336,10 @@ Every community gets a `title` and a 1–2 paragraph `summary`, deepest level fi
 
 | Community kind | How its report is produced | LLM call? |
 | :--- | :--- | :---: |
-| Leaf with ≥ 5 entities | Member entities (by weighted degree) and internal relationships (by weight), with descriptions, within a 20,000-character budget | ✅ |
-| Leaf with < 5 entities | Assembled from the entity descriptions | ❌ |
-| Parent that was split | Rolled up from its **children's reports** plus its 15 most connected entity names — raw entities are never re-sent | ✅ |
-| Parent that was not split | Reuses its single child's report (identical members) | ❌ |
+| Leaf with ≥ 5 entities | Member entities (by weighted degree) and internal relationships (by weight), with descriptions, within a 20,000-character budget | Yes |
+| Leaf with < 5 entities | Assembled from the entity descriptions | No |
+| Parent that was split | Rolled up from its **children's reports** plus its 15 most connected entity names — raw entities are never re-sent | Yes |
+| Parent that was not split | Reuses its single child's report (identical members) | No |
 
 The run took **274 LLM calls** (249 leaf + 10 C1 + 15 C0 roll-ups) on `gemini-3.5-flash-lite` with 2 keys, ~19 minutes. Every report is cached in `data/community_cache/` (gitignored), keyed by its prompt, so an interrupted run resumes where it stopped and unchanged communities are never re-summarized.
 
